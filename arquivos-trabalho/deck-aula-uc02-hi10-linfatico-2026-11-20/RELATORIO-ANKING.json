@@ -1,0 +1,368 @@
+{
+  "selection_hash": "0cbaa2729c1389a4",
+  "notas": [
+    {
+      "key": "ak1489115704079",
+      "source_nid": 1489115704079,
+      "fields_hash": "fd7a76859d394b065dfbc95419f7960e0786af7d30141baf88e29871c57ef89a",
+      "source_hash": "be8d79f028c468817a482a206d9b7c0b52dfcf61add2c89d4b553d0bcdaf30b4",
+      "alteracoes": []
+    },
+    {
+      "key": "sh-1792240071619",
+      "source_nid": 1486945125504,
+      "fields_hash": "85faa120625f2444c535573621baaca13b6713d4158fdbc4a517d6ff214af7f2",
+      "source_hash": "833644bcc245d61aec50c4fbe6736fc8c078fbf3590b584564a1920f2c8000b7",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "",
+          "depois": "- B cells finish maturing in the marrow; T precursors leave it for the thymus",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791625422783",
+      "source_nid": 1486945128758,
+      "fields_hash": "eff36e1d104f2f9d8e6995db856b278c589943f394ec9f59641968bd339106f6",
+      "source_hash": "efbebc9d88210ed11cdea027f68a489caa4e0aca953886fdeeeb64a9591d0b25",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "",
+          "depois": "- B cells finish maturing in the bone marrow instead",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1790980914855",
+      "source_nid": 1486831445995,
+      "fields_hash": "90f91c597e3ba1f6c1a8cce60bb1c6a9219caf6a2e7b5fb7a515af3dbb4f5167",
+      "source_hash": "bcbf0f2bd2adbdb0ff89075c223caa249f7ff073b85e9f8c57863b80be28e771",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"a05cb5f548622083368e4ff1c9597f04.webp\" width=\"572\">",
+          "depois": "<img src=\"a05cb5f548622083368e4ff1c9597f04.webp\" width=\"572\"><br><br>Peyer patches: ileum, mucosa and submucosa, under M cells<br><img src=\"im67-peyer-ileo.png\" width=\"360\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1790980915172",
+      "source_nid": 1486831448616,
+      "fields_hash": "ae819d38b33c840d681ac94d76ec5ea0dda10e5a0e6aa2d0096cb34cf84ddf74",
+      "source_hash": "3419c6739392ee2cf1d0d31efe205308ed15148a3f27a750f9f08f1800bf6c61",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "Stands for <b>microfold</b> cells<br><br><img src=\"a05cb5f548622083368e4ff1c9597f04.webp\" width=\"572\">",
+          "depois": "Stands for <b>microfold</b> cells<br><br><img src=\"a05cb5f548622083368e4ff1c9597f04.webp\" width=\"572\"><br><br>M cells pass antigens from the lumen to the lymphoid tissue below",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794313583505",
+      "source_nid": 1701979294684,
+      "fields_hash": "67b9acffda728a1e5d02c91cc07a67241b84503527e3a12024b5a6f9b1468748",
+      "source_hash": "ec18e9441ff07bdbef7157c200c048f62cd69a9a0eca9f12f6e731633b87f8d5",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<h3>Tonsils in Immune Response</h3><ul><li><b>Tonsils</b> are large masses of {{c1::lymph}}oid&nbsp;tissue in the&nbsp;<b>{{c1::pos}}<b>terior</b>&nbsp;oral cavity and&nbsp;</b>{{c1::<b>naso</b>}}<b>pharynx</b>.</li><li>They <u>encounter antigens</u> entering through the mouth and nose.</li><li>Types of tonsils include {{c3::<b>palatine</b>}}, {{c3::<b>lingual</b>}}, and&nbsp;<b>{{c3::pharyngeal}}&nbsp;tonsils</b>.</li></ul>",
+          "depois": "<b>Palatine tonsil crypts</b> trap material from the mouth, bringing antigen close to {{c1::lymphoid follicles}} beneath <u>stratified squamous epithelium</u>",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<div><div><div><div><ul><li><strong>Antigen-Presenting Cells (APCs)</strong>: Cells that display antigens on their surface and present them to T cells, triggering an immune response.</li><li><strong>B Cells</strong>: A type of white blood cell that produces antibodies and is part of the adaptive immune response.</li><li><strong>CD4+ Helper T Cells</strong>: A type of T cell that helps activate other immune cells, playing a critical role in orchestrating the immune response.</li><li><strong>IgA-secreting Plasma Cells</strong>: Cells that produce IgA antibodies, which are crucial for immune defense in mucosal areas of the body.</li><li><strong>Lymphoid Nodules</strong>: Small, localized collections of lymphoid tissue that form the structural and functional units of lymphoid organs.</li><li><strong>Mucosa-Associated Lymphoid Tissue (MALT)</strong>: Lymphoid tissue associated with mucosal surfaces, playing a key role in immune response to pathogens entering through these surfaces.</li><li><strong>Tonsils</strong>: Masses of lymphoid tissue located at the gateway of the respiratory and digestive tracts, helping in immune surveillance and response.</li></ul></div></div><div><img src=\"2785a95e1987d5d32623a4c38b768212.webp\"><br></div></div><br></div><br><br>",
+          "depois": "Crypts enlarge antigen-contact area<br>The pharyngeal tonsil is mainly covered by respiratory epithelium, so squamous epithelium is not a rule for every tonsil<br><br><img src=\"im67-tonsila.png\" style=\"width:100%;max-width:850px;height:auto\"><br><br>",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1792240071369",
+      "source_nid": 1486945122632,
+      "fields_hash": "1c5a3b9ce94a1248bfd00e6ec7742a4a5b5145dc79cfe5af240f89310bff6ae7",
+      "source_hash": "acd03d6fe8f36188b4bc9ca9d9eb5391764061f424085399020d3a189a53c757",
+      "alteracoes": []
+    },
+    {
+      "key": "sh-1792240070345",
+      "source_nid": 1486952572343,
+      "fields_hash": "be8910b268339a04a3a5e7789ebd10cd4fbee250d2d14fa34a76731e44204baf",
+      "source_hash": "60251b17671333372a80ce0afaaa7ed96fe8f965d9376d5610d8d97b5e3bc73c",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "1 = Thymic capsule<br>2 = Cortex<br>3 = Medulla/marrow<br>4 = Hassall's corpuscle<br>5 = Connective tissue<br><br><img src=\"a01cf98740937e9abf82cfa372c59ad7.png\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: <a href=\"https://commons.wikimedia.org/wiki/File:Thymus_(Mensch).jpg\">Gleiberg</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/de/deed.en\">CC BY-SA 2.0 DE</a>, via Wikimedia Commons</em></span>",
+          "depois": "1 = Thymic capsule<br>2 = Cortex<br>3 = Medulla/marrow<br>4 = Hassall's corpuscle<br>5 = Connective tissue<br><br><img src=\"a01cf98740937e9abf82cfa372c59ad7.png\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1792240070770",
+      "source_nid": 1486952576797,
+      "fields_hash": "6edc90a1d405f027511bcbd54bf1d7cc7c9412cadbc8f139eaf69936fd61a4f0",
+      "source_hash": "6e99f89319250474f89e3f17c00731578b148ef01225ece33106195d958d3ed3",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "1 = Thymic capsule<br>2 = Cortex<br>3 = Medulla/marrow<br>4 = Hassall's corpuscle<br>5 = Connective tissue<br><br><img src=\"a01cf98740937e9abf82cfa372c59ad7.png\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: <a href=\"https://commons.wikimedia.org/wiki/File:Thymus_(Mensch).jpg\">Gleiberg</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/de/deed.en\">CC BY-SA 2.0 DE</a>, via Wikimedia Commons</em></span>",
+          "depois": "1 = Thymic capsule<br>2 = Cortex<br>3 = Medulla/marrow<br>4 = Hassall's corpuscle<br>5 = Connective tissue<br><br><img src=\"a01cf98740937e9abf82cfa372c59ad7.png\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1795108231953",
+      "source_nid": 1486952569377,
+      "fields_hash": "a70833f0502c0feca5cfe7a31f4b7838c200e2cc27773802953c551f9c70dfce",
+      "source_hash": "284f0e69d4df191846525bee3ab1e3fca0d34d646ac7d4a6a94d4dc2abfdb3e2",
+      "alteracoes": []
+    },
+    {
+      "key": "sh-1792240071119",
+      "source_nid": 1486952580934,
+      "fields_hash": "00d48f816f13cb99f32f72974353783dc021e5e4fc18d54a19bb03aaac944955",
+      "source_hash": "3088a6b7d55d02c3814efd3b04c457952a67f43fcf018b072b80f5ecc140bc21",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"f569631fc2ff9fcad1ea23a365426cef.jpg\" alt=\"File:Hassall corpuscle.jpg\"> <br><span style=\"font-size: 10pt;\"><em>Photo credit: <a href=\"https://commons.wikimedia.org/wiki/File:Hassall_corpuscle.jpg\">Drvasilerus</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>, via Wikimedia Commons</em></span>",
+          "depois": "<img src=\"f569631fc2ff9fcad1ea23a365426cef.jpg\" alt=\"File:Hassall corpuscle.jpg\"><br><br>- They sit in the thymic medulla, where mature T cells are",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1792240072720",
+      "source_nid": 1486945137995,
+      "fields_hash": "a9249300141577d01a90bfb0458e3fc084be3601028fe21294741fffb7100f2e",
+      "source_hash": "7e6eead207d537f81f17bb7fe485a375c9a6c2649f8c107d80a653cd5682e857",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<div>Lymph nodes have many afferents and one or more efferent</div><br><div><img src=\"a05cb5f548622083368e4ff1c9597f04.webp\" width=\"749\"><br></div>",
+          "depois": "<div>Lymph nodes have many afferents and one or more efferent</div><br><div><img src=\"a05cb5f548622083368e4ff1c9597f04.webp\" width=\"749\"><br></div><br><br>- Lymph brings dendritic cells, free antigen and tissue mediators: the molecular landscape",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1792240073969",
+      "source_nid": 1486945149721,
+      "fields_hash": "7000783e77920da6ef669142d7a043357df784249e9e3e2dd0559baa662bdd5c",
+      "source_hash": "836bde2c9687614709b2b762f8d64c15f8717ce70ae76ec820a94c1d4ae92a5d",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"64dbe258ed1de2e5aa47b6cf88e09795.png\"><br><i><span style=\"font-size: 10pt;\"><em>Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</em></span></i>",
+          "depois": "<img src=\"64dbe258ed1de2e5aa47b6cf88e09795.png\"><br><br>- Follicles are the B-cell, thymus-independent areas",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1792240074220",
+      "source_nid": 1486945155220,
+      "fields_hash": "6eca6a4880f94db669f3cbe170e44bca48e4e35b71cb1a339eae6ee2ab4bc767",
+      "source_hash": "6eab448ef49888d6032e6e47dd69729addf5a672e8b9008970c859fe03db651d",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"64dbe258ed1de2e5aa47b6cf88e09795.png\"><br><i><span style=\"font-size: 10pt;\"><em>Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</em></span></i>",
+          "depois": "<img src=\"64dbe258ed1de2e5aa47b6cf88e09795.png\"><br><br>- Follicular dendritic cells there hold antigen for B cells",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1792240074794",
+      "source_nid": 1486945168998,
+      "fields_hash": "1e71502bcdecac544d9eb23292b3f2fdd3e3e735a191aeaf7700c9e48e8ffb98",
+      "source_hash": "3f1aced6bbb702ae3a937bb48cc1ae10147278bd67c6f84800335e8b5b928118",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "",
+          "depois": "- Thymus-dependent area: T cells and dendritic cells, with the high endothelial venules",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791625425583",
+      "source_nid": 1486945178237,
+      "fields_hash": "accd77643abc9f2b76d02760f59c95902c1bf25fb07e6dd25140775e04c51a44",
+      "source_hash": "c7bc0de69d70129078038c4f80a3fe948d5e89df8412d772babd6d1a7b4419de",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<div>Homing receptors on lymphocytes, such as L-selectins, bind to addressins present on HEVs</div><br><div><img src=\"a05cb5f548622083368e4ff1c9597f04.webp\" width=\"572\"><br></div><div> </div><div><img src=\"0901e6459e16cb8064e62bae7888de42.webp\" width=\"600\"></div><div><span style=\"font-size: 10pt;\"><i>Photo credit: <a href=\"https://commons.wikimedia.org/wiki/File:Lymphatic_system_immune_response.jpg\">SGUL lymres</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>, via Wikimedia Commons, modified by cropping</i></span></div>",
+          "depois": "<div>Homing receptors on lymphocytes, such as L-selectins, bind to addressins present on HEVs</div><br><div><img src=\"a05cb5f548622083368e4ff1c9597f04.webp\" width=\"572\"><br></div><div> </div><div><img src=\"0901e6459e16cb8064e62bae7888de42.webp\" width=\"600\"></div>",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1792240077395",
+      "source_nid": 1486945200481,
+      "fields_hash": "8c72b8f361e6c8f32a515d0ead5b00c29d9df5d3838fedc479dca9569ac6d47f",
+      "source_hash": "edc07e33cfa7004908741157ead877c79dcd6b96d322c83be4801bbbb75e8daf",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "Whereas medullary <u>cords</u> contain closely-packed <b>lymphocytes</b> and <b>plasma cells</b><br><br><div><div><img height=\"439\" src=\"64dbe258ed1de2e5aa47b6cf88e09795.png\" width=\"747\"> <br><span style=\"font-size: 10pt;\"><em>Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</em></span></div></div>",
+          "depois": "Whereas medullary <u>cords</u> contain closely-packed <b>lymphocytes</b> and <b>plasma cells</b><br><br><div><div><img height=\"439\" src=\"64dbe258ed1de2e5aa47b6cf88e09795.png\" width=\"747\"></div></div>",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1792240076894",
+      "source_nid": 1486945192340,
+      "fields_hash": "51752bf61cebdcd62065a75124943d02a19e3012465f676360ec15b19e2f378c",
+      "source_hash": "aa7f985f607d6411d4272d4f9745b54495a7cd3496588f7de5ccbb53d5e91e0c",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "",
+          "depois": "- Plasma cells settle in the cords; lymph leaves through the sinuses",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1792240077144",
+      "source_nid": 1486945196492,
+      "fields_hash": "72bf28f174bd3a2df9951dc3c20d3b26555da57452b39976ba84b80a7f002f75",
+      "source_hash": "f26a2624d166eb534c32d5dc8b01702dc060ea2d350de4862b18f7d5ce4558d9",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"a05cb5f548622083368e4ff1c9597f04.webp\" width=\"735\">",
+          "depois": "<img src=\"a05cb5f548622083368e4ff1c9597f04.webp\" width=\"735\"><br><br>- Lymphocytes leave the node through efferent lymph, not through blood",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1792240077644",
+      "source_nid": 1486945204408,
+      "fields_hash": "c3d90ea47ac37b45c0d1ade8a8bd4c4e1f871d6f418d7f805b55a08d0a1cfc93",
+      "source_hash": "a03255096c334e7e0b9d67c84581ba02264bb3126f349f4ccf08baabd3b42b16",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "Whereas medullary <u>sinuses</u> contain <b>reticular cells</b> and <b>macrophages<br></b><br><img src=\"a05cb5f548622083368e4ff1c9597f04.webp\" width=\"771\"><br><br><div><div><img height=\"439\" src=\"64dbe258ed1de2e5aa47b6cf88e09795.png\" width=\"702\"> <br><span style=\"font-size: 10pt;\"><em>Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</em></span></div></div>",
+          "depois": "Whereas medullary <u>sinuses</u> contain <b>reticular cells</b> and <b>macrophages<br></b><br><img src=\"a05cb5f548622083368e4ff1c9597f04.webp\" width=\"771\"><br><br><div><div><img height=\"439\" src=\"64dbe258ed1de2e5aa47b6cf88e09795.png\" width=\"702\"></div></div>",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1792240075796",
+      "source_nid": 1486945314023,
+      "fields_hash": "6f6590f225e7d6967d7849c94fc864cbcbcd54cad14ddc0aaa5781b3eb54d519",
+      "source_hash": "30833682c1d7a90133b88ecac4687d495619f3c9ffe55d687f58bbcc0383512a",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "Contains mostly T-cells<br><br><img src=\"a05cb5f548622083368e4ff1c9597f04.webp\" width=\"572\"><br><br><img src=\"adba3dfc03f2ae31b130cb36325cc02a.jpg\" width=\"462\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: OpenStax [<a href=\"https://openstax.org/apps/archive/20230220.155442/resources/97d7f0ff10bba9f39b746b2bf4878452ea445558\">https://openstax.org/apps/archive/20230220.155442/resources/97d7f0ff10bba9f39b746b2bf4878452ea445558</a>]</em></span>",
+          "depois": "Contains mostly T-cells<br><br><img src=\"a05cb5f548622083368e4ff1c9597f04.webp\" style=\"display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto\"><br><br><img src=\"adba3dfc03f2ae31b130cb36325cc02a.jpg\" style=\"display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1792240076044",
+      "source_nid": 1486945318448,
+      "fields_hash": "4146eaa7fd5d48426fc903e9c759dcf398a0c5a0f8b1f8b58ac7dcf58ae84936",
+      "source_hash": "6cfab9e8f7d0b5890e09a8220894e078a3d6d5021eb996219b882121b8a04000",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "PALS = periarteriolar lymphatic sheath (T cells)<br><br><img src=\"a05cb5f548622083368e4ff1c9597f04.webp\" width=\"572\"><br><br><div><img src=\"adba3dfc03f2ae31b130cb36325cc02a.jpg\" width=\"462\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: OpenStax [<a href=\"https://openstax.org/apps/archive/20230220.155442/resources/97d7f0ff10bba9f39b746b2bf4878452ea445558\">https://openstax.org/apps/archive/20230220.155442/resources/97d7f0ff10bba9f39b746b2bf4878452ea445558</a>]</em></span></div>",
+          "depois": "PALS = periarteriolar lymphatic sheath (T cells)<br><br><img src=\"a05cb5f548622083368e4ff1c9597f04.webp\" style=\"display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto\"><br><br><div><img src=\"adba3dfc03f2ae31b130cb36325cc02a.jpg\" style=\"display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto\"></div>",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1792240073219",
+      "source_nid": 1486945340214,
+      "fields_hash": "8d1afb74103b70a071ab6cdca2d4e0a98b53999ba3896d81f0c58a30a5ae954d",
+      "source_hash": "533b24e92e55470d199f700f368be1ecaee9ba576ccf34050ee357e2e2a9f18c",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"a05cb5f548622083368e4ff1c9597f04.webp\" width=\"572\"><br><br><img src=\"adba3dfc03f2ae31b130cb36325cc02a.jpg\" width=\"462\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: OpenStax [<a href=\"https://openstax.org/apps/archive/20230220.155442/resources/97d7f0ff10bba9f39b746b2bf4878452ea445558\">https://openstax.org/apps/archive/20230220.155442/resources/97d7f0ff10bba9f39b746b2bf4878452ea445558</a>]</em></span>",
+          "depois": "<img src=\"a05cb5f548622083368e4ff1c9597f04.webp\" style=\"display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto\"><br><br><img src=\"adba3dfc03f2ae31b130cb36325cc02a.jpg\" style=\"display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto\"><br><br>- The spleen samples blood, so it responds to blood-borne invaders",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1792240076294",
+      "source_nid": 1486945322037,
+      "fields_hash": "9a2c6d78c753796e22803d7f04dfd35be40ef80a11ea76586db1aa38443ae5be",
+      "source_hash": "550b6cd303f820c2a2cdb6a75d94ad6248a3a9eeaa96238135bd2fe55250f647",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"a05cb5f548622083368e4ff1c9597f04.webp\" width=\"572\"><br><br><img src=\"adba3dfc03f2ae31b130cb36325cc02a.jpg\" width=\"462\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: OpenStax [<a href=\"https://openstax.org/apps/archive/20230220.155442/resources/97d7f0ff10bba9f39b746b2bf4878452ea445558\">https://openstax.org/apps/archive/20230220.155442/resources/97d7f0ff10bba9f39b746b2bf4878452ea445558</a>]</em></span>",
+          "depois": "<img src=\"a05cb5f548622083368e4ff1c9597f04.webp\" style=\"display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto\"><br><br><img src=\"adba3dfc03f2ae31b130cb36325cc02a.jpg\" style=\"display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto\"><br><br>- The PALS is the spleen's thymus-dependent area",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1792240076643",
+      "source_nid": 1486945327076,
+      "fields_hash": "1299bf8f14b1afdfb16db40c587573b82431de243a9c706e38c1c0dcb77a56a5",
+      "source_hash": "bfd1fde0a784fcd38b153be07c067b0c226a3fdf34a93e027f285c13dcac1d99",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "The marginal zone is located between the red and white pulp of the spleen<br><br><img src=\"a05cb5f548622083368e4ff1c9597f04.webp\" width=\"572\"><br><br><img src=\"adba3dfc03f2ae31b130cb36325cc02a.jpg\" width=\"462\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: OpenStax [<a href=\"https://openstax.org/apps/archive/20230220.155442/resources/97d7f0ff10bba9f39b746b2bf4878452ea445558\">https://openstax.org/apps/archive/20230220.155442/resources/97d7f0ff10bba9f39b746b2bf4878452ea445558</a>]</em></span>",
+          "depois": "The marginal zone is located between the red and white pulp of the spleen<br><br><img src=\"a05cb5f548622083368e4ff1c9597f04.webp\" style=\"display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto\"><br><br><img src=\"adba3dfc03f2ae31b130cb36325cc02a.jpg\" style=\"display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1792240072970",
+      "source_nid": 1486945335969,
+      "fields_hash": "718cdeb25e8afdb848956242ced56de542e43e6e6f3d927e4741fdf192fac3cc",
+      "source_hash": "f6ad6aadc171c6956aaf5d3599f2d366c50f45efecb2a8caa135d1f66cc5f0e1",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "- These macrophages filter the blood for <b>encapsulated</b> organisms / bloodborne pathogens<br><div>- These B cells constantly produce IgM that is better for polysaccharides - effectively targeting encapsulated pathogens</div><br><div><img src=\"a05cb5f548622083368e4ff1c9597f04.webp\" width=\"572\"><br></div><div><br><img src=\"adba3dfc03f2ae31b130cb36325cc02a.jpg\" width=\"462\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: OpenStax</em></span></div><div><span style=\"font-size: 10pt;\"><em>[<a href=\"https://openstax.org/apps/archive/20230220.155442/resources/97d7f0ff10bba9f39b746b2bf4878452ea445558\">https://openstax.org/apps/archive/20230220.155442/resources/97d7f0ff10bba9f39b746b2bf4878452ea445558</a>]</em></span></div>",
+          "depois": "- These macrophages filter the blood for <b>encapsulated</b> organisms / bloodborne pathogens<br><div>- These B cells constantly produce IgM that is better for polysaccharides - effectively targeting encapsulated pathogens</div><br><div><img src=\"a05cb5f548622083368e4ff1c9597f04.webp\" style=\"display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto\"><br></div><div><br><img src=\"adba3dfc03f2ae31b130cb36325cc02a.jpg\" style=\"display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto\"></div>",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1792240077895",
+      "source_nid": 1486945331281,
+      "fields_hash": "6650b4aa44648958d887f27403188fa0c2bb871bce34b392d01aa0c16969d91d",
+      "source_hash": "42eb20ba65bd4b8ed29ac0ae3a9b308dca2dd23e8ca0f3d6263ca4c2b34d27ed",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"a05cb5f548622083368e4ff1c9597f04.webp\" width=\"572\"><br><br><img src=\"adba3dfc03f2ae31b130cb36325cc02a.jpg\" width=\"462\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: OpenStax [<a href=\"https://openstax.org/apps/archive/20230220.155442/resources/97d7f0ff10bba9f39b746b2bf4878452ea445558\">https://openstax.org/apps/archive/20230220.155442/resources/97d7f0ff10bba9f39b746b2bf4878452ea445558</a>]</em></span>",
+          "depois": "<img src=\"a05cb5f548622083368e4ff1c9597f04.webp\" style=\"display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto\"><br><br><img src=\"adba3dfc03f2ae31b130cb36325cc02a.jpg\" style=\"display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto\"><br><br>- Plasma cells made in the white pulp migrate to the red pulp",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    }
+  ]
+}

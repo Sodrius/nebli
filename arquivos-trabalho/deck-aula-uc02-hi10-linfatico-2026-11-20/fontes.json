@@ -1,0 +1,841 @@
+{
+ "aula": {
+  "uc": "UC02",
+  "componente": "Biologia Celular, tecidual e imunologia",
+  "aula": "10",
+  "slug": "linfoide"
+ },
+ "gerado_em": "2026-11-20 00:52",
+ "buscas": [
+  {
+   "onde": "drive pessoal: pasta da aula",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/10 - Tecido linfoide",
+   "existe": true
+  },
+  {
+   "onde": "drive pessoal: arquivos da matéria/UC e Outros",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02",
+   "existe": true,
+   "arquivos": 0
+  },
+  {
+   "onde": "drive pessoal: provas da UC",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02",
+   "existe": true
+  },
+  {
+   "onde": "drive da turma: pasta da aula",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Aula 11 - Histologia do Sistema Linfático",
+   "existe": true
+  },
+  {
+   "onde": "drive da turma: material e bibliografia da matéria",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia",
+   "existe": true
+  },
+  {
+   "onde": "banco de questões (aula: linfoide)",
+   "caminho": "banco/questoes",
+   "existe": false,
+   "arquivos": 0
+  }
+ ],
+ "slides": "fontes/slides.pdf",
+ "arquivos": [
+  {
+   "id": "F1",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/10 - Tecido linfoide/Resumo da Aula 9 - Sistema Linfático (1).pdf",
+   "tamanho": 9890725,
+   "local": "fontes/aula/Resumo da Aula 9 - Sistema Linfático (1).pdf",
+   "texto": "fontes/aula/Resumo da Aula 9 - Sistema Linfático (1).txt",
+   "paginas": 8,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 18749
+  },
+  {
+   "id": "F2",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/10 - Tecido linfoide/Simulado_Linf-tico (1)_240513_183736.pdf",
+   "tamanho": 37446958,
+   "local": "fontes/aula/Simulado_Linf-tico (1)_240513_183736.pdf",
+   "texto": "fontes/aula/Simulado_Linf-tico (1)_240513_183736.txt",
+   "paginas": 16,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 2366
+  },
+  {
+   "id": "F3",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/10 - Tecido linfoide/Tecido linfoide - Etapas 1 a 3 - ML.pdf",
+   "tamanho": 1759357,
+   "local": "fontes/aula/Tecido linfoide - Etapas 1 a 3 - ML.pdf",
+   "texto": "fontes/aula/Tecido linfoide - Etapas 1 a 3 - ML.txt",
+   "paginas": 31,
+   "estado": "descartado",
+   "motivo": "material NEBLI antigo (Etapas 1 a 3) de tecido linfoide: confirma, nunca origina card (MEMORY §3)",
+   "caracteres": 62912
+  },
+  {
+   "id": "F4",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/10 - Tecido linfoide/Tecido linfoide - slides - ML.pdf",
+   "tamanho": 9371367,
+   "local": "fontes/aula/Tecido linfoide - slides - ML.pdf",
+   "texto": "fontes/aula/Tecido linfoide - slides - ML.txt",
+   "paginas": 49,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 9693,
+   "slides": true
+  },
+  {
+   "id": "F5",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P1/RESUMO_UC02_P1.pdf",
+   "tamanho": 7642245,
+   "local": ".cache/fontes/UC02/6251a224fdaf-RESUMO_UC02_P1.pdf",
+   "texto": ".cache/fontes/UC02/6251a224fdaf-RESUMO_UC02_P1.txt",
+   "paginas": 24,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 47187
+  },
+  {
+   "id": "F6",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P1/UC02_P1_composta_2022_turma110.pdf",
+   "tamanho": 2405908,
+   "local": ".cache/fontes/UC02/ec42a233ea89-UC02_P1_composta_2022_turma110.pdf",
+   "texto": ".cache/fontes/UC02/ec42a233ea89-UC02_P1_composta_2022_turma110.txt",
+   "paginas": 3,
+   "estado": "descartado",
+   "motivo": "P1 composta 2022: sem conteúdo de órgãos linfoides na busca; outra matéria ou outra aula da UC02",
+   "caracteres": 2810
+  },
+  {
+   "id": "F7",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/RESUMO_UC02_P2.pdf",
+   "tamanho": 16761343,
+   "local": ".cache/fontes/UC02/1c29d05d23ff-RESUMO_UC02_P2.pdf",
+   "texto": ".cache/fontes/UC02/1c29d05d23ff-RESUMO_UC02_P2.txt",
+   "paginas": 29,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 53018
+  },
+  {
+   "id": "F8",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_anatomia_2023.pdf",
+   "tamanho": 370970,
+   "local": ".cache/fontes/UC02/cdd0a5799d3a-UC02_P2_anatomia_2023.pdf",
+   "texto": ".cache/fontes/UC02/cdd0a5799d3a-UC02_P2_anatomia_2023.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "P2 anatomia: sem conteúdo de órgãos linfoides na busca; outra matéria ou outra aula da UC02",
+   "caracteres": 1643
+  },
+  {
+   "id": "F9",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_bioquimica_2023.pdf",
+   "tamanho": 373964,
+   "local": ".cache/fontes/UC02/ee5a65522532-UC02_P2_bioquimica_2023.pdf",
+   "texto": ".cache/fontes/UC02/ee5a65522532-UC02_P2_bioquimica_2023.txt",
+   "paginas": 5,
+   "estado": "descartado",
+   "motivo": "P2 bioquímica: sem conteúdo de órgãos linfoides na busca; outra matéria ou outra aula da UC02",
+   "caracteres": 458
+  },
+  {
+   "id": "F10",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_composta_online_turma108.pdf",
+   "tamanho": 4515147,
+   "local": ".cache/fontes/UC02/75d58a927a85-UC02_P2_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/75d58a927a85-UC02_P2_composta_online_turma108.txt",
+   "paginas": 7,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 12329
+  },
+  {
+   "id": "F11",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_histologia_2023.pdf",
+   "tamanho": 1021720,
+   "local": ".cache/fontes/UC02/0d02b51a06cf-UC02_P2_histologia_2023.pdf",
+   "texto": ".cache/fontes/UC02/0d02b51a06cf-UC02_P2_histologia_2023.txt",
+   "paginas": 10,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 4422
+  },
+  {
+   "id": "F12",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_anatomia_gabarito.pdf",
+   "tamanho": 523799,
+   "local": ".cache/fontes/UC02/b6bc1732be94-UC02_P3_anatomia_gabarito.pdf",
+   "texto": ".cache/fontes/UC02/b6bc1732be94-UC02_P3_anatomia_gabarito.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "P3 anatomia: sem conteúdo de órgãos linfoides na busca; outra matéria ou outra aula da UC02",
+   "caracteres": 423
+  },
+  {
+   "id": "F13",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_anatomia_gabarito_v2.pdf",
+   "tamanho": 496074,
+   "local": ".cache/fontes/UC02/9fc9d03e89cd-UC02_P3_anatomia_gabarito_v2.pdf",
+   "texto": ".cache/fontes/UC02/9fc9d03e89cd-UC02_P3_anatomia_gabarito_v2.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "P3 anatomia v2: sem conteúdo de órgãos linfoides na busca; outra matéria ou outra aula da UC02",
+   "caracteres": 423
+  },
+  {
+   "id": "F14",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_composta_online_turma108.pdf",
+   "tamanho": 9750978,
+   "local": ".cache/fontes/UC02/237eb68fbe32-UC02_P3_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/237eb68fbe32-UC02_P3_composta_online_turma108.txt",
+   "paginas": 15,
+   "estado": "descartado",
+   "motivo": "P3 composta: sem conteúdo de órgãos linfoides na busca; outra matéria ou outra aula da UC02",
+   "caracteres": 20690
+  },
+  {
+   "id": "F15",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_anatomia_v2.pdf",
+   "tamanho": 437847,
+   "local": ".cache/fontes/UC02/fba87193fc4e-UC02_P4_anatomia_v2.pdf",
+   "texto": ".cache/fontes/UC02/fba87193fc4e-UC02_P4_anatomia_v2.txt",
+   "paginas": 2,
+   "estado": "descartado",
+   "motivo": "P4 anatomia: sem conteúdo de órgãos linfoides na busca; outra matéria ou outra aula da UC02",
+   "caracteres": 1173
+  },
+  {
+   "id": "F16",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_composta_online_turma108.pdf",
+   "tamanho": 11241041,
+   "local": ".cache/fontes/UC02/195936477ac8-UC02_P4_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/195936477ac8-UC02_P4_composta_online_turma108.txt",
+   "paginas": 15,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 19990
+  },
+  {
+   "id": "F17",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_histologia_v2.pdf",
+   "tamanho": 1958253,
+   "local": ".cache/fontes/UC02/97c76093c42e-UC02_P4_histologia_v2.pdf",
+   "texto": ".cache/fontes/UC02/97c76093c42e-UC02_P4_histologia_v2.txt",
+   "paginas": 14,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 16215
+  },
+  {
+   "id": "F18",
+   "origem": "turma",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Aula 11 - Histologia do Sistema Linfático/Histologia do Sistema Linfático.pdf",
+   "tamanho": 9368463,
+   "local": "fontes/aula/Histologia do Sistema Linfático.pdf",
+   "texto": "fontes/aula/Histologia do Sistema Linfático.txt",
+   "paginas": 49,
+   "estado": "descartado",
+   "motivo": "cópia na pasta da turma dos mesmos 49 slides da pasta pessoal (F4)",
+   "caracteres": 9693
+  },
+  {
+   "id": "F19",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Laminário.pdf",
+   "tamanho": 111958264,
+   "local": null,
+   "texto": "fontes/material/laminario.txt",
+   "paginas": 13,
+   "estado": "lido",
+   "motivo": "arquivo grande (livro): extrair só a seção da aula com --livro e ler a seção"
+  },
+  {
+   "id": "F20",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Liao - Histologia.pdf",
+   "tamanho": 16242240,
+   "local": ".cache/fontes/UC02/be87e75032dd-Liao - Histologia.pdf",
+   "texto": ".cache/fontes/UC02/be87e75032dd-Liao - Histologia.txt",
+   "paginas": 188,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 112017
+  },
+  {
+   "id": "F21",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Adiposo (A).pdf",
+   "tamanho": 6059629,
+   "local": ".cache/fontes/UC02/82a320da98c5-Monitoria - Adiposo (A).pdf",
+   "texto": ".cache/fontes/UC02/82a320da98c5-Monitoria - Adiposo (A).txt",
+   "paginas": 9,
+   "estado": "descartado",
+   "motivo": "monitoria de outro tecido: nenhuma página de órgãos linfoides no texto extraído",
+   "caracteres": 23499
+  },
+  {
+   "id": "F22",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Circulatório (A).pdf",
+   "tamanho": 2313451,
+   "local": ".cache/fontes/UC02/d42f827573ed-Monitoria - Circulatório (A).pdf",
+   "texto": ".cache/fontes/UC02/d42f827573ed-Monitoria - Circulatório (A).txt",
+   "paginas": 6,
+   "estado": "descartado",
+   "motivo": "monitoria de outro tecido: nenhuma página de órgãos linfoides no texto extraído",
+   "caracteres": 16970
+  },
+  {
+   "id": "F23",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Conjuntivo (A).pdf",
+   "tamanho": 19015813,
+   "local": ".cache/fontes/UC02/34c2116b2694-Monitoria - Conjuntivo (A).pdf",
+   "texto": ".cache/fontes/UC02/34c2116b2694-Monitoria - Conjuntivo (A).txt",
+   "paginas": 13,
+   "estado": "descartado",
+   "motivo": "monitoria de outro tecido: nenhuma página de órgãos linfoides no texto extraído",
+   "caracteres": 21371
+  },
+  {
+   "id": "F24",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Linfático (A).pdf",
+   "tamanho": 4905133,
+   "local": ".cache/fontes/UC02/b4f6dec497a4-Monitoria - Linfático (A).pdf",
+   "texto": ".cache/fontes/UC02/b4f6dec497a4-Monitoria - Linfático (A).txt",
+   "paginas": 7,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 17507
+  },
+  {
+   "id": "F25",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Músculo (A).pdf",
+   "tamanho": 2148698,
+   "local": ".cache/fontes/UC02/27138a77e27a-Monitoria - Músculo (A).pdf",
+   "texto": ".cache/fontes/UC02/27138a77e27a-Monitoria - Músculo (A).txt",
+   "paginas": 19,
+   "estado": "descartado",
+   "motivo": "monitoria de outro tecido: nenhuma página de órgãos linfoides no texto extraído",
+   "caracteres": 6001
+  },
+  {
+   "id": "F26",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Nervoso (A).pdf",
+   "tamanho": 3628346,
+   "local": ".cache/fontes/UC02/310f05da3aeb-Monitoria - Nervoso (A).pdf",
+   "texto": ".cache/fontes/UC02/310f05da3aeb-Monitoria - Nervoso (A).txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "monitoria de outro tecido: nenhuma página de órgãos linfoides no texto extraído",
+   "caracteres": 17571
+  },
+  {
+   "id": "F27",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Sangue (A).pdf",
+   "tamanho": 1526565,
+   "local": ".cache/fontes/UC02/c1549db92642-Monitoria - Sangue (A).pdf",
+   "texto": ".cache/fontes/UC02/c1549db92642-Monitoria - Sangue (A).txt",
+   "paginas": 9,
+   "estado": "descartado",
+   "motivo": "monitoria de outro tecido: nenhuma página de órgãos linfoides no texto extraído",
+   "caracteres": 5553
+  },
+  {
+   "id": "F28",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia  IX.pdf",
+   "tamanho": 30050966,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "lista de questões em imagem; primeira página aberta: epitelial, glandular, circulatório ou nervoso, nenhuma de órgãos linfoides"
+  },
+  {
+   "id": "F29",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia I.pdf",
+   "tamanho": 92024,
+   "local": ".cache/fontes/UC02/5192b52d0fb8-Questões de Histologia I.pdf",
+   "texto": ".cache/fontes/UC02/5192b52d0fb8-Questões de Histologia I.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "lista de questões de outro tecido: nenhuma página de órgãos linfoides no texto extraído",
+   "caracteres": 10379
+  },
+  {
+   "id": "F30",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia II.pdf",
+   "tamanho": 77907,
+   "local": ".cache/fontes/UC02/68a9560d24ac-Questões de Histologia II.pdf",
+   "texto": ".cache/fontes/UC02/68a9560d24ac-Questões de Histologia II.txt",
+   "paginas": 2,
+   "estado": "descartado",
+   "motivo": "lista de questões de outro tecido: nenhuma página de órgãos linfoides no texto extraído",
+   "caracteres": 3307
+  },
+  {
+   "id": "F31",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia III.pdf",
+   "tamanho": 459867,
+   "local": ".cache/fontes/UC02/046a0e6e5e6e-Questões de Histologia III.pdf",
+   "texto": ".cache/fontes/UC02/046a0e6e5e6e-Questões de Histologia III.txt",
+   "paginas": 13,
+   "estado": "descartado",
+   "motivo": "lista de questões de outro tecido: nenhuma página de órgãos linfoides no texto extraído",
+   "caracteres": 6618
+  },
+  {
+   "id": "F32",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia IV.pdf",
+   "tamanho": 28856168,
+   "local": ".cache/fontes/UC02/1d0312502cdf-Questões de Histologia IV.pdf",
+   "texto": ".cache/fontes/UC02/1d0312502cdf-Questões de Histologia IV.txt",
+   "paginas": 15,
+   "estado": "descartado",
+   "motivo": "lista de questões de outro tecido: nenhuma página de órgãos linfoides no texto extraído",
+   "caracteres": 2825
+  },
+  {
+   "id": "F33",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia V.pdf",
+   "tamanho": 34737492,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "lista de questões em imagem; primeira página aberta: epitelial, glandular, circulatório ou nervoso, nenhuma de órgãos linfoides"
+  },
+  {
+   "id": "F34",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia VI.pdf",
+   "tamanho": 7203149,
+   "local": ".cache/fontes/UC02/a3161a6ac121-Questões de Histologia VI.pdf",
+   "texto": ".cache/fontes/UC02/a3161a6ac121-Questões de Histologia VI.txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "lista de questões de outro tecido: nenhuma página de órgãos linfoides no texto extraído",
+   "caracteres": 2310
+  },
+  {
+   "id": "F35",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia VII.pdf",
+   "tamanho": 20084603,
+   "local": ".cache/fontes/UC02/320d322e0f40-Questões de Histologia VII.pdf",
+   "texto": ".cache/fontes/UC02/320d322e0f40-Questões de Histologia VII.txt",
+   "paginas": 18,
+   "estado": "descartado",
+   "motivo": "lista de questões de outro tecido: nenhuma página de órgãos linfoides no texto extraído",
+   "caracteres": 4634
+  },
+  {
+   "id": "F36",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia VIII.pdf",
+   "tamanho": 44435728,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "lista de questões em imagem; primeira página aberta: epitelial, glandular, circulatório ou nervoso, nenhuma de órgãos linfoides"
+  },
+  {
+   "id": "F37",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia X.pdf",
+   "tamanho": 38704107,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "lista de questões em imagem; primeira página aberta: epitelial, glandular, circulatório ou nervoso, nenhuma de órgãos linfoides"
+  },
+  {
+   "id": "F38",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia XI.pdf",
+   "tamanho": 37447799,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "lista de questões em imagem; primeira página aberta: epitelial, glandular, circulatório ou nervoso, nenhuma de órgãos linfoides"
+  },
+  {
+   "id": "F39",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia XII.pdf",
+   "tamanho": 21792121,
+   "local": ".cache/fontes/UC02/f3f176db9519-Questões de Histologia XII.pdf",
+   "texto": ".cache/fontes/UC02/f3f176db9519-Questões de Histologia XII.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "lista de questões de outro tecido: nenhuma página de órgãos linfoides no texto extraído",
+   "caracteres": 1172
+  },
+  {
+   "id": "F40",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Bibliografia Básica/Junqueira - Histologia.pdf",
+   "tamanho": 114198556,
+   "local": null,
+   "texto": ".cache/fontes/UC02/b0bf369cee62-Junqueira - Histologia.txt",
+   "paginas": 558,
+   "estado": "lido",
+   "motivo": "arquivo grande (livro): extrair só a seção da aula com --livro e ler a seção"
+  },
+  {
+   "id": "F41",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Bibliografia Básica/Kierzenbaum - Histologia.pdf",
+   "tamanho": 97619723,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "Kierszenbaum: livro grande sem texto extraído; o Junqueira, primeira bibliografia, cobre os órgãos linfáticos (cap. 14)"
+  },
+  {
+   "id": "F42",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Bibliografia Básica/Ross - Histologia.pdf",
+   "tamanho": 557729048,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "Ross: livro grande sem texto extraído; o Junqueira, primeira bibliografia, cobre os órgãos linfáticos (cap. 14)"
+  }
+ ],
+ "busca_uc": {
+  "termos": [
+   "linfonodo",
+   "timo",
+   "baço",
+   "polpa branca",
+   "Hassall",
+   "seio subcapsular",
+   "nódulo linfático",
+   "placas de Peyer",
+   "tonsila",
+   "linfócito T",
+   "linfócito B",
+   "plasmócito",
+   "vênulas de endotélio alto"
+  ],
+  "achados": [
+   {
+    "arquivo": "F5",
+    "pagina": "3",
+    "termos": [
+     "plasmócito"
+    ],
+    "trecho": "ciências causam edemas, portanto); • Globulinas: a e b (não imunes) participam da pressão osmótica e transporte de substâncias. Gamaglobulinas são secretadas pelos plasmócitos e também chamadas imunoglobulinas e apresentam função de anticor"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "4",
+    "termos": [
+     "baço"
+    ],
+    "trecho": "rdem núcleo e organelas. As enzimas e o rendimento dos ciclos metabólicos tornam-se cada vez mais degradados: as hemácias são digeridas majoritariamente no baço pelos macrófagos. "
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "7",
+    "termos": [
+     "timo"
+    ],
+    "trecho": "o e são majoritariamente pequenos, sendo que o núcleo ocupa a maior parte do citoplasma, esse último apresentando discreta basofilia (preferência por corantes básicos – azul claro); • 3 são os tipos de linfócitos, diferenciados por molécula"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "11",
+    "termos": [
+     "timo",
+     "baço"
+    ],
+    "trecho": "o no saco vitelínico. Posteriormente, na fase fetal, concentra-se majoritariamente no fígado, com auxílio dos rins, baço, timo e da placenta materna. Enfim, na fase pós-natal concentra-se no esterno e nas vértebras, sendo que até a juventud"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "13",
+    "termos": [
+     "timo"
+    ],
+    "trecho": "iferenciação dos neutrófilos, desde os mieloblastos, passando pelos mielócitos, bastonetes e, por último, neutrófilo maduro; • A maturação eritróide, por outro lado, apresenta as etapas de diferenciação dos eritrócitos, desde os eritroblast"
+   },
+   {
+    "arquivo": "F7",
+    "pagina": "3",
+    "termos": [
+     "timo"
+    ],
+    "trecho": "organismo humano pode ser fragmentado nos compartimentos intra e extracelular. Esse último pode ainda ser subdividido em interstício e plasma. A entrada de quaisquer solutos pela alimentação é direcionada diretamente aos vasos sanguíneos, s"
+   },
+   {
+    "arquivo": "F7",
+    "pagina": "17",
+    "termos": [
+     "plasmócito"
+    ],
+    "trecho": "renciar; • Apresentam receptores para Imunoglobulinas E na membrana. 2.3 Células do tecido conjuntivo: plasmócitos • Células grandes e ovoides com citoplasma basófilo, característica essa derivada da abundância de RE granuloso e Golgi. O nú"
+   },
+   {
+    "arquivo": "F7",
+    "pagina": "18",
+    "termos": [
+     "plasmócito"
+    ],
+    "trecho": "• Os linfócitos podem ser subdivididos em B (produção de plasmócitos), T (destruição de células infectadas) e NK (destruição de células malignas de forma inata); • A entrada de um agente infeccioso no organismo oca"
+   },
+   {
+    "arquivo": "F7",
+    "pagina": "20",
+    "termos": [
+     "baço"
+    ],
+    "trecho": "s transversais nessas fibras, assim como nas fibras colágenas; • Abundantes em músculo liso, baço, nódulos linfáticos e medula óssea vermelha. A formação de redes se dá ao redor de órgãos do parênquima (predominância de células) como as glâ"
+   },
+   {
+    "arquivo": "F7",
+    "pagina": "22",
+    "termos": [
+     "linfonodo",
+     "baço"
+    ],
+    "trecho": "cia às trações vindas de qualquer direção. Encontrado na derme profunda da pele, bainha de nervos, cápsulas do baço, ovários, rins, linfonodos; 2) Tecido conjuntivo propriamente dito denso modelado: feixes de colágeno paralelos e alinhados "
+   },
+   {
+    "arquivo": "F7",
+    "pagina": "27",
+    "termos": [
+     "timo"
+    ],
+    "trecho": "a das pentoses-fosfato, em que a glicose 6- fosfato é transformada numa pentose-fosfato, esse último utilizado na síntese de RNA, DNA e coenzimas em tecidos de renovação rápida, como medula óssea, pele e mucosa intestinal; • Um primeiro det"
+   },
+   {
+    "arquivo": "F7",
+    "pagina": "28",
+    "termos": [
+     "timo"
+    ],
+    "trecho": "léculas de açúcar-fosfato em esqueletos de 6 carbonos de 5 moléculas de açúcar-fosfato, esses últimos sendo glicose-6-fosfato (6 pentoses-fosfato em 5 hexoses-fosfato). Duas enzimas se destacam: 1) Transcetolase: transferência de fragmento "
+   },
+   {
+    "arquivo": "F10",
+    "pagina": "1",
+    "termos": [
+     "timo"
+    ],
+    "trecho": "esmo não ocorre com o adiposo marrom. (O Existem dois tipos de tecido adiposo: branco e marrom, o ultimo não tem função importante em adultos humanos. © O metabolismo dos lipídios no tecido adiposo gera calor em um processo conhecido como t"
+   },
+   {
+    "arquivo": "F10",
+    "pagina": "5",
+    "termos": [
+     "plasmócito"
+    ],
+    "trecho": "do tecido conjuntivo é formada somente por diferentes tipos de colágeno, criando combinações específicas. Ill - Plasmócitos são células derivadas de linfócitos B. (D Você deve selecionar pelo menos 1 opção. (O Somente a alternativa Il está "
+   },
+   {
+    "arquivo": "F10",
+    "pagina": "6",
+    "termos": [
+     "plasmócito"
+    ],
+    "trecho": "njuntivo denso possui apenas fibroblastos, responsáveis pela produção do colágeno. O Plasmócitos participam da resposta desencadeada na inflamação crônica. O Os macrófagos são responsáveis pela secreção de mediadores vasoativos importantes "
+   },
+   {
+    "arquivo": "F11",
+    "pagina": "1",
+    "termos": [
+     "plasmócito"
+    ],
+    "trecho": "escentes. @ Macrófagos do tecido conjuntivo possuem muitas vesículas carregadas com anticorpos. © Os leucócitos e plasmócitos são células transitórias do tecido conjuntivo. "
+   },
+   {
+    "arquivo": "F16",
+    "pagina": "2",
+    "termos": [
+     "baço",
+     "polpa branca"
+    ],
+    "trecho": "rme O processo de formação do disco bilaminar Assinale a alternativa correta sobre o baço: (D Você deve selecionar pelo menos 1 opção. (O Derivados da artéria central, as arteríolas penicilares nunca são embainhadas por macrófagos. >. O O b"
+   },
+   {
+    "arquivo": "F16",
+    "pagina": "4",
+    "termos": [
+     "Hassall"
+    ],
+    "trecho": "tecido abaixo. 2- Identifique a estrutura no detalhe > / A À astuto no dale ¥ O copisulo de Hassall "
+   },
+   {
+    "arquivo": "F16",
+    "pagina": "5",
+    "termos": [
+     "linfonodo"
+    ],
+    "trecho": " Gânglio (O Substância branca (O Substância cinza Assinale a alternativa errada sobre linfonodos: (0) Você deve selecionar pelo menos 1 opção. O Estroma rico em colágeno do Tipo Ill (O Podemos identificar muitas figuras de mitose de linfóci"
+   },
+   {
+    "arquivo": "F16",
+    "pagina": "7",
+    "termos": [
+     "timo",
+     "Hassall"
+    ],
+    "trecho": "Sobre o Timo, assinale a alternativa correta: (6) Você deve selecionar pelo menos 1 opção. O Abarreira hemato-timica não influencia o funcionamento do timo. O Otimo adu"
+   },
+   {
+    "arquivo": "F16",
+    "pagina": "14",
+    "termos": [
+     "timo"
+    ],
+    "trecho": " átrio direito. / q As artérias carótida e subclavia são ramos do tronco braquiocefálico existente apenas do lado esquerdo.” (O Osúltimos ramos da aorta descendente são as artérias ilíacas. 7 © Os primeiros ramos da aorta são as artérias co"
+   },
+   {
+    "arquivo": "F16",
+    "pagina": "15",
+    "termos": [
+     "linfonodo",
+     "timo",
+     "baço"
+    ],
+    "trecho": " e (D Você deve selecionar pelo menos 1 opção. e Capilares linfáticos, vasos linfáticos, linfonodos, troncos linfáticos e ductos coletores O Timo, vasos linfáticos, linfonodos, troncos linfáticos e ductos coletores. % (O Órgãos linfoides, v"
+   },
+   {
+    "arquivo": "F17",
+    "pagina": "1",
+    "termos": [
+     "baço",
+     "polpa branca"
+    ],
+    "trecho": "iais unidas por junções de oclusão, lâmina basal continua, e são encontrados na medula óssea, baço e fígado. (O Capilares sanguíneos são formados por células endoteliais unidas por junções comunicantes, lâmina basal contínua e célula pericí"
+   },
+   {
+    "arquivo": "F17",
+    "pagina": "2",
+    "termos": [
+     "timo"
+    ],
+    "trecho": "al pertence a um adulto? coed A que pertence ao adulto é a imagem B, pois mostra o timo depois de sofrer involução. Identifique as regiões apontadas em A e B, respectivamente: "
+   },
+   {
+    "arquivo": "F17",
+    "pagina": "3",
+    "termos": [
+     "linfonodo"
+    ],
+    "trecho": " entre embrião e mucosa uterina só se inicia após a implantação. Assinale a alternativa errada sobre linfonodos: © Você deve selecionar pelo menos 1 opção. © O espaço subcapsular é isolado do peritrabecular, impedindo a passagem de linfa en"
+   },
+   {
+    "arquivo": "F17",
+    "pagina": "5",
+    "termos": [
+     "timo",
+     "Hassall"
+    ],
+    "trecho": "tozoide se torne apto a realizar a reação acrossômica e desta forma alcançar a membrana do ovócito. Sobre o Timo, assinale a alternativa correta: © Você deve selecionar pelo menos 1 opção. © Corpúsculos de Hassall são compostos por células "
+   },
+   {
+    "arquivo": "F17",
+    "pagina": "7",
+    "termos": [
+     "timo",
+     "Hassall"
+    ],
+    "trecho": "que o tecido abaixo. 2- Identifique a estrutura no detalhe > a: 2: tecido linfático do timo corpúsculo de Hassall Assinale a alternativa INCORRETA © O cálcio tem um papel importante nos processos de fertilização. OO Aligação entre moléculas"
+   },
+   {
+    "arquivo": "F17",
+    "pagina": "8",
+    "termos": [
+     "baço"
+    ],
+    "trecho": "iferenciação de ovogônias. © Amulher durante sua vida fértil poderá ovular até 7 milhões de ovócitos. artéria central do baço © Grânulos corticais estão presentes no espermatozoide e são essenciais para a modificação da ZP3, hidrólise da ZP"
+   }
+  ],
+  "em": "2026-11-20 00:56"
+ },
+ "referencia": {
+  "livro": "Junqueira e Carneiro, Histologia Básica",
+  "secao": "cap. 14 (Sistema Imunitário e Órgãos Linfáticos, pdf 271-297)"
+ }
+}

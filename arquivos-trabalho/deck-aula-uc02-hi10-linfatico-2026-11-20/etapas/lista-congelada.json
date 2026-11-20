@@ -1,0 +1,1692 @@
+{
+ "versao": 2,
+ "revisao_feedback": 1,
+ "o_que_a_aula_ensina": "Histologia do sistema linfático: linfócitos B, T e NK e seus papéis; tecido linfoide frouxo, denso e nodular, nódulos e MALT; timo (lóbulos, córtex e medula, células reticulares epiteliais, Hassall, barreira hematotímica, involução); linfonodo (cápsula, seios, córtex com nódulos, paracórtex com vênulas de endotélio alto, medula, trajeto da linfa); baço (polpa branca com artéria central e PALS, polpa vermelha com cordões e sinusoides, circulação, hemocaterese) e o diagnóstico de cada órgão.",
+ "onde_se_encaixa": "Última aula de histologia da P1/P4 da UC02; base para a imunologia.",
+ "o_que_lembrar": "Hassall = timo; seio subcapsular = linfonodo; nódulo com artéria central = baço; córtex B, paracórtex T com HEV; PALS de T; cordões de Billroth e hemocaterese; barreira hematotímica só no córtex.",
+ "clinica_e_tema": false,
+ "motivo_clinica": "",
+ "blocos": [
+  {
+   "id": "B1",
+   "laminas": [
+    2,
+    14
+   ],
+   "papel": "principio",
+   "titulo": "Defesa, imunidade e linfócitos"
+  },
+  {
+   "id": "B2",
+   "laminas": [
+    15,
+    21
+   ],
+   "papel": "principio",
+   "titulo": "Tecido linfoide: células, arranjos, nódulos e MALT"
+  },
+  {
+   "id": "B3",
+   "laminas": [
+    22,
+    32
+   ],
+   "papel": "principio",
+   "titulo": "Órgãos linfoides e timo"
+  },
+  {
+   "id": "B4",
+   "laminas": [
+    33,
+    41
+   ],
+   "papel": "principio",
+   "titulo": "Linfonodo"
+  },
+  {
+   "id": "B5",
+   "laminas": [
+    42,
+    48
+   ],
+   "papel": "principio",
+   "titulo": "Baço"
+  }
+ ],
+ "itens": [
+  {
+   "id": "L2",
+   "fonte": "lamina",
+   "ref": "2",
+   "bloco": "B1",
+   "tipo": "T4",
+   "saber": "Objetivos: origem e funções de linfócitos T e B, macrófagos e apresentadoras; distinguir tecido linfoide frouxo, denso e nodular",
+   "porque": "Organiza o que a aula cobra em histologia",
+   "fora": ""
+  },
+  {
+   "id": "L3",
+   "fonte": "lamina",
+   "ref": "3",
+   "bloco": "B3",
+   "tipo": "T4",
+   "saber": "Órgãos linfoides primários (medula óssea, timo) produzem os linfócitos; secundários (linfonodos, baço, MALT) fazem a resposta imune",
+   "porque": "A função separa os dois grupos",
+   "fora": ""
+  },
+  {
+   "id": "L4",
+   "fonte": "lamina",
+   "ref": "4",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Constante circulação das células imunitárias entre sangue, linfa e conjuntivo",
+   "porque": "A recirculação espalha a informação do antígeno pelo corpo",
+   "fora": ""
+  },
+  {
+   "id": "L5",
+   "fonte": "lamina",
+   "ref": "5",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Função: proteger contra antígenos, distinguindo o próprio do não próprio",
+   "porque": "Distinguir o próprio do estranho é o que evita a autoimunidade",
+   "fora": ""
+  },
+  {
+   "id": "L6",
+   "fonte": "lamina",
+   "ref": "6",
+   "bloco": "B1",
+   "tipo": "T3",
+   "saber": "Três defesas: barreiras de superfície, imunidade inata (inflamação, macrófagos, neutrófilos, NK) e adquirida",
+   "porque": "Cada linha de defesa age num momento diferente da infecção",
+   "fora": ""
+  },
+  {
+   "id": "L7",
+   "fonte": "lamina",
+   "ref": "7",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Imunidade adquirida: específica, precisa de exposição prévia e gera memória; humoral (B e anticorpos, extracelulares) e celular (T, células infectadas)",
+   "porque": "Explica por que a segunda infecção é mais branda",
+   "fora": ""
+  },
+  {
+   "id": "L8",
+   "fonte": "lamina",
+   "ref": "8",
+   "bloco": "B1",
+   "tipo": "T3",
+   "saber": "B originam plasmócitos que produzem anticorpos; T destroem células malignas e infectadas, ajudam por interleucinas e desativam a resposta",
+   "porque": "Divisão de trabalho entre B e T",
+   "fora": ""
+  },
+  {
+   "id": "L9",
+   "fonte": "lamina",
+   "ref": "9",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Linfócitos B, T e NK nascem na medula; T amadurecem no timo e B na medula",
+   "porque": "O local de maturação nomeia a célula",
+   "fora": ""
+  },
+  {
+   "id": "L10",
+   "fonte": "lamina",
+   "ref": "10",
+   "bloco": "B1",
+   "tipo": "T6",
+   "saber": "Imagem de linfócitos com núcleo grande e pouco citoplasma",
+   "porque": "Reconhecer o linfócito pelo núcleo grande e redondo",
+   "fora": ""
+  },
+  {
+   "id": "L11",
+   "fonte": "lamina",
+   "ref": "11",
+   "bloco": "B1",
+   "tipo": "T3",
+   "saber": "B têm IgM e IgD na superfície e originam plasmócitos; NK (10–15%) atacam células tumorais e infectadas sem estímulo prévio",
+   "porque": "NK pertencem à imunidade inata",
+   "fora": ""
+  },
+  {
+   "id": "L12",
+   "fonte": "lamina",
+   "ref": "12",
+   "bloco": "B1",
+   "tipo": "T3",
+   "saber": "T têm o receptor TCR; T citotóxico mata com perforinas; T helper secreta interleucinas que ativam B, citotóxicos e macrófagos",
+   "porque": "Helper coordena, citotóxico executa",
+   "fora": ""
+  },
+  {
+   "id": "L13",
+   "fonte": "lamina",
+   "ref": "13",
+   "bloco": "B1",
+   "tipo": "T3",
+   "saber": "T reguladores evitam respostas excessivas e autoimunidade; células de memória T e B respondem mais rápido ao mesmo antígeno",
+   "porque": "Os Treg freiam a resposta e a memória a acelera na segunda vez",
+   "fora": ""
+  },
+  {
+   "id": "L14",
+   "fonte": "lamina",
+   "ref": "14",
+   "bloco": "B1",
+   "tipo": "T6",
+   "saber": "Esquema da origem dos linfócitos e de suas funções",
+   "porque": "Resumo visual da medula e do timo",
+   "fora": ""
+  },
+  {
+   "id": "L15",
+   "fonte": "lamina",
+   "ref": "15",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "Tecido linfoide: rede de células fixas (macrófagos fixos, células reticulares com fibras reticulares) e células livres (macrófagos, linfócitos, plasmócitos)",
+   "porque": "O estroma reticular sustenta as células livres",
+   "fora": ""
+  },
+  {
+   "id": "L16",
+   "fonte": "lamina",
+   "ref": "16",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Arranjos: frouxo (predomina a rede fixa, seios), denso (predominam células livres, cordões) e nodular (denso em esfera, nódulos)",
+   "porque": "O arranjo diz onde a linfa passa e onde as células ficam",
+   "fora": ""
+  },
+  {
+   "id": "L17",
+   "fonte": "lamina",
+   "ref": "17",
+   "bloco": "B2",
+   "tipo": "T6",
+   "saber": "Imagens do tecido linfoide frouxo e denso",
+   "porque": "Reconhecer seio e cordão",
+   "fora": ""
+  },
+  {
+   "id": "L18",
+   "fonte": "lamina",
+   "ref": "18",
+   "bloco": "B2",
+   "tipo": "T6",
+   "saber": "Imagem da rede reticular do tecido linfoide",
+   "porque": "Fibras reticulares sustentam o órgão",
+   "fora": ""
+  },
+  {
+   "id": "L19",
+   "fonte": "lamina",
+   "ref": "19",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Nódulo linfático: células livres em esfera, centro germinativo onde os linfócitos B proliferam, sem cápsula, temporário, depende de estímulo antigênico",
+   "porque": "O centro claro é sinal de resposta ativa",
+   "fora": ""
+  },
+  {
+   "id": "L20",
+   "fonte": "lamina",
+   "ref": "20",
+   "bloco": "B2",
+   "tipo": "T6",
+   "saber": "Tecido linfático difuso, nódulos e MALT em imagem",
+   "porque": "Reconhecer os três arranjos",
+   "fora": ""
+  },
+  {
+   "id": "L21",
+   "fonte": "lamina",
+   "ref": "21",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "Difuso nos sistemas digestivo, urinário, genital e respiratório; nodular em nódulos isolados, agregados intestinais, placas de Peyer no íleo e tonsilas",
+   "porque": "Fica onde chegam antígenos de fora",
+   "fora": ""
+  },
+  {
+   "id": "L22",
+   "fonte": "lamina",
+   "ref": "22",
+   "bloco": "B3",
+   "tipo": "T3",
+   "saber": "Primários ou centrais: timo e medula óssea; secundários ou periféricos: linfonodos e baço",
+   "porque": "Primários formam os linfócitos e secundários fazem a resposta",
+   "fora": ""
+  },
+  {
+   "id": "L23",
+   "fonte": "lamina",
+   "ref": "23",
+   "bloco": "B3",
+   "tipo": "T6",
+   "saber": "Imagem dos órgãos e vasos linfáticos do corpo",
+   "porque": "Localiza cada órgão",
+   "fora": ""
+  },
+  {
+   "id": "L24",
+   "fonte": "lamina",
+   "ref": "24",
+   "bloco": "B3",
+   "tipo": "T6",
+   "saber": "Timo: lóbulos tímicos com células reticulares epiteliais e linfócitos",
+   "porque": "Reconhecer os lóbulos",
+   "fora": ""
+  },
+  {
+   "id": "L25",
+   "fonte": "lamina",
+   "ref": "25",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Lóbulos incompletos: córtex e medula contínuos entre lóbulos",
+   "porque": "Os septos não chegam à medula, então os lóbulos se comunicam",
+   "fora": ""
+  },
+  {
+   "id": "L26",
+   "fonte": "lamina",
+   "ref": "26",
+   "bloco": "B3",
+   "tipo": "T6",
+   "saber": "Timo com septo, córtex e medula; poucos macrófagos, sobretudo no córtex",
+   "porque": "Córtex escuro, medula clara",
+   "fora": ""
+  },
+  {
+   "id": "L27",
+   "fonte": "lamina",
+   "ref": "27",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Células reticulares epiteliais formam o estroma e produzem hormônios; timócitos formam o parênquima",
+   "porque": "O estroma do timo é epitelial, não conjuntivo",
+   "fora": ""
+  },
+  {
+   "id": "L28",
+   "fonte": "lamina",
+   "ref": "28",
+   "bloco": "B3",
+   "tipo": "T6",
+   "saber": "Arranjo das células reticulares epiteliais entre os timócitos",
+   "porque": "Rede de prolongamentos unidos por desmossomos",
+   "fora": ""
+  },
+  {
+   "id": "L29",
+   "fonte": "lamina",
+   "ref": "29",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Corpúsculo tímico (de Hassall) na medula: células reticulares epiteliais degeneradas; auxilia a formação dos Treg",
+   "porque": "O Hassall é o achado exclusivo que diagnostica o timo",
+   "fora": ""
+  },
+  {
+   "id": "L30",
+   "fonte": "lamina",
+   "ref": "30",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Barreira hematotímica, só no córtex, formada pelas células reticulares epiteliais: dificulta a entrada de antígenos do sangue",
+   "porque": "A barreira protege os linfócitos T que ainda estão amadurecendo",
+   "fora": ""
+  },
+  {
+   "id": "L31",
+   "fonte": "lamina",
+   "ref": "31",
+   "bloco": "B3",
+   "tipo": "T6",
+   "saber": "Timo de idoso: involução com gordura, linfopoiese T residual",
+   "porque": "O timo involui mas não some",
+   "fora": ""
+  },
+  {
+   "id": "L32",
+   "fonte": "lamina",
+   "ref": "32",
+   "bloco": "B3",
+   "tipo": "T6",
+   "saber": "Diagnóstico diferencial: corpúsculo de Hassall identifica o timo",
+   "porque": "Achado exclusivo do órgão",
+   "fora": ""
+  },
+  {
+   "id": "L33",
+   "fonte": "lamina",
+   "ref": "33",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "Imagem dos vasos linfáticos do abdome com linfonodos",
+   "porque": "Linfonodos no trajeto dos vasos",
+   "fora": ""
+  },
+  {
+   "id": "L34",
+   "fonte": "lamina",
+   "ref": "34",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Linfonodos filtram a linfa, ficam no trajeto dos vasos linfáticos, produzem linfócitos B e fazem a recirculação",
+   "porque": "O linfonodo é o filtro da linfa no trajeto dos vasos",
+   "fora": ""
+  },
+  {
+   "id": "L35",
+   "fonte": "lamina",
+   "ref": "35",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "Linfonodo: cápsula, córtex, medula e hilo",
+   "porque": "O plano geral do órgão orienta onde procurar cada estrutura",
+   "fora": ""
+  },
+  {
+   "id": "L36",
+   "fonte": "lamina",
+   "ref": "36",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "Córtex: seio subcapsular, seios peritrabeculares e nódulos linfáticos",
+   "porque": "Os seios do córtex são o caminho da linfa que acabou de entrar",
+   "fora": ""
+  },
+  {
+   "id": "L37",
+   "fonte": "lamina",
+   "ref": "37",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Paracórtex timo-dependente com vênulas de endotélio alto, entrada dos linfócitos do sangue",
+   "porque": "As vênulas de endotélio alto explicam a recirculação dos linfócitos",
+   "fora": ""
+  },
+  {
+   "id": "L38",
+   "fonte": "lamina",
+   "ref": "38",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Medula: seios medulares (células reticulares e macrófagos) e cordões medulares (B, macrófagos, plasmócitos)",
+   "porque": "Seio leva a linfa, cordão guarda as células",
+   "fora": ""
+  },
+  {
+   "id": "L39",
+   "fonte": "lamina",
+   "ref": "39",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "Circulação no linfonodo: aferentes na face convexa, eferente e vasos sanguíneos no hilo; córtex externo B, interno T",
+   "porque": "Linfa entra por um lado e sai pelo hilo",
+   "fora": ""
+  },
+  {
+   "id": "L40",
+   "fonte": "lamina",
+   "ref": "40",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "Diagnóstico diferencial: seio subcapsular identifica o linfonodo",
+   "porque": "Achado exclusivo do órgão",
+   "fora": ""
+  },
+  {
+   "id": "L42",
+   "fonte": "lamina",
+   "ref": "42",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "Baço filtra o sangue, produz linfócitos e faz a recirculação",
+   "porque": "O baço é o filtro do sangue, interposto na circulação",
+   "fora": ""
+  },
+  {
+   "id": "L43",
+   "fonte": "lamina",
+   "ref": "43",
+   "bloco": "B5",
+   "tipo": "T3",
+   "saber": "Baço: cápsula e trabéculas; polpa branca com bainhas e nódulos e artéria central; polpa vermelha com cordões esplênicos e sinusoides",
+   "porque": "As duas polpas do baço têm duas funções diferentes",
+   "fora": ""
+  },
+  {
+   "id": "L44",
+   "fonte": "lamina",
+   "ref": "44",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "Circulação: artéria trabecular, artéria central com PALS (T), periferia da polpa branca (B), arteríola penicilada, sinusoide; circulação aberta e fechada; seios da zona marginal",
+   "porque": "O trajeto do sangue explica como o baço filtra e destrói hemácias",
+   "fora": ""
+  },
+  {
+   "id": "L45",
+   "fonte": "lamina",
+   "ref": "45",
+   "bloco": "B5",
+   "tipo": "T6",
+   "saber": "Cordão esplênico e sinusoide: circulação aberta e fechada",
+   "porque": "Hemácias velhas ficam presas no cordão",
+   "fora": ""
+  },
+  {
+   "id": "L48",
+   "fonte": "lamina",
+   "ref": "48",
+   "bloco": "B5",
+   "tipo": "T6",
+   "saber": "Diagnóstico diferencial: nódulo linfático com artéria central identifica o baço",
+   "porque": "Achado exclusivo do órgão",
+   "fora": ""
+  },
+  {
+   "id": "F2p1",
+   "fonte": "exercicio",
+   "ref": "Simulado linfático, p. 1",
+   "bloco": "B3",
+   "tipo": "T6",
+   "saber": "Simulado 1–3: Hassall, timócito e célula reticular; seio subcapsular; nódulos linfáticos",
+   "porque": "Identificar a estrutura e o órgão na imagem é o que a prova cobra",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    1
+   ]
+  },
+  {
+   "id": "F2p2",
+   "fonte": "exercicio",
+   "ref": "Simulado linfático, p. 2",
+   "bloco": "B5",
+   "tipo": "T6",
+   "saber": "Simulado 4–5: baço com nódulo e artéria central; seio peritrabecular",
+   "porque": "Identificar a estrutura e o órgão na imagem é o que a prova cobra",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    2
+   ]
+  },
+  {
+   "id": "F2p3",
+   "fonte": "exercicio",
+   "ref": "Simulado linfático, p. 3",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "Simulado 6–7: seio peritrabecular e subcapsular do linfonodo",
+   "porque": "Identificar a estrutura e o órgão na imagem é o que a prova cobra",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    3
+   ]
+  },
+  {
+   "id": "F2p4",
+   "fonte": "exercicio",
+   "ref": "Simulado linfático, p. 4",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "Simulado 8: córtex e medula do linfonodo",
+   "porque": "Identificar a estrutura e o órgão na imagem é o que a prova cobra",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    4
+   ]
+  },
+  {
+   "id": "F2p5",
+   "fonte": "exercicio",
+   "ref": "Simulado linfático, p. 5",
+   "bloco": "B3",
+   "tipo": "T6",
+   "saber": "Simulado 10–11: córtex e medula do timo; Hassall",
+   "porque": "Identificar a estrutura e o órgão na imagem é o que a prova cobra",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "id": "F2p6",
+   "fonte": "exercicio",
+   "ref": "Simulado linfático, p. 6",
+   "bloco": "B3",
+   "tipo": "T6",
+   "saber": "Simulado 12–13: Hassall; baço com nódulo e artéria central",
+   "porque": "Identificar a estrutura e o órgão na imagem é o que a prova cobra",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    6
+   ]
+  },
+  {
+   "id": "F2p7",
+   "fonte": "exercicio",
+   "ref": "Simulado linfático, p. 7",
+   "bloco": "B3",
+   "tipo": "T6",
+   "saber": "Simulado 14–15: células reticulares e timócitos; Hassall",
+   "porque": "Identificar a estrutura e o órgão na imagem é o que a prova cobra",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    7
+   ]
+  },
+  {
+   "id": "F2p8",
+   "fonte": "exercicio",
+   "ref": "Simulado linfático, p. 8",
+   "bloco": "B5",
+   "tipo": "T6",
+   "saber": "Simulado 16–17: baço, polpas branca e vermelha",
+   "porque": "Identificar a estrutura e o órgão na imagem é o que a prova cobra",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    8
+   ]
+  },
+  {
+   "id": "F2p9",
+   "fonte": "exercicio",
+   "ref": "Simulado linfático, p. 9",
+   "bloco": "B5",
+   "tipo": "T6",
+   "saber": "Simulado 18–19: polpas do baço; baço",
+   "porque": "Identificar a estrutura e o órgão na imagem é o que a prova cobra",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    9
+   ]
+  },
+  {
+   "id": "F2p10",
+   "fonte": "exercicio",
+   "ref": "Simulado linfático, p. 10",
+   "bloco": "B3",
+   "tipo": "T6",
+   "saber": "Simulado 20–21: células reticulares e timócitos; baço",
+   "porque": "Identificar a estrutura e o órgão na imagem é o que a prova cobra",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    10
+   ]
+  },
+  {
+   "id": "F2p11",
+   "fonte": "exercicio",
+   "ref": "Simulado linfático, p. 11",
+   "bloco": "B5",
+   "tipo": "T6",
+   "saber": "Simulado 22: baço com nódulo e artéria central",
+   "porque": "Identificar a estrutura e o órgão na imagem é o que a prova cobra",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    11
+   ]
+  },
+  {
+   "id": "F2p12",
+   "fonte": "exercicio",
+   "ref": "Simulado linfático, p. 12",
+   "bloco": "B5",
+   "tipo": "T6",
+   "saber": "Simulado 23–24: zona marginal entre as polpas; linfonodo com nódulos",
+   "porque": "Identificar a estrutura e o órgão na imagem é o que a prova cobra",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    12
+   ]
+  },
+  {
+   "id": "F2p13",
+   "fonte": "exercicio",
+   "ref": "Simulado linfático, p. 13",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "Simulado 25–26: córtex e medula do linfonodo; células reticulares do timo",
+   "porque": "Identificar a estrutura e o órgão na imagem é o que a prova cobra",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    13
+   ]
+  },
+  {
+   "id": "F2p14",
+   "fonte": "exercicio",
+   "ref": "Simulado linfático, p. 14",
+   "bloco": "B3",
+   "tipo": "T6",
+   "saber": "Simulado: gabarito das questões 1 a 12",
+   "porque": "Identificar a estrutura e o órgão na imagem é o que a prova cobra",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    14
+   ]
+  },
+  {
+   "id": "F2p15",
+   "fonte": "exercicio",
+   "ref": "Simulado linfático, p. 15",
+   "bloco": "B5",
+   "tipo": "T6",
+   "saber": "Simulado: gabarito das questões 12 a 23",
+   "porque": "Identificar a estrutura e o órgão na imagem é o que a prova cobra",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    15
+   ]
+  },
+  {
+   "id": "F2p16",
+   "fonte": "exercicio",
+   "ref": "Simulado linfático, p. 16",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "Simulado: gabarito das questões 24 a 26",
+   "porque": "Identificar a estrutura e o órgão na imagem é o que a prova cobra",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "id": "F1p1",
+   "fonte": "resumo",
+   "ref": "Resumo da Aula 9 - Sistema Linfático, p. 1",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "Resumo: drenagem e defesa; tecido difuso, nodular, centro germinativo e zona do manto",
+   "porque": "Confirma a função e o reconhecimento na lâmina",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    1
+   ]
+  },
+  {
+   "id": "F1p2",
+   "fonte": "resumo",
+   "ref": "Resumo da Aula 9 - Sistema Linfático, p. 2",
+   "bloco": "B1",
+   "tipo": "T3",
+   "saber": "Resumo: inata e adquirida; humoral e celular; T CD4 e CD8; APC e MHC I e II; B, NK, naive, Treg",
+   "porque": "Confirma a função e o reconhecimento na lâmina",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    2
+   ]
+  },
+  {
+   "id": "F1p3",
+   "fonte": "resumo",
+   "ref": "Resumo da Aula 9 - Sistema Linfático, p. 3",
+   "bloco": "B3",
+   "tipo": "T3",
+   "saber": "Resumo: timo bilobado, lóbulos incompletos, CREs com desmossomos, Hassall, barreira hematotímica, só linfáticos eferentes",
+   "porque": "Confirma a função e o reconhecimento na lâmina",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    3
+   ]
+  },
+  {
+   "id": "F1p4",
+   "fonte": "resumo",
+   "ref": "Resumo da Aula 9 - Sistema Linfático, p. 4",
+   "bloco": "B3",
+   "tipo": "T3",
+   "saber": "Resumo: córtex escuro e medula clara; Hassall acidófilo; CREs de origem endodérmica",
+   "porque": "Confirma a função e o reconhecimento na lâmina",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    4
+   ]
+  },
+  {
+   "id": "F1p5",
+   "fonte": "resumo",
+   "ref": "Resumo da Aula 9 - Sistema Linfático, p. 5",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "Resumo: linfonodo encapsulado com trabéculas; trajeto da linfa; córtex B, paracórtex T com HEV; medula com cordões e seios",
+   "porque": "Confirma a função e o reconhecimento na lâmina",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "id": "F1p6",
+   "fonte": "resumo",
+   "ref": "Resumo da Aula 9 - Sistema Linfático, p. 6",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "Resumo: cápsula, córtex com folículos e centro germinativo, medula",
+   "porque": "Confirma a função e o reconhecimento na lâmina",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    6
+   ]
+  },
+  {
+   "id": "F1p7",
+   "fonte": "resumo",
+   "ref": "Resumo da Aula 9 - Sistema Linfático, p. 7",
+   "bloco": "B5",
+   "tipo": "T3",
+   "saber": "Resumo: baço sem aferentes; polpa branca com nódulos e PALS; polpa vermelha com cordões de Billroth e sinusoides; hemocaterese",
+   "porque": "Confirma a função e o reconhecimento na lâmina",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    7
+   ]
+  },
+  {
+   "id": "F1p8",
+   "fonte": "resumo",
+   "ref": "Resumo da Aula 9 - Sistema Linfático, p. 8",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "Resumo: tonsila palatina com criptas; placas de Peyer com células M; MALT",
+   "porque": "Confirma a função e o reconhecimento na lâmina",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    8
+   ]
+  },
+  {
+   "id": "F24p1",
+   "fonte": "monitoria",
+   "ref": "Monitoria - Linfático, p. 1",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "Monitoria: tecido difuso; folículos ricos em B; centro germinativo claro com B proliferando",
+   "porque": "Pegadinhas de prova sobre os órgãos linfoides",
+   "fora": "",
+   "arquivo": "F24",
+   "paginas": [
+    1
+   ]
+  },
+  {
+   "id": "F24p2",
+   "fonte": "monitoria",
+   "ref": "Monitoria - Linfático, p. 2",
+   "bloco": "B1",
+   "tipo": "T3",
+   "saber": "Monitoria: inata (macrófagos, neutrófilos, NK); CD4 helper ativa o CD8; APC e MHC; baço e polpas; CD4 × CD8 × Treg",
+   "porque": "Pegadinhas de prova sobre os órgãos linfoides",
+   "fora": "",
+   "arquivo": "F24",
+   "paginas": [
+    2
+   ]
+  },
+  {
+   "id": "F24p3",
+   "fonte": "monitoria",
+   "ref": "Monitoria - Linfático, p. 3",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "Monitoria: trajeto da linfa no linfonodo; MALT difuso; completar Hassall, barreira hematotímica, HEV, PALS, cordões de Billroth, células M",
+   "porque": "Pegadinhas de prova sobre os órgãos linfoides",
+   "fora": "",
+   "arquivo": "F24",
+   "paginas": [
+    3
+   ]
+  },
+  {
+   "id": "F24p4",
+   "fonte": "monitoria",
+   "ref": "Monitoria - Linfático, p. 4",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "Monitoria: questões práticas de timo e linfonodo (cápsula, seios, folículos, paracórtex, cordões)",
+   "porque": "Pegadinhas de prova sobre os órgãos linfoides",
+   "fora": "",
+   "arquivo": "F24",
+   "paginas": [
+    4
+   ]
+  },
+  {
+   "id": "F24p5",
+   "fonte": "monitoria",
+   "ref": "Monitoria - Linfático, p. 5",
+   "bloco": "B5",
+   "tipo": "T3",
+   "saber": "Monitoria: questões práticas do baço (artéria central, centro germinativo, coroa) e gabarito 1–4",
+   "porque": "Pegadinhas de prova sobre os órgãos linfoides",
+   "fora": "",
+   "arquivo": "F24",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "id": "F24p6",
+   "fonte": "monitoria",
+   "ref": "Monitoria - Linfático, p. 6",
+   "bloco": "B5",
+   "tipo": "T3",
+   "saber": "Monitoria: gabarito 5–12 (polpas do baço, trajeto da linfa)",
+   "porque": "Pegadinhas de prova sobre os órgãos linfoides",
+   "fora": "",
+   "arquivo": "F24",
+   "paginas": [
+    6
+   ]
+  },
+  {
+   "id": "F24p7",
+   "fonte": "monitoria",
+   "ref": "Monitoria - Linfático, p. 7",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "Monitoria: gabarito 13–22 (seios, Hassall, CREs, HEV, PALS, cordões)",
+   "porque": "Pegadinhas de prova sobre os órgãos linfoides",
+   "fora": "",
+   "arquivo": "F24",
+   "paginas": [
+    7
+   ]
+  },
+  {
+   "id": "F16p2",
+   "fonte": "prova",
+   "ref": "F16 p. 2",
+   "bloco": "B5",
+   "tipo": "T3",
+   "saber": "P4: artéria central nos nódulos é exclusiva do baço; polpa branca e vermelha",
+   "porque": "Prova ou resumo de prova da UC02 cobra este ponto",
+   "fora": "",
+   "arquivo": "F16",
+   "paginas": [
+    2
+   ]
+  },
+  {
+   "id": "F16p4",
+   "fonte": "prova",
+   "ref": "F16 p. 4",
+   "bloco": "B3",
+   "tipo": "T6",
+   "saber": "P4: identificar o corpúsculo de Hassall",
+   "porque": "Prova ou resumo de prova da UC02 cobra este ponto",
+   "fora": "",
+   "arquivo": "F16",
+   "paginas": [
+    4
+   ]
+  },
+  {
+   "id": "F16p5",
+   "fonte": "prova",
+   "ref": "F16 p. 5",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "P4: seio subcapsular comunica com o peritrabecular; manto rico em B; estroma de colágeno III; mitoses nos centros germinativos",
+   "porque": "Prova ou resumo de prova da UC02 cobra este ponto",
+   "fora": "",
+   "arquivo": "F16",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "id": "F16p7",
+   "fonte": "prova",
+   "ref": "F16 p. 7",
+   "bloco": "B3",
+   "tipo": "T3",
+   "saber": "P4: Hassall de células reticuloepiteliais, pode queratinizar, só no timo; timo tem macrófagos; timo adulto involui",
+   "porque": "Prova ou resumo de prova da UC02 cobra este ponto",
+   "fora": "",
+   "arquivo": "F16",
+   "paginas": [
+    7
+   ]
+  },
+  {
+   "id": "F16p15",
+   "fonte": "prova",
+   "ref": "F16 p. 15",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "P4: linfonodos e nódulos linfáticos não são sinônimos; timo fica no tórax",
+   "porque": "Prova ou resumo de prova da UC02 cobra este ponto",
+   "fora": "",
+   "arquivo": "F16",
+   "paginas": [
+    15
+   ]
+  },
+  {
+   "id": "F17p1",
+   "fonte": "prova",
+   "ref": "F17 p. 1",
+   "bloco": "B5",
+   "tipo": "T3",
+   "saber": "P4 histologia: artéria central exclusiva do baço; HEV não típicas do baço; seios esplênicos com lâmina basal descontínua",
+   "porque": "Prova ou resumo de prova da UC02 cobra este ponto",
+   "fora": "",
+   "arquivo": "F17",
+   "paginas": [
+    1
+   ]
+  },
+  {
+   "id": "F17p2",
+   "fonte": "prova",
+   "ref": "F17 p. 2",
+   "bloco": "B3",
+   "tipo": "T6",
+   "saber": "P4 histologia: timo adulto involuído na imagem",
+   "porque": "Prova ou resumo de prova da UC02 cobra este ponto",
+   "fora": "",
+   "arquivo": "F17",
+   "paginas": [
+    2
+   ]
+  },
+  {
+   "id": "F17p3",
+   "fonte": "prova",
+   "ref": "F17 p. 3",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "P4 histologia: seio subcapsular não é isolado do peritrabecular",
+   "porque": "Prova ou resumo de prova da UC02 cobra este ponto",
+   "fora": "",
+   "arquivo": "F17",
+   "paginas": [
+    3
+   ]
+  },
+  {
+   "id": "F17p5",
+   "fonte": "prova",
+   "ref": "F17 p. 5",
+   "bloco": "B3",
+   "tipo": "T3",
+   "saber": "P4 histologia: Hassall de células reticuloepiteliais; há macrófagos no timo",
+   "porque": "Prova ou resumo de prova da UC02 cobra este ponto",
+   "fora": "",
+   "arquivo": "F17",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "id": "F17p7",
+   "fonte": "prova",
+   "ref": "F17 p. 7",
+   "bloco": "B3",
+   "tipo": "T6",
+   "saber": "P4 histologia: tecido linfático do timo e Hassall na imagem",
+   "porque": "Prova ou resumo de prova da UC02 cobra este ponto",
+   "fora": "",
+   "arquivo": "F17",
+   "paginas": [
+    7
+   ]
+  },
+  {
+   "id": "F17p8",
+   "fonte": "prova",
+   "ref": "F17 p. 8",
+   "bloco": "B5",
+   "tipo": "T6",
+   "saber": "P4 histologia: artéria central do baço na imagem",
+   "porque": "Prova ou resumo de prova da UC02 cobra este ponto",
+   "fora": "",
+   "arquivo": "F17",
+   "paginas": [
+    8
+   ]
+  },
+  {
+   "id": "F10p5",
+   "fonte": "prova",
+   "ref": "F10 p. 5",
+   "bloco": "B1",
+   "tipo": "T3",
+   "saber": "P2: plasmócitos derivam de linfócitos B",
+   "porque": "Prova ou resumo de prova da UC02 cobra este ponto",
+   "fora": "",
+   "arquivo": "F10",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "id": "F10p6",
+   "fonte": "prova",
+   "ref": "F10 p. 6",
+   "bloco": "B1",
+   "tipo": "T3",
+   "saber": "P2: plasmócitos na inflamação crônica",
+   "porque": "Prova ou resumo de prova da UC02 cobra este ponto",
+   "fora": "",
+   "arquivo": "F10",
+   "paginas": [
+    6
+   ]
+  },
+  {
+   "id": "F11p1",
+   "fonte": "prova",
+   "ref": "F11 p. 1",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "P2 histologia: plasmócitos são células transitórias do conjuntivo",
+   "porque": "Prova ou resumo de prova da UC02 cobra este ponto",
+   "fora": "",
+   "arquivo": "F11",
+   "paginas": [
+    1
+   ]
+  },
+  {
+   "id": "F5p4",
+   "fonte": "prova",
+   "ref": "F5 p. 4",
+   "bloco": "B5",
+   "tipo": "T3",
+   "saber": "Resumo P1: hemácias são digeridas sobretudo pelos macrófagos do baço",
+   "porque": "Prova ou resumo de prova da UC02 cobra este ponto",
+   "fora": "",
+   "arquivo": "F5",
+   "paginas": [
+    4
+   ]
+  },
+  {
+   "id": "F7p17",
+   "fonte": "prova",
+   "ref": "F7 p. 17",
+   "bloco": "B1",
+   "tipo": "T3",
+   "saber": "Resumo P2: plasmócito com citoplasma basófilo, vindo de B; linfócitos circulam entre compartimentos",
+   "porque": "Prova ou resumo de prova da UC02 cobra este ponto",
+   "fora": "",
+   "arquivo": "F7",
+   "paginas": [
+    17
+   ]
+  },
+  {
+   "id": "F7p18",
+   "fonte": "prova",
+   "ref": "F7 p. 18",
+   "bloco": "B1",
+   "tipo": "T3",
+   "saber": "Resumo P2: linfócitos B, T e NK",
+   "porque": "Prova ou resumo de prova da UC02 cobra este ponto",
+   "fora": "",
+   "arquivo": "F7",
+   "paginas": [
+    18
+   ]
+  },
+  {
+   "id": "F19p11",
+   "fonte": "apostila",
+   "ref": "Laminário UC2, p. 11–13",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "Laminário: vaso linfático, córtex, medula, cápsula, seio subcapsular, trabécula e seio trabecular do linfonodo; timo, córtex, medula, trabécula e Hassall; baço, polpas, arteríola central e penicilada",
+   "porque": "Estruturas que o laminário pede para reconhecer",
+   "fora": "",
+   "arquivo": "F19",
+   "paginas": [
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "id": "F20p166",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 166",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Liao: barreiras, imunidade inata e adquirida",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F20",
+   "paginas": [
+    166
+   ]
+  },
+  {
+   "id": "F20p167",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 167",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Liao: células do sistema imune, B, T e NK, citotóxicos e helper",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F20",
+   "paginas": [
+    167
+   ]
+  },
+  {
+   "id": "F20p168",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 168",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Liao: estroma de fibras reticulares, células fixas e livres",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F20",
+   "paginas": [
+    168
+   ]
+  },
+  {
+   "id": "F20p169",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 169",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Liao: arranjos frouxo (seios), denso (cordões) e nodular",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F20",
+   "paginas": [
+    169
+   ]
+  },
+  {
+   "id": "F20p170",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 170",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Liao: nódulos temporários sem cápsula, centros germinativos, placas de Peyer e tonsilas",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F20",
+   "paginas": [
+    170
+   ]
+  },
+  {
+   "id": "F20p172",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 172",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Liao: linfonodo com cápsula e trabéculas, córtex externo B e interno T com HEV",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F20",
+   "paginas": [
+    172
+   ]
+  },
+  {
+   "id": "F20p173",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 173",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Liao: córtex superficial com nódulos, profundo com T, medula com cordões e seios",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F20",
+   "paginas": [
+    173
+   ]
+  },
+  {
+   "id": "F20p174",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 174",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Liao: trajeto da linfa do aferente ao eferente; HEV permitem a diapedese",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F20",
+   "paginas": [
+    174
+   ]
+  },
+  {
+   "id": "F20p175",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 175",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Liao: timo com seleção e deleção de T autorreativos, lóbulos incompletos",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F20",
+   "paginas": [
+    175
+   ]
+  },
+  {
+   "id": "F20p176",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 176",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Liao: córtex basófilo e medula com CREs e Hassall queratinizados",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F20",
+   "paginas": [
+    176
+   ]
+  },
+  {
+   "id": "F20p177",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 177",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "Liao: baço em polpas, vermelha elimina hemácias, branca imunológica",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F20",
+   "paginas": [
+    177
+   ]
+  },
+  {
+   "id": "F20p178",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 178",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "Liao: nódulos esplênicos com artéria central excêntrica e PALS de T",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F20",
+   "paginas": [
+    178
+   ]
+  },
+  {
+   "id": "F20p179",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 179",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "Liao: circulação do baço, artérias peniciladas, circulação aberta e fechada",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F20",
+   "paginas": [
+    179
+   ]
+  },
+  {
+   "id": "F40p272",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 14, pdf 272",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Junqueira: sistema imunitário distingue próprio de estranho; MALT",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F40",
+   "paginas": [
+    272
+   ]
+  },
+  {
+   "id": "F40p273",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 14, pdf 273",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Junqueira: T amadurecem no timo e B saem maduros da medula; órgãos centrais e periféricos; resposta humoral e celular",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F40",
+   "paginas": [
+    273
+   ]
+  },
+  {
+   "id": "F40p274",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 14, pdf 274",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Junqueira: anticorpos feitos por plasmócitos; imunoglobulinas",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F40",
+   "paginas": [
+    274
+   ]
+  },
+  {
+   "id": "F40p275",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 14, pdf 275",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Junqueira: IgG, IgA, IgM, IgE, IgD; linfócitos B com IgM e T com TCR",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F40",
+   "paginas": [
+    275
+   ]
+  },
+  {
+   "id": "F40p276",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 14, pdf 276",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Junqueira: origem dos linfócitos; bursa de Fabricius e timo",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F40",
+   "paginas": [
+    276
+   ]
+  },
+  {
+   "id": "F40p277",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 14, pdf 277",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Junqueira: B 5–10% e T 65–75% dos linfócitos do sangue; helper, supressor, citotóxico com perforinas; NK; B e T não se distinguem na lâmina",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F40",
+   "paginas": [
+    277
+   ]
+  },
+  {
+   "id": "F40p278",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 14, pdf 278",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Junqueira: APC com MHC II, células dendríticas, foliculares dendríticas; MHC I e II",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F40",
+   "paginas": [
+    278
+   ]
+  },
+  {
+   "id": "F40p281",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 14, pdf 281",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Junqueira: timo linfoepitelial no mediastino, sem nódulos; córtex escuro e medula clara; origem dupla; CREs com desmossomos e queratina",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F40",
+   "paginas": [
+    281
+   ]
+  },
+  {
+   "id": "F40p283",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 14, pdf 283",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Junqueira: Hassall de 30–150 µm; barreira hematotímica só no córtex; só linfáticos eferentes",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F40",
+   "paginas": [
+    283
+   ]
+  },
+  {
+   "id": "F40p284",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 14, pdf 284",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Junqueira: involução com a idade; mais de 95% dos T eliminados por apoptose",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F40",
+   "paginas": [
+    284
+   ]
+  },
+  {
+   "id": "F40p285",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 14, pdf 285",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Junqueira: áreas timo-dependentes; hormônios tímicos",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F40",
+   "paginas": [
+    285
+   ]
+  },
+  {
+   "id": "F40p286",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 14, pdf 286",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Junqueira: linfonodo em forma de rim, hilo, estroma reticular",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F40",
+   "paginas": [
+    286
+   ]
+  },
+  {
+   "id": "F40p287",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 14, pdf 287",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Junqueira: linfa unidirecional; córtex com seios e nódulos de B; células foliculares dendríticas",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F40",
+   "paginas": [
+    287
+   ]
+  },
+  {
+   "id": "F40p288",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 14, pdf 288",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Junqueira: paracórtex com T; medula com cordões de B e plasmócitos e seios",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F40",
+   "paginas": [
+    288
+   ]
+  },
+  {
+   "id": "F40p289",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 14, pdf 289",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Junqueira: linfonodo filtra a linfa",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F40",
+   "paginas": [
+    289
+   ]
+  },
+  {
+   "id": "F40p290",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 14, pdf 290",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Junqueira: seios lentificam a linfa para a fagocitose; HEV cuboides para a recirculação; baço é o maior órgão linfoide, interposto no sangue",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F40",
+   "paginas": [
+    290
+   ]
+  },
+  {
+   "id": "F40p292",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 14, pdf 292",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "Junqueira: polpa branca descontínua, cordões de Billroth e sinusoides; artérias centrais com bainha linfática",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F40",
+   "paginas": [
+    292
+   ]
+  },
+  {
+   "id": "F40p293",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 14, pdf 293",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "Junqueira: arteríolas peniciladas, elipsoides, circulação aberta favorecida no ser humano",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F40",
+   "paginas": [
+    293
+   ]
+  },
+  {
+   "id": "F40p294",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 14, pdf 294",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "Junqueira: PALS com T, nódulos com B; zona marginal; cordões e sinusoides com lâmina basal descontínua; funções do baço",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F40",
+   "paginas": [
+    294
+   ]
+  },
+  {
+   "id": "F40p295",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 14, pdf 295",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "Junqueira: hemocaterese pelos macrófagos dos cordões",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F40",
+   "paginas": [
+    295
+   ]
+  },
+  {
+   "id": "F40p296",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 14, pdf 296",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Junqueira: MALT e tonsilas",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F40",
+   "paginas": [
+    296
+   ]
+  }
+ ],
+ "laminas_sem_conteudo": {
+  "1": "capa com título e nome da professora",
+  "41": "só o link de um vídeo",
+  "46": "lâmina em branco",
+  "47": "só o link de um vídeo",
+  "49": "referências bibliográficas"
+ },
+ "paginas_sem_conteudo": {
+  "F20": {
+   "171": "vasos linfáticos, cobertos na aula 08 de sistema circulatório"
+  },
+  "F40": {
+   "279": "processamento de antígeno e transplante: imunologia, não dados na aula",
+   "280": "citocinas e doenças autoimunes: imunologia, não dados na aula",
+   "282": "sistema do complemento: imunologia, não dado na aula; a figura do timo está no item da pdf 281",
+   "291": "imunodeficiências no linfonodo: clínica, não dada na aula"
+  }
+ },
+ "trechos": {
+  "F5": "4",
+  "F7": "17-18",
+  "F10": "5-6",
+  "F11": "1",
+  "F16": "2,4,5,7,15",
+  "F17": "1-3,5,7,8",
+  "F19": "11-13",
+  "F20": "166-179",
+  "F24": "1-7",
+  "F40": "272-296"
+ }
+}
