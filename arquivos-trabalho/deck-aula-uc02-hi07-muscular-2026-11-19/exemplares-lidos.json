@@ -1,0 +1,33 @@
+{
+ "leitura_aprendizados": {
+  "MEMORY.md": [
+   "Músculo é aula de morfologia: os três tipos, as bainhas, o sarcômero e o disco intercalar precisam de IO ou figura; a contração entra só como a aula ensina, sem fisiologia além dela.",
+   "A rabdomiólise e a miostatina aparecem como curiosidade nas lâminas; entram só se a aula as explica, respeitando o teto de clínica."
+  ],
+  "flashcards/projeto/MODELOS-AUTORAL.md": [
+   "Na comparação esquelético × cardíaco × liso, cada linha do organizador traz o critério que exclui os outros dois (núcleo, estria, disco intercalar).",
+   "Nos filamentos do sarcômero, a lacuna de identificação tem de excluir o vizinho: banda I só actina, banda A com miosina, zona H só miosina."
+  ],
+  "flashcards/projeto/GUIA-4-AULA.md": [
+   "O deck segue as 59 lâminas teóricas (esquelético, cardíaco, liso) e depois as 19 da aula prática, cujas perguntas de reconhecimento viram cards de imagem.",
+   "As lâminas só com figura e sem texto extraído são abertas uma a uma antes de decidir item ou motivo."
+  ],
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
+   "A coleta escolheu como slides os 19 da prática; troquei para os 59 teóricos e a prática entrou como arquivo da aula, página a página.",
+   "As pastas da turma repetem as mesmas duas apresentações e ficam descartadas como cópia."
+  ]
+ },
+ "leitura_sha256": {
+  "MEMORY.md": "39b8ecb341f6d241bfbaa23b4855fe594e9f72b819b8f752e3e56359b5b65c3e",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "d5733430419a2dc97af0924a22368835586de499cd81cbeb6f30e897a1331a4f",
+  "flashcards/projeto/GUIA-4-AULA.md": "43a6ff8069edb00fec9186b039d07740d9bd6c200c7d1e51ba757a3f11feaf4e",
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "13afb3d0cca045fd298d0ab632f56f2b00a8c800a84b9733b7da4aa201275011"
+ },
+ "guias_sha256": {
+  "GUIA-1-REGRAS.md": "b6e5e298d7d90bd4bce51726e379f6fda0b2412db846ef99b4193d53df2ce9e2",
+  "MODELOS-AUTORAL.md": "d5733430419a2dc97af0924a22368835586de499cd81cbeb6f30e897a1331a4f"
+ },
+ "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007",
+ "feedbacks_lidos_ate": "F-20261119-CODEX-03",
+ "guias_aprendizados": {}
+}

@@ -1,0 +1,1320 @@
+{
+ "versao": 2,
+ "revisao_feedback": 1,
+ "o_que_a_aula_ensina": "Os três tecidos musculares e como reconhecê-los: esquelético (bainhas, fibra multinucleada com núcleos periféricos, sarcômero com bandas e filamentos, túbulos T e tríade, acoplamento excitação-contração, unidade motora, proprioceptores, regeneração por células satélite), cardíaco (núcleo central, disco intercalar e suas junções, díades, Purkinje) e liso (fusiforme, sem sarcômero, corpos densos, calmodulina).",
+ "onde_se_encaixa": "Aula 7 da P1 de Histologia da UC02; base para fisiologia muscular e cardíaca, anatomia dos músculos (janela C) e histologia dos vasos e órgãos ocos.",
+ "o_que_lembrar": "Epimísio, perimísio, endomísio; núcleo periférico × central; banda I, A, H, linha Z e M; troponina e tropomiosina; túbulo T e tríade na junção A-I; díade no cardíaco; disco intercalar com zônula, desmossomo e junção comunicante; liso com corpos densos, cavéolas e calmodulina; células satélite; fuso e órgão tendinoso.",
+ "clinica_e_tema": false,
+ "motivo_clinica": "",
+ "blocos": [
+  {
+   "id": "B1",
+   "laminas": [
+    2,
+    6
+   ],
+   "papel": "principio",
+   "titulo": "Tipos de músculo e nomenclatura"
+  },
+  {
+   "id": "B2",
+   "laminas": [
+    7,
+    9
+   ],
+   "papel": "principio",
+   "titulo": "Esquelético: bainhas conjuntivas e fibra"
+  },
+  {
+   "id": "B3",
+   "laminas": [
+    10,
+    16
+   ],
+   "papel": "principio",
+   "titulo": "Sarcômero e filamentos"
+  },
+  {
+   "id": "B4",
+   "laminas": [
+    17,
+    27
+   ],
+   "papel": "principio",
+   "titulo": "Túbulos T, tríade, acoplamento e unidade motora"
+  },
+  {
+   "id": "B5",
+   "laminas": [
+    28,
+    40
+   ],
+   "papel": "principio",
+   "titulo": "Esquelético: reconhecimento, proprioceptores, regeneração e junção músculo-tendão"
+  },
+  {
+   "id": "B6",
+   "laminas": [
+    41,
+    50
+   ],
+   "papel": "principio",
+   "titulo": "Cardíaco"
+  },
+  {
+   "id": "B7",
+   "laminas": [
+    51,
+    57
+   ],
+   "papel": "principio",
+   "titulo": "Liso"
+  },
+  {
+   "id": "B8",
+   "laminas": [
+    59,
+    59
+   ],
+   "papel": "resumo",
+   "titulo": "Prática: o que identificar"
+  }
+ ],
+ "itens": [
+  {
+   "id": "L2",
+   "fonte": "lamina",
+   "ref": "2",
+   "bloco": "B1",
+   "tipo": "T4",
+   "saber": "Tecido muscular é mesodérmico e faz os movimentos; três tipos: liso, estriado esquelético e estriado cardíaco, com morfologia e função distintas",
+   "porque": "O arranjo dos filamentos e o controle definem cada tipo",
+   "fora": ""
+  },
+  {
+   "id": "L5",
+   "fonte": "lamina",
+   "ref": "5",
+   "bloco": "B1",
+   "tipo": "T3",
+   "saber": "Esquelético: contração rápida, descontínua e voluntária; cardíaco: forte, contínua e involuntária; liso: fraca, lenta e involuntária",
+   "porque": "A função de cada órgão pede um tipo de contração",
+   "fora": ""
+  },
+  {
+   "id": "L6",
+   "fonte": "lamina",
+   "ref": "6",
+   "bloco": "B1",
+   "tipo": "T4",
+   "saber": "Nomes especiais: sarcolema (membrana), sarcoplasma (citoplasma), retículo sarcoplasmático (retículo liso), sarcossoma (mitocôndria)",
+   "porque": "O prefixo sarco- marca a célula muscular",
+   "fora": ""
+  },
+  {
+   "id": "L7",
+   "fonte": "lamina",
+   "ref": "7",
+   "bloco": "B2",
+   "tipo": "T4",
+   "saber": "Bainhas do esquelético: epimísio envolve o músculo, perimísio cada fascículo, endomísio cada fibra (fibras reticulares e lâmina basal)",
+   "porque": "O conjuntivo une as fibras e transmite a força ao tendão",
+   "fora": ""
+  },
+  {
+   "id": "L8",
+   "fonte": "lamina",
+   "ref": "8",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Vasos e nervos usam as bainhas de conjuntivo para alcançar as fibras",
+   "porque": "As bainhas são as vias de entrada",
+   "fora": ""
+  },
+  {
+   "id": "L9",
+   "fonte": "lamina",
+   "ref": "9",
+   "bloco": "B2",
+   "tipo": "T6",
+   "saber": "Fibra em corte transversal com núcleo periférico, miofibrilas, perimísio, endomísio e célula satélite",
+   "porque": "Reconhecer as estruturas da fibra",
+   "fora": ""
+  },
+  {
+   "id": "L10",
+   "fonte": "lamina",
+   "ref": "10",
+   "bloco": "B3",
+   "tipo": "T1",
+   "saber": "Miofibrilas são feitas de sarcômeros repetidos; o sarcômero é a unidade de contração",
+   "porque": "A repetição dos sarcômeros gera a estria",
+   "fora": ""
+  },
+  {
+   "id": "L11",
+   "fonte": "lamina",
+   "ref": "11",
+   "bloco": "B3",
+   "tipo": "T4",
+   "saber": "Filamento fino: actina, tropomiosina e troponina (TnI, TnC, TnT)",
+   "porque": "Tropomiosina e troponina regulam o acesso da miosina",
+   "fora": ""
+  },
+  {
+   "id": "L12",
+   "fonte": "lamina",
+   "ref": "12",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Disco Z com α-actinina ancora a actina; linha M com creatina quinase sustenta a miosina; bandas I, A e zona H",
+   "porque": "Proteínas de suporte mantêm o arranjo dos filamentos",
+   "fora": ""
+  },
+  {
+   "id": "L13",
+   "fonte": "lamina",
+   "ref": "13",
+   "bloco": "B3",
+   "tipo": "T1",
+   "saber": "Miosina: moléculas associadas sem ligação covalente em filamento bipolar, cabeças com sítio para actina",
+   "porque": "As cabeças fazem as pontes com a actina",
+   "fora": ""
+  },
+  {
+   "id": "L14",
+   "fonte": "lamina",
+   "ref": "14",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Titina vai do disco Z à linha M e mantém os filamentos espessos centrados; nebulina acompanha o fino e regula seu comprimento",
+   "porque": "São réguas e molas do sarcômero",
+   "fora": ""
+  },
+  {
+   "id": "L15",
+   "fonte": "lamina",
+   "ref": "15",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Sem Ca2+, a tropomiosina cobre o sítio da actina; com Ca2+ na troponina, o sítio é exposto à cabeça da miosina",
+   "porque": "O cálcio é o gatilho da contração",
+   "fora": ""
+  },
+  {
+   "id": "L16",
+   "fonte": "lamina",
+   "ref": "16",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Na contração o comprimento dos filamentos não muda; o sarcômero encurta pelo deslizamento",
+   "porque": "Filamentos deslizam, não encolhem",
+   "fora": ""
+  },
+  {
+   "id": "L18",
+   "fonte": "lamina",
+   "ref": "18",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Túbulos T são invaginações do sarcolema; com duas cisternas do retículo sarcoplasmático formam a tríade, na junção A-I",
+   "porque": "Levam o potencial ao interior da fibra para contração uniforme",
+   "fora": ""
+  },
+  {
+   "id": "L19",
+   "fonte": "lamina",
+   "ref": "19",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "Banda I só actina, banda A com miosina; sarcômero entre dois discos Z; núcleos periféricos",
+   "porque": "A sobreposição dos filamentos dá as bandas",
+   "fora": ""
+  },
+  {
+   "id": "L23",
+   "fonte": "lamina",
+   "ref": "23",
+   "bloco": "B4",
+   "tipo": "T4",
+   "saber": "Fibra esquelética: sincício multinucleado, 10–100 µm de diâmetro, núcleos periféricos, lâmina basal e células satélite, túbulos T e tríades, 80% miofibrilas e mitocôndrias",
+   "porque": "A fusão de mioblastos explica os muitos núcleos",
+   "fora": ""
+  },
+  {
+   "id": "L26",
+   "fonte": "lamina",
+   "ref": "26",
+   "bloco": "B4",
+   "tipo": "T4",
+   "saber": "Acoplamento: acetilcolina na placa motora despolariza o sarcolema, o potencial desce pelos túbulos T, as tríades liberam Ca2+ do retículo, o Ca2+ liga a troponina C",
+   "porque": "Cada passo leva o sinal até os filamentos",
+   "fora": ""
+  },
+  {
+   "id": "L27",
+   "fonte": "lamina",
+   "ref": "27",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Unidade motora = neurônio motor + fibras que inerva; poucas fibras por unidade dão controle fino",
+   "porque": "Força e precisão dependem do tamanho das unidades",
+   "fora": ""
+  },
+  {
+   "id": "L28",
+   "fonte": "lamina",
+   "ref": "28",
+   "bloco": "B5",
+   "tipo": "T6",
+   "saber": "Esquelético em corte transversal (fibras poligonais, núcleos periféricos) e longitudinal (estrias)",
+   "porque": "Reconhecer pelo núcleo e pela estria",
+   "fora": ""
+  },
+  {
+   "id": "L29",
+   "fonte": "lamina",
+   "ref": "29",
+   "bloco": "B5",
+   "tipo": "T6",
+   "saber": "Esquelético longitudinal com núcleos periféricos e estrias",
+   "porque": "Reconhecer pelo núcleo e pela estria",
+   "fora": ""
+  },
+  {
+   "id": "L30",
+   "fonte": "lamina",
+   "ref": "30",
+   "bloco": "B5",
+   "tipo": "T6",
+   "saber": "Esquelético em corte transversal",
+   "porque": "Fibras grandes poligonais com núcleos na borda",
+   "fora": ""
+  },
+  {
+   "id": "L31",
+   "fonte": "lamina",
+   "ref": "31",
+   "bloco": "B5",
+   "tipo": "T6",
+   "saber": "Esquelético em corte longitudinal",
+   "porque": "Estrias transversais e núcleos na periferia",
+   "fora": ""
+  },
+  {
+   "id": "L32",
+   "fonte": "lamina",
+   "ref": "32",
+   "bloco": "B5",
+   "tipo": "T1",
+   "saber": "Fuso neuromuscular: proprioceptor de comprimento entre as fibras",
+   "porque": "Informa a medula sobre o estiramento",
+   "fora": ""
+  },
+  {
+   "id": "L33",
+   "fonte": "lamina",
+   "ref": "33",
+   "bloco": "B5",
+   "tipo": "T1",
+   "saber": "Órgão tendinoso de Golgi: proprioceptor de tensão no tendão",
+   "porque": "Informa a força exercida sobre o tendão",
+   "fora": ""
+  },
+  {
+   "id": "L34",
+   "fonte": "lamina",
+   "ref": "34",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "Regeneração parcial do esquelético pela diferenciação das células satélite",
+   "porque": "As fibras não se dividem, então o reparo depende das células de reserva",
+   "fora": ""
+  },
+  {
+   "id": "L35",
+   "fonte": "lamina",
+   "ref": "35",
+   "bloco": "B5",
+   "tipo": "T6",
+   "saber": "Célula satélite entre a lâmina basal e a fibra (eletromicrografia)",
+   "porque": "Localização da célula de reserva",
+   "fora": ""
+  },
+  {
+   "id": "L36",
+   "fonte": "lamina",
+   "ref": "36",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "Diâmetro da fibra varia com sexo, nutrição, idade e atividade; o músculo cresce por hipertrofia (síntese de miofilamentos), sem mitose",
+   "porque": "Fibra esquelética não se divide",
+   "fora": ""
+  },
+  {
+   "id": "L38",
+   "fonte": "lamina",
+   "ref": "38",
+   "bloco": "B5",
+   "tipo": "T1",
+   "saber": "Rabdomiólise: destruição rápida do músculo libera mioglobina, que lesa o rim, e eleva a creatina quinase",
+   "porque": "Conteúdo da fibra vai ao sangue",
+   "fora": ""
+  },
+  {
+   "id": "L40",
+   "fonte": "lamina",
+   "ref": "40",
+   "bloco": "B5",
+   "tipo": "T6",
+   "saber": "Junção músculo-tendão: fibras colágenas inseridas em dobras do sarcolema",
+   "porque": "Transmite a força ao tendão",
+   "fora": ""
+  },
+  {
+   "id": "L42",
+   "fonte": "lamina",
+   "ref": "42",
+   "bloco": "B6",
+   "tipo": "T4",
+   "saber": "Disco intercalar: zônula de adesão, desmossomo e junção comunicante",
+   "porque": "Une as células mecanicamente e eletricamente",
+   "fora": ""
+  },
+  {
+   "id": "L44",
+   "fonte": "lamina",
+   "ref": "44",
+   "bloco": "B6",
+   "tipo": "T3",
+   "saber": "Cardiócito: núcleo central, disco intercalar, muitas mitocôndrias",
+   "porque": "Diferenças que o separam do esquelético",
+   "fora": ""
+  },
+  {
+   "id": "L45",
+   "fonte": "lamina",
+   "ref": "45",
+   "bloco": "B6",
+   "tipo": "T2",
+   "saber": "No disco, a parte transversal tem zônulas de adesão e desmossomos; a longitudinal, junções comunicantes",
+   "porque": "Força passa pela transversal, íons pela longitudinal",
+   "fora": ""
+  },
+  {
+   "id": "L46",
+   "fonte": "lamina",
+   "ref": "46",
+   "bloco": "B6",
+   "tipo": "T4",
+   "saber": "Cardiócitos ramificados, 1–2 núcleos centrais, túbulos T no disco Z e maiores, retículo menos extenso, díades, mitocôndrias abundantes, secretam hormônio natriurético",
+   "porque": "Metabolismo aeróbio contínuo e células acopladas",
+   "fora": ""
+  },
+  {
+   "id": "L47",
+   "fonte": "lamina",
+   "ref": "47",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Cardíaco em corte longitudinal com discos intercalares",
+   "porque": "Reconhecer o disco",
+   "fora": ""
+  },
+  {
+   "id": "L48",
+   "fonte": "lamina",
+   "ref": "48",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Cardíaco em corte transversal com núcleos centrais",
+   "porque": "Reconhecer o núcleo central",
+   "fora": ""
+  },
+  {
+   "id": "L49",
+   "fonte": "lamina",
+   "ref": "49",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Fibras de Purkinje no coração",
+   "porque": "Células modificadas de condução",
+   "fora": ""
+  },
+  {
+   "id": "L51",
+   "fonte": "lamina",
+   "ref": "51",
+   "bloco": "B7",
+   "tipo": "T1",
+   "saber": "Liso: células fusiformes e afiladas, núcleo central",
+   "porque": "Sem sarcômero os filamentos não se alinham, por isso não há estria",
+   "fora": ""
+  },
+  {
+   "id": "L52",
+   "fonte": "lamina",
+   "ref": "52",
+   "bloco": "B7",
+   "tipo": "T2",
+   "saber": "Liso: cavéolas fazem papel de túbulo T, junções comunicantes, lâmina basal transmite tensão, Ca2+ do meio externo, quinase da cadeia leve da miosina; responde a hormônio, nervo e estiramento",
+   "porque": "Sem túbulos T nem troponina, o controle é mais lento e difuso",
+   "fora": ""
+  },
+  {
+   "id": "L53",
+   "fonte": "lamina",
+   "ref": "53",
+   "bloco": "B7",
+   "tipo": "T2",
+   "saber": "Liso: trama de miosina II, actina e filamentos intermediários (desmina e vimentina) presos a corpos densos com α-actinina",
+   "porque": "Corpos densos equivalem ao disco Z",
+   "fora": ""
+  },
+  {
+   "id": "L54",
+   "fonte": "lamina",
+   "ref": "54",
+   "bloco": "B7",
+   "tipo": "T6",
+   "saber": "Célula lisa relaxada e contraída: o núcleo se deforma",
+   "porque": "A contração puxa os corpos densos",
+   "fora": ""
+  },
+  {
+   "id": "L55",
+   "fonte": "lamina",
+   "ref": "55",
+   "bloco": "B7",
+   "tipo": "T6",
+   "saber": "Liso em corte longitudinal e transversal",
+   "porque": "Reconhecer o liso",
+   "fora": ""
+  },
+  {
+   "id": "L59",
+   "fonte": "lamina",
+   "ref": "59",
+   "bloco": "B8",
+   "tipo": "T4",
+   "saber": "Prática: identificar epimísio, perimísio, endomísio, miofibrilas e núcleos periféricos no esquelético; discos intercalares, Purkinje e núcleos centrais no cardíaco; o liso",
+   "porque": "Lista do que se cobra na lâmina",
+   "fora": ""
+  },
+  {
+   "id": "F3p3",
+   "fonte": "apostila",
+   "ref": "Tecido muscular, aula prática, p. 3",
+   "bloco": "B5",
+   "tipo": "T3",
+   "saber": "Prática: esquelético bem acidófilo, fibras grandes, vários núcleos periféricos, estrias",
+   "porque": "Critério de reconhecimento que a prática cobra na lâmina",
+   "fora": "",
+   "arquivo": "F3",
+   "paginas": [
+    3
+   ]
+  },
+  {
+   "id": "F3p4",
+   "fonte": "apostila",
+   "ref": "Tecido muscular, aula prática, p. 4",
+   "bloco": "B5",
+   "tipo": "T6",
+   "saber": "Prática: células satélite × núcleos das fibras esqueléticas",
+   "porque": "Critério de reconhecimento que a prática cobra na lâmina",
+   "fora": "",
+   "arquivo": "F3",
+   "paginas": [
+    4
+   ]
+  },
+  {
+   "id": "F3p5",
+   "fonte": "apostila",
+   "ref": "Tecido muscular, aula prática, p. 5",
+   "bloco": "B5",
+   "tipo": "T6",
+   "saber": "Prática: núcleos de fibroblastos × núcleos das fibras esqueléticas",
+   "porque": "Critério de reconhecimento que a prática cobra na lâmina",
+   "fora": "",
+   "arquivo": "F3",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "id": "F3p7",
+   "fonte": "apostila",
+   "ref": "Tecido muscular, aula prática, p. 7",
+   "bloco": "B2",
+   "tipo": "T6",
+   "saber": "Prática: perimísio, endomísio e epimísio no corte transversal",
+   "porque": "Critério de reconhecimento que a prática cobra na lâmina",
+   "fora": "",
+   "arquivo": "F3",
+   "paginas": [
+    7
+   ]
+  },
+  {
+   "id": "F3p8",
+   "fonte": "apostila",
+   "ref": "Tecido muscular, aula prática, p. 8",
+   "bloco": "B5",
+   "tipo": "T6",
+   "saber": "Prática: fuso muscular com cápsula e fibras intrafusais",
+   "porque": "Critério de reconhecimento que a prática cobra na lâmina",
+   "fora": "",
+   "arquivo": "F3",
+   "paginas": [
+    8
+   ]
+  },
+  {
+   "id": "F3p12",
+   "fonte": "apostila",
+   "ref": "Tecido muscular, aula prática, p. 12",
+   "bloco": "B6",
+   "tipo": "T3",
+   "saber": "Prática: cardíaco com 1–2 núcleos centrais, fibras menores, irregulares e ramificadas, discos intercalares",
+   "porque": "Critério de reconhecimento que a prática cobra na lâmina",
+   "fora": "",
+   "arquivo": "F3",
+   "paginas": [
+    12
+   ]
+  },
+  {
+   "id": "F3p13",
+   "fonte": "apostila",
+   "ref": "Tecido muscular, aula prática, p. 13",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Prática: discos intercalares em HE",
+   "porque": "Critério de reconhecimento que a prática cobra na lâmina",
+   "fora": "",
+   "arquivo": "F3",
+   "paginas": [
+    13
+   ]
+  },
+  {
+   "id": "F3p14",
+   "fonte": "apostila",
+   "ref": "Tecido muscular, aula prática, p. 14",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Prática: discos intercalares em PTAH",
+   "porque": "Critério de reconhecimento que a prática cobra na lâmina",
+   "fora": "",
+   "arquivo": "F3",
+   "paginas": [
+    14
+   ]
+  },
+  {
+   "id": "F3p15",
+   "fonte": "apostila",
+   "ref": "Tecido muscular, aula prática, p. 15",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Prática: células de Purkinje em PTAH",
+   "porque": "Critério de reconhecimento que a prática cobra na lâmina",
+   "fora": "",
+   "arquivo": "F3",
+   "paginas": [
+    15
+   ]
+  },
+  {
+   "id": "F3p17",
+   "fonte": "apostila",
+   "ref": "Tecido muscular, aula prática, p. 17",
+   "bloco": "B7",
+   "tipo": "T3",
+   "saber": "Prática: liso transversal com células pequenas e núcleo central com halo; longitudinal sem estria, núcleo único central, saca-rolhas na contraída",
+   "porque": "Critério de reconhecimento que a prática cobra na lâmina",
+   "fora": "",
+   "arquivo": "F3",
+   "paginas": [
+    17
+   ]
+  },
+  {
+   "id": "F3p19",
+   "fonte": "apostila",
+   "ref": "Tecido muscular, aula prática, p. 19",
+   "bloco": "B7",
+   "tipo": "T6",
+   "saber": "Prática: intestino com liso em corte longitudinal e transversal, conjuntivo denso e epitélio",
+   "porque": "Critério de reconhecimento que a prática cobra na lâmina",
+   "fora": "",
+   "arquivo": "F3",
+   "paginas": [
+    19
+   ]
+  },
+  {
+   "id": "F5p1",
+   "fonte": "resumo",
+   "ref": "Mapa mental de tecido muscular",
+   "bloco": "B1",
+   "tipo": "T4",
+   "saber": "Mapa mental: mesmo motor actina-miosina-ATP-Ca2+ nos três; esquelético sincício com núcleos periféricos; organização músculo→fascículo→fibra→miofibrila→sarcômero; cardíaco com díade e cálcio que induz cálcio; liso com calmodulina",
+   "porque": "Resume as diferenças de organização e controle",
+   "fora": "",
+   "arquivo": "F5",
+   "paginas": [
+    1
+   ]
+  },
+  {
+   "id": "F15p3a",
+   "fonte": "prova",
+   "ref": "P3 composta online turma 108, p. 3",
+   "bloco": "B6",
+   "tipo": "T3",
+   "saber": "P3: o cardíaco tem normalmente um ou dois núcleos centrais (verdadeiro)",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F15",
+   "paginas": [
+    3
+   ]
+  },
+  {
+   "id": "F15p3b",
+   "fonte": "prova",
+   "ref": "P3 composta online turma 108, p. 3",
+   "bloco": "B7",
+   "tipo": "T2",
+   "saber": "P3: no liso o Ca2+ liga a calmodulina, não a troponina, que o liso não tem (falso que ambos usem troponina)",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F15",
+   "paginas": [
+    3
+   ]
+  },
+  {
+   "id": "F15p3c",
+   "fonte": "prova",
+   "ref": "P3 composta online turma 108, p. 3",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "P3: a fenda sináptica da placa motora tem lâmina basal (falso que não tenha)",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F15",
+   "paginas": [
+    3
+   ]
+  },
+  {
+   "id": "F15p3d",
+   "fonte": "prova",
+   "ref": "P3 composta online turma 108, p. 3",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "P3: endomísio envolve cada fibra e perimísio cada feixe (a afirmação trocada é falsa)",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F15",
+   "paginas": [
+    3
+   ]
+  },
+  {
+   "id": "F15p3e",
+   "fonte": "prova",
+   "ref": "P3 composta online turma 108, p. 3",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "P3: túbulos T conduzem o potencial de ação; miofibrilas com sarcômeros não existem no liso; o esquelético tem núcleos periféricos e conjuntivo; o retículo guarda Ca2+, não sarcômeros",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F15",
+   "paginas": [
+    3
+   ]
+  },
+  {
+   "id": "F21p4",
+   "fonte": "apostila",
+   "ref": "Laminário UC2, p. 4",
+   "bloco": "B5",
+   "tipo": "T6",
+   "saber": "Laminário: visão geral do esquelético e do liso",
+   "porque": "Estruturas que o laminário pede para reconhecer",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    4
+   ]
+  },
+  {
+   "id": "F21p5",
+   "fonte": "apostila",
+   "ref": "Laminário UC2, p. 5",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Laminário: visão geral do cardíaco, epimísio, perimísio e endomísio, miócito e núcleo, estrias, disco intercalar, esquelético e cardíaco",
+   "porque": "Estruturas que o laminário pede para reconhecer",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "id": "F21p6",
+   "fonte": "apostila",
+   "ref": "Laminário UC2, p. 6",
+   "bloco": "B7",
+   "tipo": "T6",
+   "saber": "Laminário: tecido muscular liso",
+   "porque": "Estruturas que o laminário pede para reconhecer",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    6
+   ]
+  },
+  {
+   "id": "F22p121",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 121",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Liao: mesodérmico, mioblastos sob controle da miostatina se fundem em miotubos",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    121
+   ]
+  },
+  {
+   "id": "F22p122",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 122",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Liao: três tipos e onde ficam",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    122
+   ]
+  },
+  {
+   "id": "F22p123",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 123",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Liao: fascículos, fibras multinucleadas por fusão, núcleo periférico",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    123
+   ]
+  },
+  {
+   "id": "F22p124",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 124",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "Liao: vascularizado e inervado, bandas I e A, células satélite",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    124
+   ]
+  },
+  {
+   "id": "F22p125",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 125",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Liao: epimísio, perimísio e endomísio",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    125
+   ]
+  },
+  {
+   "id": "F22p126",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 126",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Liao: miofibrilas, sarcômero, disco Z, linha M e zona H",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    126
+   ]
+  },
+  {
+   "id": "F22p127",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 127",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Liao: tropomiosina e troponina nos filamentos finos",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    127
+   ]
+  },
+  {
+   "id": "F22p128",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 128",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Liao: filamento espesso de miosina com cabeça",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    128
+   ]
+  },
+  {
+   "id": "F22p129",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 129",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Liao: ciclo de pontes cruzadas com ATP",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    129
+   ]
+  },
+  {
+   "id": "F22p130",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 130",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Liao: discos Z se aproximam pelo encurtamento do sarcômero",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    130
+   ]
+  },
+  {
+   "id": "F22p131",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 131",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Liao: Ca2+ na troponina C desloca a tropomiosina",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    131
+   ]
+  },
+  {
+   "id": "F22p132",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 132",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Liao: retículo sarcoplasmático, túbulos T e tríade na junção A-I",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    132
+   ]
+  },
+  {
+   "id": "F22p133",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 133",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Liao: junção neuromuscular, acetilcolina e acetilcolinesterase",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    133
+   ]
+  },
+  {
+   "id": "F22p134",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 134",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "Liao: fibras vermelhas oxidativas e brancas glicolíticas",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    134
+   ]
+  },
+  {
+   "id": "F22p135",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 135",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "Liao: fusos neuromusculares e órgãos tendinosos",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    135
+   ]
+  },
+  {
+   "id": "F22p136",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 136",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "Liao: regeneração por células satélite, sem proliferação; hipertrofia",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    136
+   ]
+  },
+  {
+   "id": "F22p137",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 137",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "Liao: junção músculo-tendão com dobras",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    137
+   ]
+  },
+  {
+   "id": "F22p138",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 138",
+   "bloco": "B6",
+   "tipo": "T2",
+   "saber": "Liao: díades no disco Z e discos intercalares",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    138
+   ]
+  },
+  {
+   "id": "F22p139",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 139",
+   "bloco": "B6",
+   "tipo": "T2",
+   "saber": "Liao: cardiócitos uni ou binucleados com núcleo central",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    139
+   ]
+  },
+  {
+   "id": "F22p140",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 140",
+   "bloco": "B6",
+   "tipo": "T2",
+   "saber": "Liao: fibras de Purkinje conduzem o estímulo",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    140
+   ]
+  },
+  {
+   "id": "F22p141",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 141",
+   "bloco": "B7",
+   "tipo": "T2",
+   "saber": "Liao: liso fusiforme, núcleo central em saca-rolhas, corpos densos e miosina II",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    141
+   ]
+  },
+  {
+   "id": "F42p198",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 10, pdf 198",
+   "bloco": "B1",
+   "tipo": "T3",
+   "saber": "Junqueira: três tipos; esquelético até 30 cm, 10–100 µm, multinucleado por fusão de mioblastos, núcleos periféricos; hipertrofia × hiperplasia (só o liso faz hiperplasia)",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F42",
+   "paginas": [
+    198
+   ]
+  },
+  {
+   "id": "F42p199",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 10, pdf 199",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Junqueira: epimísio, perimísio e endomísio (lâmina basal + fibras reticulares); conjuntivo transmite a força; bandas A anisotrópica e I isotrópica, linha Z, sarcômero 2,5 µm, banda H",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F42",
+   "paginas": [
+    199
+   ]
+  },
+  {
+   "id": "F42p201",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 10, pdf 201",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Junqueira: miofibrilas de 1–2 µm; desmina liga miofibrilas; distrofina liga actina ao sarcolema (Duchenne)",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F42",
+   "paginas": [
+    201
+   ]
+  },
+  {
+   "id": "F42p202",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 10, pdf 202",
+   "bloco": "B3",
+   "tipo": "T3",
+   "saber": "Junqueira: banda I só finos, A finos e grossos, H só grossos; hexágono; actina, tropomiosina, troponina e miosina; actina F de actina G",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F42",
+   "paginas": [
+    202
+   ]
+  },
+  {
+   "id": "F42p203",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 10, pdf 203",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Junqueira: troponina TnT, TnC, TnI; cabeça da miosina com ATPase; linha M com creatinoquinase; pontes transversais",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F42",
+   "paginas": [
+    203
+   ]
+  },
+  {
+   "id": "F42p204",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 10, pdf 204",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Junqueira: retículo sarcoplasmático guarda e libera Ca2+ passivamente e recapta com gasto de energia",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F42",
+   "paginas": [
+    204
+   ]
+  },
+  {
+   "id": "F42p206",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 10, pdf 206",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Junqueira: sistema T garante contração uniforme; tríade; deslizamento sem mudar o comprimento dos filamentos",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F42",
+   "paginas": [
+    206
+   ]
+  },
+  {
+   "id": "F42p209",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 10, pdf 209",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Junqueira: ATP solta a miosina (rigor mortis sem ATP); bandas I e H diminuem; placa motora com acetilcolina e dobras juncionais",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F42",
+   "paginas": [
+    209
+   ]
+  },
+  {
+   "id": "F42p210",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 10, pdf 210",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "Junqueira: colinesterase; miastenia; unidade motora; fusos musculares com fibras intrafusais",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F42",
+   "paginas": [
+    210
+   ]
+  },
+  {
+   "id": "F42p211",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 10, pdf 211",
+   "bloco": "B6",
+   "tipo": "T2",
+   "saber": "Junqueira: órgão tendinoso; fibras tipo I e II; cardíaco ramificado com 1–2 núcleos centrais e discos intercalares",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F42",
+   "paginas": [
+    211
+   ]
+  },
+  {
+   "id": "F42p213",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 10, pdf 213",
+   "bloco": "B6",
+   "tipo": "T2",
+   "saber": "Junqueira: díades; mitocôndrias 40% do volume cardíaco; grânulos de peptídio natriurético; liso fusiforme com lâmina basal, fibras reticulares, cavéolas e corpos densos",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F42",
+   "paginas": [
+    213
+   ]
+  },
+  {
+   "id": "F42p215",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 10, pdf 215",
+   "bloco": "B6",
+   "tipo": "T2",
+   "saber": "Junqueira: zônulas e desmossomos na parte transversal do disco, junções comunicantes na longitudinal; liso sem sarcômero nem troponina",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F42",
+   "paginas": [
+    215
+   ]
+  },
+  {
+   "id": "F42p216",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 10, pdf 216",
+   "bloco": "B7",
+   "tipo": "T2",
+   "saber": "Junqueira: no liso o Ca2+ vem de fora, liga a calmodulina, ativa a quinase da cadeia leve da miosina II",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F42",
+   "paginas": [
+    216
+   ]
+  },
+  {
+   "id": "F42p217",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 10, pdf 217",
+   "bloco": "B7",
+   "tipo": "T2",
+   "saber": "Junqueira: filamentos presos a desmina e vimentina e aos corpos densos com α-actinina; o liso sintetiza colágeno III, elastina e proteoglicanos; sem placa motora",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F42",
+   "paginas": [
+    217
+   ]
+  }
+ ],
+ "laminas_sem_conteudo": {
+  "1": "capa",
+  "3": "imagem humorística sem conteúdo",
+  "4": "foto de hipertrofia por mutação da miostatina, curiosidade sem texto a cobrar (a hipertrofia entra em L36)",
+  "17": "título (sarcoplasma e túbulos T)",
+  "20": "eletromicrografia das bandas, repete L19",
+  "21": "eletromicrografia da tríade, repete L18",
+  "22": "lâmina preta (vídeo)",
+  "24": "pergunta que abre L26",
+  "25": "eletromicrografia da placa motora, entra em L26",
+  "37": "imagem humorística sem conteúdo",
+  "39": "imagem humorística sem conteúdo",
+  "41": "título (cardíaco)",
+  "43": "eletromicrografia do cardíaco, repete L44",
+  "50": "corte de cardíaco, repete L48",
+  "56": "músculo de inseto (curiosidade), fora da histologia humana",
+  "57": "imagem humorística sem conteúdo",
+  "58": "bibliografia (referência declarada: Junqueira cap. 10)"
+ },
+ "paginas_sem_conteudo": {
+  "F3": {
+   "1": "capa da aula prática",
+   "2": "pergunta que abre a p. 3",
+   "6": "pergunta que abre a p. 7",
+   "9": "repete a p. 8 (fuso)",
+   "10": "imagem sem resposta, aberta na p. 12",
+   "11": "pergunta que abre a p. 12",
+   "16": "imagem sem resposta, aberta na p. 17",
+   "18": "pergunta que abre a p. 19"
+  },
+  "F42": {
+   "200": "figuras de bainhas e capilares, repetem o texto da p. 199",
+   "205": "figuras dos filamentos, repetem a p. 203",
+   "207": "eletromicrografias do sistema T, repetem a p. 206",
+   "208": "diagrama da fibra, repete a p. 206",
+   "212": "figura da mioglobina na língua e início do cardíaco, coberto pela p. 211",
+   "214": "figuras do disco intercalar, repetem a p. 215"
+  }
+ },
+ "trechos": {
+  "F15": "3",
+  "F21": "4-6",
+  "F22": "121-141",
+  "F42": "198-217"
+ }
+}

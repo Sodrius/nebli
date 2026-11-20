@@ -1,0 +1,15 @@
+{
+  "versao": "F01-piloto-2",
+  "hash_revisado": "582d6833aeea8521",
+  "exemplos_sha256": "509d8752e4b868a6d4d66e6c94f520232d19d3e6b939c617d884e24c8bd15463",
+  "modelo": "claude-opus (subagente revisor-autorais)",
+  "estado": "concluido",
+  "motivo": "Julguei os 67 cards novos de revisor-mestre-entrada.json (36 autorais, 8 AnKing e 23 IO Kenhub, cujas imagens não vieram no pacote) com a lacuna oculta, procurando alternativa plausível, pista lexical e vazamento entre irmãos, e calibrei com os 17 exemplos de feedback de Davi. Para a cobertura, li inteiros fontes/slides.txt (59 lâminas), a aula prática (19 p.), o mapa mental, a P3 turma 108 p. 3 e o laminário. Extraí as relações antes de abrir lista.json (97 itens). Li o Junqueira pdf 198–218 e o Liao p. 136 e 138–141 diretamente. Abri as 6 figuras de img/ e as lâminas 25 e 54 (visual/t25.png e t54.png). Conferi o texto das 21 cópias associadas: 8 pelo anking_compartilhados, 3 por semantica.jsonl e 6 no plan.json da Anatomia 04. A prioridade dos acervos foi conferida em busca/anking.txt e varredura-anking.json. Não li REVISAO-AUTORAIS.md, para manter independência.",
+  "achados": 24,
+  "decisoes": {
+    "aceito": 14,
+    "ajustado": 4,
+    "rejeitado": 6
+  },
+  "feedback": {}
+}

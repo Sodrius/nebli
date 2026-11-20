@@ -1,0 +1,773 @@
+{
+ "aula": {
+  "uc": "UC02",
+  "componente": "Biologia Celular, tecidual e imunologia",
+  "aula": "07",
+  "slug": "uc02-histologia-muscular"
+ },
+ "gerado_em": "2026-11-19 23:13",
+ "buscas": [
+  {
+   "onde": "drive pessoal: pasta da aula",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/07 - Tecido muscular",
+   "existe": true
+  },
+  {
+   "onde": "drive pessoal: arquivos da matéria/UC e Outros",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02",
+   "existe": true,
+   "arquivos": 0
+  },
+  {
+   "onde": "drive pessoal: provas da UC",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02",
+   "existe": true
+  },
+  {
+   "onde": "drive da turma: pasta da aula",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Aula 08 - Tecido Muscular",
+   "existe": true
+  },
+  {
+   "onde": "drive da turma: material e bibliografia da matéria",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia",
+   "existe": true
+  },
+  {
+   "onde": "banco de questões (aula: uc02-histologia-muscular)",
+   "caminho": "banco/questoes",
+   "existe": false,
+   "arquivos": 0
+  }
+ ],
+ "slides": "fontes/slides.pdf",
+ "arquivos": [
+  {
+   "id": "F1",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/07 - Tecido muscular/Tecido Muscular - Aula Pr-tica - M Ines.pdf",
+   "tamanho": 2123685,
+   "local": "fontes/aula/Tecido Muscular - Aula Pr-tica - M Ines.pdf",
+   "texto": "fontes/aula/Tecido Muscular - Aula Pr-tica - M Ines.txt",
+   "paginas": 19,
+   "estado": "descartado",
+   "motivo": "mesmos 19 slides da aula prática que F3 (texto extraído idêntico), cópia com outro nome",
+   "caracteres": 6001,
+   "slides": true
+  },
+  {
+   "id": "F2",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/07 - Tecido muscular/Tecido muscular - Etapas 1 a 3 - FS.pdf",
+   "tamanho": 31714313,
+   "local": "fontes/aula/Tecido muscular - Etapas 1 a 3 - FS.pdf",
+   "texto": "fontes/aula/Tecido muscular - Etapas 1 a 3 - FS.txt",
+   "paginas": 32,
+   "estado": "descartado",
+   "motivo": "material NEBLI antigo (Etapas 1 a 3) de músculo: confirma, nunca origina card (MEMORY §3); não usado como origem",
+   "caracteres": 60309
+  },
+  {
+   "id": "F3",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/07 - Tecido muscular/Tecido muscular - slides - aula prática.pdf",
+   "tamanho": 2123685,
+   "local": "fontes/aula/Tecido muscular - slides - aula prática.pdf",
+   "texto": "fontes/aula/Tecido muscular - slides - aula prática.txt",
+   "paginas": 19,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 6001
+  },
+  {
+   "id": "F4",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/07 - Tecido muscular/Tecido muscular - slides.pdf",
+   "tamanho": 15431192,
+   "local": "fontes/aula/Tecido muscular - slides.pdf",
+   "texto": "fontes/aula/Tecido muscular - slides.txt",
+   "paginas": 59,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 12083,
+   "slides": true
+  },
+  {
+   "id": "F5",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/07 - Tecido muscular/mapa mental.png",
+   "tamanho": 1927328,
+   "local": "fontes/aula/mapa mental.png",
+   "texto": "fontes/aula/mapa mental.txt",
+   "paginas": 1,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 3664
+  },
+  {
+   "id": "F6",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P1/RESUMO_UC02_P1.pdf",
+   "tamanho": 7642245,
+   "local": ".cache/fontes/UC02/6251a224fdaf-RESUMO_UC02_P1.pdf",
+   "texto": ".cache/fontes/UC02/6251a224fdaf-RESUMO_UC02_P1.txt",
+   "paginas": 24,
+   "estado": "descartado",
+   "motivo": "resumo P1: a página achada (12) é de medula óssea e hematopoese, aula 04",
+   "caracteres": 47187
+  },
+  {
+   "id": "F7",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P1/UC02_P1_composta_2022_turma110.pdf",
+   "tamanho": 2405908,
+   "local": ".cache/fontes/UC02/ec42a233ea89-UC02_P1_composta_2022_turma110.pdf",
+   "texto": ".cache/fontes/UC02/ec42a233ea89-UC02_P1_composta_2022_turma110.txt",
+   "paginas": 3,
+   "estado": "descartado",
+   "motivo": "P1 composta 2022: sem conteúdo de tecido muscular na busca; outra matéria ou outra aula da UC02",
+   "caracteres": 2810
+  },
+  {
+   "id": "F8",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/RESUMO_UC02_P2.pdf",
+   "tamanho": 16761343,
+   "local": ".cache/fontes/UC02/1c29d05d23ff-RESUMO_UC02_P2.pdf",
+   "texto": ".cache/fontes/UC02/1c29d05d23ff-RESUMO_UC02_P2.txt",
+   "paginas": 29,
+   "estado": "descartado",
+   "motivo": "resumo P2: as páginas achadas citam músculo de passagem (junções comunicantes, fibras reticulares no liso, tendões) dentro de epitelial, conjuntivo e adiposo",
+   "caracteres": 53018
+  },
+  {
+   "id": "F9",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_anatomia_2023.pdf",
+   "tamanho": 370970,
+   "local": ".cache/fontes/UC02/cdd0a5799d3a-UC02_P2_anatomia_2023.pdf",
+   "texto": ".cache/fontes/UC02/cdd0a5799d3a-UC02_P2_anatomia_2023.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "P2 anatomia: a menção é ao músculo diafragma separando cavidades, anatomia da janela C",
+   "caracteres": 1643
+  },
+  {
+   "id": "F10",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_bioquimica_2023.pdf",
+   "tamanho": 373964,
+   "local": ".cache/fontes/UC02/ee5a65522532-UC02_P2_bioquimica_2023.pdf",
+   "texto": ".cache/fontes/UC02/ee5a65522532-UC02_P2_bioquimica_2023.txt",
+   "paginas": 5,
+   "estado": "descartado",
+   "motivo": "P2 bioquímica 2023: sem conteúdo de tecido muscular na busca; outra matéria ou outra aula da UC02",
+   "caracteres": 458
+  },
+  {
+   "id": "F11",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_composta_online_turma108.pdf",
+   "tamanho": 4515147,
+   "local": ".cache/fontes/UC02/75d58a927a85-UC02_P2_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/75d58a927a85-UC02_P2_composta_online_turma108.txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "P2 composta: a menção é ao saldo de ATP no músculo, bioquímica da janela B",
+   "caracteres": 12329
+  },
+  {
+   "id": "F12",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_histologia_2023.pdf",
+   "tamanho": 1021720,
+   "local": ".cache/fontes/UC02/0d02b51a06cf-UC02_P2_histologia_2023.pdf",
+   "texto": ".cache/fontes/UC02/0d02b51a06cf-UC02_P2_histologia_2023.txt",
+   "paginas": 10,
+   "estado": "descartado",
+   "motivo": "P2 histologia 2023: sem conteúdo de tecido muscular na busca; outra matéria ou outra aula da UC02",
+   "caracteres": 4422
+  },
+  {
+   "id": "F13",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_anatomia_gabarito.pdf",
+   "tamanho": 523799,
+   "local": ".cache/fontes/UC02/b6bc1732be94-UC02_P3_anatomia_gabarito.pdf",
+   "texto": ".cache/fontes/UC02/b6bc1732be94-UC02_P3_anatomia_gabarito.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "P3 anatomia gabarito: sem conteúdo de tecido muscular na busca; outra matéria ou outra aula da UC02",
+   "caracteres": 423
+  },
+  {
+   "id": "F14",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_anatomia_gabarito_v2.pdf",
+   "tamanho": 496074,
+   "local": ".cache/fontes/UC02/9fc9d03e89cd-UC02_P3_anatomia_gabarito_v2.pdf",
+   "texto": ".cache/fontes/UC02/9fc9d03e89cd-UC02_P3_anatomia_gabarito_v2.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "P3 anatomia gabarito v2: sem conteúdo de tecido muscular na busca; outra matéria ou outra aula da UC02",
+   "caracteres": 423
+  },
+  {
+   "id": "F15",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_composta_online_turma108.pdf",
+   "tamanho": 9750978,
+   "local": ".cache/fontes/UC02/237eb68fbe32-UC02_P3_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/237eb68fbe32-UC02_P3_composta_online_turma108.txt",
+   "paginas": 15,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 20690
+  },
+  {
+   "id": "F16",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_anatomia_v2.pdf",
+   "tamanho": 437847,
+   "local": ".cache/fontes/UC02/fba87193fc4e-UC02_P4_anatomia_v2.pdf",
+   "texto": ".cache/fontes/UC02/fba87193fc4e-UC02_P4_anatomia_v2.txt",
+   "paginas": 2,
+   "estado": "descartado",
+   "motivo": "P4 anatomia: sem conteúdo de tecido muscular na busca; outra matéria ou outra aula da UC02",
+   "caracteres": 1173
+  },
+  {
+   "id": "F17",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_composta_online_turma108.pdf",
+   "tamanho": 11241041,
+   "local": ".cache/fontes/UC02/195936477ac8-UC02_P4_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/195936477ac8-UC02_P4_composta_online_turma108.txt",
+   "paginas": 15,
+   "estado": "descartado",
+   "motivo": "P4 composta: as menções são de vasos (túnica muscular, aula de circulatório), embriologia e coração (anatomia)",
+   "caracteres": 19990
+  },
+  {
+   "id": "F18",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_histologia_v2.pdf",
+   "tamanho": 1958253,
+   "local": ".cache/fontes/UC02/97c76093c42e-UC02_P4_histologia_v2.pdf",
+   "texto": ".cache/fontes/UC02/97c76093c42e-UC02_P4_histologia_v2.txt",
+   "paginas": 14,
+   "estado": "descartado",
+   "motivo": "P4 histologia: a menção a músculo é de folhetos embrionários, embriologia da janela B",
+   "caracteres": 16215
+  },
+  {
+   "id": "F19",
+   "origem": "turma",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Aula 08 - Tecido Muscular/Tecido Muscular I.pdf",
+   "tamanho": 15473977,
+   "local": "fontes/aula/Tecido Muscular I.pdf",
+   "texto": "fontes/aula/Tecido Muscular I.txt",
+   "paginas": 59,
+   "estado": "descartado",
+   "motivo": "cópia na pasta da turma das mesmas 59 lâminas teóricas da pasta pessoal (F4)",
+   "caracteres": 12083
+  },
+  {
+   "id": "F20",
+   "origem": "turma",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Aula 08 - Tecido Muscular/Tecido Muscular II.pdf",
+   "tamanho": 2148698,
+   "local": "fontes/aula/Tecido Muscular II.pdf",
+   "texto": "fontes/aula/Tecido Muscular II.txt",
+   "paginas": 19,
+   "estado": "descartado",
+   "motivo": "cópia na pasta da turma dos mesmos 19 slides da aula prática (F3)",
+   "caracteres": 6001
+  },
+  {
+   "id": "F21",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Laminário.pdf",
+   "tamanho": 111958264,
+   "local": null,
+   "texto": "fontes/material/laminario.txt",
+   "paginas": 13,
+   "estado": "lido",
+   "motivo": "arquivo grande (livro): extrair só a seção da aula com --livro e ler a seção"
+  },
+  {
+   "id": "F22",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Liao - Histologia.pdf",
+   "tamanho": 16242240,
+   "local": ".cache/fontes/UC02/be87e75032dd-Liao - Histologia.pdf",
+   "texto": ".cache/fontes/UC02/be87e75032dd-Liao - Histologia.txt",
+   "paginas": 188,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 112017
+  },
+  {
+   "id": "F23",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Adiposo (A).pdf",
+   "tamanho": 6059629,
+   "local": ".cache/fontes/UC02/82a320da98c5-Monitoria - Adiposo (A).pdf",
+   "texto": ".cache/fontes/UC02/82a320da98c5-Monitoria - Adiposo (A).txt",
+   "paginas": 9,
+   "estado": "descartado",
+   "motivo": "monitoria de outro tecido: nenhuma página com músculo no texto extraído (o circulatório cita a túnica muscular dos vasos, outra aula)",
+   "caracteres": 23499
+  },
+  {
+   "id": "F24",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Circulatório (A).pdf",
+   "tamanho": 2313451,
+   "local": ".cache/fontes/UC02/d42f827573ed-Monitoria - Circulatório (A).pdf",
+   "texto": ".cache/fontes/UC02/d42f827573ed-Monitoria - Circulatório (A).txt",
+   "paginas": 6,
+   "estado": "descartado",
+   "motivo": "monitoria de outro tecido: nenhuma página com músculo no texto extraído (o circulatório cita a túnica muscular dos vasos, outra aula)",
+   "caracteres": 16970
+  },
+  {
+   "id": "F25",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Conjuntivo (A).pdf",
+   "tamanho": 19015813,
+   "local": ".cache/fontes/UC02/34c2116b2694-Monitoria - Conjuntivo (A).pdf",
+   "texto": ".cache/fontes/UC02/34c2116b2694-Monitoria - Conjuntivo (A).txt",
+   "paginas": 13,
+   "estado": "descartado",
+   "motivo": "monitoria de outro tecido: nenhuma página com músculo no texto extraído (o circulatório cita a túnica muscular dos vasos, outra aula)",
+   "caracteres": 21371
+  },
+  {
+   "id": "F26",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Linfático (A).pdf",
+   "tamanho": 4905133,
+   "local": ".cache/fontes/UC02/b4f6dec497a4-Monitoria - Linfático (A).pdf",
+   "texto": ".cache/fontes/UC02/b4f6dec497a4-Monitoria - Linfático (A).txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "monitoria de outro tecido: nenhuma página com músculo no texto extraído (o circulatório cita a túnica muscular dos vasos, outra aula)",
+   "caracteres": 17507
+  },
+  {
+   "id": "F27",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Músculo (A).pdf",
+   "tamanho": 2148698,
+   "local": ".cache/fontes/UC02/27138a77e27a-Monitoria - Músculo (A).pdf",
+   "texto": ".cache/fontes/UC02/27138a77e27a-Monitoria - Músculo (A).txt",
+   "paginas": 19,
+   "estado": "descartado",
+   "motivo": "monitoria de músculo: é o mesmo conjunto de 19 slides da aula prática (F3), texto idêntico página a página",
+   "caracteres": 6001
+  },
+  {
+   "id": "F28",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Nervoso (A).pdf",
+   "tamanho": 3628346,
+   "local": ".cache/fontes/UC02/310f05da3aeb-Monitoria - Nervoso (A).pdf",
+   "texto": ".cache/fontes/UC02/310f05da3aeb-Monitoria - Nervoso (A).txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "monitoria de outro tecido: nenhuma página com músculo no texto extraído (o circulatório cita a túnica muscular dos vasos, outra aula)",
+   "caracteres": 17571
+  },
+  {
+   "id": "F29",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Sangue (A).pdf",
+   "tamanho": 1526565,
+   "local": ".cache/fontes/UC02/c1549db92642-Monitoria - Sangue (A).pdf",
+   "texto": ".cache/fontes/UC02/c1549db92642-Monitoria - Sangue (A).txt",
+   "paginas": 9,
+   "estado": "descartado",
+   "motivo": "monitoria de outro tecido: nenhuma página com músculo no texto extraído (o circulatório cita a túnica muscular dos vasos, outra aula)",
+   "caracteres": 5553
+  },
+  {
+   "id": "F30",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia  IX.pdf",
+   "tamanho": 30050966,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "lista de questões em imagem; abertas as primeiras páginas na aula 06: epitelial, glandular, circulatório, cardiovascular e linfático, nenhuma de músculo"
+  },
+  {
+   "id": "F31",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia I.pdf",
+   "tamanho": 92024,
+   "local": ".cache/fontes/UC02/5192b52d0fb8-Questões de Histologia I.pdf",
+   "texto": ".cache/fontes/UC02/5192b52d0fb8-Questões de Histologia I.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "lista de questões de outro tecido: nenhuma página com músculo no texto extraído",
+   "caracteres": 10379
+  },
+  {
+   "id": "F32",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia II.pdf",
+   "tamanho": 77907,
+   "local": ".cache/fontes/UC02/68a9560d24ac-Questões de Histologia II.pdf",
+   "texto": ".cache/fontes/UC02/68a9560d24ac-Questões de Histologia II.txt",
+   "paginas": 2,
+   "estado": "descartado",
+   "motivo": "lista de questões de outro tecido: nenhuma página com músculo no texto extraído",
+   "caracteres": 3307
+  },
+  {
+   "id": "F33",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia III.pdf",
+   "tamanho": 459867,
+   "local": ".cache/fontes/UC02/046a0e6e5e6e-Questões de Histologia III.pdf",
+   "texto": ".cache/fontes/UC02/046a0e6e5e6e-Questões de Histologia III.txt",
+   "paginas": 13,
+   "estado": "descartado",
+   "motivo": "lista de questões de outro tecido: nenhuma página com músculo no texto extraído",
+   "caracteres": 6618
+  },
+  {
+   "id": "F34",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia IV.pdf",
+   "tamanho": 28856168,
+   "local": ".cache/fontes/UC02/1d0312502cdf-Questões de Histologia IV.pdf",
+   "texto": ".cache/fontes/UC02/1d0312502cdf-Questões de Histologia IV.txt",
+   "paginas": 15,
+   "estado": "descartado",
+   "motivo": "lista de questões de outro tecido: nenhuma página com músculo no texto extraído",
+   "caracteres": 2825
+  },
+  {
+   "id": "F35",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia V.pdf",
+   "tamanho": 34737492,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "lista de questões em imagem; abertas as primeiras páginas na aula 06: epitelial, glandular, circulatório, cardiovascular e linfático, nenhuma de músculo"
+  },
+  {
+   "id": "F36",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia VI.pdf",
+   "tamanho": 7203149,
+   "local": ".cache/fontes/UC02/a3161a6ac121-Questões de Histologia VI.pdf",
+   "texto": ".cache/fontes/UC02/a3161a6ac121-Questões de Histologia VI.txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "lista de questões de outro tecido: nenhuma página com músculo no texto extraído",
+   "caracteres": 2310
+  },
+  {
+   "id": "F37",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia VII.pdf",
+   "tamanho": 20084603,
+   "local": ".cache/fontes/UC02/320d322e0f40-Questões de Histologia VII.pdf",
+   "texto": ".cache/fontes/UC02/320d322e0f40-Questões de Histologia VII.txt",
+   "paginas": 18,
+   "estado": "descartado",
+   "motivo": "lista de questões de outro tecido: nenhuma página com músculo no texto extraído",
+   "caracteres": 4634
+  },
+  {
+   "id": "F38",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia VIII.pdf",
+   "tamanho": 44435728,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "lista de questões em imagem; abertas as primeiras páginas na aula 06: epitelial, glandular, circulatório, cardiovascular e linfático, nenhuma de músculo"
+  },
+  {
+   "id": "F39",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia X.pdf",
+   "tamanho": 38704107,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "lista de questões em imagem; abertas as primeiras páginas na aula 06: epitelial, glandular, circulatório, cardiovascular e linfático, nenhuma de músculo"
+  },
+  {
+   "id": "F40",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia XI.pdf",
+   "tamanho": 37447799,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "lista de questões em imagem; abertas as primeiras páginas na aula 06: epitelial, glandular, circulatório, cardiovascular e linfático, nenhuma de músculo"
+  },
+  {
+   "id": "F41",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia XII.pdf",
+   "tamanho": 21792121,
+   "local": ".cache/fontes/UC02/f3f176db9519-Questões de Histologia XII.pdf",
+   "texto": ".cache/fontes/UC02/f3f176db9519-Questões de Histologia XII.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "lista de questões de outro tecido: nenhuma página com músculo no texto extraído",
+   "caracteres": 1172
+  },
+  {
+   "id": "F42",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Bibliografia Básica/Junqueira - Histologia.pdf",
+   "tamanho": 114198556,
+   "local": null,
+   "texto": ".cache/fontes/UC02/b0bf369cee62-Junqueira - Histologia.txt",
+   "paginas": 558,
+   "estado": "lido",
+   "motivo": "arquivo grande (livro): extrair só a seção da aula com --livro e ler a seção"
+  },
+  {
+   "id": "F43",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Bibliografia Básica/Kierzenbaum - Histologia.pdf",
+   "tamanho": 97619723,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "Kierszenbaum: livro grande sem texto extraído; o Junqueira, primeira bibliografia, cobre o tecido muscular (cap. 10)"
+  },
+  {
+   "id": "F44",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Bibliografia Básica/Ross - Histologia.pdf",
+   "tamanho": 557729048,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "Ross: livro grande sem texto extraído; o Junqueira, primeira bibliografia, cobre o tecido muscular (cap. 10)"
+  }
+ ],
+ "busca_uc": {
+  "termos": [
+   "músculo",
+   "sarcômero",
+   "miofibrila",
+   "disco intercalar",
+   "actina",
+   "miosina",
+   "túbulo T",
+   "endomísio",
+   "músculo liso"
+  ],
+  "achados": [
+   {
+    "arquivo": "F6",
+    "pagina": "12",
+    "termos": [
+     "músculo"
+    ],
+    "trecho": "rófagos; • Trombopoetina: principal estimulante da produção de megacariócitos, precursores das plaquetas. Produção concentrada no fígado, rins e músculos e controlada por receptores de megacariócitos e plaquetas já existentes. 4. Diferencia"
+   },
+   {
+    "arquivo": "F8",
+    "pagina": "8",
+    "termos": [
+     "actina"
+    ],
+    "trecho": " • Tipo seguinte de junção em relação às de oclusão na célula, as junções de adesão promovem suas atividades pela inserção de filamentos de actina ou filamentos intermediários em placas do citoplasma; • As junções de adesão que interagem po"
+   },
+   {
+    "arquivo": "F8",
+    "pagina": "9",
+    "termos": [
+     "músculo",
+     "actina"
+    ],
+    "trecho": "s em diversos locais da membrana lateral. São encontradas em outros tecidos, excedo no músculo esquelético. A comunicação intercelular é realizada pela transferência de moléculas como AMPc, GMPc, íons e hormônios, realizando atividades como"
+   },
+   {
+    "arquivo": "F8",
+    "pagina": "18",
+    "termos": [
+     "músculo",
+     "músculo liso"
+    ],
+    "trecho": " representa um grupo de proteínas com rigidez e elasticidade variada. Tais proteínas podem ser encontradas na pele, cartilagem, osso, músculo liso e lâmina basal; • De maneira simples, são classificados predominantemente pela função: formam"
+   },
+   {
+    "arquivo": "F8",
+    "pagina": "20",
+    "termos": [
+     "músculo",
+     "músculo liso"
+    ],
+    "trecho": "nça de estrias transversais nessas fibras, assim como nas fibras colágenas; • Abundantes em músculo liso, baço, nódulos linfáticos e medula óssea vermelha. A formação de redes se dá ao redor de órgãos do parênquima (predominância de células"
+   },
+   {
+    "arquivo": "F8",
+    "pagina": "23",
+    "termos": [
+     "músculo"
+    ],
+    "trecho": "estrutura alongada capaz de conectar músculos estriados e ossos. Os ligamentos também são exemplos, mas conectam ossos. Aula 7 – Tecido Adiposo 1. Considerações iniciais • Tipo especial de tecido c"
+   },
+   {
+    "arquivo": "F9",
+    "pagina": "2",
+    "termos": [
+     "músculo"
+    ],
+    "trecho": "descontínua e a cavidade ventral é contínua. O Acavidade torácica é separada da cavidade abdominopélvica pelo músculo diafragma. O Acavidade abdominopélvica é subdividida em cavidades abdominal e pélvica pela delimitação da pelve verdadeira"
+   },
+   {
+    "arquivo": "F11",
+    "pagina": "7",
+    "termos": [
+     "músculo"
+    ],
+    "trecho": "o corretas O saldo de ATPs da oxidação completa de 1 mol de ácido esteárico (ácido graxo de 18 carbonos) no músculo esquelético é de 146. 1. Qual seria a saldo de ATPs na ausência completa de oxigênio? 2. Qual seria o saldo de ATPs na prese"
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "3",
+    "termos": [
+     "músculo",
+     "sarcômero",
+     "miofibrila",
+     "endomísio"
+    ],
+    "trecho": "entam we o normalmente um ou dois núcleos Vie centrais. Em ambas as contrações dos músculos liso e esquelético, o ion Calcio se liga com a proteína calmodulina formando um Oo oO complexo que se ligara na proteina troponina. Na região da pla"
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "10",
+    "termos": [
+     "músculo"
+    ],
+    "trecho": "ecionar pelo menos 1 opção. @ Discos articulares e meniscos. © Ligamentos e tendões dos músculos. O Bolsas sinoviais e bainhas tendineas. © Lábio articular. O Cartilagem articular. Considerando-se o eixo longitudinal e o plano transverso, q"
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "11",
+    "termos": [
+     "músculo"
+    ],
+    "trecho": "ima de conversão da angiotensina. Para se entender definitivamente as bases bioquímicas de anormalidades do paciente, forma realizadas biópsias do músculo deltoide e do endomiocárdio. Análise por microscopia revelaram níveis reduzidos de gl"
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "12",
+    "termos": [
+     "músculo"
+    ],
+    "trecho": "ão de glicose a partir de 0 aminoacidos glicogénicos. Acurva IV representa a sintese de proteinas no wa musculo. Acurva Il representa a atividade de frutose 1,6 Oo” bisfosfatase no figado. FALSO wry vw a "
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "13",
+    "termos": [
+     "músculo"
+    ],
+    "trecho": "lico (cAMP) é maior em C que ne Vá ema. A maior atividade da carnitina acil transferase | no músculo é encontrada ema. Os 2 nitrogénios da ureia vêm de um íon amônio e Tá Vá do nitrogênio do aminoácido aspartato. A atividade máxima do mr ci"
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "14",
+    "termos": [
+     "músculo"
+    ],
+    "trecho": "gênico que pode funcionar como um transportador de grupos amina e de lactato do músculo para o fígado. A atividade da enzima fosforilase quinase é maior em A que em B. A expressao de glicose-6 fosfatase no musculo permite que a glicose seja"
+   },
+   {
+    "arquivo": "F17",
+    "pagina": "1",
+    "termos": [
+     "músculo"
+    ],
+    "trecho": "pectivamente: (D Você deve selecionar pelo menos 1 opção. (O crista neural, epiderme, intestino x O músculo, epiderme, notocorda x, O epiderme, intestino, sangue @Qporiderme, notocorda e intestino Assinale a alternativa CORRETA: | (D Você d"
+   },
+   {
+    "arquivo": "F17",
+    "pagina": "14",
+    "termos": [
+     "músculo"
+    ],
+    "trecho": "em QO Oo direita. A face diafragmática compreende os ventrículos direito e esquerdo, músculo diafragma e corresponde a margem inferior. a) cm A face pulmonar esquerda compreende o ventriculo esquerdo e corresponde a CJ na margem inferior. A"
+   },
+   {
+    "arquivo": "F18",
+    "pagina": "1",
+    "termos": [
+     "músculo"
+    ],
+    "trecho": "aminar São derivados da ectoderme, mesoderme e endoderme, respectivamente: © Você deve selecionar pelo menos 1 opção. O músculo, epiderme, notocorda O crista neural, epiderme, intestino © epiderme, notocorda e intestino O epiderme, intestin"
+   }
+  ],
+  "em": "2026-11-19 23:13"
+ },
+ "referencia": {
+  "livro": "Junqueira e Carneiro, Histologia Básica",
+  "secao": "cap. 10 (Tecido Muscular, pdf 198-217)"
+ }
+}

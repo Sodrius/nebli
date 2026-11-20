@@ -1,0 +1,1421 @@
+{
+  "versao": "F01-piloto-2",
+  "hash_revisado": "582d6833aeea8521",
+  "fontes_disponiveis": [
+    "fontes.json",
+    "lista.json",
+    "fontes"
+  ],
+  "cards": [
+    {
+      "id": "contracao-tipos-org",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Muscle types</b> by the contraction they make:<br><br>Fast, discontinuous and voluntary: {{c1::skeletal}}<br>Strong, continuous and involuntary: {{c1::cardiac}}<br>Weak, slow and involuntary: {{c1::smooth}}</div>",
+        "Extra": "All three use actin, myosin, ATP and calcium, and all come from mesoderm.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "nomes-sarco-org",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Special names</b> in muscle cells:<br><br>Plasma membrane: {{c1::sarcolemma}}<br>Cytoplasm: {{c1::sarcoplasm}}<br>Smooth endoplasmic reticulum: {{c1::sarcoplasmic reticulum}}</div>",
+        "Extra": "The mitochondrion is the sarcosome, and the prefix sarco- means flesh.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-sarcolema",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Sarcolema",
+        "Nome EN": "Sarcolemma",
+        "Imagem Frente": "<img src=\"khref-cab70afd6b0d78238bf3-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-cab70afd6b0d78238bf3-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Plasma membrane that propagates action potentials into <b>T tubules</b></div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:skeletal-muscle-tissue:sarcolemma:ciano-uc02-hi07"
+      }
+    },
+    {
+      "id": "kh-sarcoplasma",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Sarcoplasma",
+        "Nome EN": "Sarcoplasm",
+        "Imagem Frente": "<img src=\"khref-eb98142450a70afabf7e-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-eb98142450a70afabf7e-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Cytoplasm rich in <b>myoglobin</b> and glycogen</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:skeletal-muscle-tissue:sarcoplasm:ciano-uc02-hi07"
+      }
+    },
+    {
+      "id": "endomisio-composicao",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The endomysium around each skeletal fiber is the fiber's <b>basal lamina</b> plus a delicate net of {{c1::reticular}} fibers",
+        "Extra": "Connective sheaths tie the fibers together so each fiber's pull reaches the tendon.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-fasciculo",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Fascículo de músculo",
+        "Nome EN": "Muscle fascicle",
+        "Imagem Frente": "<img src=\"khref-d9e344dc0b67d00cc9b8-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-d9e344dc0b67d00cc9b8-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Bundle of fibers wrapped by <b>perimysium</b></div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:skeletal-muscle-tissue:skeletal-muscle-fascicle:ciano-uc02-hi07"
+      }
+    },
+    {
+      "id": "bainhas-vasos",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Blood vessels and <b>nerves</b> reach the skeletal fibers by running inside the connective {{c1::sheaths}} of the muscle",
+        "Extra": "Capillaries form a dense network between the fibers.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-fibra-muscular",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Fibra muscular",
+        "Nome EN": "Muscle fiber",
+        "Imagem Frente": "<img src=\"khref-7c479bd91fbd3a978162-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-7c479bd91fbd3a978162-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Multinucleated syncytium from myoblast fusion, wrapped by <b>endomysium</b></div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:skeletal-muscle-tissue:muscle-fibers:ciano-uc02-hi07"
+      }
+    },
+    {
+      "id": "kh-nucleo-miocito",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Núcleo de miócito",
+        "Nome EN": "Myocyte nucleus",
+        "Imagem Frente": "<img src=\"khref-2428939c158e17ba4c8d-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-2428939c158e17ba4c8d-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Many <b>peripheral</b> nuclei sit just beneath the sarcolemma</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:skeletal-muscle-tissue:myocyte-nuclei:ciano-uc02-hi07"
+      }
+    },
+    {
+      "id": "kh-nucleo-fibroblasto",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Núcleo de fibroblasto",
+        "Nome EN": "Fibroblast nucleus",
+        "Imagem Frente": "<img src=\"khref-9260a7a69248bfdf9a0c-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-9260a7a69248bfdf9a0c-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Elongated dark nucleus of the cell secreting endomysial <b>collagen</b></div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:skeletal-muscle-tissue:fibroblast-nuclei:ciano-uc02-hi07"
+      }
+    },
+    {
+      "id": "sarcomero-unidade",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Myofibrils are chains of repeating units, each bounded by two <b>dense transverse discs</b>, the {{c1::sarcomeres}}, which are the basic units of contraction",
+        "Extra": "Each sarcomere is about 2.5 µm long, and their alignment across myofibrils makes the striations.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "filamento-fino-org",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Thin filament</b> proteins:<br><br>Double helix of globular units with myosin-binding sites: {{c1::actin}}<br>Long rod lying in the groove and covering those sites: {{c1::tropomyosin}}<br>Three-subunit complex that binds calcium: {{c1::troponin}}</div>",
+        "Extra": "Troponin has subunits T (binds tropomyosin), C (binds calcium) and I (covers the active site).",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "zona-h",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The pale center of the A band, where <b>only thick</b> myosin filaments lie and which narrows in contraction, is the {{c1::H zone}} (H = hell, German for bright)",
+        "Extra": "The M line crosses its middle.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "alfa-actinina",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "At the disc that <b>bounds each sarcomere</b>, {{c1::α-actinin}} anchors the thin actin filaments of neighboring sarcomeres",
+        "Extra": "The M line holds the thick filaments together with creatine kinase, which refills ATP.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-linha-z",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Linhas Z",
+        "Nome EN": "Z disc",
+        "Imagem Frente": "<img src=\"khref-0f70d75de2133d02fafe-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-0f70d75de2133d02fafe-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Anchors <b>thin filaments</b> and borders each sarcomere</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:skeletal-muscle-tissue:z-lines:ciano-uc02-hi07"
+      }
+    },
+    {
+      "id": "kh-zona-h",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Zona H",
+        "Nome EN": "H zone",
+        "Imagem Frente": "<img src=\"khref-5ae1eff83e7d0bb38476-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-5ae1eff83e7d0bb38476-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Myosin-only center of A band, <b>disappears</b> at full contraction</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:skeletal-muscle-tissue:h-zone:ciano-uc02-hi07"
+      }
+    },
+    {
+      "id": "kh-linha-m",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Linha M",
+        "Nome EN": "M line",
+        "Imagem Frente": "<img src=\"khref-5006808c435c6a61d4b9-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-5006808c435c6a61d4b9-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Cross-links thick filaments at sarcomere center via <b>myomesin</b></div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:skeletal-muscle-tissue:m-line:ciano-uc02-hi07"
+      }
+    },
+    {
+      "id": "miosina-cabeca",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Myosin molecules pack tail to tail into bipolar thick filaments, and their globular {{c1::heads}}, which <b>split ATP</b>, bind actin",
+        "Extra": "The heads form the cross-bridges seen by electron microscopy.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "titina-nebulina",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "A <b>giant protein</b> running from the sarcomere border to its center line keeps the thick filaments centered and springs back after stretch, the {{c1::titin}}",
+        "Extra": "Nebulin runs along each thin filament and sets its length.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "calcio-troponina",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<b>At rest</b> tropomyosin covers the myosin sites on actin, and calcium binding to the calcium-binding subunit of {{c1::troponin}} shifts it into the groove, exposing them",
+        "Extra": "That is why troponin is called the trigger of contraction.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ak1497375563385",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "During <b>muscle contraction</b>:<br><br><div>- The {{c1::H}} and {{c1::I}}<b> bands</b>, and distance between Z bands, are shortened</div><div>- The {{c2::A}}<b> band</b> remains the same length</div>",
+        "Extra": "- The <b><u>A</u></b> band stays the s<b><u>A</u></b>me<br><br>- A single sarcomere is defined as the distance <b>between two Z lines</b><br><br>- <u>H band</u> is the region of the sarcomere with only<b> thick filaments</b> and are bound to structural proteins at the <b>M line</b><br>- <u>I band</u> is the region of sarcomere with only <b>thin filaments</b> and are bound to structural proteins at the <b>Z line</b><br><div>- <u>A band</u> corresponds to the thick filaments and includes portions overlapped by thin filaments</div><div><br><div><img src=\"fa3ebb5a54876cb99c377a7c8b23e841.jpg\"></div></div><img src=\"e25778e986750c04b61d4e8e81842082.jpg\"></em></span></div>",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "triade",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<img src=\"hi07-triade.png\" style=\"width:100%;max-width:850px;height:auto\"><br>One transverse (T) tubule flanked by two terminal cisternae of the sarcoplasmic reticulum, at each <b>A-I junction</b> of skeletal muscle, forms a {{c1::triad}}",
+        "Extra": "T tubules are invaginations of the sarcolemma that carry the impulse deep into the fiber, so all myofibrils contract together.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ak1497371660910",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "<b>T-tubules</b> allow for {{c1::coordinated}} <u>contraction of muscles</u>",
+        "Extra": "Defects in the t-tubule biogenesis associated protein <u>caveolin-3</u> can result in a form of<b> limb girdle musculodystrophy, </b>presenting with uncoordinated contraction of muscles<br><br><img src=\"0659475fc2c5617c08097d5ea6c77acf.webp\" width=\"664\">",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-banda-i",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Bandas I",
+        "Nome EN": "I band",
+        "Imagem Frente": "<img src=\"khref-a987352b8ec4d5380708-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-a987352b8ec4d5380708-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Light region of <b>thin filaments only</b>, shortens in contraction</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:skeletal-muscle-tissue:i-bands:ciano-uc02-hi07"
+      }
+    },
+    {
+      "id": "kh-banda-a",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Bandas A",
+        "Nome EN": "A band",
+        "Imagem Frente": "<img src=\"khref-a7f50333a030204675ce-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-a7f50333a030204675ce-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Spans full <b>myosin</b> length, width constant during contraction</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:skeletal-muscle-tissue:a-bands:ciano-uc02-hi07"
+      }
+    },
+    {
+      "id": "kh-estrias",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Estrias",
+        "Nome EN": "Striations",
+        "Imagem Frente": "<img src=\"khref-57b433a69a0595587e20-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-57b433a69a0595587e20-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Alternating dark <b>A bands</b> and light I bands along fiber</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:skeletal-muscle-tissue:striations:ciano-uc02-hi07"
+      }
+    },
+    {
+      "id": "sincicio",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "A skeletal muscle fiber holds <b>many nuclei</b> at its edge because it forms in the embryo by {{c1::fusion}} of many myoblasts",
+        "Extra": "Myofibrils and mitochondria fill about 80% of the fiber and push the nuclei to the periphery.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ak1497374236198",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "In <b>muscle contraction</b>, after the muscle cell is <u>depolarized</u>, the action potential travels down the {{c1::T-tubule}} and to the {{c2::dihydropyridine}}<u> Ca<sup>2+</sup> receptor</u>",
+        "Extra": "The T-tubule is important for allowing depolarization to rapidly propagate through the interior of the muscle fiber, ensuring synchronized calcium release and contraction of myofibrils<br><br class=\"Apple-interchange-newline\"><img src=\"0659475fc2c5617c08097d5ea6c77acf.webp\" width=\"664\">",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ak1497374547981",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "After the {{c1::ryanodine}} receptor is opened, the <u>Ca<sup style=\"\">2+</sup></u> that is <u>released</u> binds to {{c2::troponin C}}. This induces a <u>conformational change</u> that moves {{c3::tropomyosin}} out of the myosin-binding groove on {{c4::actin}} filaments, allowing {{c5::actin-myosin}} binding",
+        "Extra": "<img src=\"8f5d20740b1fec6f9a089035369730df.jpg\" width=\"681\">",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "acoplamento-org",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\">From <b>nerve impulse</b> to contraction, in order:<br><br>Acetylcholine at the motor end plate depolarizes the {{c1::sarcolemma}}<br>The action potential runs down the {{c1::transverse tubules}} to the triads<br>The sarcoplasmic reticulum releases calcium, which binds {{c1::troponin}}</div>",
+        "Extra": "Calcium leaves the reticulum passively and is pumped back with energy for relaxation.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "placa-lamina-basal",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "At the motor end plate the <b>synaptic cleft</b> between nerve terminal and fiber still contains {{c1::basal lamina}}, where cholinesterase breaks down acetylcholine",
+        "Extra": "The sarcolemma there forms junctional folds full of acetylcholine receptors.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "unidade-motora-fino",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Eye muscles make <b>very precise</b> movements because each motor neuron supplies few fibers, so their motor {{c1::units}} are small",
+        "Extra": "A fiber contracts fully or not at all, so force is graded by how many units fire.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "reconhecer-esqueletico",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Large acidophilic fibers with cross striations and <b>many flattened nuclei</b> at their periphery mark {{c1::skeletal}} muscle in hematoxylin and eosin",
+        "Extra": "In cross section the fibers look polygonal with nuclei at the edge.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "fuso",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<img src=\"hi07-fuso.png\" style=\"width:100%;max-width:850px;height:auto\"><br>This <b>capsule</b> of connective tissue enclosing a few thin, modified fibers among ordinary skeletal fibers is a muscle {{c1::spindle}}, which senses stretch",
+        "Extra": "The fibers inside are intrafusal, and its sensory nerves report changes in muscle length to the spinal cord.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "orgao-tendinoso",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Encapsulated collagen bundles near the muscle insertion, entered by sensory nerve fibers, form the Golgi {{c1::tendon}} organ, which <b>senses tension</b>",
+        "Extra": "The spindle reports length, the tendon organ reports force.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "satelite",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<img src=\"hi07-satelite-me.png\" style=\"width:100%;max-width:850px;height:auto\"><br>The flat cells lying <b>between</b> a skeletal fiber's sarcolemma and its basal lamina, which divide and fuse with damaged fibers, are {{c1::satellite}} cells",
+        "Extra": "Skeletal fibers cannot divide, so regeneration is only partial.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "satelite-lm",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<img src=\"hi07-satelite.png\" style=\"width:100%;max-width:850px;height:auto\"><br>In this longitudinal skeletal muscle, the <b>black arrow</b> points to a small dense nucleus pressed against a fiber, a {{c1::satellite}} cell, unlike the fiber nuclei marked in yellow",
+        "Extra": "Fibroblast nuclei instead lie in the endomysium between fibers.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "hipertrofia",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Exercise enlarges skeletal muscle by adding myofibrils to existing fibers, which is {{c1::hypertrophy}}, because these fibers <b>do not divide</b>",
+        "Extra": "Fiber diameter also varies with sex, age and nutrition<br>Smooth muscle, unlike skeletal and cardiac, can also grow by hyperplasia",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ak1497375956453",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "Type {{c1::I}} muscle fibers are also known as <u>slow twitch</u> muscle fibers",
+        "Extra": "<b>\"1 slow red ox\"<br></b><br>- These are able to withstand lots of fatigue and maintain <b>sustained contractions</b><br><div>- Examples include <b>postural skeletal muscles</b> (soleus / paraspinal muscle)</div><br><img src=\"8acf78a38b907c6f7adb543c20aba240.webp\" width=\"700\">",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ak1497375984494",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "<u>Slow twitch</u> muscle fibers are {{c1::red::color}} due to {{c1::increased::increased/decreased}} <b>myoglobin concentration</b>",
+        "Extra": "<div>- AKA<b> Type I muscle fibers</b></div><br><div><b>\"1 slow red ox\"</b></div><br><img src=\"8acf78a38b907c6f7adb543c20aba240.webp\" width=\"700\">",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ak1497376022921",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "<div><u>Fast twitch</u> muscle fibers are {{c1::white::color}} due to {{c1::decreased::increased/decreased}} <b>myoglobin concentration</b></div>",
+        "Extra": "- AKA type II muscle fibers, white muscle fibers<br><br>-<b> \"2 fast white ants\"<br></b><br><img src=\"8acf78a38b907c6f7adb543c20aba240.webp\" width=\"700\">",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "rabdomiolise",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<b>Rapid breakdown</b> of skeletal muscle, called rhabdomyolysis, releases {{c1::myoglobin}} into the blood, which harms the kidneys",
+        "Extra": "Creatine kinase from the fibers also rises in the blood.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "musculo-tendao",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<img src=\"hi07-musculo-tendao.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Where muscle meets tendon, <b>collagen fibers</b> of the tendon insert into deep {{c1::folds}} of the sarcolemma, so the pull passes without tearing",
+        "Extra": "Here the tendon collagen is pink and the muscle fibers are yellowish.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "disco-intercalar-org",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Intercalated disc</b> junctions by job:<br><br>Anchor the actin of the last sarcomeres: {{c1::adherens}} junctions<br>Hold the cells together against pulling: {{c1::desmosomes}}<br>Let ions pass so cells beat as one: {{c1::gap}} junctions</div>",
+        "Extra": "Adherens and desmosomes lie in the transverse part, gap junctions in the lateral part where pull is weak.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "cardiaco-nucleo",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Cardiac cells are <b>branched</b>, with one or two {{c1::central}} nuclei, unlike skeletal fibers",
+        "Extra": "Cardiac fibers are shorter and their striations are like those of skeletal muscle.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-cardiomiocito",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Cardiomiócito",
+        "Nome EN": "Cardiac muscle cell",
+        "Imagem Frente": "<img src=\"khref-89f42fcb5d0107edf3bd-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-89f42fcb5d0107edf3bd-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Striated, <b>involuntary</b> cell with limited regenerative capacity</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-cardiac-muscle:cardiomyocytes:ciano-uc02-hi07"
+      }
+    },
+    {
+      "id": "ak1497371847593",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "A(n) {{c1::dyad}} is a structure found in {{c2::cardiac}} muscle which contains <b>1</b> {{c3::T-tubule}} with <b>1</b> {{c3::terminal cisterna}}",
+        "Extra": "While a <b>triad</b> is a structure found in <span style=\"font-weight: bold;\"><b>skeletal</b></span> <b>muscle</b> which contains <b>1</b> <b>T-tubule</b> with <b>2</b> <b>terminal cisternae</b>",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "cardiaco-mitocondrias",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Mitochondria fill about <b>40%</b> of a cardiac cell, against about 2% in skeletal muscle, reflecting the heart's continuous {{c1::aerobic}} metabolism",
+        "Extra": "The heart burns mostly fatty acids stored in lipid droplets.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "cardiaco-tubulo-t",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Cardiac transverse (T) tubules are <b>larger</b> and lie at the discs bounding the sarcomeres, pairing with a single cisterna of the sparse sarcoplasmic reticulum to form {{c1::dyads}}",
+        "Extra": "Skeletal muscle has two triads per sarcomere at the A-I junctions.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "natriuretico",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Atrial cardiac cells hold granules of a hormone that makes the kidney <b>excrete sodium</b> and water and lowers blood pressure, the {{c1::natriuretic}} peptide",
+        "Extra": "Its action opposes that of aldosterone.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-cardiomiocito-ramificado",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Cardiomiócito ramificado",
+        "Nome EN": "Branched cardiac muscle cell",
+        "Imagem Frente": "<img src=\"khref-6f20c16e5aa5419d647d-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-6f20c16e5aa5419d647d-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Joins several neighbors, forming a <b>functional syncytium</b></div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-cardiac-muscle:branched-cardiomyocyte:ciano-uc02-hi07"
+      }
+    },
+    {
+      "id": "kh-discos-intercalares",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Discos intercalares",
+        "Nome EN": "Intercalated discs",
+        "Imagem Frente": "<img src=\"khref-0fd3180b12478028b321-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-0fd3180b12478028b321-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Contain <b>gap junctions</b> and desmosomes for synchronized contraction</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-cardiac-muscle:intercalated-discs:ciano-uc02-hi07"
+      }
+    },
+    {
+      "id": "kh-nucleos-cardiomiocitos",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Núcleos de cardiomiócitos",
+        "Nome EN": "Cardiac muscle cell nuclei",
+        "Imagem Frente": "<img src=\"khref-fb3eb167c29d493c1869-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-fb3eb167c29d493c1869-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Up to two nuclei per cell, centered with <b>perinuclear</b> clear zone</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-cardiac-muscle:cardiomyocyte-nuclei:ciano-uc02-hi07"
+      }
+    },
+    {
+      "id": "kh-fibra-cardiaca",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Fibra muscular cardíaca",
+        "Nome EN": "Cardiac muscle fiber",
+        "Imagem Frente": "<img src=\"khref-0cf7409e6f2e10a7b8d2-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-0cf7409e6f2e10a7b8d2-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Chain of cells joined end to end by <b>intercalated discs</b></div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-cardiac-muscle:cardiac-muscle-fibers:ciano-uc02-hi07"
+      }
+    },
+    {
+      "id": "purkinje",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "In the heart, large pale cells packed with glycogen and few myofibrils, specialized to <b>conduct the impulse</b> quickly, are {{c1::Purkinje}} fibers",
+        "Extra": "They are modified cardiac muscle cells, not neurons.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-purkinje",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Fibras de Purkinje",
+        "Nome EN": "Bundle of purkinje fibers",
+        "Imagem Frente": "<img src=\"khref-7fcb140b8f7442b29649-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-7fcb140b8f7442b29649-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Rapidly conduct impulses into <b>ventricular myocardium</b></div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-cardiac-muscle:bundle-of-purkinje-fibers:ciano-uc02-hi07"
+      }
+    },
+    {
+      "id": "kh-celula-lisa",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Célula muscular lisa",
+        "Nome EN": "Smooth muscle cell",
+        "Imagem Frente": "<img src=\"khref-82b3f6a2c8764725b1e4-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-82b3f6a2c8764725b1e4-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Fusiform cell contracting slowly under <b>autonomic</b> control, lacking striations</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-smooth-muscle:smooth-muscle-cell:ciano-uc02-hi07"
+      }
+    },
+    {
+      "id": "kh-nucleo-liso",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Núcleo da célula muscular lisa",
+        "Nome EN": "Nucleus of smooth muscle cell",
+        "Imagem Frente": "<img src=\"khref-f6f5e8d193ec28fba2f3-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-f6f5e8d193ec28fba2f3-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Single <b>central</b> cigar-shaped nucleus, corkscrews when cell contracts</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-smooth-muscle:nucleus-of-smooth-muscle-cell:ciano-uc02-hi07"
+      }
+    },
+    {
+      "id": "liso-calmodulina",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Smooth muscle has <b>no troponin</b>, so incoming calcium binds {{c1::calmodulin}}, which activates myosin light-chain kinase and starts contraction",
+        "Extra": "Here the calcium comes mainly from outside the cell, through membrane channels.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "caveolas",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Smooth muscle cells <b>lack transverse tubules</b>, and the many membrane pits called {{c1::caveolae}} take their place in bringing calcium in",
+        "Extra": "Gap junctions between neighboring cells pass the stimulus along.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "corpos-densos",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "In smooth muscle, actin and myosin II attach through desmin and vimentin to {{c1::dense}} bodies rich in α-actinin, which play the <b>role of the discs</b> bounding sarcomeres",
+        "Extra": "With no sarcomeres there are no striations, and the cell shortens as a whole.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "liso-sintese",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<b>Besides contracting</b>, smooth muscle cells can make type {{c1::III}} collagen, elastic fibers and proteoglycans",
+        "Extra": "In vessel walls they build the reticular and elastic fibers of the media.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "liso-saca-rolhas",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<img src=\"hi07-liso-longitudinal.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Spindle cells with one central nucleus and <b>no striations</b>, the nucleus wavy like a {{c1::corkscrew}} when the cell contracts, mark smooth muscle",
+        "Extra": "In cross section the cells look small and polygonal, many cut without their nucleus.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-musculo-circular",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Músculo circular",
+        "Nome EN": "Circular muscle",
+        "Imagem Frente": "<img src=\"khref-024286db320f8add0ad8-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-024286db320f8add0ad8-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Inner gut layer that <b>constricts</b> the lumen</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-smooth-muscle:circular-muscle:ciano-uc02-hi07"
+      }
+    },
+    {
+      "id": "kh-musculo-longitudinal",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Músculo longitudinal",
+        "Nome EN": "Longitudinal muscle",
+        "Imagem Frente": "<img src=\"khref-71dca7711ca171972f88-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-71dca7711ca171972f88-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Outer layer that <b>shortens</b> the gut segment</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-smooth-muscle:longitudinal-muscle:ciano-uc02-hi07"
+      }
+    },
+    {
+      "id": "kh-fasciculo-liso",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Fascículo de músculo liso",
+        "Nome EN": "Smooth muscle fascicle",
+        "Imagem Frente": "<img src=\"khref-e4ab7883a08af9d1e431-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-e4ab7883a08af9d1e431-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Group of fusiform cells coupled to contract as a <b>single unit</b></div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-smooth-muscle:smooth-muscle-fascicle:ciano-uc02-hi07"
+      }
+    },
+    {
+      "id": "pratica-org",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Recognizing muscle</b> in hematoxylin and eosin:<br><br>Striations, many nuclei at the edge of large fibers: {{c1::skeletal}}<br>Striations, one or two central nuclei, intercalated discs: {{c1::cardiac}}<br>No striations, spindle cells with one central nucleus: {{c1::smooth}}</div>",
+        "Extra": "Cardiac fibers also branch and look irregular in cross section.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    }
+  ],
+  "exemplos_sha256": "509d8752e4b868a6d4d66e6c94f520232d19d3e6b939c617d884e24c8bd15463",
+  "exemplos_disponiveis": [
+    {
+      "frente": "<b>Bound Lac repressor</b> lowers <b>lac operon transcription</b> about {{c1::1000}}-fold",
+      "verso": "- Even repressed, a few β-galactosidase molecules remain",
+      "rotulo": "defeito",
+      "feedback": "escrita estranha + sem negrito + faltou ensinar e colocar cloze que pede para lembrar algo",
+      "nid": 1791664582151
+    },
+    {
+      "frente": "Polyomavirus <b>early</b> genes encode the {{c1::<b>T antigens</b>}}, while late genes encode the capsid proteins VP1–VP3",
+      "verso": "- Early proteins prepare replication, late ones build the virion",
+      "rotulo": "defeito",
+      "feedback": "card mal escrito",
+      "nid": 1792695027165
+    },
+    {
+      "frente": "<div>The {{c2::<b>aorta</b>}}, <b>thoracic duct</b>, and <b>azygos vein</b> perforate the <u>diaphragm</u> at the level of {{c1::<b>T12</b>}} </div>",
+      "verso": "<div>- At T-1-2, its the<b> red</b> (aorta), <b>white </b>(thoracic duct), and<b> blue </b>(azygos vein)</div><br><div> </div><div>- \"<b>I</b> (IVC) <b>ate</b> (8) <b>ten</b> (10) <b>eggs</b> (esophagus) <b>at</b> (aorta) <b>twelve</b> (12)\"</div><br><div><img src=\"figura\" width=\"565\"><br></div><img src=\"figura\" width=\"600\">",
+      "rotulo": "defeito",
+      "feedback": "falta um card organizador de atravessar o diafragma card novo em tabela com clozes",
+      "nid": 1790972065310
+    },
+    {
+      "frente": "<div data-nebli-organizacao=\"true\"><b>Viral genomes</b> vary in:<br>- strands: single or {{c1::<b>double</b>}}<br>- shape: linear or {{c1::<b>circular</b>}}<br>- pieces: one molecule or {{c2::<b>segmented</b>}}<br>- RNA polarity: {{c2::<b>positive</b>}} or negative</div>",
+      "verso": "- Each virus has only DNA or only RNA<br>- Retroviruses are the diploid exception, with two RNA copies",
+      "rotulo": "defeito",
+      "feedback": "INDUÇÃO RUIM, ACERTO POR CONTEXTO",
+      "nid": 1792677737476
+    },
+    {
+      "frente": "<div><div>The <b>ductal cells </b>modify the <i>initial</i> <b>pancreatic secretion</b> via {{c1::secretion::absorption/secretion}} of <b>HCO<sub>3</sub><sup>-</sup></b></div></div>",
+      "verso": "<img src=\"figura\" style=\"width:100%;max-width:1055px;height:auto;margin:18px auto 8px;display:block\"><br><br>- This makes the juice alkaline, which protects the duodenum from the stomach acid",
+      "rotulo": "defeito",
+      "feedback": "coloca no comentário o principal hormônio que estimula isso",
+      "nid": 1792659602475
+    },
+    {
+      "frente": "<div data-nebli-organizacao=\"true\"><b>Renal clearance</b> has three processes:<br>- {{c1::<b>filtration</b>}} and {{c2::<b>secretion</b>}} add drug to the urine<br>- {{c3::<b>reabsorption</b>}} takes drug back</div>",
+      "verso": "- The creatinine and inulin clearances estimate only the filtration<br>- Urinary pH and probenecid change secretion and reabsorption",
+      "rotulo": "defeito",
+      "feedback": "card ruim",
+      "nid": 1792657548581
+    },
+    {
+      "frente": "<div data-nebli-organizacao=\"true\"><b>(-) ssRNA virus cycle</b>:<br>- virion {{c1::<b>RdRp</b>}} transcribes mRNAs<br>- new RdRp makes a full-length {{c2::<b>(+)</b>}} copy<br>- that copy templates new (-) genomes</div>",
+      "verso": "- Non-segmented: cytoplasm · segmented (influenza): nucleus",
+      "rotulo": "defeito",
+      "feedback": "mais clozes juntos",
+      "nid": 1792695035363
+    },
+    {
+      "frente": "In the <b>wound cell time course</b>, the first cell to <b>peak</b>, within the first two days, is the {{c1::neutrophil}}",
+      "verso": "Macrophages peak a few days later and outlast them, then fibroblasts and endothelial cells dominate the proliferative phase.<br>Short-lived neutrophils fall fast once damage signals fade.<br><br><img src=\"figura\" style=\"width:100%;max-width:850px;height:auto\">",
+      "rotulo": "defeito",
+      "feedback": "colocar ordem de forma sucinta no comentário",
+      "nid": 1793984252425
+    },
+    {
+      "frente": "<b>Adenovirus</b> uses the host RNA polymerase to make its mRNAs but encodes its own {{c1::<b>DNA polymerase</b>}} as an early protein",
+      "verso": "- A large DNA virus, partly independent of the cell",
+      "rotulo": "defeito",
+      "feedback": "comentário tem que explicar pq",
+      "nid": 1792695030040
+    },
+    {
+      "frente": "<div data-nebli-organizacao=\"true\"><b>Why antivirals are few</b>:<br>- few obvious targets<br>- each virus has its own proteins<br>- {{c1::<b>latency</b>}} escapes treatment<br>- works only {{c2::<b>early</b>}}</div>",
+      "verso": "- Similar symptoms from different viruses also delay diagnosis",
+      "rotulo": "defeito",
+      "feedback": "card com boa ideia, mas mal aplicado no nome do que organiza ajusta e agrupa 2 clozes por card",
+      "nid": 1792695057292
+    },
+    {
+      "frente": "<u>Lymphoid nodules</u> and free immune cells in the gut mucosa and submucosa form the {{c1::<b>MALT</b>}}",
+      "verso": "- Example: <b>Peyer patches</b> in the ileum<br><br><img src=\"figura\" style=\"max-width:100%;max-height:52vh\">",
+      "rotulo": "defeito",
+      "feedback": "negrito",
+      "nid": 1791023357519
+    },
+    {
+      "frente": "<b>{{c2::Poxvirus}}</b> has its own {{c1::<u>DNA-dependent RNA polymerase</u>}} which <u>allows it to replicate in the <b>cytoplasm</b></u>",
+      "verso": "<div>- Recall <b>Poxvirus</b> is <b>dsDNA</b></div><br><div>- <u>Most other DNA viruses</u> must <u>enter</u> the <b>nucleus</b> in order to make use of <b>cellular RNA polymerase</b></div><br><br>- That is why vaccinia DNA stripped of proteins is not infectious",
+      "rotulo": "defeito",
+      "feedback": "coloca no comentário como teria dna no citoplasma para ser transcrito",
+      "nid": 1792695031916
+    },
+    {
+      "frente": "Which viral <u>virulence factor</u> causes<b> respiratory cell fusion</b> and <b>multinucleated giant cell</b> production?<br><br><div>{{c1::F (fusion) protein}}</div>",
+      "verso": "The F protein sits in the cell membrane and fuses it with neighbors, which is how a syncytium forms.",
+      "rotulo": "defeito",
+      "feedback": "comentário pode ter o vírus que dá isso",
+      "nid": 1793199690258
+    },
+    {
+      "frente": "<div>What is the <u>first change</u> that occurs in the <b>kidney</b> in a diabetes mellitus patient?</div><br><div>{{c1::Non-enzymatic glycation of the GBM}}</div>",
+      "verso": "<img src=\"figura\" width=\"1100px\"><br><br>The GBM thickens but becomes more permeable to albumin<br><br><img src=\"figura\">",
+      "rotulo": "defeito",
+      "feedback": "cloze com muitas palavras (8), difícil de lembrar",
+      "nid": 1791054015697
+    },
+    {
+      "frente": "<div data-nebli-organizacao=\"true\"><b>The pattern of a viral infection</b> depends on:<br>- the virus, its virulence and {{c1::<b>tropism</b>::t…}}<br>- the {{c1::<b>route</b>::r…}} of transmission<br>- the host {{c1::<b>immune response</b>::i…}}</div>",
+      "verso": "HBV by needle in adults: mostly acute.<br>HBV from mother to child: mostly chronic.",
+      "rotulo": "defeito",
+      "feedback": "CARD RUIM",
+      "nid": 1792787428653
+    },
+    {
+      "frente": "The projection of the terminal ileum into the cecum, closing the ileal orifice with two lips, is the {{c1::ileal papilla}}",
+      "verso": "Also called the ileocecal valve; its upper (ileocolic) and lower (ileocecal) lips meet at the ileal orifice<br><br><img src=\"figura\">",
+      "rotulo": "defeito",
+      "feedback": "[oclusão substituída io-papila-ileal, 03/10] cloze zuado",
+      "nid": 1791034105561
+    },
+    {
+      "frente": "<div data-nebli-organizacao=\"true\"><b>Trajeto da bile</b>:<br><br>Ductos hepáticos direito e esquerdo<br>Ducto {{c1::hepático comum}} + ducto {{c1::cístico}}<br>Ducto colédoco<br>{{c1::Ampola}} hepatopancreática<br>Papila duodenal maior</div>",
+      "verso": "- The gallbladder joins the path through the cystic duct, in both directions<br><img src=\"figura\">",
+      "rotulo": "bom",
+      "feedback": "lindo card",
+      "nid": 1792713403703
+    }
+  ]
+}

@@ -1,0 +1,2237 @@
+[
+ {
+  "key": "contracao-tipos-org",
+  "origem": "Autoral",
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Muscle types</b> by the contraction they make:<br><br>Fast, discontinuous and voluntary: {{c1::skeletal}}<br>Strong, continuous and involuntary: {{c1::cardiac}}<br>Weak, slow and involuntary: {{c1::smooth}}</div>",
+  "verso_html": "All three use actin, myosin, ATP and calcium, and all come from mesoderm.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
+    "davi": "tipo de card ruim, com ponto e vírgula",
+    "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "resposta-visivel"
+    ],
+    "card": "During peristalsis, the circular muscle on the oral side of the bolus {{c1::contracts}} while the segment just aboral to it relaxes",
+    "davi": "há a resposta por oposição aqui",
+    "depois": "During <b>peristalsis</b>, circular muscle immediately <u>behind the bolus</u> {{c1::<b>contracts</b>}}.",
+    "semelhanca": 0.68
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Entre as vértebras C2 e T10 , o segmento medular é {{c1::+ 2}} com relação à vértebra",
+    "davi": "Comando: comando:escrita",
+    "depois": "Na regra aproximada entre C2 e T10 , somam-se {{c1::2}} ao número vertebral para estimar o segmento medular.",
+    "semelhanca": 0.65
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "O neurônio sensitivo do gânglio espinal é {{c1::pseudounipolar}}: um axônio {{c2::periférico}} vem do receptor e um axônio {{c3::central}} entra na medula",
+    "davi": "CARD ruim: melhor uma imagem de um neurônio assim e uma explicação melhor",
+    "depois": "Os <b>neurônios sensitivos do gânglio espinal</b> são {{c1::pseudounipolares}}.",
+    "semelhanca": 0.64
+   }
+  ]
+ },
+ {
+  "key": "nomes-sarco-org",
+  "origem": "Autoral",
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Special names</b> in muscle cells:<br><br>Plasma membrane: {{c1::sarcolemma}}<br>Cytoplasm: {{c1::sarcoplasm}}<br>Smooth endoplasmic reticulum: {{c1::sarcoplasmic reticulum}}</div>",
+  "verso_html": "The mitochondrion is the sarcosome, and the prefix sarco- means flesh.",
+  "lint": [
+   "raiz da resposta aparece na frente: \"reticulum\""
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
+    "davi": "tipo de card ruim, com ponto e vírgula",
+    "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.7
+   }
+  ]
+ },
+ {
+  "key": "endomisio-composicao",
+  "origem": "Autoral",
+  "frente_html": "The endomysium around each skeletal fiber is the fiber's <b>basal lamina</b> plus a delicate net of {{c1::reticular}} fibers",
+  "verso_html": "Connective sheaths tie the fibers together so each fiber's pull reaches the tendon.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Entre as vértebras C2 e T10 , o segmento medular é {{c1::+ 2}} com relação à vértebra",
+    "davi": "Comando: comando:escrita",
+    "depois": "Na regra aproximada entre C2 e T10 , somam-se {{c1::2}} ao número vertebral para estimar o segmento medular.",
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>GI tract diverticula</b> classically arise where the <b>{{c1::vasa recta}}</b> perforate the {{c2::<b>muscularis externa</b>}} (weak point in colonic wall)",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The midgut herniates into the umbilical cord because the abdomen is too small for the fast-growing loop and the {{c1:: liver }}",
+    "davi": "CLOZE NUM LUGAR RUIM",
+    "depois": "During <b>midgut development</b>, the intestine and liver outgrow the abdominal cavity, causing {{c1::physiological herniation}}.",
+    "semelhanca": 0.69
+   }
+  ]
+ },
+ {
+  "key": "bainhas-vasos",
+  "origem": "Autoral",
+  "frente_html": "Blood vessels and <b>nerves</b> reach the skeletal fibers by running inside the connective {{c1::sheaths}} of the muscle",
+  "verso_html": "Capillaries form a dense network between the fibers.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "In a <b>healing wound</b>, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Via eferente visceral: corpo celular Neurônio pré-ganglionar : {{c1::SNC}} Neurônio pós-ganglionar : {{c1::gânglio autônomo}}",
+    "davi": "Comando: comando:escrita",
+    "depois": "Via eferente visceral — corpos celulares Antes do gânglio : neurônio no {{c1::SNC}} Depois da sinapse ganglionar : neurônio no {{c1::gânglio autônomo}}",
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.7
+   }
+  ]
+ },
+ {
+  "key": "sarcomero-unidade",
+  "origem": "Autoral",
+  "frente_html": "Myofibrils are chains of repeating units, each bounded by two <b>dense transverse discs</b>, the {{c1::sarcomeres}}, which are the basic units of contraction",
+  "verso_html": "Each sarcomere is about 2.5 µm long, and their alignment across myofibrils makes the striations.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.66
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "resposta-visivel"
+    ],
+    "card": "During peristalsis, the circular muscle on the oral side of the bolus {{c1::contracts}} while the segment just aboral to it relaxes",
+    "davi": "há a resposta por oposição aqui",
+    "depois": "During <b>peristalsis</b>, circular muscle immediately <u>behind the bolus</u> {{c1::<b>contracts</b>}}.",
+    "semelhanca": 0.66
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Entre as vértebras C2 e T10 , o segmento medular é {{c1::+ 2}} com relação à vértebra",
+    "davi": "Comando: comando:escrita",
+    "depois": "Na regra aproximada entre C2 e T10 , somam-se {{c1::2}} ao número vertebral para estimar o segmento medular.",
+    "semelhanca": 0.66
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Em hipertrofia , -trofia indica {{c1::crescimento}} .",
+    "davi": "trofia é desenvolvimento, não crescimento, porque atrofia não é crescimento",
+    "depois": "Em <b>atrofia</b> e <b>hipertrofia</b>, -trofia indica {{c1::desenvolvimento}} do tecido.",
+    "semelhanca": 0.64
+   }
+  ]
+ },
+ {
+  "key": "filamento-fino-org",
+  "origem": "Autoral",
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Thin filament</b> proteins:<br><br>Double helix of globular units with myosin-binding sites: {{c1::actin}}<br>Long rod lying in the groove and covering those sites: {{c1::tropomyosin}}<br>Three-subunit complex that binds calcium: {{c1::troponin}}</div>",
+  "verso_html": "Troponin has subunits T (binds tropomyosin), C (binds calcium) and I (covers the active site).",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
+    "davi": "tipo de card ruim, com ponto e vírgula",
+    "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
+    "semelhanca": 0.76
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "RhoA activates {{c1::Rho kinase}}, which inhibits myosin light chain phosphatase and raises the Ca 2+ sensitivity of smooth muscle",
+    "davi": "card estranho, poderia ensinar melhor",
+    "depois": "In <b>smooth muscle</b>, {{c1::<b>Rho kinase</b>}} inhibits myosin light-chain phosphatase, so the same Ca 2+ produces more force",
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "In a LexA–Gal4 hybrid , LexA anchors the protein to DNA while the Gal4 {{c1:: activation }} domain turns on transcription",
+    "davi": "CARD RUIM",
+    "depois": null,
+    "semelhanca": 0.67
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "An activator has a DNA-binding domain and an {{c1::activation domain}} that recruits Mediator and RNA polymerase II",
+    "davi": "(MODELOS-AUTORAL §A1)",
+    "depois": null,
+    "semelhanca": 0.67
+   }
+  ]
+ },
+ {
+  "key": "zona-h",
+  "origem": "Autoral",
+  "frente_html": "The pale center of the A band, where <b>only thick</b> myosin filaments lie and which narrows in contraction, is the {{c1::H zone}} (H = hell, German for bright)",
+  "verso_html": "The M line crosses its middle.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>GI tract diverticula</b> classically arise where the <b>{{c1::vasa recta}}</b> perforate the {{c2::<b>muscularis externa</b>}} (weak point in colonic wall)",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.66
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "resposta-visivel"
+    ],
+    "card": "During peristalsis, the circular muscle on the oral side of the bolus {{c1::contracts}} while the segment just aboral to it relaxes",
+    "davi": "há a resposta por oposição aqui",
+    "depois": "During <b>peristalsis</b>, circular muscle immediately <u>behind the bolus</u> {{c1::<b>contracts</b>}}.",
+    "semelhanca": 0.65
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.65
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The <u>diagnostic finding</u> of <b>chromoblastomycosis</b> is brown, thick-walled {{c1::sclerotic bodies}} in pus, crusts or tissue",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.64
+   }
+  ]
+ },
+ {
+  "key": "alfa-actinina",
+  "origem": "Autoral",
+  "frente_html": "At the disc that <b>bounds each sarcomere</b>, {{c1::α-actinin}} anchors the thin actin filaments of neighboring sarcomeres",
+  "verso_html": "The M line holds the thick filaments together with creatine kinase, which refills ATP.",
+  "lint": [
+   "raiz da resposta aparece na frente: \"actinin\""
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
+    "davi": "tipo de card ruim, com ponto e vírgula",
+    "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
+    "semelhanca": 0.76
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Scar formation</b> results in {{c1::75%}} of <u>tensile strength</u> regained by {{c2::3}} months",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "miosina-cabeca",
+  "origem": "Autoral",
+  "frente_html": "Myosin molecules pack tail to tail into bipolar thick filaments, and their globular {{c1::heads}}, which <b>split ATP</b>, bind actin",
+  "verso_html": "The heads form the cross-bridges seen by electron microscopy.",
+  "lint": [
+   "sigla sem nome por extenso no card: ATP"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
+    "davi": "tipo de card ruim, com ponto e vírgula",
+    "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "RhoA activates {{c1::Rho kinase}}, which inhibits myosin light chain phosphatase and raises the Ca 2+ sensitivity of smooth muscle",
+    "davi": "card estranho, poderia ensinar melhor",
+    "depois": "In <b>smooth muscle</b>, {{c1::<b>Rho kinase</b>}} inhibits myosin light-chain phosphatase, so the same Ca 2+ produces more force",
+    "semelhanca": 0.7
+   }
+  ]
+ },
+ {
+  "key": "titina-nebulina",
+  "origem": "Autoral",
+  "frente_html": "A <b>giant protein</b> running from the sarcomere border to its center line keeps the thick filaments centered and springs back after stretch, the {{c1::titin}}",
+  "verso_html": "Nebulin runs along each thin filament and sets its length.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "Viral inclusions form when assembly stops at the {{c1::scarcest}} component and the excess components pile up",
+    "davi": "CLOZE NUM LUGAR RUIM",
+    "depois": "In <b>virion assembly</b>, particle output is capped by the {{c1::least abundant component}} when viral parts are produced unequally.",
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
+    "davi": "tipo de card ruim, com ponto e vírgula",
+    "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "Early viral mRNAs make {{c1:: nonstructural }} proteins that replicate the genome, and late mRNAs make {{c2:: structural }} proteins",
+    "davi": "cloze num lugar zuado",
+    "depois": "<b>Viral early/late gene programs</b> <b>Before genome replication</b>: early {{c1::polymerase}} expression supplies copying enzymes. <b>After genome replication</b>: late {{c1::capsid}} proteins package the progeny genomes.",
+    "semelhanca": 0.69
+   }
+  ]
+ },
+ {
+  "key": "calcio-troponina",
+  "origem": "Autoral",
+  "frente_html": "<b>At rest</b> tropomyosin covers the myosin sites on actin, and calcium binding to the calcium-binding subunit of {{c1::troponin}} shifts it into the groove, exposing them",
+  "verso_html": "That is why troponin is called the trigger of contraction.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
+    "davi": "tipo de card ruim, com ponto e vírgula",
+    "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
+    "semelhanca": 0.8
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "RhoA activates {{c1::Rho kinase}}, which inhibits myosin light chain phosphatase and raises the Ca 2+ sensitivity of smooth muscle",
+    "davi": "card estranho, poderia ensinar melhor",
+    "depois": "In <b>smooth muscle</b>, {{c1::<b>Rho kinase</b>}} inhibits myosin light-chain phosphatase, so the same Ca 2+ produces more force",
+    "semelhanca": 0.76
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "resposta-visivel"
+    ],
+    "card": "During peristalsis, the circular muscle on the oral side of the bolus {{c1::contracts}} while the segment just aboral to it relaxes",
+    "davi": "há a resposta por oposição aqui",
+    "depois": "During <b>peristalsis</b>, circular muscle immediately <u>behind the bolus</u> {{c1::<b>contracts</b>}}.",
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "tamanho-card"
+    ],
+    "card": "trp attenuation depends on coupled transcription and translation: in bacteria, a ribosome translates the leader while its RNA is still being {{c1::transcribed}}. A eukaryotic {{c2::nucleus}} separates",
+    "davi": "card mt longo faltou negrito comentário ruim sem imagem sem objetivo claro pdoe ser dividido em mais para me ajudar a realmente compreender esse processo e lembrar dele",
+    "depois": "<b>trp attenuation</b> depends on {{c1::coupled transcription/translation}}. <b>In eukaryotes</b>, the {{c2::nucleus}} separates these processes.",
+    "semelhanca": 0.69
+   }
+  ]
+ },
+ {
+  "key": "ak1497375563385",
+  "origem": "AnKing",
+  "frente_html": "During <b>muscle contraction</b>:<br><br><div>- The {{c1::H}} and {{c1::I}}<b> bands</b>, and distance between Z bands, are shortened</div><div>- The {{c2::A}}<b> band</b> remains the same length</div>",
+  "verso_html": "- The <b><u>A</u></b> band stays the s<b><u>A</u></b>me<br><br>- A single sarcomere is defined as the distance <b>between two Z lines</b><br><br>- <u>H band</u> is the region of the sarcomere with only<b> thick filaments</b> and are bound to structural proteins at the <b>M line</b><br>- <u>I band</u> is the region of sarcomere with only <b>thin filaments</b> and are bound to structural proteins at the <b>Z line</b><br><div>- <u>A band</u> corresponds to the thick filaments and includes portions overlapped by thin filaments</div><div><br><div><img src=\"fa3ebb5a54876cb99c377a7c8b23e841.jpg\"></div></div><img src=\"e25778e986750c04b61d4e8e81842082.jpg\"></em></span></div>",
+  "lint": [
+   "verso com 82 palavras"
+  ],
+  "figuras": [
+   {
+    "arquivo": "fa3ebb5a54876cb99c377a7c8b23e841.jpg",
+    "notas_do_plano_com_esta_figura": 1
+   },
+   {
+    "arquivo": "e25778e986750c04b61d4e8e81842082.jpg",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Entre as vértebras C2 e T10 , o segmento medular é {{c1::+ 2}} com relação à vértebra",
+    "davi": "Comando: comando:escrita",
+    "depois": "Na regra aproximada entre C2 e T10 , somam-se {{c1::2}} ao número vertebral para estimar o segmento medular.",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "resposta-visivel"
+    ],
+    "card": "During peristalsis, the circular muscle on the oral side of the bolus {{c1::contracts}} while the segment just aboral to it relaxes",
+    "davi": "há a resposta por oposição aqui",
+    "depois": "During <b>peristalsis</b>, circular muscle immediately <u>behind the bolus</u> {{c1::<b>contracts</b>}}.",
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
+    "davi": "tipo de card ruim, com ponto e vírgula",
+    "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "resposta-visivel"
+    ],
+    "card": "The upper esophageal sphincter {{c1:: relaxes }} ahead of the pharyngeal wave, then {{c2:: contracts }} once the bolus is in the esophagus",
+    "davi": "CARD QUE ACERTA PELO CONTEXTO",
+    "depois": "During swallowing, the <b>upper esophageal sphincter</b> {{c1::relaxes}} just before the pharyngeal peristaltic wave arrives, and its resting tone keeps {{c2::air}} out of the esophagus",
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "triade",
+  "origem": "Autoral",
+  "frente_html": "<img src=\"hi07-triade.png\" style=\"width:100%;max-width:850px;height:auto\"><br>One transverse (T) tubule flanked by two terminal cisternae of the sarcoplasmic reticulum, at each <b>A-I junction</b> of skeletal muscle, forms a {{c1::triad}}",
+  "verso_html": "T tubules are invaginations of the sarcolemma that carry the impulse deep into the fiber, so all myofibrils contract together.",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi07-triade.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
+    "davi": "tipo de card ruim, com ponto e vírgula",
+    "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "resposta-visivel"
+    ],
+    "card": "During peristalsis, the circular muscle on the oral side of the bolus {{c1::contracts}} while the segment just aboral to it relaxes",
+    "davi": "há a resposta por oposição aqui",
+    "depois": "During <b>peristalsis</b>, circular muscle immediately <u>behind the bolus</u> {{c1::<b>contracts</b>}}.",
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The <b>jejunum</b> makes up the proximal {{c1::<b>two-fifths</b>}} of the small intestine beyond the duodenum",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   }
+  ]
+ },
+ {
+  "key": "ak1497371660910",
+  "origem": "AnKing",
+  "frente_html": "<b>T-tubules</b> allow for {{c1::coordinated}} <u>contraction of muscles</u>",
+  "verso_html": "Defects in the t-tubule biogenesis associated protein <u>caveolin-3</u> can result in a form of<b> limb girdle musculodystrophy, </b>presenting with uncoordinated contraction of muscles<br><br><img src=\"0659475fc2c5617c08097d5ea6c77acf.webp\" width=\"664\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "0659475fc2c5617c08097d5ea6c77acf.webp",
+    "notas_do_plano_com_esta_figura": 2
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
+    "davi": "tipo de card ruim, com ponto e vírgula",
+    "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
+    "semelhanca": 0.79
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.77
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "resposta-visivel"
+    ],
+    "card": "During peristalsis, the circular muscle on the oral side of the bolus {{c1::contracts}} while the segment just aboral to it relaxes",
+    "davi": "há a resposta por oposição aqui",
+    "depois": "During <b>peristalsis</b>, circular muscle immediately <u>behind the bolus</u> {{c1::<b>contracts</b>}}.",
+    "semelhanca": 0.76
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.76
+   }
+  ]
+ },
+ {
+  "key": "sincicio",
+  "origem": "Autoral",
+  "frente_html": "A skeletal muscle fiber holds <b>many nuclei</b> at its edge because it forms in the embryo by {{c1::fusion}} of many myoblasts",
+  "verso_html": "Myofibrils and mitochondria fill about 80% of the fiber and push the nuclei to the periphery.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.79
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "Early viral mRNAs make {{c1:: nonstructural }} proteins that replicate the genome, and late mRNAs make {{c2:: structural }} proteins",
+    "davi": "cloze num lugar zuado",
+    "depois": "<b>Viral early/late gene programs</b> <b>Before genome replication</b>: early {{c1::polymerase}} expression supplies copying enzymes. <b>After genome replication</b>: late {{c1::capsid}} proteins package the progeny genomes.",
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The midgut herniates into the umbilical cord because the abdomen is too small for the fast-growing loop and the {{c1:: liver }}",
+    "davi": "CLOZE NUM LUGAR RUIM",
+    "depois": "During <b>midgut development</b>, the intestine and liver outgrow the abdominal cavity, causing {{c1::physiological herniation}}.",
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "ak1497374236198",
+  "origem": "AnKing",
+  "frente_html": "In <b>muscle contraction</b>, after the muscle cell is <u>depolarized</u>, the action potential travels down the {{c1::T-tubule}} and to the {{c2::dihydropyridine}}<u> Ca<sup>2+</sup> receptor</u>",
+  "verso_html": "The T-tubule is important for allowing depolarization to rapidly propagate through the interior of the muscle fiber, ensuring synchronized calcium release and contraction of myofibrils<br><br class=\"Apple-interchange-newline\"><img src=\"0659475fc2c5617c08097d5ea6c77acf.webp\" width=\"664\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "0659475fc2c5617c08097d5ea6c77acf.webp",
+    "notas_do_plano_com_esta_figura": 2
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
+    "davi": "tipo de card ruim, com ponto e vírgula",
+    "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "O neurônio sensitivo do gânglio espinal é {{c1::pseudounipolar}}: um axônio {{c2::periférico}} vem do receptor e um axônio {{c3::central}} entra na medula",
+    "davi": "CARD ruim: melhor uma imagem de um neurônio assim e uma explicação melhor",
+    "depois": "Os <b>neurônios sensitivos do gânglio espinal</b> são {{c1::pseudounipolares}}.",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "RhoA activates {{c1::Rho kinase}}, which inhibits myosin light chain phosphatase and raises the Ca 2+ sensitivity of smooth muscle",
+    "davi": "card estranho, poderia ensinar melhor",
+    "depois": "In <b>smooth muscle</b>, {{c1::<b>Rho kinase</b>}} inhibits myosin light-chain phosphatase, so the same Ca 2+ produces more force",
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "resposta-visivel"
+    ],
+    "card": "The upper esophageal sphincter {{c1:: relaxes }} ahead of the pharyngeal wave, then {{c2:: contracts }} once the bolus is in the esophagus",
+    "davi": "CARD QUE ACERTA PELO CONTEXTO",
+    "depois": "During swallowing, the <b>upper esophageal sphincter</b> {{c1::relaxes}} just before the pharyngeal peristaltic wave arrives, and its resting tone keeps {{c2::air}} out of the esophagus",
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "ak1497374547981",
+  "origem": "AnKing",
+  "frente_html": "After the {{c1::ryanodine}} receptor is opened, the <u>Ca<sup style=\"\">2+</sup></u> that is <u>released</u> binds to {{c2::troponin C}}. This induces a <u>conformational change</u> that moves {{c3::tropomyosin}} out of the myosin-binding groove on {{c4::actin}} filaments, allowing {{c5::actin-myosin}} binding",
+  "verso_html": "<img src=\"8f5d20740b1fec6f9a089035369730df.jpg\" width=\"681\">",
+  "lint": [
+   "frente com 35 palavras",
+   "raiz da resposta aparece na frente: \"myosin\"",
+   "sem negrito de contexto fora da lacuna",
+   "verso vazio"
+  ],
+  "figuras": [
+   {
+    "arquivo": "8f5d20740b1fec6f9a089035369730df.jpg",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
+    "davi": "tipo de card ruim, com ponto e vírgula",
+    "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
+    "semelhanca": 0.81
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "RhoA activates {{c1::Rho kinase}}, which inhibits myosin light chain phosphatase and raises the Ca 2+ sensitivity of smooth muscle",
+    "davi": "card estranho, poderia ensinar melhor",
+    "depois": "In <b>smooth muscle</b>, {{c1::<b>Rho kinase</b>}} inhibits myosin light-chain phosphatase, so the same Ca 2+ produces more force",
+    "semelhanca": 0.78
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Adsorption</b> binds a receptor that only some cells express, so the receptor largely determines viral {{c1::<b>tropism</b>}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Adsorption</b> binds a receptor that only some cells express, so the receptor largely determines viral {{c1::<b>tropism</b>}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   }
+  ]
+ },
+ {
+  "key": "acoplamento-org",
+  "origem": "Autoral",
+  "frente_html": "<div data-nebli-organizacao=\"true\">From <b>nerve impulse</b> to contraction, in order:<br><br>Acetylcholine at the motor end plate depolarizes the {{c1::sarcolemma}}<br>The action potential runs down the {{c1::transverse tubules}} to the triads<br>The sarcoplasmic reticulum releases calcium, which binds {{c1::troponin}}</div>",
+  "verso_html": "Calcium leaves the reticulum passively and is pumped back with energy for relaxation.",
+  "lint": [
+   "frente com 35 palavras"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
+    "davi": "tipo de card ruim, com ponto e vírgula",
+    "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
+    "semelhanca": 0.76
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "O neurônio sensitivo do gânglio espinal é {{c1::pseudounipolar}}: um axônio {{c2::periférico}} vem do receptor e um axônio {{c3::central}} entra na medula",
+    "davi": "CARD ruim: melhor uma imagem de um neurônio assim e uma explicação melhor",
+    "depois": "Os <b>neurônios sensitivos do gânglio espinal</b> são {{c1::pseudounipolares}}.",
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "RhoA activates {{c1::Rho kinase}}, which inhibits myosin light chain phosphatase and raises the Ca 2+ sensitivity of smooth muscle",
+    "davi": "card estranho, poderia ensinar melhor",
+    "depois": "In <b>smooth muscle</b>, {{c1::<b>Rho kinase</b>}} inhibits myosin light-chain phosphatase, so the same Ca 2+ produces more force",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "tamanho-card"
+    ],
+    "card": "trp attenuation depends on coupled transcription and translation: in bacteria, a ribosome translates the leader while its RNA is still being {{c1::transcribed}}. A eukaryotic {{c2::nucleus}} separates",
+    "davi": "card mt longo faltou negrito comentário ruim sem imagem sem objetivo claro pdoe ser dividido em mais para me ajudar a realmente compreender esse processo e lembrar dele",
+    "depois": "<b>trp attenuation</b> depends on {{c1::coupled transcription/translation}}. <b>In eukaryotes</b>, the {{c2::nucleus}} separates these processes.",
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "placa-lamina-basal",
+  "origem": "Autoral",
+  "frente_html": "At the motor end plate the <b>synaptic cleft</b> between nerve terminal and fiber still contains {{c1::basal lamina}}, where cholinesterase breaks down acetylcholine",
+  "verso_html": "The sarcolemma there forms junctional folds full of acetylcholine receptors.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "O neurônio sensitivo do gânglio espinal é {{c1::pseudounipolar}}: um axônio {{c2::periférico}} vem do receptor e um axônio {{c3::central}} entra na medula",
+    "davi": "CARD ruim: melhor uma imagem de um neurônio assim e uma explicação melhor",
+    "depois": "Os <b>neurônios sensitivos do gânglio espinal</b> são {{c1::pseudounipolares}}.",
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
+    "davi": "tipo de card ruim, com ponto e vírgula",
+    "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Via eferente visceral: corpo celular Neurônio pré-ganglionar : {{c1::SNC}} Neurônio pós-ganglionar : {{c1::gânglio autônomo}}",
+    "davi": "Comando: comando:escrita",
+    "depois": "Via eferente visceral — corpos celulares Antes do gânglio : neurônio no {{c1::SNC}} Depois da sinapse ganglionar : neurônio no {{c1::gânglio autônomo}}",
+    "semelhanca": 0.69
+   }
+  ]
+ },
+ {
+  "key": "unidade-motora-fino",
+  "origem": "Autoral",
+  "frente_html": "Eye muscles make <b>very precise</b> movements because each motor neuron supplies few fibers, so their motor {{c1::units}} are small",
+  "verso_html": "A fiber contracts fully or not at all, so force is graded by how many units fire.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "O neurônio sensitivo do gânglio espinal é {{c1::pseudounipolar}}: um axônio {{c2::periférico}} vem do receptor e um axônio {{c3::central}} entra na medula",
+    "davi": "CARD ruim: melhor uma imagem de um neurônio assim e uma explicação melhor",
+    "depois": "Os <b>neurônios sensitivos do gânglio espinal</b> são {{c1::pseudounipolares}}.",
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "resposta-visivel"
+    ],
+    "card": "During peristalsis, the circular muscle on the oral side of the bolus {{c1::contracts}} while the segment just aboral to it relaxes",
+    "davi": "há a resposta por oposição aqui",
+    "depois": "During <b>peristalsis</b>, circular muscle immediately <u>behind the bolus</u> {{c1::<b>contracts</b>}}.",
+    "semelhanca": 0.68
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "O quarto ventrículo tem o {{c1::tronco encefálico}} como parede anterior e o {{c1::cerebelo}} como parede posterior",
+    "davi": "Comando: comando:escrita",
+    "depois": "O quarto ventrículo fica entre o {{c1::tronco encefálico}}, anteriormente, e o {{c1::cerebelo}}, posteriormente.",
+    "semelhanca": 0.68
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The <b>jejunum</b> makes up the proximal {{c1::<b>two-fifths</b>}} of the small intestine beyond the duodenum",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.68
+   }
+  ]
+ },
+ {
+  "key": "reconhecer-esqueletico",
+  "origem": "Autoral",
+  "frente_html": "Large acidophilic fibers with cross striations and <b>many flattened nuclei</b> at their periphery mark {{c1::skeletal}} muscle in hematoxylin and eosin",
+  "verso_html": "In cross section the fibers look polygonal with nuclei at the edge.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.79
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
+    "davi": "tipo de card ruim, com ponto e vírgula",
+    "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.72
+   }
+  ]
+ },
+ {
+  "key": "fuso",
+  "origem": "Autoral",
+  "frente_html": "<img src=\"hi07-fuso.png\" style=\"width:100%;max-width:850px;height:auto\"><br>This <b>capsule</b> of connective tissue enclosing a few thin, modified fibers among ordinary skeletal fibers is a muscle {{c1::spindle}}, which senses stretch",
+  "verso_html": "The fibers inside are intrafusal, and its sensory nerves report changes in muscle length to the spinal cord.",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi07-fuso.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "resposta-visivel"
+    ],
+    "card": "During peristalsis, the circular muscle on the oral side of the bolus {{c1::contracts}} while the segment just aboral to it relaxes",
+    "davi": "há a resposta por oposição aqui",
+    "depois": "During <b>peristalsis</b>, circular muscle immediately <u>behind the bolus</u> {{c1::<b>contracts</b>}}.",
+    "semelhanca": 0.68
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Entre as vértebras C2 e T10 , o segmento medular é {{c1::+ 2}} com relação à vértebra",
+    "davi": "Comando: comando:escrita",
+    "depois": "Na regra aproximada entre C2 e T10 , somam-se {{c1::2}} ao número vertebral para estimar o segmento medular.",
+    "semelhanca": 0.65
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "{{c1::Villi}} are small finger-like projections of tissue which {{c2:: increase the surface area of the intestine ::function as what?}}.",
+    "davi": "cloze mt grande: poderia ser só inscrease intestinal surface",
+    "depois": "{{c1::<b>Villi</b>}} are small finger-like projections that increase the intestinal {{c2::<b>surface area</b>}}",
+    "semelhanca": 0.65
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>GI tract diverticula</b> classically arise where the <b>{{c1::vasa recta}}</b> perforate the {{c2::<b>muscularis externa</b>}} (weak point in colonic wall)",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.64
+   }
+  ]
+ },
+ {
+  "key": "orgao-tendinoso",
+  "origem": "Autoral",
+  "frente_html": "Encapsulated collagen bundles near the muscle insertion, entered by sensory nerve fibers, form the Golgi {{c1::tendon}} organ, which <b>senses tension</b>",
+  "verso_html": "The spindle reports length, the tendon organ reports force.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "O neurônio sensitivo do gânglio espinal é {{c1::pseudounipolar}}: um axônio {{c2::periférico}} vem do receptor e um axônio {{c3::central}} entra na medula",
+    "davi": "CARD ruim: melhor uma imagem de um neurônio assim e uma explicação melhor",
+    "depois": "Os <b>neurônios sensitivos do gânglio espinal</b> são {{c1::pseudounipolares}}.",
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "resposta-visivel"
+    ],
+    "card": "During peristalsis, the circular muscle on the oral side of the bolus {{c1::contracts}} while the segment just aboral to it relaxes",
+    "davi": "há a resposta por oposição aqui",
+    "depois": "During <b>peristalsis</b>, circular muscle immediately <u>behind the bolus</u> {{c1::<b>contracts</b>}}.",
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.7
+   }
+  ]
+ },
+ {
+  "key": "satelite",
+  "origem": "Autoral",
+  "frente_html": "<img src=\"hi07-satelite-me.png\" style=\"width:100%;max-width:850px;height:auto\"><br>The flat cells lying <b>between</b> a skeletal fiber's sarcolemma and its basal lamina, which divide and fuse with damaged fibers, are {{c1::satellite}} cells",
+  "verso_html": "Skeletal fibers cannot divide, so regeneration is only partial.",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi07-satelite-me.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.76
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "O neurônio sensitivo do gânglio espinal é {{c1::pseudounipolar}}: um axônio {{c2::periférico}} vem do receptor e um axônio {{c3::central}} entra na medula",
+    "davi": "CARD ruim: melhor uma imagem de um neurônio assim e uma explicação melhor",
+    "depois": "Os <b>neurônios sensitivos do gânglio espinal</b> são {{c1::pseudounipolares}}.",
+    "semelhanca": 0.72
+   }
+  ]
+ },
+ {
+  "key": "satelite-lm",
+  "origem": "Autoral",
+  "frente_html": "<img src=\"hi07-satelite.png\" style=\"width:100%;max-width:850px;height:auto\"><br>In this longitudinal skeletal muscle, the <b>black arrow</b> points to a small dense nucleus pressed against a fiber, a {{c1::satellite}} cell, unlike the fiber nuclei marked in yellow",
+  "verso_html": "Fibroblast nuclei instead lie in the endomysium between fibers.",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi07-satelite.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The <b>jejunum</b> makes up the proximal {{c1::<b>two-fifths</b>}} of the small intestine beyond the duodenum",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.66
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "A vértebra T11–T12 corresponde aos segmentos lombares; L1 , aos {{c2::sacrais}}; L2 , ao {{c2::coccígeo}}",
+    "davi": "Comando: comando:escrita,imagem",
+    "depois": "Regra topográfica aproximada — fim da medula Vértebras T11–T12 : segmentos lombares Vértebra L1 : segmentos {{c2::sacrais}} Vértebra L2 : segmento {{c2::coccígeo}}",
+    "semelhanca": 0.64
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>GI tract diverticula</b> classically arise where the <b>{{c1::vasa recta}}</b> perforate the {{c2::<b>muscularis externa</b>}} (weak point in colonic wall)",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.63
+   }
+  ]
+ },
+ {
+  "key": "hipertrofia",
+  "origem": "Autoral",
+  "frente_html": "Exercise enlarges skeletal muscle by adding myofibrils to existing fibers, which is {{c1::hypertrophy}}, because these fibers <b>do not divide</b>",
+  "verso_html": "Fiber diameter also varies with sex, age and nutrition<br>Smooth muscle, unlike skeletal and cardiac, can also grow by hyperplasia",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
+    "davi": "tipo de card ruim, com ponto e vírgula",
+    "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
+    "semelhanca": 0.68
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.67
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "resposta-visivel"
+    ],
+    "card": "During peristalsis, the circular muscle on the oral side of the bolus {{c1::contracts}} while the segment just aboral to it relaxes",
+    "davi": "há a resposta por oposição aqui",
+    "depois": "During <b>peristalsis</b>, circular muscle immediately <u>behind the bolus</u> {{c1::<b>contracts</b>}}.",
+    "semelhanca": 0.67
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Scar formation</b> results in {{c1::75%}} of <u>tensile strength</u> regained by {{c2::3}} months",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.66
+   }
+  ]
+ },
+ {
+  "key": "ak1497375956453",
+  "origem": "AnKing",
+  "frente_html": "Type {{c1::I}} muscle fibers are also known as <u>slow twitch</u> muscle fibers",
+  "verso_html": "<b>\"1 slow red ox\"<br></b><br>- These are able to withstand lots of fatigue and maintain <b>sustained contractions</b><br><div>- Examples include <b>postural skeletal muscles</b> (soleus / paraspinal muscle)</div><br><img src=\"8acf78a38b907c6f7adb543c20aba240.webp\" width=\"700\">",
+  "lint": [
+   "sem negrito de contexto fora da lacuna"
+  ],
+  "figuras": [
+   {
+    "arquivo": "8acf78a38b907c6f7adb543c20aba240.webp",
+    "notas_do_plano_com_esta_figura": 3
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
+    "davi": "tipo de card ruim, com ponto e vírgula",
+    "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>GI tract diverticula</b> classically arise where the <b>{{c1::vasa recta}}</b> perforate the {{c2::<b>muscularis externa</b>}} (weak point in colonic wall)",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "resposta-visivel"
+    ],
+    "card": "During peristalsis, the circular muscle on the oral side of the bolus {{c1::contracts}} while the segment just aboral to it relaxes",
+    "davi": "há a resposta por oposição aqui",
+    "depois": "During <b>peristalsis</b>, circular muscle immediately <u>behind the bolus</u> {{c1::<b>contracts</b>}}.",
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "O neurônio sensitivo do gânglio espinal é {{c1::pseudounipolar}}: um axônio {{c2::periférico}} vem do receptor e um axônio {{c3::central}} entra na medula",
+    "davi": "CARD ruim: melhor uma imagem de um neurônio assim e uma explicação melhor",
+    "depois": "Os <b>neurônios sensitivos do gânglio espinal</b> são {{c1::pseudounipolares}}.",
+    "semelhanca": 0.68
+   }
+  ]
+ },
+ {
+  "key": "ak1497375984494",
+  "origem": "AnKing",
+  "frente_html": "<u>Slow twitch</u> muscle fibers are {{c1::red::color}} due to {{c1::increased::increased/decreased}} <b>myoglobin concentration</b>",
+  "verso_html": "<div>- AKA<b> Type I muscle fibers</b></div><br><div><b>\"1 slow red ox\"</b></div><br><img src=\"8acf78a38b907c6f7adb543c20aba240.webp\" width=\"700\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "8acf78a38b907c6f7adb543c20aba240.webp",
+    "notas_do_plano_com_esta_figura": 3
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "RhoA activates {{c1::Rho kinase}}, which inhibits myosin light chain phosphatase and raises the Ca 2+ sensitivity of smooth muscle",
+    "davi": "card estranho, poderia ensinar melhor",
+    "depois": "In <b>smooth muscle</b>, {{c1::<b>Rho kinase</b>}} inhibits myosin light-chain phosphatase, so the same Ca 2+ produces more force",
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
+    "davi": "tipo de card ruim, com ponto e vírgula",
+    "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "O neurônio sensitivo do gânglio espinal é {{c1::pseudounipolar}}: um axônio {{c2::periférico}} vem do receptor e um axônio {{c3::central}} entra na medula",
+    "davi": "CARD ruim: melhor uma imagem de um neurônio assim e uma explicação melhor",
+    "depois": "Os <b>neurônios sensitivos do gânglio espinal</b> são {{c1::pseudounipolares}}.",
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The <b>jejunum</b> makes up the proximal {{c1::<b>two-fifths</b>}} of the small intestine beyond the duodenum",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.69
+   }
+  ]
+ },
+ {
+  "key": "ak1497376022921",
+  "origem": "AnKing",
+  "frente_html": "<div><u>Fast twitch</u> muscle fibers are {{c1::white::color}} due to {{c1::decreased::increased/decreased}} <b>myoglobin concentration</b></div>",
+  "verso_html": "- AKA type II muscle fibers, white muscle fibers<br><br>-<b> \"2 fast white ants\"<br></b><br><img src=\"8acf78a38b907c6f7adb543c20aba240.webp\" width=\"700\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "8acf78a38b907c6f7adb543c20aba240.webp",
+    "notas_do_plano_com_esta_figura": 3
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "RhoA activates {{c1::Rho kinase}}, which inhibits myosin light chain phosphatase and raises the Ca 2+ sensitivity of smooth muscle",
+    "davi": "card estranho, poderia ensinar melhor",
+    "depois": "In <b>smooth muscle</b>, {{c1::<b>Rho kinase</b>}} inhibits myosin light-chain phosphatase, so the same Ca 2+ produces more force",
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
+    "davi": "tipo de card ruim, com ponto e vírgula",
+    "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "O neurônio sensitivo do gânglio espinal é {{c1::pseudounipolar}}: um axônio {{c2::periférico}} vem do receptor e um axônio {{c3::central}} entra na medula",
+    "davi": "CARD ruim: melhor uma imagem de um neurônio assim e uma explicação melhor",
+    "depois": "Os <b>neurônios sensitivos do gânglio espinal</b> são {{c1::pseudounipolares}}.",
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Pepsinogen is secreted in response to {{c1:: vagal stimulation }} and {{c2:: local H + }}",
+    "davi": "esse comentário do tab com 1, 2 3 e 4 não gostei dá para achar formas melhores de explicar com storytelling",
+    "depois": null,
+    "semelhanca": 0.69
+   }
+  ]
+ },
+ {
+  "key": "rabdomiolise",
+  "origem": "Autoral",
+  "frente_html": "<b>Rapid breakdown</b> of skeletal muscle, called rhabdomyolysis, releases {{c1::myoglobin}} into the blood, which harms the kidneys",
+  "verso_html": "Creatine kinase from the fibers also rises in the blood.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "RhoA activates {{c1::Rho kinase}}, which inhibits myosin light chain phosphatase and raises the Ca 2+ sensitivity of smooth muscle",
+    "davi": "card estranho, poderia ensinar melhor",
+    "depois": "In <b>smooth muscle</b>, {{c1::<b>Rho kinase</b>}} inhibits myosin light-chain phosphatase, so the same Ca 2+ produces more force",
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Cytopathic effect</b> includes altered: - {{c1::shape}} - {{c1::adhesion}} - {{c1::lysis}} - {{c2::membrane fusion}} - {{c2::inclusion bodies}} - {{c2::apoptosis}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Renal clearance has three processes: - {{c1:: filtration }} and {{c2:: secretion }} add drug to the urine - {{c3:: reabsorption }} takes drug back",
+    "davi": "card ruim",
+    "depois": null,
+    "semelhanca": 0.7
+   }
+  ]
+ },
+ {
+  "key": "musculo-tendao",
+  "origem": "Autoral",
+  "frente_html": "<img src=\"hi07-musculo-tendao.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Where muscle meets tendon, <b>collagen fibers</b> of the tendon insert into deep {{c1::folds}} of the sarcolemma, so the pull passes without tearing",
+  "verso_html": "Here the tendon collagen is pink and the muscle fibers are yellowish.",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi07-musculo-tendao.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Scar formation</b> results in {{c1::75%}} of <u>tensile strength</u> regained by {{c2::3}} months",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>GI tract diverticula</b> classically arise where the <b>{{c1::vasa recta}}</b> perforate the {{c2::<b>muscularis externa</b>}} (weak point in colonic wall)",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Wound healing <b>phases</b> by time and event: - <b>platelet</b> plug and fibrin: {{c1::hemostasis}} - <b>neutrophils</b> then macrophages: {{c1::inflammatory}} - <b>fibroblasts</b>, collagen and new capillaries: {{c1::proliferative}} - collagen <b>remodeling</b>: {{c1::maturation}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.69
+   }
+  ]
+ },
+ {
+  "key": "disco-intercalar-org",
+  "origem": "Autoral",
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Intercalated disc</b> junctions by job:<br><br>Anchor the actin of the last sarcomeres: {{c1::adherens}} junctions<br>Hold the cells together against pulling: {{c1::desmosomes}}<br>Let ions pass so cells beat as one: {{c1::gap}} junctions</div>",
+  "verso_html": "Adherens and desmosomes lie in the transverse part, gap junctions in the lateral part where pull is weak.",
+  "lint": [
+   "frente com 31 palavras"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.67
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.67
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.66
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.65
+   }
+  ]
+ },
+ {
+  "key": "cardiaco-nucleo",
+  "origem": "Autoral",
+  "frente_html": "Cardiac cells are <b>branched</b>, with one or two {{c1::central}} nuclei, unlike skeletal fibers",
+  "verso_html": "Cardiac fibers are shorter and their striations are like those of skeletal muscle.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.77
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "O quarto ventrículo tem o {{c1::tronco encefálico}} como parede anterior e o {{c1::cerebelo}} como parede posterior",
+    "davi": "Comando: comando:escrita",
+    "depois": "O quarto ventrículo fica entre o {{c1::tronco encefálico}}, anteriormente, e o {{c1::cerebelo}}, posteriormente.",
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.72
+   }
+  ]
+ },
+ {
+  "key": "ak1497371847593",
+  "origem": "AnKing",
+  "frente_html": "A(n) {{c1::dyad}} is a structure found in {{c2::cardiac}} muscle which contains <b>1</b> {{c3::T-tubule}} with <b>1</b> {{c3::terminal cisterna}}",
+  "verso_html": "While a <b>triad</b> is a structure found in <span style=\"font-weight: bold;\"><b>skeletal</b></span> <b>muscle</b> which contains <b>1</b> <b>T-tubule</b> with <b>2</b> <b>terminal cisternae</b>",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "O quarto ventrículo tem o {{c1::tronco encefálico}} como parede anterior e o {{c1::cerebelo}} como parede posterior",
+    "davi": "Comando: comando:escrita",
+    "depois": "O quarto ventrículo fica entre o {{c1::tronco encefálico}}, anteriormente, e o {{c1::cerebelo}}, posteriormente.",
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Entre as vértebras C2 e T10 , o segmento medular é {{c1::+ 2}} com relação à vértebra",
+    "davi": "Comando: comando:escrita",
+    "depois": "Na regra aproximada entre C2 e T10 , somam-se {{c1::2}} ao número vertebral para estimar o segmento medular.",
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The three branches of the <b>inferior mesenteric artery</b> are the left colic, the {{c1::<b>sigmoid</b>}} and the superior rectal arteries",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "O <b>ducto </b>{{c2::colédoco}} resulta da união do ducto {{c1::<u>cístico</u>}} com o ducto {{c1::<u>hepático comum</u>}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   }
+  ]
+ },
+ {
+  "key": "cardiaco-mitocondrias",
+  "origem": "Autoral",
+  "frente_html": "Mitochondria fill about <b>40%</b> of a cardiac cell, against about 2% in skeletal muscle, reflecting the heart's continuous {{c1::aerobic}} metabolism",
+  "verso_html": "The heart burns mostly fatty acids stored in lipid droplets.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "In a <b>healing wound</b>, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Post-primary pulmonary TB</b> favors the {{c1::<b>apices</b>}}, where oxygen tension is relatively high",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "The hepatic clearance of a drug with: - high E (lidocaine) depends on {{c1:: blood flow }} - low E (warfarin) depends on {{c2:: enzyme activity }}",
+    "davi": "um card tem que fazer sentido sozinho isso do E não faz sentido sozinho",
+    "depois": null,
+    "semelhanca": 0.7
+   }
+  ]
+ },
+ {
+  "key": "cardiaco-tubulo-t",
+  "origem": "Autoral",
+  "frente_html": "Cardiac transverse (T) tubules are <b>larger</b> and lie at the discs bounding the sarcomeres, pairing with a single cisterna of the sparse sarcoplasmic reticulum to form {{c1::dyads}}",
+  "verso_html": "Skeletal muscle has two triads per sarcomere at the A-I junctions.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "O quarto ventrículo tem o {{c1::tronco encefálico}} como parede anterior e o {{c1::cerebelo}} como parede posterior",
+    "davi": "Comando: comando:escrita",
+    "depois": "O quarto ventrículo fica entre o {{c1::tronco encefálico}}, anteriormente, e o {{c1::cerebelo}}, posteriormente.",
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "natriuretico",
+  "origem": "Autoral",
+  "frente_html": "Atrial cardiac cells hold granules of a hormone that makes the kidney <b>excrete sodium</b> and water and lowers blood pressure, the {{c1::natriuretic}} peptide",
+  "verso_html": "Its action opposes that of aldosterone.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Pepsinogen is secreted in response to {{c1:: vagal stimulation }} and {{c2:: local H + }}",
+    "davi": "esse comentário do tab com 1, 2 3 e 4 não gostei dá para achar formas melhores de explicar com storytelling",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Enteroendocrine cells by hormone and effect: - L cells: {{c1::GLP-1::G…}} and peptide YY, slow digestion and promote fullness - I cells: {{c1::CCK::C…}}, bile and pancreatic enzyme release - K cells:",
+    "davi": "boa ideia, mas mal escrito, não dá foco não precisa das iniciais também, entrega mt",
+    "depois": "<b>Enteroendocrine hormones</b>: L · <b>incretin that slows gastric emptying</b>: {{c1::GLP-1}} I · <b>enzymes and gallbladder contraction</b>: {{c1::CCK}} K · <b>nutrient-triggered incretin</b>: {{c1::GIP}} EC · <b>peristaltic reflex</b>: {{c1::serotonin}} Gastric X/A-like · <b>hunger</b>: {{c1::ghrelin}}",
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "purkinje",
+  "origem": "Autoral",
+  "frente_html": "In the heart, large pale cells packed with glycogen and few myofibrils, specialized to <b>conduct the impulse</b> quickly, are {{c1::Purkinje}} fibers",
+  "verso_html": "They are modified cardiac muscle cells, not neurons.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "O quarto ventrículo tem o {{c1::tronco encefálico}} como parede anterior e o {{c1::cerebelo}} como parede posterior",
+    "davi": "Comando: comando:escrita",
+    "depois": "O quarto ventrículo fica entre o {{c1::tronco encefálico}}, anteriormente, e o {{c1::cerebelo}}, posteriormente.",
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.69
+   }
+  ]
+ },
+ {
+  "key": "liso-calmodulina",
+  "origem": "Autoral",
+  "frente_html": "Smooth muscle has <b>no troponin</b>, so incoming calcium binds {{c1::calmodulin}}, which activates myosin light-chain kinase and starts contraction",
+  "verso_html": "Here the calcium comes mainly from outside the cell, through membrane channels.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
+    "davi": "tipo de card ruim, com ponto e vírgula",
+    "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
+    "semelhanca": 0.88
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "RhoA activates {{c1::Rho kinase}}, which inhibits myosin light chain phosphatase and raises the Ca 2+ sensitivity of smooth muscle",
+    "davi": "card estranho, poderia ensinar melhor",
+    "depois": "In <b>smooth muscle</b>, {{c1::<b>Rho kinase</b>}} inhibits myosin light-chain phosphatase, so the same Ca 2+ produces more force",
+    "semelhanca": 0.83
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "resposta-visivel"
+    ],
+    "card": "During peristalsis, the circular muscle on the oral side of the bolus {{c1::contracts}} while the segment just aboral to it relaxes",
+    "davi": "há a resposta por oposição aqui",
+    "depois": "During <b>peristalsis</b>, circular muscle immediately <u>behind the bolus</u> {{c1::<b>contracts</b>}}.",
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "resposta-visivel"
+    ],
+    "card": "The upper esophageal sphincter {{c1:: relaxes }} ahead of the pharyngeal wave, then {{c2:: contracts }} once the bolus is in the esophagus",
+    "davi": "CARD QUE ACERTA PELO CONTEXTO",
+    "depois": "During swallowing, the <b>upper esophageal sphincter</b> {{c1::relaxes}} just before the pharyngeal peristaltic wave arrives, and its resting tone keeps {{c2::air}} out of the esophagus",
+    "semelhanca": 0.7
+   }
+  ]
+ },
+ {
+  "key": "caveolas",
+  "origem": "Autoral",
+  "frente_html": "Smooth muscle cells <b>lack transverse tubules</b>, and the many membrane pits called {{c1::caveolae}} take their place in bringing calcium in",
+  "verso_html": "Gap junctions between neighboring cells pass the stimulus along.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
+    "davi": "tipo de card ruim, com ponto e vírgula",
+    "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
+    "semelhanca": 0.78
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita",
+     "nao-ensina"
+    ],
+    "card": "The gastric surface epithelium dips into the lamina propria to form the {{c1:: gastric pits }}",
+    "davi": "card estranho não ensina algo",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.73
+   }
+  ]
+ },
+ {
+  "key": "corpos-densos",
+  "origem": "Autoral",
+  "frente_html": "In smooth muscle, actin and myosin II attach through desmin and vimentin to {{c1::dense}} bodies rich in α-actinin, which play the <b>role of the discs</b> bounding sarcomeres",
+  "verso_html": "With no sarcomeres there are no striations, and the cell shortens as a whole.",
+  "lint": [
+   "sigla sem nome por extenso no card: II"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
+    "davi": "tipo de card ruim, com ponto e vírgula",
+    "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
+    "semelhanca": 0.81
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "RhoA activates {{c1::Rho kinase}}, which inhibits myosin light chain phosphatase and raises the Ca 2+ sensitivity of smooth muscle",
+    "davi": "card estranho, poderia ensinar melhor",
+    "depois": "In <b>smooth muscle</b>, {{c1::<b>Rho kinase</b>}} inhibits myosin light-chain phosphatase, so the same Ca 2+ produces more force",
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.73
+   }
+  ]
+ },
+ {
+  "key": "liso-sintese",
+  "origem": "Autoral",
+  "frente_html": "<b>Besides contracting</b>, smooth muscle cells can make type {{c1::III}} collagen, elastic fibers and proteoglycans",
+  "verso_html": "In vessel walls they build the reticular and elastic fibers of the media.",
+  "lint": [
+   "sigla sem nome por extenso no card: III"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
+    "davi": "tipo de card ruim, com ponto e vírgula",
+    "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
+    "semelhanca": 0.81
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Wound healing <b>phases</b> by time and event: - <b>platelet</b> plug and fibrin: {{c1::hemostasis}} - <b>neutrophils</b> then macrophages: {{c1::inflammatory}} - <b>fibroblasts</b>, collagen and new capillaries: {{c1::proliferative}} - collagen <b>remodeling</b>: {{c1::maturation}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "RhoA activates {{c1::Rho kinase}}, which inhibits myosin light chain phosphatase and raises the Ca 2+ sensitivity of smooth muscle",
+    "davi": "card estranho, poderia ensinar melhor",
+    "depois": "In <b>smooth muscle</b>, {{c1::<b>Rho kinase</b>}} inhibits myosin light-chain phosphatase, so the same Ca 2+ produces more force",
+    "semelhanca": 0.72
+   }
+  ]
+ },
+ {
+  "key": "liso-saca-rolhas",
+  "origem": "Autoral",
+  "frente_html": "<img src=\"hi07-liso-longitudinal.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Spindle cells with one central nucleus and <b>no striations</b>, the nucleus wavy like a {{c1::corkscrew}} when the cell contracts, mark smooth muscle",
+  "verso_html": "In cross section the cells look small and polygonal, many cut without their nucleus.",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi07-liso-longitudinal.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
+    "davi": "tipo de card ruim, com ponto e vírgula",
+    "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
+    "semelhanca": 0.76
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.76
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "resposta-visivel"
+    ],
+    "card": "During peristalsis, the circular muscle on the oral side of the bolus {{c1::contracts}} while the segment just aboral to it relaxes",
+    "davi": "há a resposta por oposição aqui",
+    "depois": "During <b>peristalsis</b>, circular muscle immediately <u>behind the bolus</u> {{c1::<b>contracts</b>}}.",
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "pratica-org",
+  "origem": "Autoral",
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Recognizing muscle</b> in hematoxylin and eosin:<br><br>Striations, many nuclei at the edge of large fibers: {{c1::skeletal}}<br>Striations, one or two central nuclei, intercalated discs: {{c1::cardiac}}<br>No striations, spindle cells with one central nucleus: {{c1::smooth}}</div>",
+  "verso_html": "Cardiac fibers also branch and look irregular in cross section.",
+  "lint": [
+   "frente com 34 palavras"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.78
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Entre as vértebras C2 e T10 , o segmento medular é {{c1::+ 2}} com relação à vértebra",
+    "davi": "Comando: comando:escrita",
+    "depois": "Na regra aproximada entre C2 e T10 , somam-se {{c1::2}} ao número vertebral para estimar o segmento medular.",
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
+    "davi": "tipo de card ruim, com ponto e vírgula",
+    "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
+    "semelhanca": 0.71
+   }
+  ]
+ }
+]
