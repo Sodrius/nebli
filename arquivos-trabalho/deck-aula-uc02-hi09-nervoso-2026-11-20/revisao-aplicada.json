@@ -52,7 +52,7 @@
   "It protects the axons against harmful agents."
  ],
  "sinapse-tipos": [
-  "<div data-nebli-organizacao=\"true\"><b>Synapses</b> by their target:<br><br>Axon to dendrite: {{c1::axodendritic}}<br>Axon to cell body: {{c1::axosomatic}}<br>Axon to axon: {{c1::axoaxonic}}</div>",
+  "<div data-nebli-organizacao=\"true\"><b>Synapses</b> by their target:<br><br>Terminal on the receiving branches of another neuron: {{c1::axodendritic}}<br>Terminal on the cell body of another neuron: {{c1::axosomatic}}<br>Terminal on the output fiber of another neuron: {{c1::axoaxonic}}</div>",
   "Electrical synapses, by gap junctions, are rare in mammals."
  ],
  "bhe": [
