@@ -21,6 +21,7 @@
 ## Outras rotas (só sob pedido)
 
 - **Comentários de Davi:** rodada em sete passos com gate (`python3 -m nebli.rodada_comentarios abrir|verificar <pasta>`; skill `correcao-de-comentarios`); padrão novo entra no MODELOS-AUTORAL.
+- **Revisão profunda dos decks entregues (UC02 → UC01):** [REVISAO-PROFUNDA-DECKS](flashcards/projeto/REVISAO-PROFUNDA-DECKS.md); `python3 -m nebli.revisao_profunda painel UC02`; revisor que aprende em [APRENDIZADO-REVISOR](flashcards/projeto/APRENDIZADO-REVISOR.md).
 - **Revisão pós-prova:** [REVISAO-POS-PROVA](flashcards/projeto/REVISAO-POS-PROVA.md) — sugestões completas e aprovação de Davi antes de mexer no Anki.
 - **UC07 / Kenhub:** começar por `./kenhub-deck --painel`; regras em [REGRAS-UC07](flashcards/projeto/REGRAS-UC07.md).
 - **UC19 farmacologia:** [PLANO-FARMACO](flashcards/projeto/PLANO-FARMACO-2026-11-12.md).

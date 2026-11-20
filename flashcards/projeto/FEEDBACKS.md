@@ -2091,7 +2091,7 @@ Davi: “roda a correção de comentários conforem as skills” e “conserta t
 
 Aplicação: confrontar a grafia das referências de mídia com o nome real na coleção, recuperar arquivos idênticos quando faltam e testar a sobreposição nos dois lados. O instalador do Kenhub gera máscaras com nomes em minúsculas e confere o nome devolvido pelo Anki. Caso 1792338878331 em MODELOS-AUTORAL §C5.
 
-## F-20261120-CLAUDE-02 — UC02: sem esperar o Kenhub, figura de outra fonte
+## F-20261120-CLAUDE-10 — UC02: sem esperar o Kenhub, figura de outra fonte
 
 Davi, literal (20/11), sobre a pendência do login do Kenhub (38 unidades sem figura de atlas, rótulos em português, marca d'água):
 
@@ -2099,3 +2099,14 @@ Davi, literal (20/11), sobre a pendência do login do Kenhub (38 unidades sem fi
 
 Aplicação: a pendência do Kenhub sai da fila. Ninguém pede login nem tenta contornar o reCAPTCHA. Estrutura sem figura no Kenhub local ganha figura de outra fonte real e focal (lâmina da aula, livro, atlas aberto, Histology Guide), com a mesma barra de imagem. Os Kenhub já instalados ficam como estão, com a marca preservada.
 
+## F-20261120-CLAUDE-11 — revisão profunda deck a deck (UC02, depois UC01), revisor que aprende
+
+Davi, literal (20/11):
+
+> prepara uma revisão deck a deck que vai cruzar todo o mateirla, avaliar completude do deck (sinto que vários decks ficaram rasos) e consertar tudo
+> também vai avaliar autoral para os problemas mais comuns, vai se usar do agente revisor que já temos razoavalmente consolidado como consultor (lembra que o agente é programado para aprender conforme trabalha, com tudo ele deve aprender, algo que deve estar nas instruções dele e deve ser erealizado. deve aprender mt para as próximas sessões stambém).
+> ou seja, vamos avaliar: qualidade dos clozes, negrito e sublinhado, qualidade do deck como um todo, qualidade dos IOs, se dá para puxar mais anking daquilo e qualidade das imagens
+> prepara para rodar com profundidade para todos os decks da uc02 (e depois da uc01)
+> foco nisso da profundidade
+
+Aplicação: rota [REVISAO-PROFUNDA-DECKS](REVISAO-PROFUNDA-DECKS.md) (passos 0–9, contrato dos pareceres, ordem UC02 → UC01, prompt de sessão); regra no MEMORY §8; ferramenta `nebli/revisao_profunda.py` (`abrir`, `mesclar`, `verificar`, `painel`) com testes (`nebli/tests/test_revisao_profunda.py`); `rpe_instalar` recusa instalar plano refeito sem a mescla de três vias (spec antes × spec depois × vivo), porque o rebuild desfazia correção feita só no vivo (testado na Histologia 09: 7 campos preservados). Aprendizado do revisor: agente `.claude/agents/revisor-mestre.md`, seção “Aprendizado contínuo” em `config/revisor-mestre.md` e arquivo cumulativo [APRENDIZADO-REVISOR](APRENDIZADO-REVISOR.md), semeado com as 15 correções da formatação final de 20/11; a trava exige a seção do deck com ≥ 3 lições e o parecer ligado à versão lida. Números -10 e -11 para não colidir com a outra conversa do mesmo dia.

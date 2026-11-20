@@ -28,6 +28,12 @@ def main(argv=None):
     ap.add_argument("--retirado", default="rpe-fora-da-aula")
     a = ap.parse_args(argv)
     run = Path(a.corrida); plan = json.loads((run / "plan.json").read_text()); rec = json.loads((run / "receipt.json").read_text())
+    rp = run / "revisao-profunda"  # 20/11: plano refeito do spec desfaria correção feita só no vivo; exigir a mescla de três vias
+    if (rp / "estado.json").exists():
+        est = json.loads((rp / "estado.json").read_text())
+        mz = json.loads((rp / "mesclagem.json").read_text()) if (rp / "mesclagem.json").exists() else {}
+        if plan["selection_hash"] != est.get("plan_hash_instalado") and mz.get("plan_hash") != plan["selection_hash"]:
+            raise SystemExit("revisão profunda aberta: rode `python3 -m nebli.revisao_profunda mesclar <corrida>` depois do build; nada escrito")
     _A = Anki()
 
     def A(action, **p):  # sync/escrita de outra sessão: esperar a coleção liberar e repetir
