@@ -1,6 +1,6 @@
 {
   "versao": "F01-piloto-2",
-  "hash_revisado": "9be08fd7fef97557",
+  "hash_revisado": "ad72c4841632129e",
   "fontes_disponiveis": [
     "fontes.json",
     "lista.json",
@@ -12,7 +12,7 @@
       "origem": "Autoral",
       "campos": {
         "Text": "The brain and spinal cord form the central nervous system, while nerves, nerve endings and {{c1::ganglia}} form the <b>peripheral</b> nervous system",
-        "Extra": "Ganglia are clusters of neuron cell bodies outside the brain and spinal cord.",
+        "Extra": "The system detects stimuli, analyzes and transmits information and coordinates motor, visceral and endocrine functions.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -35,7 +35,7 @@
       "origem": "Autoral",
       "campos": {
         "Text": "Neurons and almost all glia come from the <b>neural tube</b> and neural crest, but microglia come from {{c1::mesoderm}}, as they are macrophages",
-        "Extra": "Their precursors reach the brain through the blood from the bone marrow.",
+        "Extra": "Neuroepithelial cells give neuroblasts and glioblasts, while microglia precursors reach the brain through the blood.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -116,8 +116,8 @@
       "id": "pseudounipolar",
       "origem": "Autoral",
       "campos": {
-        "Text": "A sensory pseudounipolar neuron has its cell body in a {{c1::ganglion}}, and the signal caught by its <b>peripheral branch</b> passes straight into the central branch",
-        "Extra": "Both branches are axons, and the signal does not need to cross the cell body.",
+        "Text": "In a sensory pseudounipolar neuron, sitting in a <b>ganglion</b>, the signal caught by the peripheral branch passes into the central branch without crossing the {{c1::cell body}}",
+        "Extra": "It begins as a bipolar neuron whose two processes fuse near the cell body.<br>Both branches are axons, and the central one enters the spinal cord dorsally.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -140,7 +140,7 @@
       "origem": "Autoral",
       "campos": {
         "Text": "<div data-nebli-organizacao=\"true\"><b>Neurons by function</b>:<br><br>Carry stimuli toward the brain and cord: {{c1::sensory}} neurons<br>Link other neurons, the most numerous: {{c1::interneurons}}<br>Command muscles and glands: {{c1::motor}} neurons</div>",
-        "Extra": "Sensory ones are pseudounipolar and motor ones multipolar, in the ventral cord.",
+        "Extra": "Sensory neurons are pseudounipolar and motor neurons multipolar, in the ventral horn.<br>Interneuron cell bodies are always in the central nervous system.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -175,7 +175,7 @@
       "origem": "Autoral",
       "campos": {
         "Text": "The basophilic patches in a neuron's cell body, the <b>Nissl bodies</b>, are stacks of {{c1::rough endoplasmic reticulum}} with free ribosomes",
-        "Extra": "They serve the intense protein synthesis of the neuron and are largest in motor neurons.",
+        "Extra": "They serve the intense protein synthesis of the neuron and are most abundant in motor neurons.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -220,8 +220,8 @@
       "id": "pericario-trofico",
       "origem": "Autoral",
       "campos": {
-        "Text": "The cell body, or <b>perikaryon</b>, is the neuron's {{c1::trophic}} center, making the proteins that dendrites and axon depend on",
-        "Extra": "It also receives and integrates stimuli, and stores lipofuscin as the neuron ages.",
+        "Text": "The cell body, or <b>perikaryon</b>, supplies the dendrites and axon with the proteins they cannot make, so it is the neuron's {{c1::trophic}} center",
+        "Extra": "It also receives and integrates stimuli.<br>Its neurofilaments, stained by silver, appear as neurofibrils, and lipofuscin builds up with age.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -244,7 +244,7 @@
       "origem": "Autoral",
       "campos": {
         "Text": "Dendrites enlarge the neuron's <b>receiving surface</b>, thin out as they branch and, unlike the cell body, have no {{c1::Golgi}} apparatus",
-        "Extra": "A single Purkinje cell receives up to 200,000 axon terminals on its dendrites.",
+        "Extra": "Their branches receive most of the axon terminals that reach the neuron.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -326,7 +326,7 @@
       "id": "espinhas",
       "origem": "Autoral",
       "campos": {
-        "Text": "Dendritic spines, small actin-based projections, are the first site where incoming signals are processed and change with learning, the basis of <b>neuronal</b> {{c1::plasticity}}",
+        "Text": "Small actin-based protrusions where a neuron first processes incoming signals, the basis of <b>neuronal plasticity</b>, are the {{c1::dendritic spines}}",
         "Extra": "They are seen only with silver stains.",
         "Lecture Notes": "",
         "Missed Questions": "",
@@ -350,7 +350,7 @@
       "origem": "Autoral",
       "campos": {
         "Text": "The axon leaves the cell body at the hillock, which lacks Nissl bodies, and its <b>initial segment</b>, rich in ion channels, is where the {{c1::action potential}} starts",
-        "Extra": "There the excitatory and inhibitory inputs are summed into a single decision to fire.",
+        "Extra": "The course calls it the trigger zone, where the inputs are summed into one decision to fire.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -372,8 +372,8 @@
       "id": "axonio",
       "origem": "Autoral",
       "campos": {
-        "Text": "Unlike dendrites, the single axon keeps a <b>constant diameter</b> and branches only at its end, the {{c1::telodendron}}",
-        "Extra": "Motor axons to the foot reach about 1 m.",
+        "Text": "Unlike dendrites, the single axon keeps a <b>constant diameter</b> and branches mostly at its end, the {{c1::telodendron}}",
+        "Extra": "It branches mostly at its end, with a few side collaterals.<br>Motor axons to the foot reach about 1 m.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -395,7 +395,7 @@
       "id": "axoplasma",
       "origem": "Autoral",
       "campos": {
-        "Text": "The axoplasm has no rough reticulum or polyribosomes, so the axon depends on proteins made in the <b>cell body</b> and carried by {{c1::axonal transport}}",
+        "Text": "The axoplasm cannot make proteins because it lacks rough reticulum and {{c1::polyribosomes}}, so the axon depends on the <b>cell body</b>",
         "Extra": "That is why the part of a cut axon separated from the cell body degenerates.",
         "Lecture Notes": "",
         "Missed Questions": "",
@@ -525,7 +525,7 @@
       "origem": "Autoral",
       "campos": {
         "Text": "At a chemical synapse, depolarization of the terminal opens <b>voltage-gated</b> {{c1::calcium}} channels, and that ion's entry triggers exocytosis of the synaptic vesicles",
-        "Extra": "The neurotransmitter then binds receptors and depolarizes, or hyperpolarizes, the postsynaptic membrane.",
+        "Extra": "The neurotransmitter then depolarizes the postsynaptic membrane at excitatory synapses, or hyperpolarizes it at inhibitory ones.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -547,7 +547,7 @@
       "id": "sinapse-tipos",
       "origem": "Autoral",
       "campos": {
-        "Text": "A <b>synapse</b> is named by its target: axon to dendrite is axodendritic, axon to axon is axoaxonic, and axon to cell body is {{c1::axosomatic}}",
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Synapses</b> by their target:<br><br>Axon to dendrite: {{c1::axodendritic}}<br>Axon to cell body: {{c1::axosomatic}}<br>Axon to axon: {{c1::axoaxonic}}</div>",
         "Extra": "Electrical synapses, by gap junctions, are rare in mammals.",
         "Lecture Notes": "",
         "Missed Questions": "",
@@ -618,7 +618,7 @@
       "origem": "Autoral",
       "campos": {
         "Text": "<div data-nebli-organizacao=\"true\"><b>Peripheral glia</b> by their job:<br><br>Myelinate one segment of a single axon: {{c1::Schwann cells}}<br>Surround neuron cell bodies in ganglia: {{c1::satellite cells}}</div>",
-        "Extra": "Glia outnumber neurons about ten to one and, unlike neurons, can still divide.",
+        "Extra": "Satellite cells are flattened, and Schwann cells also wrap unmyelinated axons without spiraling.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -640,7 +640,7 @@
       "id": "glia-volume",
       "origem": "Autoral",
       "campos": {
-        "Text": "In the central nervous system there are about ten glial cells per neuron, yet, being small, they fill only about half of the <b>tissue volume</b>",
+        "Text": "In the central nervous system there are about {{c1::ten}} glial cells per neuron, yet, being small, they fill only about half of the <b>tissue volume</b>",
         "Extra": "In hematoxylin and eosin only their nuclei show, so their shapes need silver stains.",
         "Lecture Notes": "",
         "Missed Questions": "",
@@ -675,31 +675,8 @@
       "id": "astrocito-tipos",
       "origem": "Autoral",
       "campos": {
-        "Text": "<img src=\"hi09-astrocitos.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Astrocyte 1 has fewer, longer, little-branched processes, typical of <b>white matter</b>, so it is the {{c1::fibrous}} astrocyte",
-        "Extra": "Astrocyte 2, with many short, branched processes, is protoplasmic, typical of gray matter.",
-        "Lecture Notes": "",
-        "Missed Questions": "",
-        "Pathoma": "",
-        "Boards and Beyond": "",
-        "First Aid": "",
-        "Sketchy": "",
-        "Sketchy 2": "",
-        "Sketchy Extra": "",
-        "Picmonic": "",
-        "Pixorize": "",
-        "Physeo": "",
-        "Bootcamp": "",
-        "OME": "",
-        "Additional Resources": "",
-        "One by one": ""
-      }
-    },
-    {
-      "id": "astrocito-gfap",
-      "origem": "Autoral",
-      "campos": {
-        "Text": "Star-shaped astrocytes are reinforced by intermediate filaments of glial fibrillary acidic protein, and their <b>vascular feet</b> wrap the {{c1::capillaries}}",
-        "Extra": "They are thought to pass molecules and ions from blood to neurons.",
+        "Text": "<img src=\"hi09-astrocitos.png\" style=\"width:100%;max-width:850px;height:auto\"><br><div data-nebli-organizacao=\"true\"><b>Astrocytes</b> in silver stain by their processes:<br><br>Astrocyte 1, fewer, longer, little-branched: {{c1::fibrous}}<br>Astrocyte 2, many, short, much branched: {{c1::protoplasmic}}</div>",
+        "Extra": "Fibrous astrocytes are typical of white matter, protoplasmic ones of gray matter.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -744,7 +721,7 @@
       "id": "gliose",
       "origem": "Autoral",
       "campos": {
-        "Text": "Neurons rarely divide, so spaces left by dead neurons in the brain are filled by proliferating astrocytes, a <b>glial scar</b> called {{c1::gliosis}}",
+        "Text": "Neurons in the brain {{c1::rarely divide}}, so the spaces of dead neurons are filled by proliferating astrocytes, a <b>scar-forming</b> process called gliosis",
         "Extra": "Peripheral glia, Schwann and satellite cells, also proliferate well.",
         "Lecture Notes": "",
         "Missed Questions": "",
@@ -802,7 +779,7 @@
       "id": "bhe",
       "origem": "Autoral",
       "campos": {
-        "Text": "The <b>blood-brain barrier</b> is brain capillary endothelium sealed by {{c1::occluding}} junctions, with a continuous basal lamina and the vascular feet of astrocytes",
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Blood-brain barrier</b> components:<br><br>Capillary endothelium sealed by: {{c1::occluding junctions}}<br>Under the endothelium, continuous: {{c1::basal lamina}}<br>Around it, astrocyte: {{c1::vascular feet}}</div>",
         "Extra": "It keeps many drugs, metabolites and toxins out of the brain.",
         "Lecture Notes": "",
         "Missed Questions": "",
@@ -825,7 +802,7 @@
       "id": "microglia-nucleo",
       "origem": "Autoral",
       "campos": {
-        "Text": "In hematoxylin and eosin, microglia are spotted by their small, dark, {{c1::elongated}} nuclei, unlike the round nuclei of the <b>other glia</b>",
+        "Text": "In hematoxylin and eosin, microglia are spotted among the <b>other glia</b> by their small, dark nuclei, which are {{c1::elongated}}",
         "Extra": "When activated they retract their processes and act as antigen-presenting macrophages.",
         "Lecture Notes": "",
         "Missed Questions": "",
@@ -848,7 +825,7 @@
       "id": "ependimarias",
       "origem": "Autoral",
       "campos": {
-        "Text": "Ciliated cuboidal to columnar cells lining the <b>ventricles</b> and the central canal of the spinal cord, which move the cerebrospinal fluid, are the {{c1::ependymal}} cells",
+        "Text": "Cuboidal to columnar cells lining the ventricles and the central canal of the spinal cord, the <b>ependymal cells</b>, move the cerebrospinal fluid with their {{c1::cilia}}",
         "Extra": "The central canal is the lumen of the embryonic neural tube.",
         "Lecture Notes": "",
         "Missed Questions": "",
@@ -930,8 +907,8 @@
       "id": "mielina-celulas",
       "origem": "Autoral",
       "campos": {
-        "Text": "One oligodendrocyte myelinates segments of several axons in the central nervous system, while in <b>nerves</b> each myelin segment of one axon comes from a single {{c1::Schwann cell}}",
-        "Extra": "P4 marks wrong that Schwann cells myelinate part of the spinal cord.",
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Node of Ranvier</b> by nervous system:<br><br>Central, often covered by processes of: {{c1::astrocytes}}<br>Peripheral, covered by interdigitating Schwann cell processes and their {{c1::basal lamina}}</div>",
+        "Extra": "In both, the node is the gap between two myelin segments, where the membrane depolarizes.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -954,7 +931,7 @@
       "origem": "Autoral",
       "campos": {
         "Text": "Myelin is many wrapped layers of a membrane rich in {{c1::lipids}}, so it insulates the axon and is <b>dissolved</b> in routine slides, leaving empty spaces",
-        "Extra": "Its thickness grows with axon diameter but is constant along one axon.",
+        "Extra": "Its proteins include myelin basic protein, with protein zero (P0) in nerves and proteolipid protein (PLP) in the brain and cord.<br>Its thickness grows with axon diameter but is constant along one axon.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -978,6 +955,29 @@
       "campos": {
         "Text": "<div>{{c2::Oligodendrocytes}} are the <i>predominant</i> type of <u>glial cell</u> in {{c1::white}}<b> matter</b></div>",
         "Extra": "<img src=\"35d4cace53161539f255038365355c0f.jpg\" width=\"691\">",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "mesaxonio",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The paired membranes that link the axon to the surface of its <b>Schwann cell</b>, inner and outer, form the {{c1::mesaxon}}",
+        "Extra": "Every fiber has one, myelinated or not.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -1047,8 +1047,8 @@
       "id": "saltatoria",
       "origem": "Autoral",
       "campos": {
-        "Text": "Myelin is interrupted at the <b>nodes of Ranvier</b>, where alone the membrane depolarizes, so the impulse jumps between them in fast {{c1::saltatory}} conduction",
-        "Extra": "Without myelin conduction is continuous along the whole axon, and slower.",
+        "Text": "Myelin is interrupted at the <b>nodes of Ranvier</b>, so the impulse jumps between them, while in unmyelinated axons conduction is slow and {{c1::continuous}}",
+        "Extra": "Only the nodes depolarize in myelinated fibers, which makes them fast.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -1070,7 +1070,7 @@
       "id": "amielinica",
       "origem": "Autoral",
       "campos": {
-        "Text": "In unmyelinated fibers several thin axons sit in folds of one <b>Schwann cell</b> with no spiral wrapping, so they have no {{c1::nodes of Ranvier}}",
+        "Text": "In unmyelinated fibers one <b>Schwann cell</b> holds several thin axons in folds with no spiral wrapping, so their sheath has no interruptions, the {{c1::nodes of Ranvier}}",
         "Extra": "The thicker the axon, the more turns of wrapping it gets.",
         "Lecture Notes": "",
         "Missed Questions": "",
@@ -1188,7 +1188,7 @@
       "origem": "Autoral",
       "campos": {
         "Text": "<div data-nebli-organizacao=\"true\"><b>Central nervous tissue</b> in hematoxylin and eosin:<br><br>Large cells with pale nuclei and big nucleoli, a dotted look: {{c1::gray matter}}<br>Only small glial nuclei in a fibrous, holey background: {{c1::white matter}}</div>",
-        "Extra": "White matter is pale because of myelin, and has no neuron cell bodies.",
+        "Extra": "White matter is pale because of myelin and has no neuron cell bodies.<br>In the brain neurons cluster in nuclei and axons run in tracts, outside it in ganglia and nerves.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -1211,7 +1211,7 @@
       "origem": "Autoral",
       "campos": {
         "Text": "The <b>cerebral cortex</b> is gray matter arranged in {{c1::six}} layers, and the cerebellar cortex in three",
-        "Extra": "Its neurons integrate sensory input and start voluntary movement.",
+        "Extra": "From outside in: molecular, external granular, external pyramidal, internal granular, internal pyramidal and fusiform layers.<br>The cerebellum controls balance and coordination of movement.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -1327,7 +1327,7 @@
       "id": "purkinje",
       "origem": "Autoral",
       "campos": {
-        "Text": "Purkinje cells, large neurons with a <b>fan of dendrites</b> in the molecular layer, each receiving up to 200,000 synapses, {{c1::integrate}} the signals of the cerebellum",
+        "Text": "Each Purkinje cell receives up to {{c1::200,000}} synapses on its <b>fan of dendrites</b> in the molecular layer, so it integrates the signals of the cerebellum",
         "Extra": "The granular layer neurons, the smallest in the body, relay incoming signals to them.",
         "Lecture Notes": "",
         "Missed Questions": "",
@@ -1386,7 +1386,7 @@
       "id": "medula-invertida",
       "origem": "Autoral",
       "campos": {
-        "Text": "In the spinal cord the gray matter lies {{c1::inside}}, in the shape of a letter H (H, the outline of the cut), and the white matter outside, the reverse of the <b>brain and cerebellum</b>",
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Spinal cord</b> in cross section, the reverse of the brain:<br><br>Inside, H-shaped, with neuron cell bodies: {{c1::gray}} matter<br>Outside, only fibers: {{c1::white}} matter</div>",
         "Extra": "The crossbar of the H holds the central canal.",
         "Lecture Notes": "",
         "Missed Questions": "",
@@ -1432,7 +1432,7 @@
       "id": "meninges",
       "origem": "Autoral",
       "campos": {
-        "Text": "From outside in, the meninges are the dura mater, the arachnoid and the {{c1::pia mater}}, the one that clings to the <b>nervous tissue</b>",
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Meninges</b> from outside in:<br><br>Dense connective tissue joined to the skull periosteum: {{c1::dura mater}}<br>Membrane with trabeculae over the fluid-filled space: {{c1::arachnoid}}<br>Delicate and vascular, clinging to the nervous tissue: {{c1::pia mater}}</div>",
         "Extra": "Cerebrospinal fluid fills the subarachnoid space, a fluid cushion against trauma.",
         "Lecture Notes": "",
         "Missed Questions": "",
@@ -1539,7 +1539,7 @@
       "id": "liquor",
       "origem": "Autoral",
       "campos": {
-        "Text": "<img src=\"hi09-plexo.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Folds of pia mater with dilated capillaries (CS, blood capillaries) covered by a simple cuboidal epithelium form the {{c1::choroid plexus}}, which secretes the <b>cerebrospinal fluid</b>",
+        "Text": "<img src=\"hi09-plexo.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Folds of pia mater with dilated blood capillaries (labeled CS in the figure) covered by a simple cuboidal epithelium form the {{c1::choroid plexus}}, which secretes the <b>cerebrospinal fluid</b>",
         "Extra": "The fluid returns to the blood through arachnoid villi into the venous sinuses.",
         "Lecture Notes": "",
         "Missed Questions": "",
@@ -1574,8 +1574,8 @@
       "id": "fibra-nervosa",
       "origem": "Autoral",
       "campos": {
-        "Text": "A nerve fiber is an axon with its <b>sheaths</b>, and in the central nervous system the enveloping cell is the {{c1::oligodendrocyte}}",
-        "Extra": "In peripheral nerves it is the Schwann cell.",
+        "Text": "A nerve fiber is an axon with its enveloping {{c1::sheaths}}, made by <b>oligodendrocytes</b> in the brain and cord and by Schwann cells in nerves",
+        "Extra": "A single fold of the enveloping cell wraps thin axons, and a spiral of folds, the myelin sheath, wraps thick ones.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -1655,7 +1655,7 @@
       "id": "nervo-misto",
       "origem": "Autoral",
       "campos": {
-        "Text": "Most nerves carry both afferent and efferent fibers, myelinated and unmyelinated, and are therefore called {{c1::mixed}} <b>nerves</b>",
+        "Text": "Most nerves are called <b>mixed</b> because they carry both {{c1::afferent}} and {{c1::efferent}} fibers, myelinated and unmyelinated",
         "Extra": "Nerves are whitish because of their myelin and collagen.",
         "Lecture Notes": "",
         "Missed Questions": "",
@@ -1714,7 +1714,7 @@
       "id": "nervo-longitudinal",
       "origem": "Autoral",
       "campos": {
-        "Text": "In a longitudinal section a myelinated nerve looks <b>lace-like</b>, because the myelin dissolved, and can be mistaken for smooth muscle or {{c1::dense}} regular connective tissue",
+        "Text": "In a longitudinal section a myelinated nerve looks <b>lace-like</b> because its myelin dissolved, and can be mistaken for {{c1::smooth muscle}} or {{c1::dense regular connective}} tissue",
         "Extra": "Nodes of Ranvier show as narrowings between two Schwann cells.",
         "Lecture Notes": "",
         "Missed Questions": "",
@@ -1935,7 +1935,7 @@
       "origem": "Kenhub",
       "campos": {
         "Nome PT": "Célula ganglionar",
-        "Nome EN": "Retinal ganglion cell",
+        "Nome EN": "Ganglion cell",
         "Imagem Frente": "<img src=\"khref-9ccc6297eefd5c39edb5-front.jpg\">",
         "Imagem Verso": "<img src=\"khref-9ccc6297eefd5c39edb5-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Ganglion neuron relaying impulses, encased by <b>satellite cells</b></div>",
         "Fonte": "Kenhub",
@@ -1970,8 +1970,8 @@
       "id": "terminacoes",
       "origem": "Autoral",
       "campos": {
-        "Text": "Nerve endings are either sensory, acting as {{c1::receptors}}, or <b>motor</b>, such as the endings on muscle fibers",
-        "Extra": "Sensory endings start the afferent path and motor endings close the efferent one.",
+        "Text": "Nerve endings are either sensory receptors or <b>effector endings</b> on muscle fibers, the {{c1::motor end plates}}",
+        "Extra": "Sensory endings start the afferent path, motor endings close the efferent one.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",

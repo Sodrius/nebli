@@ -6,7 +6,7 @@ _sys.path.insert(0, str(HERE.parents[1]))
 from nebli.spec_lib import ak, au, sh, kh, ORG, finalizar, acervo, _call
 
 PIPELINE_VERSAO = 20
-REESCRITA_MOTIVOS = {k: {"Text": "formatação tirada de dentro das lacunas (regra de forma); conteúdo igual"} for k in ("ak1479430467205", "ak1479430438522", "ak1484101503807", "ak1479430664554", "ak1479430673149")}
+REESCRITA_MOTIVOS = {"kh-celula-ganglionar": {"Nome EN": "nome inglês do Kenhub dizia retinal ganglion cell; a figura é de gânglio (Revisor Mestre)"}} | {k: {"Text": "formatação tirada de dentro das lacunas (regra de forma); conteúdo igual"} for k in ("ak1479430467205", "ak1479430438522", "ak1484101503807", "ak1479430664554", "ak1479430673149")}
 _MOT_AK = "formatação tirada de dentro da lacuna ou crédito de figura retirado (regras de forma e de imagem); conteúdo igual"
 SECOES_MOTIVO = ""
 SECOES_DA_AULA = []
@@ -108,7 +108,7 @@ CARDS = [
  au("pericario-trofico", "The cell body, or <b>perikaryon</b>, is the neuron's {{c1::trophic}} center, making the proteins that dendrites and axon depend on",
     "A-aula", "B2", "pericário centro trófico", 5, "lâmina 5 e Junqueira",
     extra="It also receives and integrates stimuli, and stores lipofuscin as the neuron ages.",
-    itens=["L5", "F1p10", "F41p173", "F41p174"], lacuna=LAC('"perikaryon trophic center"')),
+    itens=["L5", "F1p10", "F41p173", "F41p174", "F21p146"], lacuna=LAC('"perikaryon trophic center"')),
  au("dendritos", "Dendrites enlarge the neuron's <b>receiving surface</b>, thin out as they branch and, unlike the cell body, have no {{c1::Golgi}} apparatus",
     "R-detalhe", "B2", "dendritos", 5, "lâmina 5 e Junqueira",
     extra="A single Purkinje cell receives up to 200,000 axon terminals on its dendrites.",
@@ -157,7 +157,7 @@ CARDS = [
  au("sinapse-tipos", "A <b>synapse</b> is named by its target: axon to dendrite is axodendritic, axon to axon is axoaxonic, and axon to cell body is {{c1::axosomatic}}",
     "R-detalhe", "B3", "tipos de sinapse", 9, "Junqueira",
     extra="Electrical synapses, by gap junctions, are rare in mammals.",
-    itens=["F41p176", "F41p177"], lacuna=LAC('"axosomatic axodendritic axoaxonic synapse"')),
+    itens=["F41p176", "F41p177"], organizador=True, lacuna=LAC('"axosomatic axodendritic axoaxonic synapse"')),
  KH("botao", 1792603707236, "A-aula", "B3", "botão sináptico", 9, "IO do Kenhub", ["L9"]),
  KH("fenda", 1792603707241, "A-aula", "B3", "fenda sináptica", 9, "IO do Kenhub", ["L9"]),
 
@@ -177,11 +177,7 @@ CARDS = [
  au("astrocito-tipos", FIG("hi09-astrocitos.png") + "Astrocyte 1 has fewer, longer, little-branched processes, typical of <b>white matter</b>, so it is the {{c1::fibrous}} astrocyte",
     "V-pilar", "B4", "astrócito fibroso × protoplasmático", 10, "lâmina 10, monitoria (questão 20), resumo e P4",
     extra="Astrocyte 2, with many short, branched processes, is protoplasmic, typical of gray matter.",
-    itens=["L10", "F27p4", "F27p7", "F2p8", "F18p11", "F21p152", "F41p178", "F20p8"], lacuna=LAC('"fibrous protoplasmic astrocyte white gray matter"')),
- au("astrocito-gfap", "Star-shaped astrocytes are reinforced by intermediate filaments of glial fibrillary acidic protein, and their <b>vascular feet</b> wrap the {{c1::capillaries}}",
-    "A-aula", "B4", "astrócito e pés vasculares", 10, "lâmina 10 e Junqueira",
-    extra="They are thought to pass molecules and ions from blood to neurons.",
-    itens=["L10", "F1p15", "F41p178"], lacuna=LAC('"astrocyte vascular feet capillaries GFAP"')),
+    itens=["L10", "F27p4", "F27p7", "F2p8", "F18p11", "F21p152", "F41p178", "F20p8"], organizador=True, lacuna=LAC('"fibrous protoplasmic astrocyte white gray matter"')),
  K(1479430467205, "A-aula", "B4", "astrócito sustenta e repara", 10, "lâmina 9 (funções da glia)", itens=["L9b", "L10"], fields_override={"Text": "<div>{{c2::Astrocytes}} are <u>glial cells</u> that provide {{c1::physical}}<b> support</b> and <b>repair</b> for the nervous system</div>"}),
  S(1793889229432, "azul", "B4", "GFAP", 10, "A-aula: marcador de astrócito (UC07)", ["L10", "F41p178"]),
  S(1793889229421, "azul", "B4", "astrócito e potássio", 10, "A-aula: controle iônico pelo astrócito (UC07)", ["L10", "F41p178"]),
@@ -192,7 +188,7 @@ CARDS = [
  au("bhe", "The <b>blood-brain barrier</b> is brain capillary endothelium sealed by {{c1::occluding}} junctions, with a continuous basal lamina and the vascular feet of astrocytes",
     "V-pilar", "B4", "barreira hematoencefálica", 11, "lâmina 11, prática, monitoria (questão 11) e P4",
     extra="It keeps many drugs, metabolites and toxins out of the brain.",
-    itens=["L11", "F1p16", "F27p2", "F27p6", "F17p6", "F18p8", "F21p153", "F41p185"], lacuna=LAC('"blood-brain barrier occluding junctions astrocyte feet"')),
+    itens=["L11", "F1p16", "F27p2", "F27p6", "F17p6", "F18p8", "F21p153", "F41p185"], organizador=True, lacuna=LAC('"blood-brain barrier occluding junctions astrocyte feet"')),
  au("gliose", "Neurons rarely divide, so spaces left by dead neurons in the brain are filled by proliferating astrocytes, a <b>glial scar</b> called {{c1::gliosis}}",
     "A-aula", "B4", "gliose", 10, "Junqueira, Liao e monitoria (questão 16)",
     extra="Peripheral glia, Schwann and satellite cells, also proliferate well.",
@@ -223,7 +219,7 @@ CARDS = [
  au("mielina-celulas", "One oligodendrocyte myelinates segments of several axons in the central nervous system, while in <b>nerves</b> each myelin segment of one axon comes from a single {{c1::Schwann cell}}",
     "V-pilar", "B5", "oligodendrócito × Schwann", 13, "lâmina 13, prática, monitoria (questão 13) e P4",
     extra="P4 marks wrong that Schwann cells myelinate part of the spinal cord.",
-    itens=["L13", "F1p17", "F1p20", "F27p3", "F27p6", "F17p6", "F18p6", "F41p178"], lacuna=LAC('"oligodendrocyte several axons Schwann cell one segment"')),
+    itens=["L13", "L14", "F1p17", "F1p20", "F27p3", "F27p6", "F17p6", "F18p6", "F41p178", "F41p187", "F21p154", "F21p160"], organizador=True, lacuna=LAC('"oligodendrocyte several axons Schwann cell one segment"')),
  au("mielina-isolante", "Myelin is many wrapped layers of a membrane rich in {{c1::lipids}}, so it insulates the axon and is <b>dissolved</b> in routine slides, leaving empty spaces",
     "A-aula", "B5", "composição da mielina", 13, "lâmina 13, prática, resumo e Junqueira",
     extra="Its thickness grows with axon diameter but is constant along one axon.",
@@ -242,6 +238,10 @@ CARDS = [
     "A-aula", "B5", "fibra amielínica", 14, "prática, Junqueira e Liao",
     extra="The thicker the axon, the more turns of wrapping it gets.",
     itens=["F1p20", "F41p186", "F41p187", "F21p161", "L19b"], lacuna=LAC('"unmyelinated fiber Schwann fold no nodes"')),
+ au("mesaxonio", "The paired membranes that link the axon to the surface of its <b>Schwann cell</b>, inner and outer, form the {{c1::mesaxon}}",
+    "R-detalhe", "B5", "mesaxônio", 13, "lâmina 13 e Junqueira",
+    extra="Every fiber has one, myelinated or not.",
+    itens=["L13", "F41p186", "F41p187"], lacuna=LAC('"mesaxon Schwann cell membrane"')),
  au("schmidt", "Cone-shaped clefts in peripheral myelin, where <b>Schwann cytoplasm</b> stayed trapped during wrapping, are the {{c1::Schmidt-Lanterman}} incisures",
     "R-detalhe", "B5", "incisuras de Schmidt-Lanterman", 14, "lâmina 14, Liao e Junqueira",
     extra="Seen with the light microscope along the myelin sheath.",
@@ -264,10 +264,10 @@ CARDS = [
     "V-pilar", "B6", "substância cinzenta × branca", 15, "lâmina 15, prática, simulado, monitoria e P4", organizador=True,
     extra="White matter is pale because of myelin, and has no neuron cell bodies.",
     itens=["L15b", "F1p4", "F1p5", "F1p6", "F1p7", "F2p6", "F16p2", "F17p15", "F27p5", "F21p150", "F41p180"], lacuna=LAC('"gray white matter histology nuclei"')),
- au("medula-invertida", "In the spinal cord the gray matter lies {{c1::inside}}, in the shape of a letter H (H, the outline of the cut), and the white matter outside, the reverse of the <b>brain and cerebellum</b>",
+ au("medula-invertida", ORG("<b>Spinal cord</b> in cross section, the reverse of the brain:<br><br>Inside, H-shaped, with neuron cell bodies: {{c1::gray}} matter<br>Outside, only fibers: {{c1::white}} matter"),
     "V-pilar", "B6", "medula invertida", 18, "lâmina 18, prática, simulado, monitoria (questão 9) e Junqueira",
     extra="The crossbar of the H holds the central canal.",
-    itens=["L18", "F1p27", "F1p28", "F1p30", "F27p2", "F27p6", "F2p9", "F41p181", "F5p1"], lacuna=LAC('"spinal cord gray matter inside H shape"')),
+    itens=["L18", "F1p27", "F1p28", "F1p30", "F27p2", "F27p6", "F2p9", "F41p181", "F5p1"], organizador=True, lacuna=LAC('"spinal cord gray matter inside H shape"')),
  au("cornos", "The anterior horns of the cord's gray matter hold large multipolar {{c1::motor}} neurons, whose axons form the <b>ventral roots</b>",
     "A-aula", "B6", "cornos anteriores", 18, "simulado (questões 3 e 4), prática e Junqueira",
     extra="The posterior horns receive fibers from sensory neurons in the dorsal root ganglia.",
@@ -275,7 +275,7 @@ CARDS = [
  au("cortex-cerebral", "The <b>cerebral cortex</b> is gray matter arranged in {{c1::six}} layers, and the cerebellar cortex in three",
     "R-detalhe", "B6", "camadas do córtex", 15, "lâminas 15 e 16 e Junqueira",
     extra="Its neurons integrate sensory input and start voluntary movement.",
-    itens=["L15b", "L16", "F41p180", "F41p181"], lacuna=LAC('"cerebral cortex six layers"')),
+    itens=["L15b", "L16", "F41p180", "F41p181", "F1p4"], lacuna=LAC('"cerebral cortex six layers"')),
  au("impregnacao", "Hematoxylin and eosin shows only nuclei in nervous tissue, so the shapes of neurons and glia are revealed by {{c1::silver}} <b>impregnation</b>, the Golgi method",
     "A-aula", "B6", "impregnação por prata", 16, "lâmina 16, prática e Junqueira",
     extra="Golgi and Cajal shared the Nobel prize in 1906 for this work, and Luxol fast blue is used for myelin.",
@@ -298,7 +298,7 @@ CARDS = [
  au("meninges", "From outside in, the meninges are the dura mater, the arachnoid and the {{c1::pia mater}}, the one that clings to the <b>nervous tissue</b>",
     "A-aula", "B6", "meninges", 18, "lâmina 18, Liao e Junqueira",
     extra="Cerebrospinal fluid fills the subarachnoid space, a fluid cushion against trauma.",
-    itens=["L18", "F21p158", "F41p182", "F41p184"], lacuna=LAC('"meninges dura arachnoid pia mater"')),
+    itens=["L18", "F21p158", "F41p182", "F41p184"], organizador=True, lacuna=LAC('"meninges dura arachnoid pia mater"')),
  KH("cinzenta", 1792603707286, "V-pilar", "B6", "substância cinzenta", 15, "IO do Kenhub", ["L15b", "F1p5", "F1p7", "F5p1", "F17p11", "F18p3", "F44p16"]),
  KH("branca", 1792603707287, "V-pilar", "B6", "substância branca", 15, "IO do Kenhub", ["L15b", "F1p27", "F1p28", "F5p1", "F17p11", "F18p3", "F20p8"]),
  KH("cortex", 1792603707290, "A-aula", "B6", "córtex cerebral", 16, "IO do Kenhub", ["L16"]),
@@ -361,7 +361,7 @@ CARDS = [
  KH("perineuro", 1792603707249, "V-pilar", "B7", "perineuro", 20, "IO do Kenhub", ["L20", "F1p23", "F5p3", "F44p22"]),
  KH("endoneuro", 1792603707251, "V-pilar", "B7", "endoneuro", 20, "IO do Kenhub", ["L20", "F5p3"]),
  KH("fasciculo", 1792603707254, "A-aula", "B7", "fascículo nervoso", 21, "IO do Kenhub", ["L21"]),
- KH("celula-ganglionar", 1792603707263, "A-aula", "B7", "célula ganglionar", 21, "IO do Kenhub", ["L21", "F1p25", "F44p21", "F44p27"]),
+ KH("celula-ganglionar", 1792603707263, "A-aula", "B7", "célula ganglionar", 21, "IO do Kenhub", ["L21", "F1p25", "F44p21", "F44p27"], fields_override={"Nome EN": "Ganglion cell"}),
  KH("corpo-ganglionar", 1792603707262, "R-detalhe", "B7", "corpo da célula ganglionar", 21, "IO do Kenhub", ["F1p25"]),
  KH("ganglio-parassimpatico", 1792603707265, "R-detalhe", "B7", "gânglio parassimpático", 21, "IO do Kenhub", ["L21"]),
 ]
@@ -407,8 +407,13 @@ DUPLICACAO = {
  "satelites": "ganho: o organizador da glia periférica nomeia a função; este reconhece a célula pelo anel de núcleos (P4 em imagem)",
  "mielina-celulas": "ganho: o organizador da glia periférica dá a função; este contrasta oligodendrócito e Schwann (monitoria questão 13 e P4)",
  "perineuro-barreira": "ganho: o organizador cobra o que cada envoltório envolve; este cobra por que o perineuro é barreira",
+ "medula-invertida": "ganho: o outro organizador reconhece as substâncias pelas células; este cobra a posição invertida na medula",
+ "bhe": "ganho: as cópias associadas cobram cada componente isolado; este junta os três, como a P4 cobra",
+ "ak1479430649767": "ganho: o autoral pseudounipolar cobra que o sinal não atravessa o corpo celular; este AnKing cobra que a lesão perto do corpo celular mata o neurônio",
+ "pseudounipolar_": "ganho: o AnKing cobra que a lesão perto do corpo celular mata o neurônio; este cobra que o sinal sensitivo não atravessa o corpo celular",
  "fibra-nervosa": "ganho: o organizador da glia do SNC dá a mielina; este define fibra nervosa e a célula envoltória central",
 }
+DUPLICACAO.pop("pseudounipolar_", None)
 for _k, _v in DUPLICACAO.items():
     next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v
 IMAGENS_VISTAS = {

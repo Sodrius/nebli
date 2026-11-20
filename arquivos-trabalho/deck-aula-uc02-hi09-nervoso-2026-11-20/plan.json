@@ -139,7 +139,7 @@
    ],
    "fields": {
     "Text": "The brain and spinal cord form the central nervous system, while nerves, nerve endings and {{c1::ganglia}} form the <b>peripheral</b> nervous system",
-    "Extra": "Ganglia are clusters of neuron cell bodies outside the brain and spinal cord.",
+    "Extra": "The system detects stimuli, analyzes and transmits information and coordinates motor, visceral and endocrine functions.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -159,7 +159,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "a752256132a1664b",
+   "fields_hash": "bc969a5a0feb453b",
    "cards": [
     {
      "n": 1,
@@ -215,7 +215,7 @@
    ],
    "fields": {
     "Text": "Neurons and almost all glia come from the <b>neural tube</b> and neural crest, but microglia come from {{c1::mesoderm}}, as they are macrophages",
-    "Extra": "Their precursors reach the brain through the blood from the bone marrow.",
+    "Extra": "Neuroepithelial cells give neuroblasts and glioblasts, while microglia precursors reach the brain through the blood.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -235,7 +235,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "c44447b65ce1cc03",
+   "fields_hash": "a3858aaecd63ddda",
    "cards": [
     {
      "n": 1,
@@ -521,7 +521,7 @@
     1487469931164
    ],
    "motivo": "V-pilar: lâmina 4, monitoria (questões 4 e 15) e Junqueira",
-   "duplicacao_ok": "",
+   "duplicacao_ok": "ganho: o AnKing cobra que a lesão perto do corpo celular mata o neurônio; este cobra que o sinal sensitivo não atravessa o corpo celular",
    "itens": [
     "L4",
     "F27p1",
@@ -543,8 +543,8 @@
     "NEBLI::run::uc02-hi09-20261120a"
    ],
    "fields": {
-    "Text": "A sensory pseudounipolar neuron has its cell body in a {{c1::ganglion}}, and the signal caught by its <b>peripheral branch</b> passes straight into the central branch",
-    "Extra": "Both branches are axons, and the signal does not need to cross the cell body.",
+    "Text": "In a sensory pseudounipolar neuron, sitting in a <b>ganglion</b>, the signal caught by the peripheral branch passes into the central branch without crossing the {{c1::cell body}}",
+    "Extra": "It begins as a bipolar neuron whose two processes fuse near the cell body.<br>Both branches are axons, and the central one enters the spinal cord dorsally.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -564,7 +564,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "60d7259ce10db3d9",
+   "fields_hash": "977f598e188bf9e8",
    "cards": [
     {
      "n": 1,
@@ -618,7 +618,7 @@
    ],
    "fields": {
     "Text": "<div data-nebli-organizacao=\"true\"><b>Neurons by function</b>:<br><br>Carry stimuli toward the brain and cord: {{c1::sensory}} neurons<br>Link other neurons, the most numerous: {{c1::interneurons}}<br>Command muscles and glands: {{c1::motor}} neurons</div>",
-    "Extra": "Sensory ones are pseudounipolar and motor ones multipolar, in the ventral cord.",
+    "Extra": "Sensory neurons are pseudounipolar and motor neurons multipolar, in the ventral horn.<br>Interneuron cell bodies are always in the central nervous system.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -638,7 +638,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "0b0df3f174f36671",
+   "fields_hash": "bb3a3aaf121ec5f5",
    "cards": [
     {
      "n": 1,
@@ -753,7 +753,7 @@
    ],
    "fields": {
     "Text": "The basophilic patches in a neuron's cell body, the <b>Nissl bodies</b>, are stacks of {{c1::rough endoplasmic reticulum}} with free ribosomes",
-    "Extra": "They serve the intense protein synthesis of the neuron and are largest in motor neurons.",
+    "Extra": "They serve the intense protein synthesis of the neuron and are most abundant in motor neurons.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -773,7 +773,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "96b052a81432100e",
+   "fields_hash": "0ecba5af712dd9c6",
    "cards": [
     {
      "n": 1,
@@ -882,7 +882,8 @@
     "L5",
     "F1p10",
     "F41p173",
-    "F41p174"
+    "F41p174",
+    "F21p146"
    ],
    "lacuna": "busquei \"perikaryon trophic center\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC07 e da UC02: nenhum card curto diz a relação deste item",
    "order": 12,
@@ -899,8 +900,8 @@
     "NEBLI::run::uc02-hi09-20261120a"
    ],
    "fields": {
-    "Text": "The cell body, or <b>perikaryon</b>, is the neuron's {{c1::trophic}} center, making the proteins that dendrites and axon depend on",
-    "Extra": "It also receives and integrates stimuli, and stores lipofuscin as the neuron ages.",
+    "Text": "The cell body, or <b>perikaryon</b>, supplies the dendrites and axon with the proteins they cannot make, so it is the neuron's {{c1::trophic}} center",
+    "Extra": "It also receives and integrates stimuli.<br>Its neurofilaments, stained by silver, appear as neurofibrils, and lipofuscin builds up with age.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -920,7 +921,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "bf1b817a5b488870",
+   "fields_hash": "60d3da0735657ea5",
    "cards": [
     {
      "n": 1,
@@ -972,7 +973,7 @@
    ],
    "fields": {
     "Text": "Dendrites enlarge the neuron's <b>receiving surface</b>, thin out as they branch and, unlike the cell body, have no {{c1::Golgi}} apparatus",
-    "Extra": "A single Purkinje cell receives up to 200,000 axon terminals on its dendrites.",
+    "Extra": "Their branches receive most of the axon terminals that reach the neuron.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -992,7 +993,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "e49c80dabced3629",
+   "fields_hash": "f674231b875bdcbd",
    "cards": [
     {
      "n": 1,
@@ -1344,7 +1345,7 @@
     "NEBLI::run::uc02-hi09-20261120a"
    ],
    "fields": {
-    "Text": "Dendritic spines, small actin-based projections, are the first site where incoming signals are processed and change with learning, the basis of <b>neuronal</b> {{c1::plasticity}}",
+    "Text": "Small actin-based protrusions where a neuron first processes incoming signals, the basis of <b>neuronal plasticity</b>, are the {{c1::dendritic spines}}",
     "Extra": "They are seen only with silver stains.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -1365,7 +1366,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "ec29ff21ed3b6e4f",
+   "fields_hash": "5293bc9465950b0b",
    "cards": [
     {
      "n": 1,
@@ -1420,7 +1421,7 @@
    ],
    "fields": {
     "Text": "The axon leaves the cell body at the hillock, which lacks Nissl bodies, and its <b>initial segment</b>, rich in ion channels, is where the {{c1::action potential}} starts",
-    "Extra": "There the excitatory and inhibitory inputs are summed into a single decision to fire.",
+    "Extra": "The course calls it the trigger zone, where the inputs are summed into one decision to fire.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -1440,7 +1441,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "4c8ce98d374b4d3b",
+   "fields_hash": "c09e57c2ad64576e",
    "cards": [
     {
      "n": 1,
@@ -1491,8 +1492,8 @@
     "NEBLI::run::uc02-hi09-20261120a"
    ],
    "fields": {
-    "Text": "Unlike dendrites, the single axon keeps a <b>constant diameter</b> and branches only at its end, the {{c1::telodendron}}",
-    "Extra": "Motor axons to the foot reach about 1 m.",
+    "Text": "Unlike dendrites, the single axon keeps a <b>constant diameter</b> and branches mostly at its end, the {{c1::telodendron}}",
+    "Extra": "It branches mostly at its end, with a few side collaterals.<br>Motor axons to the foot reach about 1 m.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -1512,7 +1513,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "3d7b268d08cf5f98",
+   "fields_hash": "869fd72638cdbf51",
    "cards": [
     {
      "n": 1,
@@ -1562,7 +1563,7 @@
     "NEBLI::run::uc02-hi09-20261120a"
    ],
    "fields": {
-    "Text": "The axoplasm has no rough reticulum or polyribosomes, so the axon depends on proteins made in the <b>cell body</b> and carried by {{c1::axonal transport}}",
+    "Text": "The axoplasm cannot make proteins because it lacks rough reticulum and {{c1::polyribosomes}}, so the axon depends on the <b>cell body</b>",
     "Extra": "That is why the part of a cut axon separated from the cell body degenerates.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -1583,7 +1584,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "fda1e6527a1f0b51",
+   "fields_hash": "cf2499a532ee0448",
    "cards": [
     {
      "n": 1,
@@ -2083,7 +2084,7 @@
    ],
    "fields": {
     "Text": "At a chemical synapse, depolarization of the terminal opens <b>voltage-gated</b> {{c1::calcium}} channels, and that ion's entry triggers exocytosis of the synaptic vesicles",
-    "Extra": "The neurotransmitter then binds receptors and depolarizes, or hyperpolarizes, the postsynaptic membrane.",
+    "Extra": "The neurotransmitter then depolarizes the postsynaptic membrane at excitatory synapses, or hyperpolarizes it at inhibitory ones.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -2103,7 +2104,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "257049ee4a6dde0b",
+   "fields_hash": "0e6489cd345e8733",
    "cards": [
     {
      "n": 1,
@@ -2138,6 +2139,7 @@
     "F41p176",
     "F41p177"
    ],
+   "organizador": true,
    "lacuna": "busquei \"axosomatic axodendritic axoaxonic synapse\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC07 e da UC02: nenhum card curto diz a relação deste item",
    "order": 32,
    "origin": "Autoral",
@@ -2154,7 +2156,7 @@
     "NEBLI::run::uc02-hi09-20261120a"
    ],
    "fields": {
-    "Text": "A <b>synapse</b> is named by its target: axon to dendrite is axodendritic, axon to axon is axoaxonic, and axon to cell body is {{c1::axosomatic}}",
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Synapses</b> by their target:<br><br>Axon to dendrite: {{c1::axodendritic}}<br>Axon to cell body: {{c1::axosomatic}}<br>Axon to axon: {{c1::axoaxonic}}</div>",
     "Extra": "Electrical synapses, by gap junctions, are rare in mammals.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -2175,7 +2177,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "540ef01b1382e88f",
+   "fields_hash": "75b241f841487391",
    "cards": [
     {
      "n": 1,
@@ -2427,7 +2429,7 @@
    ],
    "fields": {
     "Text": "<div data-nebli-organizacao=\"true\"><b>Peripheral glia</b> by their job:<br><br>Myelinate one segment of a single axon: {{c1::Schwann cells}}<br>Surround neuron cell bodies in ganglia: {{c1::satellite cells}}</div>",
-    "Extra": "Glia outnumber neurons about ten to one and, unlike neurons, can still divide.",
+    "Extra": "Satellite cells are flattened, and Schwann cells also wrap unmyelinated axons without spiraling.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -2447,7 +2449,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "6552903bdceb7854",
+   "fields_hash": "87df724a490ea275",
    "cards": [
     {
      "n": 1,
@@ -2463,7 +2465,9 @@
   {
    "key": "glia-volume",
    "kind": "autoral",
-   "flags": {},
+   "flags": {
+    "1": 5
+   },
    "bloco": "B4",
    "alvo": "proporção da glia",
    "evid": "Slide 9",
@@ -2487,6 +2491,7 @@
    "tags": [
     "NEBLI::2026-uc02-histologia-09-nervoso",
     "NEBLI::author::uc02-hi09-glia-volume",
+    "NEBLI::cor::2026-uc02-histologia-09-nervoso::rosa",
     "NEBLI::escopo::aula",
     "NEBLI::lateral",
     "NEBLI::objetivo::B4",
@@ -2495,7 +2500,7 @@
     "NEBLI::run::uc02-hi09-20261120a"
    ],
    "fields": {
-    "Text": "In the central nervous system there are about ten glial cells per neuron, yet, being small, they fill only about half of the <b>tissue volume</b>",
+    "Text": "In the central nervous system there are about {{c1::ten}} glial cells per neuron, yet, being small, they fill only about half of the <b>tissue volume</b>",
     "Extra": "In hematoxylin and eosin only their nuclei show, so their shapes need silver stains.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -2516,8 +2521,15 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "cb25fd73c198430f",
-   "cards": [],
+   "fields_hash": "d31d1705155f6fe9",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
    "source_fields_hash": null,
    "credito_removido": [],
    "hy": null
@@ -2611,6 +2623,7 @@
     "F41p178",
     "F20p8"
    ],
+   "organizador": true,
    "lacuna": "busquei \"fibrous protoplasmic astrocyte white gray matter\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC07 e da UC02: nenhum card curto diz a relação deste item",
    "order": 39,
    "origin": "Autoral",
@@ -2626,8 +2639,8 @@
     "NEBLI::run::uc02-hi09-20261120a"
    ],
    "fields": {
-    "Text": "<img src=\"hi09-astrocitos.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Astrocyte 1 has fewer, longer, little-branched processes, typical of <b>white matter</b>, so it is the {{c1::fibrous}} astrocyte",
-    "Extra": "Astrocyte 2, with many short, branched processes, is protoplasmic, typical of gray matter.",
+    "Text": "<img src=\"hi09-astrocitos.png\" style=\"width:100%;max-width:850px;height:auto\"><br><div data-nebli-organizacao=\"true\"><b>Astrocytes</b> in silver stain by their processes:<br><br>Astrocyte 1, fewer, longer, little-branched: {{c1::fibrous}}<br>Astrocyte 2, many, short, much branched: {{c1::protoplasmic}}</div>",
+    "Extra": "Fibrous astrocytes are typical of white matter, protoplasmic ones of gray matter.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -2647,84 +2660,13 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "7fe4f84e24aa1fad",
+   "fields_hash": "b6fe35e376e8757b",
    "cards": [
     {
      "n": 1,
      "ord": 0,
      "flag": 3,
      "cor": "verde"
-    }
-   ],
-   "source_fields_hash": null,
-   "credito_removido": [],
-   "hy": null
-  },
-  {
-   "key": "astrocito-gfap",
-   "kind": "autoral",
-   "flags": {
-    "1": 4
-   },
-   "bloco": "B4",
-   "alvo": "astrócito e pés vasculares",
-   "evid": "Slide 10",
-   "autoria": "central",
-   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: neurônio, glia, mielina, cerebelo, barreira, nervo, meninges, sinapse); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido nas aulas da UC07 e da UC02. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"astrocyte vascular feet capillaries GFAP\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC07 e da UC02: nenhum card curto diz a relação deste item",
-   "espelhos": [
-    1487463871778,
-    1487470255062,
-    1487469931164
-   ],
-   "motivo": "A-aula: lâmina 10 e Junqueira",
-   "duplicacao_ok": "",
-   "itens": [
-    "L10",
-    "F41p178"
-   ],
-   "lacuna": "busquei \"astrocyte vascular feet capillaries GFAP\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC07 e da UC02: nenhum card curto diz a relação deste item",
-   "order": 40,
-   "origin": "Autoral",
-   "model": "NEBLI AnKing independente - v3",
-   "tags": [
-    "NEBLI::2026-uc02-histologia-09-nervoso",
-    "NEBLI::author::uc02-hi09-astrocito-gfap",
-    "NEBLI::cor::2026-uc02-histologia-09-nervoso::azul",
-    "NEBLI::escopo::aula",
-    "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi09-40",
-    "NEBLI::origem::Autoral",
-    "NEBLI::run::uc02-hi09-20261120a"
-   ],
-   "fields": {
-    "Text": "Star-shaped astrocytes are reinforced by intermediate filaments of glial fibrillary acidic protein, and their <b>vascular feet</b> wrap the {{c1::capillaries}}",
-    "Extra": "They are thought to pass molecules and ions from blood to neurons.",
-    "Lecture Notes": "",
-    "Missed Questions": "",
-    "Pathoma": "",
-    "Boards and Beyond": "",
-    "First Aid": "",
-    "Sketchy": "",
-    "Sketchy 2": "",
-    "Sketchy Extra": "",
-    "Picmonic": "",
-    "Pixorize": "",
-    "Physeo": "",
-    "Bootcamp": "",
-    "OME": "",
-    "Additional Resources": "",
-    "One by one": "",
-    "NEBLI_Comentario": "",
-    "NEBLI_Resposta": "",
-    "ankihub_id": ""
-   },
-   "fields_hash": "67d5ce1bb06e24e3",
-   "cards": [
-    {
-     "n": 1,
-     "ord": 0,
-     "flag": 4,
-     "cor": "azul"
     }
    ],
    "source_fields_hash": null,
@@ -2748,7 +2690,7 @@
     "L9b",
     "L10"
    ],
-   "order": 41,
+   "order": 40,
    "origin": "AnKing",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -2771,7 +2713,7 @@
     "NEBLI::cor::2026-uc02-histologia-09-nervoso::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi09-41",
+    "NEBLI::ordem::hi09-40",
     "NEBLI::origem::AnKing",
     "NEBLI::run::uc02-hi09-20261120a",
     "NEBLI::source::nid-1479430467205"
@@ -2844,7 +2786,7 @@
     "F27p7"
    ],
    "lacuna": "busquei \"gliosis astrocyte proliferation scar\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC07 e da UC02: nenhum card curto diz a relação deste item",
-   "order": 46,
+   "order": 45,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -2853,12 +2795,12 @@
     "NEBLI::cor::2026-uc02-histologia-09-nervoso::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi09-46",
+    "NEBLI::ordem::hi09-45",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi09-20261120a"
    ],
    "fields": {
-    "Text": "Neurons rarely divide, so spaces left by dead neurons in the brain are filled by proliferating astrocytes, a <b>glial scar</b> called {{c1::gliosis}}",
+    "Text": "Neurons in the brain {{c1::rarely divide}}, so the spaces of dead neurons are filled by proliferating astrocytes, a <b>scar-forming</b> process called gliosis",
     "Extra": "Peripheral glia, Schwann and satellite cells, also proliferate well.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -2879,7 +2821,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "9a0501d75ff08e22",
+   "fields_hash": "d0643d4bee57fe3e",
    "cards": [
     {
      "n": 1,
@@ -2916,7 +2858,7 @@
     "F2p8"
    ],
    "lacuna": "busquei \"oligodendrocyte few processes fibrous astrocyte\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC07 e da UC02: nenhum card curto diz a relação deste item",
-   "order": 47,
+   "order": 46,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -2925,7 +2867,7 @@
     "NEBLI::cor::2026-uc02-histologia-09-nervoso::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi09-47",
+    "NEBLI::ordem::hi09-46",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi09-20261120a"
    ],
@@ -2982,7 +2924,7 @@
     "F1p16",
     "F20p8"
    ],
-   "order": 48,
+   "order": 47,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-09-nervoso",
@@ -2991,7 +2933,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi09-48",
+    "NEBLI::ordem::hi09-47",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -3043,7 +2985,7 @@
     1487469931164
    ],
    "motivo": "V-pilar: lâmina 11, prática, monitoria (questão 11) e P4",
-   "duplicacao_ok": "",
+   "duplicacao_ok": "ganho: as cópias associadas cobram cada componente isolado; este junta os três, como a P4 cobra",
    "itens": [
     "L11",
     "F27p2",
@@ -3053,8 +2995,9 @@
     "F21p153",
     "F41p185"
    ],
+   "organizador": true,
    "lacuna": "busquei \"blood-brain barrier occluding junctions astrocyte feet\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC07 e da UC02: nenhum card curto diz a relação deste item",
-   "order": 51,
+   "order": 50,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -3063,12 +3006,12 @@
     "NEBLI::cor::2026-uc02-histologia-09-nervoso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi09-51",
+    "NEBLI::ordem::hi09-50",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi09-20261120a"
    ],
    "fields": {
-    "Text": "The <b>blood-brain barrier</b> is brain capillary endothelium sealed by {{c1::occluding}} junctions, with a continuous basal lamina and the vascular feet of astrocytes",
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Blood-brain barrier</b> components:<br><br>Capillary endothelium sealed by: {{c1::occluding junctions}}<br>Under the endothelium, continuous: {{c1::basal lamina}}<br>Around it, astrocyte: {{c1::vascular feet}}</div>",
     "Extra": "It keeps many drugs, metabolites and toxins out of the brain.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -3089,7 +3032,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "697891f11550821f",
+   "fields_hash": "4ae2453ca464ffcd",
    "cards": [
     {
      "n": 1,
@@ -3127,7 +3070,7 @@
     "F21p155"
    ],
    "lacuna": "busquei \"microglia elongated dark nucleus\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC07 e da UC02: nenhum card curto diz a relação deste item",
-   "order": 52,
+   "order": 51,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -3136,12 +3079,12 @@
     "NEBLI::cor::2026-uc02-histologia-09-nervoso::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi09-52",
+    "NEBLI::ordem::hi09-51",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi09-20261120a"
    ],
    "fields": {
-    "Text": "In hematoxylin and eosin, microglia are spotted by their small, dark, {{c1::elongated}} nuclei, unlike the round nuclei of the <b>other glia</b>",
+    "Text": "In hematoxylin and eosin, microglia are spotted among the <b>other glia</b> by their small, dark nuclei, which are {{c1::elongated}}",
     "Extra": "When activated they retract their processes and act as antigen-presenting macrophages.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -3162,7 +3105,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "b8cd50d054a7d8aa",
+   "fields_hash": "d3e02a9082f077a0",
    "cards": [
     {
      "n": 1,
@@ -3202,7 +3145,7 @@
     "F41p179"
    ],
    "lacuna": "busquei \"ependymal cells ventricles central canal cilia\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC07 e da UC02: nenhum card curto diz a relação deste item",
-   "order": 55,
+   "order": 54,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -3211,12 +3154,12 @@
     "NEBLI::cor::2026-uc02-histologia-09-nervoso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi09-55",
+    "NEBLI::ordem::hi09-54",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi09-20261120a"
    ],
    "fields": {
-    "Text": "Ciliated cuboidal to columnar cells lining the <b>ventricles</b> and the central canal of the spinal cord, which move the cerebrospinal fluid, are the {{c1::ependymal}} cells",
+    "Text": "Cuboidal to columnar cells lining the ventricles and the central canal of the spinal cord, the <b>ependymal cells</b>, move the cerebrospinal fluid with their {{c1::cilia}}",
     "Extra": "The central canal is the lumen of the embryonic neural tube.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -3237,7 +3180,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "933853b0a99a1bea",
+   "fields_hash": "f6890fa1efd735b7",
    "cards": [
     {
      "n": 1,
@@ -3266,7 +3209,7 @@
     "L12",
     "F1p17"
    ],
-   "order": 57,
+   "order": 56,
    "origin": "AnKing",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -3294,7 +3237,7 @@
     "NEBLI::cor::2026-uc02-histologia-09-nervoso::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi09-57",
+    "NEBLI::ordem::hi09-56",
     "NEBLI::origem::AnKing",
     "NEBLI::run::uc02-hi09-20261120a",
     "NEBLI::source::nid-1479430557351"
@@ -3351,7 +3294,7 @@
     "F20p8",
     "F2p9"
    ],
-   "order": 58,
+   "order": 57,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-09-nervoso",
@@ -3360,7 +3303,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi09-58",
+    "NEBLI::ordem::hi09-57",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -3412,7 +3355,7 @@
     "F20p9",
     "F27p4"
    ],
-   "order": 59,
+   "order": 58,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-09-nervoso",
@@ -3421,7 +3364,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi09-59",
+    "NEBLI::ordem::hi09-58",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -3471,7 +3414,7 @@
     "L13",
     "F20p8"
    ],
-   "order": 60,
+   "order": 59,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-09-nervoso",
@@ -3480,7 +3423,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi09-60",
+    "NEBLI::ordem::hi09-59",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -3534,15 +3477,20 @@
    "duplicacao_ok": "ganho: o organizador da glia periférica dá a função; este contrasta oligodendrócito e Schwann (monitoria questão 13 e P4)",
    "itens": [
     "L13",
+    "L14",
     "F1p17",
     "F1p20",
     "F27p3",
     "F27p6",
     "F17p6",
-    "F41p178"
+    "F41p178",
+    "F41p187",
+    "F21p154",
+    "F21p160"
    ],
+   "organizador": true,
    "lacuna": "busquei \"oligodendrocyte several axons Schwann cell one segment\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC07 e da UC02: nenhum card curto diz a relação deste item",
-   "order": 61,
+   "order": 60,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -3551,13 +3499,13 @@
     "NEBLI::cor::2026-uc02-histologia-09-nervoso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi09-61",
+    "NEBLI::ordem::hi09-60",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi09-20261120a"
    ],
    "fields": {
-    "Text": "One oligodendrocyte myelinates segments of several axons in the central nervous system, while in <b>nerves</b> each myelin segment of one axon comes from a single {{c1::Schwann cell}}",
-    "Extra": "P4 marks wrong that Schwann cells myelinate part of the spinal cord.",
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Node of Ranvier</b> by nervous system:<br><br>Central, often covered by processes of: {{c1::astrocytes}}<br>Peripheral, covered by interdigitating Schwann cell processes and their {{c1::basal lamina}}</div>",
+    "Extra": "In both, the node is the gap between two myelin segments, where the membrane depolarizes.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -3577,7 +3525,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "e895713c701d55a7",
+   "fields_hash": "5c410b458be88717",
    "cards": [
     {
      "n": 1,
@@ -3616,7 +3564,7 @@
     "F17p6"
    ],
    "lacuna": "busquei \"myelin lipid membrane layers dissolved\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC07 e da UC02: nenhum card curto diz a relação deste item",
-   "order": 62,
+   "order": 61,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -3625,13 +3573,13 @@
     "NEBLI::cor::2026-uc02-histologia-09-nervoso::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi09-62",
+    "NEBLI::ordem::hi09-61",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi09-20261120a"
    ],
    "fields": {
     "Text": "Myelin is many wrapped layers of a membrane rich in {{c1::lipids}}, so it insulates the axon and is <b>dissolved</b> in routine slides, leaving empty spaces",
-    "Extra": "Its thickness grows with axon diameter but is constant along one axon.",
+    "Extra": "Its proteins include myelin basic protein, with protein zero (P0) in nerves and proteolipid protein (PLP) in the brain and cord.<br>Its thickness grows with axon diameter but is constant along one axon.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -3651,7 +3599,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "04a36bdec1adbdcd",
+   "fields_hash": "bca71cce67134c22",
    "cards": [
     {
      "n": 1,
@@ -3681,7 +3629,7 @@
     "F1p6",
     "L15b"
    ],
-   "order": 66,
+   "order": 65,
    "origin": "AnKing",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -3699,7 +3647,7 @@
     "NEBLI::cor::2026-uc02-histologia-09-nervoso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi09-66",
+    "NEBLI::ordem::hi09-65",
     "NEBLI::origem::AnKing",
     "NEBLI::run::uc02-hi09-20261120a",
     "NEBLI::source::nid-1479430438522"
@@ -3746,6 +3694,79 @@
     "Photo credit: OpenStax, CC BY 4.0"
    ],
    "hy": "2"
+  },
+  {
+   "key": "mesaxonio",
+   "kind": "autoral",
+   "flags": {
+    "1": 5
+   },
+   "bloco": "B5",
+   "alvo": "mesaxônio",
+   "evid": "Slide 13",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: neurônio, glia, mielina, cerebelo, barreira, nervo, meninges, sinapse); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido nas aulas da UC07 e da UC02. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"mesaxon Schwann cell membrane\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC07 e da UC02: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "R-detalhe: lâmina 13 e Junqueira",
+   "duplicacao_ok": "",
+   "itens": [
+    "L13",
+    "F41p186",
+    "F41p187"
+   ],
+   "lacuna": "busquei \"mesaxon Schwann cell membrane\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC07 e da UC02: nenhum card curto diz a relação deste item",
+   "order": 66,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-09-nervoso",
+    "NEBLI::author::uc02-hi09-mesaxonio",
+    "NEBLI::cor::2026-uc02-histologia-09-nervoso::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::B5",
+    "NEBLI::ordem::hi09-66",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi09-20261120a"
+   ],
+   "fields": {
+    "Text": "The paired membranes that link the axon to the surface of its <b>Schwann cell</b>, inner and outer, form the {{c1::mesaxon}}",
+    "Extra": "Every fiber has one, myelinated or not.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "69738322bb9c703c",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
   },
   {
    "key": "kh-schwann",
@@ -4021,8 +4042,8 @@
     "NEBLI::run::uc02-hi09-20261120a"
    ],
    "fields": {
-    "Text": "Myelin is interrupted at the <b>nodes of Ranvier</b>, where alone the membrane depolarizes, so the impulse jumps between them in fast {{c1::saltatory}} conduction",
-    "Extra": "Without myelin conduction is continuous along the whole axon, and slower.",
+    "Text": "Myelin is interrupted at the <b>nodes of Ranvier</b>, so the impulse jumps between them, while in unmyelinated axons conduction is slow and {{c1::continuous}}",
+    "Extra": "Only the nodes depolarize in myelinated fibers, which makes them fast.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -4042,7 +4063,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "f45eaeba16d073a4",
+   "fields_hash": "44949ab4d3c9d919",
    "cards": [
     {
      "n": 1,
@@ -4095,7 +4116,7 @@
     "NEBLI::run::uc02-hi09-20261120a"
    ],
    "fields": {
-    "Text": "In unmyelinated fibers several thin axons sit in folds of one <b>Schwann cell</b> with no spiral wrapping, so they have no {{c1::nodes of Ranvier}}",
+    "Text": "In unmyelinated fibers one <b>Schwann cell</b> holds several thin axons in folds with no spiral wrapping, so their sheath has no interruptions, the {{c1::nodes of Ranvier}}",
     "Extra": "The thicker the axon, the more turns of wrapping it gets.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -4116,7 +4137,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "338fe14c0b828fe7",
+   "fields_hash": "8e40a609e0faf110",
    "cards": [
     {
      "n": 1,
@@ -4558,7 +4579,7 @@
    ],
    "fields": {
     "Text": "<div data-nebli-organizacao=\"true\"><b>Central nervous tissue</b> in hematoxylin and eosin:<br><br>Large cells with pale nuclei and big nucleoli, a dotted look: {{c1::gray matter}}<br>Only small glial nuclei in a fibrous, holey background: {{c1::white matter}}</div>",
-    "Extra": "White matter is pale because of myelin, and has no neuron cell bodies.",
+    "Extra": "White matter is pale because of myelin and has no neuron cell bodies.<br>In the brain neurons cluster in nuclei and axons run in tracts, outside it in ganglia and nerves.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -4578,7 +4599,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "e4dc3bc00b39504f",
+   "fields_hash": "8dd0cfc099430c7c",
    "cards": [
     {
      "n": 1,
@@ -4613,7 +4634,8 @@
     "L15b",
     "L16",
     "F41p180",
-    "F41p181"
+    "F41p181",
+    "F1p4"
    ],
    "lacuna": "busquei \"cerebral cortex six layers\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC07 e da UC02: nenhum card curto diz a relação deste item",
    "order": 82,
@@ -4632,7 +4654,7 @@
    ],
    "fields": {
     "Text": "The <b>cerebral cortex</b> is gray matter arranged in {{c1::six}} layers, and the cerebellar cortex in three",
-    "Extra": "Its neurons integrate sensory input and start voluntary movement.",
+    "Extra": "From outside in: molecular, external granular, external pyramidal, internal granular, internal pyramidal and fusiform layers.<br>The cerebellum controls balance and coordination of movement.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -4652,7 +4674,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "d63bbddc73ea05dc",
+   "fields_hash": "faf90dcf1b644f1e",
    "cards": [
     {
      "n": 1,
@@ -5102,7 +5124,7 @@
     "NEBLI::run::uc02-hi09-20261120a"
    ],
    "fields": {
-    "Text": "Purkinje cells, large neurons with a <b>fan of dendrites</b> in the molecular layer, each receiving up to 200,000 synapses, {{c1::integrate}} the signals of the cerebellum",
+    "Text": "Each Purkinje cell receives up to {{c1::200,000}} synapses on its <b>fan of dendrites</b> in the molecular layer, so it integrates the signals of the cerebellum",
     "Extra": "The granular layer neurons, the smallest in the body, relay incoming signals to them.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -5123,7 +5145,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "e9bbc03074810148",
+   "fields_hash": "ba8f5745c4962400",
    "cards": [
     {
      "n": 1,
@@ -5332,7 +5354,7 @@
     1487469931164
    ],
    "motivo": "V-pilar: lâmina 18, prática, simulado, monitoria (questão 9) e Junqueira",
-   "duplicacao_ok": "",
+   "duplicacao_ok": "ganho: o outro organizador reconhece as substâncias pelas células; este cobra a posição invertida na medula",
    "itens": [
     "L18",
     "F27p2",
@@ -5340,6 +5362,7 @@
     "F2p9",
     "F41p181"
    ],
+   "organizador": true,
    "lacuna": "busquei \"spinal cord gray matter inside H shape\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC07 e da UC02: nenhum card curto diz a relação deste item",
    "order": 97,
    "origin": "Autoral",
@@ -5355,7 +5378,7 @@
     "NEBLI::run::uc02-hi09-20261120a"
    ],
    "fields": {
-    "Text": "In the spinal cord the gray matter lies {{c1::inside}}, in the shape of a letter H (H, the outline of the cut), and the white matter outside, the reverse of the <b>brain and cerebellum</b>",
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Spinal cord</b> in cross section, the reverse of the brain:<br><br>Inside, H-shaped, with neuron cell bodies: {{c1::gray}} matter<br>Outside, only fibers: {{c1::white}} matter</div>",
     "Extra": "The crossbar of the H holds the central canal.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -5376,7 +5399,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "ae08db2a4de4b637",
+   "fields_hash": "18253332bafddd2d",
    "cards": [
     {
      "n": 1,
@@ -5483,6 +5506,7 @@
     "F41p182",
     "F41p184"
    ],
+   "organizador": true,
    "lacuna": "busquei \"meninges dura arachnoid pia mater\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC07 e da UC02: nenhum card curto diz a relação deste item",
    "order": 99,
    "origin": "Autoral",
@@ -5498,7 +5522,7 @@
     "NEBLI::run::uc02-hi09-20261120a"
    ],
    "fields": {
-    "Text": "From outside in, the meninges are the dura mater, the arachnoid and the {{c1::pia mater}}, the one that clings to the <b>nervous tissue</b>",
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Meninges</b> from outside in:<br><br>Dense connective tissue joined to the skull periosteum: {{c1::dura mater}}<br>Membrane with trabeculae over the fluid-filled space: {{c1::arachnoid}}<br>Delicate and vascular, clinging to the nervous tissue: {{c1::pia mater}}</div>",
     "Extra": "Cerebrospinal fluid fills the subarachnoid space, a fluid cushion against trauma.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -5519,7 +5543,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "9ab48198b530f90c",
+   "fields_hash": "331a01cfddf3f159",
    "cards": [
     {
      "n": 1,
@@ -5982,7 +6006,7 @@
     "NEBLI::run::uc02-hi09-20261120a"
    ],
    "fields": {
-    "Text": "<img src=\"hi09-plexo.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Folds of pia mater with dilated capillaries (CS, blood capillaries) covered by a simple cuboidal epithelium form the {{c1::choroid plexus}}, which secretes the <b>cerebrospinal fluid</b>",
+    "Text": "<img src=\"hi09-plexo.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Folds of pia mater with dilated blood capillaries (labeled CS in the figure) covered by a simple cuboidal epithelium form the {{c1::choroid plexus}}, which secretes the <b>cerebrospinal fluid</b>",
     "Extra": "The fluid returns to the blood through arachnoid villi into the venous sinuses.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -6003,7 +6027,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "9ee9233805035d6f",
+   "fields_hash": "466e836b19c04718",
    "cards": [
     {
      "n": 1,
@@ -6112,8 +6136,8 @@
     "NEBLI::run::uc02-hi09-20261120a"
    ],
    "fields": {
-    "Text": "A nerve fiber is an axon with its <b>sheaths</b>, and in the central nervous system the enveloping cell is the {{c1::oligodendrocyte}}",
-    "Extra": "In peripheral nerves it is the Schwann cell.",
+    "Text": "A nerve fiber is an axon with its enveloping {{c1::sheaths}}, made by <b>oligodendrocytes</b> in the brain and cord and by Schwann cells in nerves",
+    "Extra": "A single fold of the enveloping cell wraps thin axons, and a spiral of folds, the myelin sheath, wraps thick ones.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -6133,7 +6157,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "8f2167291b99ac97",
+   "fields_hash": "2223ad7f4a4d1f56",
    "cards": [
     {
      "n": 1,
@@ -6393,7 +6417,7 @@
     "NEBLI::run::uc02-hi09-20261120a"
    ],
    "fields": {
-    "Text": "Most nerves carry both afferent and efferent fibers, myelinated and unmyelinated, and are therefore called {{c1::mixed}} <b>nerves</b>",
+    "Text": "Most nerves are called <b>mixed</b> because they carry both {{c1::afferent}} and {{c1::efferent}} fibers, myelinated and unmyelinated",
     "Extra": "Nerves are whitish because of their myelin and collagen.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -6414,7 +6438,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "2919b4c1a028d969",
+   "fields_hash": "91dab439c97c2d3f",
    "cards": [
     {
      "n": 1,
@@ -6645,7 +6669,7 @@
     "NEBLI::run::uc02-hi09-20261120a"
    ],
    "fields": {
-    "Text": "In a longitudinal section a myelinated nerve looks <b>lace-like</b>, because the myelin dissolved, and can be mistaken for smooth muscle or {{c1::dense}} regular connective tissue",
+    "Text": "In a longitudinal section a myelinated nerve looks <b>lace-like</b> because its myelin dissolved, and can be mistaken for {{c1::smooth muscle}} or {{c1::dense regular connective}} tissue",
     "Extra": "Nodes of Ranvier show as narrowings between two Schwann cells.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -6666,7 +6690,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "39d5a9a926cfcd21",
+   "fields_hash": "2c2c3fbf49152cdb",
    "cards": [
     {
      "n": 1,
@@ -6997,6 +7021,7 @@
    "itens": [
     "F41p193"
    ],
+   "duplicacao_ok": "ganho: o autoral pseudounipolar cobra que o sinal não atravessa o corpo celular; este AnKing cobra que a lesão perto do corpo celular mata o neurônio",
    "order": 124,
    "origin": "AnKing",
    "model": "NEBLI AnKing independente - v3",
@@ -7443,7 +7468,7 @@
    ],
    "fields": {
     "Nome PT": "Célula ganglionar",
-    "Nome EN": "Retinal ganglion cell",
+    "Nome EN": "Ganglion cell",
     "Imagem Frente": "<img src=\"khref-9ccc6297eefd5c39edb5-front.jpg\">",
     "Imagem Verso": "<img src=\"khref-9ccc6297eefd5c39edb5-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Ganglion neuron relaying impulses, encased by <b>satellite cells</b></div>",
     "Fonte": "Kenhub",
@@ -7451,7 +7476,7 @@
     "NEBLI_Comentario": "",
     "NEBLI_Resposta": ""
    },
-   "fields_hash": "d3a7e4e9284608b8",
+   "fields_hash": "fc5c9f70e34f76fb",
    "cards": [
     {
      "n": 1,
@@ -7616,8 +7641,8 @@
     "NEBLI::run::uc02-hi09-20261120a"
    ],
    "fields": {
-    "Text": "Nerve endings are either sensory, acting as {{c1::receptors}}, or <b>motor</b>, such as the endings on muscle fibers",
-    "Extra": "Sensory endings start the afferent path and motor endings close the efferent one.",
+    "Text": "Nerve endings are either sensory receptors or <b>effector endings</b> on muscle fibers, the {{c1::motor end plates}}",
+    "Extra": "Sensory endings start the afferent path, motor endings close the efferent one.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -7637,7 +7662,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "a69daa59de306a54",
+   "fields_hash": "85fc9fc0497eee2b",
    "cards": [
     {
      "n": 1,
@@ -7672,8 +7697,8 @@
    "source_nid": "1479430479241",
    "motivo": "A-aula: marcador de astrócito (UC07); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 42,
-   "ordem_tag": "NEBLI::ordem::hi09-42",
+   "order": 41,
+   "ordem_tag": "NEBLI::ordem::hi09-41",
    "bloco": "B4",
    "alvo": "GFAP",
    "evid": "Slide 10",
@@ -7688,8 +7713,8 @@
    "source_nid": "1479430452218",
    "motivo": "A-aula: controle iônico pelo astrócito (UC07); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 43,
-   "ordem_tag": "NEBLI::ordem::hi09-43",
+   "order": 42,
+   "ordem_tag": "NEBLI::ordem::hi09-42",
    "bloco": "B4",
    "alvo": "astrócito e potássio",
    "evid": "Slide 10",
@@ -7704,8 +7729,8 @@
    "source_nid": "1479430475147",
    "motivo": "A-aula: absorve excesso de neurotransmissor (UC07); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 44,
-   "ordem_tag": "NEBLI::ordem::hi09-44",
+   "order": 43,
+   "ordem_tag": "NEBLI::ordem::hi09-43",
    "bloco": "B4",
    "alvo": "astrócito capta neurotransmissor",
    "evid": "Slide 10",
@@ -7719,8 +7744,8 @@
    "source_nid": "1479430487028",
    "motivo": "V-pilar: astrócitos fazem a gliose (UC07); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "verde",
-   "order": 45,
-   "ordem_tag": "NEBLI::ordem::hi09-45",
+   "order": 44,
+   "ordem_tag": "NEBLI::ordem::hi09-44",
    "bloco": "B4",
    "alvo": "gliose reativa",
    "evid": "Slide 10",
@@ -7735,8 +7760,8 @@
    "source_nid": "1479430599490",
    "motivo": "V-pilar: endotélio não fenestrado com junções de oclusão (UC07; P4); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "verde",
-   "order": 49,
-   "ordem_tag": "NEBLI::ordem::hi09-49",
+   "order": 48,
+   "ordem_tag": "NEBLI::ordem::hi09-48",
    "bloco": "B4",
    "alvo": "BHE: junções de oclusão",
    "evid": "Slide 11",
@@ -7752,8 +7777,8 @@
    "source_nid": "1479430617535",
    "motivo": "V-pilar: pés dos astrócitos (UC07; P4); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "verde",
-   "order": 50,
-   "ordem_tag": "NEBLI::ordem::hi09-50",
+   "order": 49,
+   "ordem_tag": "NEBLI::ordem::hi09-49",
    "bloco": "B4",
    "alvo": "BHE: pés dos astrócitos",
    "evid": "Slide 11",
@@ -7769,8 +7794,8 @@
    "source_nid": "1479430563185",
    "motivo": "V-pilar: micróglia vem dos fagócitos mononucleares (monitoria); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "verde",
-   "order": 53,
-   "ordem_tag": "NEBLI::ordem::hi09-53",
+   "order": 52,
+   "ordem_tag": "NEBLI::ordem::hi09-52",
    "bloco": "B4",
    "alvo": "micróglia é fagócito mononuclear",
    "evid": "Slide 12",
@@ -7785,8 +7810,8 @@
    "source_nid": "1479430568786",
    "motivo": "A-aula: ativada por lesão (UC03); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 54,
-   "ordem_tag": "NEBLI::ordem::hi09-54",
+   "order": 53,
+   "ordem_tag": "NEBLI::ordem::hi09-53",
    "bloco": "B4",
    "alvo": "micróglia ativada",
    "evid": "Slide 12",
@@ -7801,8 +7826,8 @@
    "source_nid": "1479430544195",
    "motivo": "A-aula: ependimárias nos ventrículos (UC07); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 56,
-   "ordem_tag": "NEBLI::ordem::hi09-56",
+   "order": 55,
+   "ordem_tag": "NEBLI::ordem::hi09-55",
    "bloco": "B4",
    "alvo": "ependimárias revestem ventrículos",
    "evid": "Slide 12",
@@ -7816,8 +7841,8 @@
    "source_nid": "1479430425469",
    "motivo": "V-pilar: oligodendrócitos no SNC (UC07; P4); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "verde",
-   "order": 63,
-   "ordem_tag": "NEBLI::ordem::hi09-63",
+   "order": 62,
+   "ordem_tag": "NEBLI::ordem::hi09-62",
    "bloco": "B5",
    "alvo": "oligodendrócito mieliniza no SNC",
    "evid": "Slide 13",
@@ -7832,8 +7857,8 @@
    "source_nid": "1479430428553",
    "motivo": "V-pilar: muitos axônios (UC07; monitoria 13); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "verde",
-   "order": 64,
-   "ordem_tag": "NEBLI::ordem::hi09-64",
+   "order": 63,
+   "ordem_tag": "NEBLI::ordem::hi09-63",
    "bloco": "B5",
    "alvo": "oligodendrócito mieliniza muitos axônios",
    "evid": "Slide 13",
@@ -7848,8 +7873,8 @@
    "source_nid": "1479430541515",
    "motivo": "A-aula: origem da célula de Schwann; cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 65,
-   "ordem_tag": "NEBLI::ordem::hi09-65",
+   "order": 64,
+   "ordem_tag": "NEBLI::ordem::hi09-64",
    "bloco": "B5",
    "alvo": "Schwann vem da crista neural",
    "evid": "Slide 13",
@@ -8112,10 +8137,10 @@
  "busca_externos": "busca/ext.txt",
  "totais": {
   "notas": 112,
-  "cards": 113,
+  "cards": 114,
   "verdes": 49,
-  "azuis": 48,
-  "rosas": 16,
+  "azuis": 47,
+  "rosas": 18,
   "origens_notas": {
    "AnKing": 9,
    "Autoral": 49,
@@ -8123,13 +8148,13 @@
   },
   "origens_cards": {
    "AnKing": 11,
-   "Autoral": 48,
+   "Autoral": 49,
    "Kenhub": 54
   },
   "compartilhados_associados": 22,
   "creditos_removidos": 4
  },
- "selection_hash": "9be08fd7fef97557",
+ "selection_hash": "ad72c4841632129e",
  "anking_compartilhados": [
   {
    "key": "sh-1794532774613",

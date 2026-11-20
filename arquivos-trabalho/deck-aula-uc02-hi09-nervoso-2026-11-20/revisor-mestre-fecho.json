@@ -1,0 +1,15 @@
+{
+  "versao": "F01-piloto-2",
+  "hash_revisado": "9be08fd7fef97557",
+  "exemplos_sha256": "509d8752e4b868a6d4d66e6c94f520232d19d3e6b939c617d884e24c8bd15463",
+  "modelo": "claude-opus-5-5 (subagente Revisor Mestre F01)",
+  "estado": "concluido",
+  "motivo": "Julguei as 112 notas novas de revisor-mestre-entrada.json (49 autorais, 9 AnKing e 54 IO Kenhub; as imagens khref-* e nebli-1011-ref-* não vieram no pacote) com a lacuna oculta, procurando alternativa plausível, pista lexical e vazamento entre irmãos e entre cards do deck. Calibrei com os 17 exemplos de feedback de Davi, em especial 'INDUÇÃO RUIM, ACERTO POR CONTEXTO' e 'cloze com muitas palavras'. Para a cobertura, li antes de abrir lista.json: fontes/slides.txt (p. 1–22, lâminas 1–108, integral); fontes/aula/Estudo de lâminas do tecido nervoso.txt (p. 1–31); Resumo da Aula 8 - Sistema Nervoso.txt (p. 1–11); UC2 - Simulado tecido nervoso.txt (p. 1–4, com gabarito); fontes/material/Simulado_Cardiovascular_e_nervoso.txt (p. 15–27, gabarito p. 26–27); .cache/fontes/UC02/310f05da3aeb-Monitoria - Nervoso (A).txt (p. 1–7, questões 1–22 e gabarito); fontes/material/laminario.txt (p. 7–10); Liao - Histologia p. 143–164 e Junqueira cap. 9 pdf 170–193, em leitura direta. Também li as páginas de prova que lista.json cita (P4 histologia F18 p. 1, 3, 6, 8 e 11; P4 composta F17 p. 6, 8, 11 e 15; P4 anatomia F16 p. 2). Depois conferi lista.json (140 itens), plan.json (entries, compartilhados, anking_compartilhados com o texto das 21 cópias associadas, excluidos, fora_do_recorte e totais) e abri as 3 figuras de img/. A prioridade dos acervos foi vista em busca/anking.txt. Não li REVISAO-AUTORAIS.md nem revisao.json.",
+  "achados": 29,
+  "decisoes": {
+    "aceito": 20,
+    "rejeitado": 7,
+    "ajustado": 2
+  },
+  "feedback": {}
+}

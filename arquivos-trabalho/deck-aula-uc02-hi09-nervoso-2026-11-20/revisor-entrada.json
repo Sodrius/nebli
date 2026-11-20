@@ -3,7 +3,7 @@
   "key": "snc-snp",
   "origem": "Autoral",
   "frente_html": "The brain and spinal cord form the central nervous system, while nerves, nerve endings and {{c1::ganglia}} form the <b>peripheral</b> nervous system",
-  "verso_html": "Ganglia are clusters of neuron cell bodies outside the brain and spinal cord.",
+  "verso_html": "The system detects stimuli, analyzes and transmits information and coordinates motor, visceral and endocrine functions.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
@@ -51,7 +51,7 @@
   "key": "glia-origem",
   "origem": "Autoral",
   "frente_html": "Neurons and almost all glia come from the <b>neural tube</b> and neural crest, but microglia come from {{c1::mesoderm}}, as they are macrophages",
-  "verso_html": "Their precursors reach the brain through the blood from the bone marrow.",
+  "verso_html": "Neuroepithelial cells give neuroblasts and glioblasts, while microglia precursors reach the brain through the blood.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
@@ -146,8 +146,8 @@
  {
   "key": "pseudounipolar",
   "origem": "Autoral",
-  "frente_html": "A sensory pseudounipolar neuron has its cell body in a {{c1::ganglion}}, and the signal caught by its <b>peripheral branch</b> passes straight into the central branch",
-  "verso_html": "Both branches are axons, and the signal does not need to cross the cell body.",
+  "frente_html": "In a sensory pseudounipolar neuron, sitting in a <b>ganglion</b>, the signal caught by the peripheral branch passes into the central branch without crossing the {{c1::cell body}}",
+  "verso_html": "It begins as a bipolar neuron whose two processes fuse near the cell body.<br>Both branches are axons, and the central one enters the spinal cord dorsally.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
@@ -159,7 +159,7 @@
     "card": "O neurônio sensitivo do gânglio espinal é {{c1::pseudounipolar}}: um axônio {{c2::periférico}} vem do receptor e um axônio {{c3::central}} entra na medula",
     "davi": "CARD ruim: melhor uma imagem de um neurônio assim e uma explicação melhor",
     "depois": "Os <b>neurônios sensitivos do gânglio espinal</b> são {{c1::pseudounipolares}}.",
-    "semelhanca": 0.79
+    "semelhanca": 0.8
    },
    {
     "veredito": "reprovado",
@@ -169,7 +169,7 @@
     "card": "Via eferente visceral: corpo celular Neurônio pré-ganglionar : {{c1::SNC}} Neurônio pós-ganglionar : {{c1::gânglio autônomo}}",
     "davi": "Comando: comando:escrita",
     "depois": "Via eferente visceral — corpos celulares Antes do gânglio : neurônio no {{c1::SNC}} Depois da sinapse ganglionar : neurônio no {{c1::gânglio autônomo}}",
-    "semelhanca": 0.76
+    "semelhanca": 0.77
    },
    {
     "veredito": "reprovado",
@@ -197,7 +197,7 @@
   "key": "funcao-org",
   "origem": "Autoral",
   "frente_html": "<div data-nebli-organizacao=\"true\"><b>Neurons by function</b>:<br><br>Carry stimuli toward the brain and cord: {{c1::sensory}} neurons<br>Link other neurons, the most numerous: {{c1::interneurons}}<br>Command muscles and glands: {{c1::motor}} neurons</div>",
-  "verso_html": "Sensory ones are pseudounipolar and motor ones multipolar, in the ventral cord.",
+  "verso_html": "Sensory neurons are pseudounipolar and motor neurons multipolar, in the ventral horn.<br>Interneuron cell bodies are always in the central nervous system.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
@@ -245,7 +245,7 @@
   "key": "nissl",
   "origem": "Autoral",
   "frente_html": "The basophilic patches in a neuron's cell body, the <b>Nissl bodies</b>, are stacks of {{c1::rough endoplasmic reticulum}} with free ribosomes",
-  "verso_html": "They serve the intense protein synthesis of the neuron and are largest in motor neurons.",
+  "verso_html": "They serve the intense protein synthesis of the neuron and are most abundant in motor neurons.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
@@ -344,8 +344,8 @@
  {
   "key": "pericario-trofico",
   "origem": "Autoral",
-  "frente_html": "The cell body, or <b>perikaryon</b>, is the neuron's {{c1::trophic}} center, making the proteins that dendrites and axon depend on",
-  "verso_html": "It also receives and integrates stimuli, and stores lipofuscin as the neuron ages.",
+  "frente_html": "The cell body, or <b>perikaryon</b>, supplies the dendrites and axon with the proteins they cannot make, so it is the neuron's {{c1::trophic}} center",
+  "verso_html": "It also receives and integrates stimuli.<br>Its neurofilaments, stained by silver, appear as neurofibrils, and lipofuscin builds up with age.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
@@ -357,16 +357,14 @@
     "card": "O neurônio sensitivo do gânglio espinal é {{c1::pseudounipolar}}: um axônio {{c2::periférico}} vem do receptor e um axônio {{c3::central}} entra na medula",
     "davi": "CARD ruim: melhor uma imagem de um neurônio assim e uma explicação melhor",
     "depois": "Os <b>neurônios sensitivos do gânglio espinal</b> são {{c1::pseudounipolares}}.",
-    "semelhanca": 0.72
+    "semelhanca": 0.73
    },
    {
-    "veredito": "reprovado",
-    "padroes": [
-     "lacuna-ruim"
-    ],
-    "card": "Early viral mRNAs make {{c1:: nonstructural }} proteins that replicate the genome, and late mRNAs make {{c2:: structural }} proteins",
-    "davi": "cloze num lugar zuado",
-    "depois": "<b>Viral early/late gene programs</b> <b>Before genome replication</b>: early {{c1::polymerase}} expression supplies copying enzymes. <b>After genome replication</b>: late {{c1::capsid}} proteins package the progeny genomes.",
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Adsorption</b> binds a receptor that only some cells express, so the receptor largely determines viral {{c1::<b>tropism</b>}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
     "semelhanca": 0.7
    },
    {
@@ -375,15 +373,17 @@
     "card": "<b>Adsorption</b> binds a receptor that only some cells express, so the receptor largely determines viral {{c1::<b>tropism</b>}}",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.69
+    "semelhanca": 0.7
    },
    {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "<b>Adsorption</b> binds a receptor that only some cells express, so the receptor largely determines viral {{c1::<b>tropism</b>}}",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.69
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.7
    }
   ]
  },
@@ -391,7 +391,7 @@
   "key": "dendritos",
   "origem": "Autoral",
   "frente_html": "Dendrites enlarge the neuron's <b>receiving surface</b>, thin out as they branch and, unlike the cell body, have no {{c1::Golgi}} apparatus",
-  "verso_html": "A single Purkinje cell receives up to 200,000 axon terminals on its dendrites.",
+  "verso_html": "Their branches receive most of the axon terminals that reach the neuron.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
@@ -440,18 +440,20 @@
  {
   "key": "espinhas",
   "origem": "Autoral",
-  "frente_html": "Dendritic spines, small actin-based projections, are the first site where incoming signals are processed and change with learning, the basis of <b>neuronal</b> {{c1::plasticity}}",
+  "frente_html": "Small actin-based protrusions where a neuron first processes incoming signals, the basis of <b>neuronal plasticity</b>, are the {{c1::dendritic spines}}",
   "verso_html": "They are seen only with silver stains.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
    {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "Na <b>neurulação</b>, as {{c2::pregas neurais}} fundem-se na linha mediana para formar o {{c1::tubo neural}}.",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.69
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
+    "davi": "tipo de card ruim, com ponto e vírgula",
+    "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
+    "semelhanca": 0.73
    },
    {
     "veredito": "reprovado",
@@ -461,15 +463,15 @@
     "card": "O neurônio sensitivo do gânglio espinal é {{c1::pseudounipolar}}: um axônio {{c2::periférico}} vem do receptor e um axônio {{c3::central}} entra na medula",
     "davi": "CARD ruim: melhor uma imagem de um neurônio assim e uma explicação melhor",
     "depois": "Os <b>neurônios sensitivos do gânglio espinal</b> são {{c1::pseudounipolares}}.",
-    "semelhanca": 0.69
+    "semelhanca": 0.72
    },
    {
     "veredito": "aprovado",
     "padroes": [],
-    "card": "<b>Memory</b> {{c2::T-cell}} trafficking <b>Lymph-node</b> homing: {{c1::central memory}} <b>Peripheral-tissue</b> surveillance: {{c1::effector memory}}",
+    "card": "Na <b>neurulação</b>, as {{c2::pregas neurais}} fundem-se na linha mediana para formar o {{c1::tubo neural}}.",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.69
+    "semelhanca": 0.71
    },
    {
     "veredito": "reprovado",
@@ -479,7 +481,7 @@
     "card": "Via eferente visceral: corpo celular Neurônio pré-ganglionar : {{c1::SNC}} Neurônio pós-ganglionar : {{c1::gânglio autônomo}}",
     "davi": "Comando: comando:escrita",
     "depois": "Via eferente visceral — corpos celulares Antes do gânglio : neurônio no {{c1::SNC}} Depois da sinapse ganglionar : neurônio no {{c1::gânglio autônomo}}",
-    "semelhanca": 0.68
+    "semelhanca": 0.71
    }
   ]
  },
@@ -487,7 +489,7 @@
   "key": "cone-implantacao",
   "origem": "Autoral",
   "frente_html": "The axon leaves the cell body at the hillock, which lacks Nissl bodies, and its <b>initial segment</b>, rich in ion channels, is where the {{c1::action potential}} starts",
-  "verso_html": "There the excitatory and inhibitory inputs are summed into a single decision to fire.",
+  "verso_html": "The course calls it the trigger zone, where the inputs are summed into one decision to fire.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
@@ -536,8 +538,8 @@
  {
   "key": "axonio",
   "origem": "Autoral",
-  "frente_html": "Unlike dendrites, the single axon keeps a <b>constant diameter</b> and branches only at its end, the {{c1::telodendron}}",
-  "verso_html": "Motor axons to the foot reach about 1 m.",
+  "frente_html": "Unlike dendrites, the single axon keeps a <b>constant diameter</b> and branches mostly at its end, the {{c1::telodendron}}",
+  "verso_html": "It branches mostly at its end, with a few side collaterals.<br>Motor axons to the foot reach about 1 m.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
@@ -549,17 +551,7 @@
     "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
     "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
     "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
-    "semelhanca": 0.67
-   },
-   {
-    "veredito": "reprovado",
-    "padroes": [
-     "nao-ensina"
-    ],
-    "card": "O neurônio sensitivo do gânglio espinal é {{c1::pseudounipolar}}: um axônio {{c2::periférico}} vem do receptor e um axônio {{c3::central}} entra na medula",
-    "davi": "CARD ruim: melhor uma imagem de um neurônio assim e uma explicação melhor",
-    "depois": "Os <b>neurônios sensitivos do gânglio espinal</b> são {{c1::pseudounipolares}}.",
-    "semelhanca": 0.65
+    "semelhanca": 0.69
    },
    {
     "veredito": "reprovado",
@@ -569,7 +561,17 @@
     "card": "During peristalsis, the circular muscle on the oral side of the bolus {{c1::contracts}} while the segment just aboral to it relaxes",
     "davi": "há a resposta por oposição aqui",
     "depois": "During <b>peristalsis</b>, circular muscle immediately <u>behind the bolus</u> {{c1::<b>contracts</b>}}.",
-    "semelhanca": 0.64
+    "semelhanca": 0.66
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "O neurônio sensitivo do gânglio espinal é {{c1::pseudounipolar}}: um axônio {{c2::periférico}} vem do receptor e um axônio {{c3::central}} entra na medula",
+    "davi": "CARD ruim: melhor uma imagem de um neurônio assim e uma explicação melhor",
+    "depois": "Os <b>neurônios sensitivos do gânglio espinal</b> são {{c1::pseudounipolares}}.",
+    "semelhanca": 0.66
    },
    {
     "veredito": "reprovado",
@@ -579,14 +581,14 @@
     "card": "O quarto ventrículo tem o {{c1::tronco encefálico}} como parede anterior e o {{c1::cerebelo}} como parede posterior",
     "davi": "Comando: comando:escrita",
     "depois": "O quarto ventrículo fica entre o {{c1::tronco encefálico}}, anteriormente, e o {{c1::cerebelo}}, posteriormente.",
-    "semelhanca": 0.63
+    "semelhanca": 0.64
    }
   ]
  },
  {
   "key": "axoplasma",
   "origem": "Autoral",
-  "frente_html": "The axoplasm has no rough reticulum or polyribosomes, so the axon depends on proteins made in the <b>cell body</b> and carried by {{c1::axonal transport}}",
+  "frente_html": "The axoplasm cannot make proteins because it lacks rough reticulum and {{c1::polyribosomes}}, so the axon depends on the <b>cell body</b>",
   "verso_html": "That is why the part of a cut axon separated from the cell body degenerates.",
   "lint": [],
   "figuras": [],
@@ -602,23 +604,11 @@
     "semelhanca": 0.72
    },
    {
-    "veredito": "reprovado",
-    "padroes": [
-     "escrita"
-    ],
-    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
-    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
-    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
-    "semelhanca": 0.72
-   },
-   {
-    "veredito": "reprovado",
-    "padroes": [
-     "nao-ensina"
-    ],
-    "card": "O neurônio sensitivo do gânglio espinal é {{c1::pseudounipolar}}: um axônio {{c2::periférico}} vem do receptor e um axônio {{c3::central}} entra na medula",
-    "davi": "CARD ruim: melhor uma imagem de um neurônio assim e uma explicação melhor",
-    "depois": "Os <b>neurônios sensitivos do gânglio espinal</b> são {{c1::pseudounipolares}}.",
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "In <i>eukaryotes</i>, {{c2::<b>RNA polymerase II</b>}} may be <u>inhibited</u> by {{c1::<b>α-amanitin</b>::toxin}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
     "semelhanca": 0.7
    },
    {
@@ -630,6 +620,16 @@
     "davi": "tipo de card ruim, com ponto e vírgula",
     "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
     "semelhanca": 0.7
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.69
    }
   ]
  },
@@ -735,7 +735,7 @@
   "key": "sinapse-calcio",
   "origem": "Autoral",
   "frente_html": "At a chemical synapse, depolarization of the terminal opens <b>voltage-gated</b> {{c1::calcium}} channels, and that ion's entry triggers exocytosis of the synaptic vesicles",
-  "verso_html": "The neurotransmitter then binds receptors and depolarizes, or hyperpolarizes, the postsynaptic membrane.",
+  "verso_html": "The neurotransmitter then depolarizes the postsynaptic membrane at excitatory synapses, or hyperpolarizes it at inhibitory ones.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
@@ -784,7 +784,7 @@
  {
   "key": "sinapse-tipos",
   "origem": "Autoral",
-  "frente_html": "A <b>synapse</b> is named by its target: axon to dendrite is axodendritic, axon to axon is axoaxonic, and axon to cell body is {{c1::axosomatic}}",
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Synapses</b> by their target:<br><br>Axon to dendrite: {{c1::axodendritic}}<br>Axon to cell body: {{c1::axosomatic}}<br>Axon to axon: {{c1::axoaxonic}}</div>",
   "verso_html": "Electrical synapses, by gap junctions, are rare in mammals.",
   "lint": [],
   "figuras": [],
@@ -817,15 +817,15 @@
     "card": "Via eferente visceral: corpo celular Neurônio pré-ganglionar : {{c1::SNC}} Neurônio pós-ganglionar : {{c1::gânglio autônomo}}",
     "davi": "Comando: comando:escrita",
     "depois": "Via eferente visceral — corpos celulares Antes do gânglio : neurônio no {{c1::SNC}} Depois da sinapse ganglionar : neurônio no {{c1::gânglio autônomo}}",
-    "semelhanca": 0.64
+    "semelhanca": 0.66
    },
    {
     "veredito": "aprovado",
     "padroes": [],
-    "card": "<b>Memory</b> {{c2::T-cell}} trafficking <b>Lymph-node</b> homing: {{c1::central memory}} <b>Peripheral-tissue</b> surveillance: {{c1::effector memory}}",
+    "card": "<b>Antifungals</b> by target: - bind ergosterol: {{c1::<b>polyenes</b>}} - block ergosterol synthesis: {{c1::<b>azoles</b>}} - block β-glucan synthesis: {{c2::<b>echinocandins</b>}} - block nucleic acid synthesis: {{c2::<b>flucytosine</b>}}",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.63
+    "semelhanca": 0.64
    }
   ]
  },
@@ -879,7 +879,7 @@
   "key": "glia-snp-org",
   "origem": "Autoral",
   "frente_html": "<div data-nebli-organizacao=\"true\"><b>Peripheral glia</b> by their job:<br><br>Myelinate one segment of a single axon: {{c1::Schwann cells}}<br>Surround neuron cell bodies in ganglia: {{c1::satellite cells}}</div>",
-  "verso_html": "Glia outnumber neurons about ten to one and, unlike neurons, can still divide.",
+  "verso_html": "Satellite cells are flattened, and Schwann cells also wrap unmyelinated axons without spiraling.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
@@ -928,7 +928,7 @@
  {
   "key": "glia-volume",
   "origem": "Autoral",
-  "frente_html": "In the central nervous system there are about ten glial cells per neuron, yet, being small, they fill only about half of the <b>tissue volume</b>",
+  "frente_html": "In the central nervous system there are about {{c1::ten}} glial cells per neuron, yet, being small, they fill only about half of the <b>tissue volume</b>",
   "verso_html": "In hematoxylin and eosin only their nuclei show, so their shapes need silver stains.",
   "lint": [],
   "figuras": [],
@@ -938,106 +938,11 @@
     "padroes": [
      "escrita"
     ],
-    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
-    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
-    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
-    "semelhanca": 0.68
-   },
-   {
-    "veredito": "reprovado",
-    "padroes": [
-     "escrita"
-    ],
     "card": "O quarto ventrículo tem o {{c1::tronco encefálico}} como parede anterior e o {{c1::cerebelo}} como parede posterior",
     "davi": "Comando: comando:escrita",
     "depois": "O quarto ventrículo fica entre o {{c1::tronco encefálico}}, anteriormente, e o {{c1::cerebelo}}, posteriormente.",
-    "semelhanca": 0.67
+    "semelhanca": 0.73
    },
-   {
-    "veredito": "reprovado",
-    "padroes": [
-     "nao-ensina"
-    ],
-    "card": "O neurônio sensitivo do gânglio espinal é {{c1::pseudounipolar}}: um axônio {{c2::periférico}} vem do receptor e um axônio {{c3::central}} entra na medula",
-    "davi": "CARD ruim: melhor uma imagem de um neurônio assim e uma explicação melhor",
-    "depois": "Os <b>neurônios sensitivos do gânglio espinal</b> são {{c1::pseudounipolares}}.",
-    "semelhanca": 0.67
-   },
-   {
-    "veredito": "reprovado",
-    "padroes": [
-     "escrita"
-    ],
-    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
-    "davi": "card estranho",
-    "depois": null,
-    "semelhanca": 0.67
-   }
-  ]
- },
- {
-  "key": "astrocito-tipos",
-  "origem": "Autoral",
-  "frente_html": "<img src=\"hi09-astrocitos.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Astrocyte 1 has fewer, longer, little-branched processes, typical of <b>white matter</b>, so it is the {{c1::fibrous}} astrocyte",
-  "verso_html": "Astrocyte 2, with many short, branched processes, is protoplasmic, typical of gray matter.",
-  "lint": [],
-  "figuras": [
-   {
-    "arquivo": "hi09-astrocitos.png",
-    "notas_do_plano_com_esta_figura": 1
-   }
-  ],
-  "vizinhos": [
-   {
-    "veredito": "reprovado",
-    "padroes": [
-     "escrita"
-    ],
-    "card": "O quarto ventrículo tem o {{c1::tronco encefálico}} como parede anterior e o {{c1::cerebelo}} como parede posterior",
-    "davi": "Comando: comando:escrita",
-    "depois": "O quarto ventrículo fica entre o {{c1::tronco encefálico}}, anteriormente, e o {{c1::cerebelo}}, posteriormente.",
-    "semelhanca": 0.71
-   },
-   {
-    "veredito": "reprovado",
-    "padroes": [
-     "escrita"
-    ],
-    "card": "Entre as vértebras C2 e T10 , o segmento medular é {{c1::+ 2}} com relação à vértebra",
-    "davi": "Comando: comando:escrita",
-    "depois": "Na regra aproximada entre C2 e T10 , somam-se {{c1::2}} ao número vertebral para estimar o segmento medular.",
-    "semelhanca": 0.71
-   },
-   {
-    "veredito": "reprovado",
-    "padroes": [
-     "escrita"
-    ],
-    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
-    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
-    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
-    "semelhanca": 0.7
-   },
-   {
-    "veredito": "reprovado",
-    "padroes": [
-     "escrita"
-    ],
-    "card": "A vértebra T11–T12 corresponde aos segmentos lombares; L1 , aos {{c2::sacrais}}; L2 , ao {{c2::coccígeo}}",
-    "davi": "Comando: comando:escrita,imagem",
-    "depois": "Regra topográfica aproximada — fim da medula Vértebras T11–T12 : segmentos lombares Vértebra L1 : segmentos {{c2::sacrais}} Vértebra L2 : segmento {{c2::coccígeo}}",
-    "semelhanca": 0.68
-   }
-  ]
- },
- {
-  "key": "astrocito-gfap",
-  "origem": "Autoral",
-  "frente_html": "Star-shaped astrocytes are reinforced by intermediate filaments of glial fibrillary acidic protein, and their <b>vascular feet</b> wrap the {{c1::capillaries}}",
-  "verso_html": "They are thought to pass molecules and ions from blood to neurons.",
-  "lint": [],
-  "figuras": [],
-  "vizinhos": [
    {
     "veredito": "reprovado",
     "padroes": [
@@ -1051,12 +956,47 @@
    {
     "veredito": "reprovado",
     "padroes": [
-     "lacuna-ruim"
+     "nao-ensina"
     ],
-    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
-    "davi": "cloze mt grande, ruim de lembrar",
-    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
-    "semelhanca": 0.7
+    "card": "O neurônio sensitivo do gânglio espinal é {{c1::pseudounipolar}}: um axônio {{c2::periférico}} vem do receptor e um axônio {{c3::central}} entra na medula",
+    "davi": "CARD ruim: melhor uma imagem de um neurônio assim e uma explicação melhor",
+    "depois": "Os <b>neurônios sensitivos do gânglio espinal</b> são {{c1::pseudounipolares}}.",
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Entre as vértebras C2 e T10 , o segmento medular é {{c1::+ 2}} com relação à vértebra",
+    "davi": "Comando: comando:escrita",
+    "depois": "Na regra aproximada entre C2 e T10 , somam-se {{c1::2}} ao número vertebral para estimar o segmento medular.",
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "astrocito-tipos",
+  "origem": "Autoral",
+  "frente_html": "<img src=\"hi09-astrocitos.png\" style=\"width:100%;max-width:850px;height:auto\"><br><div data-nebli-organizacao=\"true\"><b>Astrocytes</b> in silver stain by their processes:<br><br>Astrocyte 1, fewer, longer, little-branched: {{c1::fibrous}}<br>Astrocyte 2, many, short, much branched: {{c1::protoplasmic}}</div>",
+  "verso_html": "Fibrous astrocytes are typical of white matter, protoplasmic ones of gray matter.",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi09-astrocitos.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.68
    },
    {
     "veredito": "aprovado",
@@ -1064,15 +1004,27 @@
     "card": "<b>Cytopathic effect</b> includes altered: - {{c1::shape}} - {{c1::adhesion}} - {{c1::lysis}} - {{c2::membrane fusion}} - {{c2::inclusion bodies}} - {{c2::apoptosis}}",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.7
+    "semelhanca": 0.68
    },
    {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "Wound healing <b>phases</b> by time and event: - <b>platelet</b> plug and fibrin: {{c1::hemostasis}} - <b>neutrophils</b> then macrophages: {{c1::inflammatory}} - <b>fibroblasts</b>, collagen and new capillaries: {{c1::proliferative}} - collagen <b>remodeling</b>: {{c1::maturation}}",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.7
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.68
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Via eferente visceral: corpo celular Neurônio pré-ganglionar : {{c1::SNC}} Neurônio pós-ganglionar : {{c1::gânglio autônomo}}",
+    "davi": "Comando: comando:escrita",
+    "depois": "Via eferente visceral — corpos celulares Antes do gânglio : neurônio no {{c1::SNC}} Depois da sinapse ganglionar : neurônio no {{c1::gânglio autônomo}}",
+    "semelhanca": 0.68
    }
   ]
  },
@@ -1134,7 +1086,7 @@
  {
   "key": "gliose",
   "origem": "Autoral",
-  "frente_html": "Neurons rarely divide, so spaces left by dead neurons in the brain are filled by proliferating astrocytes, a <b>glial scar</b> called {{c1::gliosis}}",
+  "frente_html": "Neurons in the brain {{c1::rarely divide}}, so the spaces of dead neurons are filled by proliferating astrocytes, a <b>scar-forming</b> process called gliosis",
   "verso_html": "Peripheral glia, Schwann and satellite cells, also proliferate well.",
   "lint": [],
   "figuras": [],
@@ -1147,7 +1099,7 @@
     "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
     "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
     "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
-    "semelhanca": 0.71
+    "semelhanca": 0.7
    },
    {
     "veredito": "reprovado",
@@ -1157,12 +1109,12 @@
     "card": "O quarto ventrículo tem o {{c1::tronco encefálico}} como parede anterior e o {{c1::cerebelo}} como parede posterior",
     "davi": "Comando: comando:escrita",
     "depois": "O quarto ventrículo fica entre o {{c1::tronco encefálico}}, anteriormente, e o {{c1::cerebelo}}, posteriormente.",
-    "semelhanca": 0.69
+    "semelhanca": 0.68
    },
    {
     "veredito": "aprovado",
     "padroes": [],
-    "card": "In a <b>healing wound</b>, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it",
+    "card": "Na <b>neurulação</b>, as {{c2::pregas neurais}} fundem-se na linha mediana para formar o {{c1::tubo neural}}.",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
     "semelhanca": 0.68
@@ -1170,12 +1122,12 @@
    {
     "veredito": "reprovado",
     "padroes": [
-     "escrita"
+     "nao-ensina"
     ],
-    "card": "A fissura mediana anterior divide o bulbo ventral em metades simétricas, ladeada pelas {{c1::pirâmides}}",
-    "davi": "Comando: comando:escrita",
-    "depois": "Na face anterior do bulbo , as elevações junto à fissura mediana são as {{c1::pirâmides}}.",
-    "semelhanca": 0.67
+    "card": "O neurônio sensitivo do gânglio espinal é {{c1::pseudounipolar}}: um axônio {{c2::periférico}} vem do receptor e um axônio {{c3::central}} entra na medula",
+    "davi": "CARD ruim: melhor uma imagem de um neurônio assim e uma explicação melhor",
+    "depois": "Os <b>neurônios sensitivos do gânglio espinal</b> são {{c1::pseudounipolares}}.",
+    "semelhanca": 0.68
    }
   ]
  },
@@ -1232,7 +1184,7 @@
  {
   "key": "bhe",
   "origem": "Autoral",
-  "frente_html": "The <b>blood-brain barrier</b> is brain capillary endothelium sealed by {{c1::occluding}} junctions, with a continuous basal lamina and the vascular feet of astrocytes",
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Blood-brain barrier</b> components:<br><br>Capillary endothelium sealed by: {{c1::occluding junctions}}<br>Under the endothelium, continuous: {{c1::basal lamina}}<br>Around it, astrocyte: {{c1::vascular feet}}</div>",
   "verso_html": "It keeps many drugs, metabolites and toxins out of the brain.",
   "lint": [],
   "figuras": [],
@@ -1245,15 +1197,15 @@
     "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
     "davi": "card estranho",
     "depois": null,
-    "semelhanca": 0.75
+    "semelhanca": 0.72
    },
    {
     "veredito": "aprovado",
     "padroes": [],
-    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
+    "card": "Platelet aggregation: <b>Pro-aggregation</b> - {{c2::TXA 2 }} - released by platelets <b>Anti-aggregation</b> - {{c1::PGI 2 }} and {{c1::NO}} - released by endothelial cells",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.72
+    "semelhanca": 0.7
    },
    {
     "veredito": "aprovado",
@@ -1261,25 +1213,22 @@
     "card": "<b>Hepatic sinusoids</b> are {{c1::sinusoidal}} capillaries, allowing plasma macromolecules to reach hepatocytes.",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.71
+    "semelhanca": 0.7
    },
    {
-    "veredito": "reprovado",
-    "padroes": [
-     "escrita",
-     "nao-ensina"
-    ],
-    "card": "The gastric surface epithelium dips into the lamina propria to form the {{c1:: gastric pits }}",
-    "davi": "card estranho não ensina algo",
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.7
+    "semelhanca": 0.69
    }
   ]
  },
  {
   "key": "microglia-nucleo",
   "origem": "Autoral",
-  "frente_html": "In hematoxylin and eosin, microglia are spotted by their small, dark, {{c1::elongated}} nuclei, unlike the round nuclei of the <b>other glia</b>",
+  "frente_html": "In hematoxylin and eosin, microglia are spotted among the <b>other glia</b> by their small, dark nuclei, which are {{c1::elongated}}",
   "verso_html": "When activated they retract their processes and act as antigen-presenting macrophages.",
   "lint": [],
   "figuras": [],
@@ -1305,6 +1254,14 @@
     "semelhanca": 0.71
    },
    {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Multinucleated cells</b> can form by two mechanisms: - Viral fusion: {{c1::syncytium}}. - Macrophage in a granuloma: {{c1::giant cell}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.7
+   },
+   {
     "veredito": "reprovado",
     "padroes": [
      "nao-ensina"
@@ -1313,21 +1270,13 @@
     "davi": "CARD ruim: melhor uma imagem de um neurônio assim e uma explicação melhor",
     "depois": "Os <b>neurônios sensitivos do gânglio espinal</b> são {{c1::pseudounipolares}}.",
     "semelhanca": 0.7
-   },
-   {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "<b>Hepatic sinusoids</b> are {{c1::sinusoidal}} capillaries, allowing plasma macromolecules to reach hepatocytes.",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.69
    }
   ]
  },
  {
   "key": "ependimarias",
   "origem": "Autoral",
-  "frente_html": "Ciliated cuboidal to columnar cells lining the <b>ventricles</b> and the central canal of the spinal cord, which move the cerebrospinal fluid, are the {{c1::ependymal}} cells",
+  "frente_html": "Cuboidal to columnar cells lining the ventricles and the central canal of the spinal cord, the <b>ependymal cells</b>, move the cerebrospinal fluid with their {{c1::cilia}}",
   "verso_html": "The central canal is the lumen of the embryonic neural tube.",
   "lint": [],
   "figuras": [],
@@ -1340,7 +1289,7 @@
     "card": "O quarto ventrículo tem o {{c1::tronco encefálico}} como parede anterior e o {{c1::cerebelo}} como parede posterior",
     "davi": "Comando: comando:escrita",
     "depois": "O quarto ventrículo fica entre o {{c1::tronco encefálico}}, anteriormente, e o {{c1::cerebelo}}, posteriormente.",
-    "semelhanca": 0.74
+    "semelhanca": 0.75
    },
    {
     "veredito": "reprovado",
@@ -1350,7 +1299,15 @@
     "card": "O neurônio sensitivo do gânglio espinal é {{c1::pseudounipolar}}: um axônio {{c2::periférico}} vem do receptor e um axônio {{c3::central}} entra na medula",
     "davi": "CARD ruim: melhor uma imagem de um neurônio assim e uma explicação melhor",
     "depois": "Os <b>neurônios sensitivos do gânglio espinal</b> são {{c1::pseudounipolares}}.",
-    "semelhanca": 0.7
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Na <b>neurulação</b>, as {{c2::pregas neurais}} fundem-se na linha mediana para formar o {{c1::tubo neural}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
    },
    {
     "veredito": "reprovado",
@@ -1360,15 +1317,7 @@
     "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
     "davi": "cloze mt grande, ruim de lembrar",
     "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
-    "semelhanca": 0.7
-   },
-   {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "Na <b>neurulação</b>, as {{c2::pregas neurais}} fundem-se na linha mediana para formar o {{c1::tubo neural}}.",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.69
+    "semelhanca": 0.71
    }
   ]
  },
@@ -1423,48 +1372,47 @@
  {
   "key": "mielina-celulas",
   "origem": "Autoral",
-  "frente_html": "One oligodendrocyte myelinates segments of several axons in the central nervous system, while in <b>nerves</b> each myelin segment of one axon comes from a single {{c1::Schwann cell}}",
-  "verso_html": "P4 marks wrong that Schwann cells myelinate part of the spinal cord.",
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Node of Ranvier</b> by nervous system:<br><br>Central, often covered by processes of: {{c1::astrocytes}}<br>Peripheral, covered by interdigitating Schwann cell processes and their {{c1::basal lamina}}</div>",
+  "verso_html": "In both, the node is the gap between two myelin segments, where the membrane depolarizes.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
    {
-    "veredito": "reprovado",
-    "padroes": [
-     "nao-ensina"
-    ],
-    "card": "O neurônio sensitivo do gânglio espinal é {{c1::pseudounipolar}}: um axônio {{c2::periférico}} vem do receptor e um axônio {{c3::central}} entra na medula",
-    "davi": "CARD ruim: melhor uma imagem de um neurônio assim e uma explicação melhor",
-    "depois": "Os <b>neurônios sensitivos do gânglio espinal</b> são {{c1::pseudounipolares}}.",
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Memory</b> {{c2::T-cell}} trafficking <b>Lymph-node</b> homing: {{c1::central memory}} <b>Peripheral-tissue</b> surveillance: {{c1::effector memory}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
     "semelhanca": 0.7
    },
    {
     "veredito": "reprovado",
     "padroes": [
-     "escrita"
+     "escrita",
+     "nao-ensina"
     ],
-    "card": "Via eferente visceral: corpo celular Neurônio pré-ganglionar : {{c1::SNC}} Neurônio pós-ganglionar : {{c1::gânglio autônomo}}",
-    "davi": "Comando: comando:escrita",
-    "depois": "Via eferente visceral — corpos celulares Antes do gânglio : neurônio no {{c1::SNC}} Depois da sinapse ganglionar : neurônio no {{c1::gânglio autônomo}}",
+    "card": "The gastric surface epithelium dips into the lamina propria to form the {{c1:: gastric pits }}",
+    "davi": "card estranho não ensina algo",
+    "depois": null,
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
     "semelhanca": 0.68
    },
    {
     "veredito": "aprovado",
     "padroes": [],
-    "card": "<b>Autoimmune</b> diseases come from {{c1::adaptive}} immunity, and <b>autoinflammatory</b> diseases from {{c1::innate}} immunity",
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
     "semelhanca": 0.68
-   },
-   {
-    "veredito": "reprovado",
-    "padroes": [
-     "lacuna-ruim"
-    ],
-    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
-    "davi": "cloze mt grande, ruim de lembrar",
-    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
-    "semelhanca": 0.67
    }
   ]
  },
@@ -1472,7 +1420,7 @@
   "key": "mielina-isolante",
   "origem": "Autoral",
   "frente_html": "Myelin is many wrapped layers of a membrane rich in {{c1::lipids}}, so it insulates the axon and is <b>dissolved</b> in routine slides, leaving empty spaces",
-  "verso_html": "Its thickness grows with axon diameter but is constant along one axon.",
+  "verso_html": "Its proteins include myelin basic protein, with protein zero (P0) in nerves and proteolipid protein (PLP) in the brain and cord.<br>Its thickness grows with axon diameter but is constant along one axon.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
@@ -1576,10 +1524,60 @@
   ]
  },
  {
+  "key": "mesaxonio",
+  "origem": "Autoral",
+  "frente_html": "The paired membranes that link the axon to the surface of its <b>Schwann cell</b>, inner and outer, form the {{c1::mesaxon}}",
+  "verso_html": "Every fiber has one, myelinated or not.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "O neurônio sensitivo do gânglio espinal é {{c1::pseudounipolar}}: um axônio {{c2::periférico}} vem do receptor e um axônio {{c3::central}} entra na medula",
+    "davi": "CARD ruim: melhor uma imagem de um neurônio assim e uma explicação melhor",
+    "depois": "Os <b>neurônios sensitivos do gânglio espinal</b> são {{c1::pseudounipolares}}.",
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Via eferente visceral: corpo celular Neurônio pré-ganglionar : {{c1::SNC}} Neurônio pós-ganglionar : {{c1::gânglio autônomo}}",
+    "davi": "Comando: comando:escrita",
+    "depois": "Via eferente visceral — corpos celulares Antes do gânglio : neurônio no {{c1::SNC}} Depois da sinapse ganglionar : neurônio no {{c1::gânglio autônomo}}",
+    "semelhanca": 0.72
+   }
+  ]
+ },
+ {
   "key": "saltatoria",
   "origem": "Autoral",
-  "frente_html": "Myelin is interrupted at the <b>nodes of Ranvier</b>, where alone the membrane depolarizes, so the impulse jumps between them in fast {{c1::saltatory}} conduction",
-  "verso_html": "Without myelin conduction is continuous along the whole axon, and slower.",
+  "frente_html": "Myelin is interrupted at the <b>nodes of Ranvier</b>, so the impulse jumps between them, while in unmyelinated axons conduction is slow and {{c1::continuous}}",
+  "verso_html": "Only the nodes depolarize in myelinated fibers, which makes them fast.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
@@ -1591,7 +1589,7 @@
     "card": "O quarto ventrículo tem o {{c1::tronco encefálico}} como parede anterior e o {{c1::cerebelo}} como parede posterior",
     "davi": "Comando: comando:escrita",
     "depois": "O quarto ventrículo fica entre o {{c1::tronco encefálico}}, anteriormente, e o {{c1::cerebelo}}, posteriormente.",
-    "semelhanca": 0.7
+    "semelhanca": 0.71
    },
    {
     "veredito": "reprovado",
@@ -1601,17 +1599,17 @@
     "card": "O neurônio sensitivo do gânglio espinal é {{c1::pseudounipolar}}: um axônio {{c2::periférico}} vem do receptor e um axônio {{c3::central}} entra na medula",
     "davi": "CARD ruim: melhor uma imagem de um neurônio assim e uma explicação melhor",
     "depois": "Os <b>neurônios sensitivos do gânglio espinal</b> são {{c1::pseudounipolares}}.",
-    "semelhanca": 0.69
+    "semelhanca": 0.7
    },
    {
     "veredito": "reprovado",
     "padroes": [
      "escrita"
     ],
-    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
-    "davi": "card estranho",
-    "depois": null,
-    "semelhanca": 0.68
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.69
    },
    {
     "veredito": "reprovado",
@@ -1628,7 +1626,7 @@
  {
   "key": "amielinica",
   "origem": "Autoral",
-  "frente_html": "In unmyelinated fibers several thin axons sit in folds of one <b>Schwann cell</b> with no spiral wrapping, so they have no {{c1::nodes of Ranvier}}",
+  "frente_html": "In unmyelinated fibers one <b>Schwann cell</b> holds several thin axons in folds with no spiral wrapping, so their sheath has no interruptions, the {{c1::nodes of Ranvier}}",
   "verso_html": "The thicker the axon, the more turns of wrapping it gets.",
   "lint": [],
   "figuras": [],
@@ -1636,12 +1634,12 @@
    {
     "veredito": "reprovado",
     "padroes": [
-     "nao-ensina"
+     "lacuna-ruim"
     ],
-    "card": "O neurônio sensitivo do gânglio espinal é {{c1::pseudounipolar}}: um axônio {{c2::periférico}} vem do receptor e um axônio {{c3::central}} entra na medula",
-    "davi": "CARD ruim: melhor uma imagem de um neurônio assim e uma explicação melhor",
-    "depois": "Os <b>neurônios sensitivos do gânglio espinal</b> são {{c1::pseudounipolares}}.",
-    "semelhanca": 0.72
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.69
    },
    {
     "veredito": "reprovado",
@@ -1651,25 +1649,27 @@
     "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
     "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
     "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
-    "semelhanca": 0.72
+    "semelhanca": 0.69
    },
    {
     "veredito": "reprovado",
     "padroes": [
-     "lacuna-ruim"
+     "nao-ensina"
     ],
-    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
-    "davi": "cloze mt grande, ruim de lembrar",
-    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
-    "semelhanca": 0.71
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.68
    },
    {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "Na <b>neurulação</b>, as {{c2::pregas neurais}} fundem-se na linha mediana para formar o {{c1::tubo neural}}.",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.71
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "O neurônio sensitivo do gânglio espinal é {{c1::pseudounipolar}}: um axônio {{c2::periférico}} vem do receptor e um axônio {{c3::central}} entra na medula",
+    "davi": "CARD ruim: melhor uma imagem de um neurônio assim e uma explicação melhor",
+    "depois": "Os <b>neurônios sensitivos do gânglio espinal</b> são {{c1::pseudounipolares}}.",
+    "semelhanca": 0.68
    }
   ]
  },
@@ -1775,7 +1775,7 @@
   "key": "substancias-org",
   "origem": "Autoral",
   "frente_html": "<div data-nebli-organizacao=\"true\"><b>Central nervous tissue</b> in hematoxylin and eosin:<br><br>Large cells with pale nuclei and big nucleoli, a dotted look: {{c1::gray matter}}<br>Only small glial nuclei in a fibrous, holey background: {{c1::white matter}}</div>",
-  "verso_html": "White matter is pale because of myelin, and has no neuron cell bodies.",
+  "verso_html": "White matter is pale because of myelin and has no neuron cell bodies.<br>In the brain neurons cluster in nuclei and axons run in tracts, outside it in ganglia and nerves.",
   "lint": [
    "frente com 31 palavras"
   ],
@@ -1825,7 +1825,7 @@
   "key": "cortex-cerebral",
   "origem": "Autoral",
   "frente_html": "The <b>cerebral cortex</b> is gray matter arranged in {{c1::six}} layers, and the cerebellar cortex in three",
-  "verso_html": "Its neurons integrate sensory input and start voluntary movement.",
+  "verso_html": "From outside in: molecular, external granular, external pyramidal, internal granular, internal pyramidal and fusiform layers.<br>The cerebellum controls balance and coordination of movement.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
@@ -1979,21 +1979,11 @@
  {
   "key": "purkinje",
   "origem": "Autoral",
-  "frente_html": "Purkinje cells, large neurons with a <b>fan of dendrites</b> in the molecular layer, each receiving up to 200,000 synapses, {{c1::integrate}} the signals of the cerebellum",
+  "frente_html": "Each Purkinje cell receives up to {{c1::200,000}} synapses on its <b>fan of dendrites</b> in the molecular layer, so it integrates the signals of the cerebellum",
   "verso_html": "The granular layer neurons, the smallest in the body, relay incoming signals to them.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
-   {
-    "veredito": "reprovado",
-    "padroes": [
-     "nao-ensina"
-    ],
-    "card": "O neurônio sensitivo do gânglio espinal é {{c1::pseudounipolar}}: um axônio {{c2::periférico}} vem do receptor e um axônio {{c3::central}} entra na medula",
-    "davi": "CARD ruim: melhor uma imagem de um neurônio assim e uma explicação melhor",
-    "depois": "Os <b>neurônios sensitivos do gânglio espinal</b> são {{c1::pseudounipolares}}.",
-    "semelhanca": 0.72
-   },
    {
     "veredito": "reprovado",
     "padroes": [
@@ -2009,43 +1999,41 @@
     "padroes": [
      "escrita"
     ],
-    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
-    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
-    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
-    "semelhanca": 0.71
+    "card": "O quarto ventrículo tem o {{c1::tronco encefálico}} como parede anterior e o {{c1::cerebelo}} como parede posterior",
+    "davi": "Comando: comando:escrita",
+    "depois": "O quarto ventrículo fica entre o {{c1::tronco encefálico}}, anteriormente, e o {{c1::cerebelo}}, posteriormente.",
+    "semelhanca": 0.7
    },
    {
     "veredito": "reprovado",
     "padroes": [
      "escrita"
     ],
-    "card": "O quarto ventrículo tem o {{c1::tronco encefálico}} como parede anterior e o {{c1::cerebelo}} como parede posterior",
-    "davi": "Comando: comando:escrita",
-    "depois": "O quarto ventrículo fica entre o {{c1::tronco encefálico}}, anteriormente, e o {{c1::cerebelo}}, posteriormente.",
-    "semelhanca": 0.71
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "O neurônio sensitivo do gânglio espinal é {{c1::pseudounipolar}}: um axônio {{c2::periférico}} vem do receptor e um axônio {{c3::central}} entra na medula",
+    "davi": "CARD ruim: melhor uma imagem de um neurônio assim e uma explicação melhor",
+    "depois": "Os <b>neurônios sensitivos do gânglio espinal</b> são {{c1::pseudounipolares}}.",
+    "semelhanca": 0.69
    }
   ]
  },
  {
   "key": "medula-invertida",
   "origem": "Autoral",
-  "frente_html": "In the spinal cord the gray matter lies {{c1::inside}}, in the shape of a letter H (H, the outline of the cut), and the white matter outside, the reverse of the <b>brain and cerebellum</b>",
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Spinal cord</b> in cross section, the reverse of the brain:<br><br>Inside, H-shaped, with neuron cell bodies: {{c1::gray}} matter<br>Outside, only fibers: {{c1::white}} matter</div>",
   "verso_html": "The crossbar of the H holds the central canal.",
-  "lint": [
-   "frente com 34 palavras"
-  ],
+  "lint": [],
   "figuras": [],
   "vizinhos": [
-   {
-    "veredito": "reprovado",
-    "padroes": [
-     "escrita"
-    ],
-    "card": "O quarto ventrículo tem o {{c1::tronco encefálico}} como parede anterior e o {{c1::cerebelo}} como parede posterior",
-    "davi": "Comando: comando:escrita",
-    "depois": "O quarto ventrículo fica entre o {{c1::tronco encefálico}}, anteriormente, e o {{c1::cerebelo}}, posteriormente.",
-    "semelhanca": 0.74
-   },
    {
     "veredito": "reprovado",
     "padroes": [
@@ -2061,9 +2049,9 @@
     "padroes": [
      "escrita"
     ],
-    "card": "O forame {{c1::intervertebral}}, lateral, dá saída ao nervo espinal; o forame {{c2::vertebral}}, central, aloja a medula",
+    "card": "O quarto ventrículo tem o {{c1::tronco encefálico}} como parede anterior e o {{c1::cerebelo}} como parede posterior",
     "davi": "Comando: comando:escrita",
-    "depois": "O nervo espinal sai pelo forame {{c1::intervertebral}}; a medula ocupa o canal formado pelos forames {{c2::vertebrais}}.",
+    "depois": "O quarto ventrículo fica entre o {{c1::tronco encefálico}}, anteriormente, e o {{c1::cerebelo}}, posteriormente.",
     "semelhanca": 0.71
    },
    {
@@ -2071,9 +2059,17 @@
     "padroes": [
      "escrita"
     ],
-    "card": "A vértebra T11–T12 corresponde aos segmentos lombares; L1 , aos {{c2::sacrais}}; L2 , ao {{c2::coccígeo}}",
-    "davi": "Comando: comando:escrita,imagem",
-    "depois": "Regra topográfica aproximada — fim da medula Vértebras T11–T12 : segmentos lombares Vértebra L1 : segmentos {{c2::sacrais}} Vértebra L2 : segmento {{c2::coccígeo}}",
+    "card": "O forame {{c1::intervertebral}}, lateral, dá saída ao nervo espinal; o forame {{c2::vertebral}}, central, aloja a medula",
+    "davi": "Comando: comando:escrita",
+    "depois": "O nervo espinal sai pelo forame {{c1::intervertebral}}; a medula ocupa o canal formado pelos forames {{c2::vertebrais}}.",
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Na <b>neurulação</b>, as {{c2::pregas neurais}} fundem-se na linha mediana para formar o {{c1::tubo neural}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
     "semelhanca": 0.69
    }
   ]
@@ -2129,10 +2125,10 @@
  {
   "key": "meninges",
   "origem": "Autoral",
-  "frente_html": "From outside in, the meninges are the dura mater, the arachnoid and the {{c1::pia mater}}, the one that clings to the <b>nervous tissue</b>",
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Meninges</b> from outside in:<br><br>Dense connective tissue joined to the skull periosteum: {{c1::dura mater}}<br>Membrane with trabeculae over the fluid-filled space: {{c1::arachnoid}}<br>Delicate and vascular, clinging to the nervous tissue: {{c1::pia mater}}</div>",
   "verso_html": "Cerebrospinal fluid fills the subarachnoid space, a fluid cushion against trauma.",
   "lint": [
-   "raiz da resposta aparece na frente: \"mater\""
+   "frente com 32 palavras"
   ],
   "figuras": [],
   "vizinhos": [
@@ -2144,6 +2140,16 @@
     "card": "O quarto ventrículo tem o {{c1::tronco encefálico}} como parede anterior e o {{c1::cerebelo}} como parede posterior",
     "davi": "Comando: comando:escrita",
     "depois": "O quarto ventrículo fica entre o {{c1::tronco encefálico}}, anteriormente, e o {{c1::cerebelo}}, posteriormente.",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
     "semelhanca": 0.7
    },
    {
@@ -2151,37 +2157,27 @@
     "padroes": [
      "escrita"
     ],
-    "card": "Não confundir: o pedúnculo {{c1::cerebral}} é a parte ventral do mesencéfalo; os pedúnculos {{c1::cerebelares}} ligam o tronco ao cerebelo",
-    "davi": "Comando: comando:escrita",
-    "depois": "Pedúnculos — estruturas diferentes Feixe ventral do mesencéfalo : pedúnculo {{c1::cerebral}} Conexões entre tronco e cerebelo : pedúnculos {{c1::cerebelares}}",
-    "semelhanca": 0.68
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.69
    },
    {
     "veredito": "reprovado",
     "padroes": [
      "escrita"
     ],
-    "card": "O forame {{c1::intervertebral}}, lateral, dá saída ao nervo espinal; o forame {{c2::vertebral}}, central, aloja a medula",
+    "card": "Entre as vértebras C2 e T10 , o segmento medular é {{c1::+ 2}} com relação à vértebra",
     "davi": "Comando: comando:escrita",
-    "depois": "O nervo espinal sai pelo forame {{c1::intervertebral}}; a medula ocupa o canal formado pelos forames {{c2::vertebrais}}.",
-    "semelhanca": 0.67
-   },
-   {
-    "veredito": "reprovado",
-    "padroes": [
-     "escrita"
-    ],
-    "card": "A fissura mediana anterior divide o bulbo ventral em metades simétricas, ladeada pelas {{c1::pirâmides}}",
-    "davi": "Comando: comando:escrita",
-    "depois": "Na face anterior do bulbo , as elevações junto à fissura mediana são as {{c1::pirâmides}}.",
-    "semelhanca": 0.66
+    "depois": "Na regra aproximada entre C2 e T10 , somam-se {{c1::2}} ao número vertebral para estimar o segmento medular.",
+    "semelhanca": 0.69
    }
   ]
  },
  {
   "key": "liquor",
   "origem": "Autoral",
-  "frente_html": "<img src=\"hi09-plexo.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Folds of pia mater with dilated capillaries (CS, blood capillaries) covered by a simple cuboidal epithelium form the {{c1::choroid plexus}}, which secretes the <b>cerebrospinal fluid</b>",
+  "frente_html": "<img src=\"hi09-plexo.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Folds of pia mater with dilated blood capillaries (labeled CS in the figure) covered by a simple cuboidal epithelium form the {{c1::choroid plexus}}, which secretes the <b>cerebrospinal fluid</b>",
   "verso_html": "The fluid returns to the blood through arachnoid villi into the venous sinuses.",
   "lint": [
    "sigla sem nome por extenso no card: CS"
@@ -2208,36 +2204,38 @@
     "padroes": [
      "escrita"
     ],
-    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
-    "davi": "card estranho",
-    "depois": null,
-    "semelhanca": 0.73
-   },
-   {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "<b>Hepatic sinusoids</b> are {{c1::sinusoidal}} capillaries, allowing plasma macromolecules to reach hepatocytes.",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
+    "card": "Não confundir: o pedúnculo {{c1::cerebral}} é a parte ventral do mesencéfalo; os pedúnculos {{c1::cerebelares}} ligam o tronco ao cerebelo",
+    "davi": "Comando: comando:escrita",
+    "depois": "Pedúnculos — estruturas diferentes Feixe ventral do mesencéfalo : pedúnculo {{c1::cerebral}} Conexões entre tronco e cerebelo : pedúnculos {{c1::cerebelares}}",
     "semelhanca": 0.73
    },
    {
     "veredito": "reprovado",
     "padroes": [
-     "precisao"
+     "escrita"
     ],
-    "card": "Mucus is secreted into the GI tract via {{c1:: Brunner }} glands in the duodenum",
-    "davi": "card dá a impressão de que é só assim o que é errado há outras formas de secretar muco",
-    "depois": "In the duodenum, <u>submucosal</u> {{c1::<b>Brunner</b>}} glands secrete alkaline mucus that neutralizes gastric acid",
-    "semelhanca": 0.73
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.72
    }
   ]
  },
  {
   "key": "fibra-nervosa",
   "origem": "Autoral",
-  "frente_html": "A nerve fiber is an axon with its <b>sheaths</b>, and in the central nervous system the enveloping cell is the {{c1::oligodendrocyte}}",
-  "verso_html": "In peripheral nerves it is the Schwann cell.",
+  "frente_html": "A nerve fiber is an axon with its enveloping {{c1::sheaths}}, made by <b>oligodendrocytes</b> in the brain and cord and by Schwann cells in nerves",
+  "verso_html": "A single fold of the enveloping cell wraps thin axons, and a spiral of folds, the myelin sheath, wraps thick ones.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
@@ -2249,27 +2247,7 @@
     "card": "O neurônio sensitivo do gânglio espinal é {{c1::pseudounipolar}}: um axônio {{c2::periférico}} vem do receptor e um axônio {{c3::central}} entra na medula",
     "davi": "CARD ruim: melhor uma imagem de um neurônio assim e uma explicação melhor",
     "depois": "Os <b>neurônios sensitivos do gânglio espinal</b> são {{c1::pseudounipolares}}.",
-    "semelhanca": 0.75
-   },
-   {
-    "veredito": "reprovado",
-    "padroes": [
-     "escrita"
-    ],
-    "card": "Via eferente visceral: corpo celular Neurônio pré-ganglionar : {{c1::SNC}} Neurônio pós-ganglionar : {{c1::gânglio autônomo}}",
-    "davi": "Comando: comando:escrita",
-    "depois": "Via eferente visceral — corpos celulares Antes do gânglio : neurônio no {{c1::SNC}} Depois da sinapse ganglionar : neurônio no {{c1::gânglio autônomo}}",
     "semelhanca": 0.71
-   },
-   {
-    "veredito": "reprovado",
-    "padroes": [
-     "escrita"
-    ],
-    "card": "O quarto ventrículo tem o {{c1::tronco encefálico}} como parede anterior e o {{c1::cerebelo}} como parede posterior",
-    "davi": "Comando: comando:escrita",
-    "depois": "O quarto ventrículo fica entre o {{c1::tronco encefálico}}, anteriormente, e o {{c1::cerebelo}}, posteriormente.",
-    "semelhanca": 0.7
    },
    {
     "veredito": "reprovado",
@@ -2279,7 +2257,25 @@
     "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
     "davi": "faltou falar que era sobre embrio",
     "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
-    "semelhanca": 0.7
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Via eferente visceral: corpo celular Neurônio pré-ganglionar : {{c1::SNC}} Neurônio pós-ganglionar : {{c1::gânglio autônomo}}",
+    "davi": "Comando: comando:escrita",
+    "depois": "Via eferente visceral — corpos celulares Antes do gânglio : neurônio no {{c1::SNC}} Depois da sinapse ganglionar : neurônio no {{c1::gânglio autônomo}}",
+    "semelhanca": 0.68
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Na <b>neurulação</b>, as {{c2::pregas neurais}} fundem-se na linha mediana para formar o {{c1::tubo neural}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.67
    }
   ]
  },
@@ -2382,7 +2378,7 @@
  {
   "key": "nervo-misto",
   "origem": "Autoral",
-  "frente_html": "Most nerves carry both afferent and efferent fibers, myelinated and unmyelinated, and are therefore called {{c1::mixed}} <b>nerves</b>",
+  "frente_html": "Most nerves are called <b>mixed</b> because they carry both {{c1::afferent}} and {{c1::efferent}} fibers, myelinated and unmyelinated",
   "verso_html": "Nerves are whitish because of their myelin and collagen.",
   "lint": [],
   "figuras": [],
@@ -2396,16 +2392,6 @@
     "davi": "Comando: comando:escrita",
     "depois": "O quarto ventrículo fica entre o {{c1::tronco encefálico}}, anteriormente, e o {{c1::cerebelo}}, posteriormente.",
     "semelhanca": 0.72
-   },
-   {
-    "veredito": "reprovado",
-    "padroes": [
-     "escrita"
-    ],
-    "card": "Via eferente visceral: corpo celular Neurônio pré-ganglionar : {{c1::SNC}} Neurônio pós-ganglionar : {{c1::gânglio autônomo}}",
-    "davi": "Comando: comando:escrita",
-    "depois": "Via eferente visceral — corpos celulares Antes do gânglio : neurônio no {{c1::SNC}} Depois da sinapse ganglionar : neurônio no {{c1::gânglio autônomo}}",
-    "semelhanca": 0.71
    },
    {
     "veredito": "reprovado",
@@ -2426,13 +2412,23 @@
     "davi": "Comando: comando:escrita",
     "depois": "Pedúnculos — estruturas diferentes Feixe ventral do mesencéfalo : pedúnculo {{c1::cerebral}} Conexões entre tronco e cerebelo : pedúnculos {{c1::cerebelares}}",
     "semelhanca": 0.69
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Via eferente visceral: corpo celular Neurônio pré-ganglionar : {{c1::SNC}} Neurônio pós-ganglionar : {{c1::gânglio autônomo}}",
+    "davi": "Comando: comando:escrita",
+    "depois": "Via eferente visceral — corpos celulares Antes do gânglio : neurônio no {{c1::SNC}} Depois da sinapse ganglionar : neurônio no {{c1::gânglio autônomo}}",
+    "semelhanca": 0.69
    }
   ]
  },
  {
   "key": "nervo-longitudinal",
   "origem": "Autoral",
-  "frente_html": "In a longitudinal section a myelinated nerve looks <b>lace-like</b>, because the myelin dissolved, and can be mistaken for smooth muscle or {{c1::dense}} regular connective tissue",
+  "frente_html": "In a longitudinal section a myelinated nerve looks <b>lace-like</b> because its myelin dissolved, and can be mistaken for {{c1::smooth muscle}} or {{c1::dense regular connective}} tissue",
   "verso_html": "Nodes of Ranvier show as narrowings between two Schwann cells.",
   "lint": [],
   "figuras": [],
@@ -2458,23 +2454,21 @@
     "semelhanca": 0.68
    },
    {
-    "veredito": "reprovado",
-    "padroes": [
-     "escrita"
-    ],
-    "card": "Entre as vértebras C2 e T10 , o segmento medular é {{c1::+ 2}} com relação à vértebra",
-    "davi": "Comando: comando:escrita",
-    "depois": "Na regra aproximada entre C2 e T10 , somam-se {{c1::2}} ao número vertebral para estimar o segmento medular.",
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
     "semelhanca": 0.68
    },
    {
     "veredito": "reprovado",
     "padroes": [
-     "resposta-visivel"
+     "lacuna-ruim"
     ],
-    "card": "During peristalsis, the circular muscle on the oral side of the bolus {{c1::contracts}} while the segment just aboral to it relaxes",
-    "davi": "há a resposta por oposição aqui",
-    "depois": "During <b>peristalsis</b>, circular muscle immediately <u>behind the bolus</u> {{c1::<b>contracts</b>}}.",
+    "card": "This is a magnified image of {{c1::antral/pyloric stomach}}",
+    "davi": "cloze com mt info, tem que ser específico pra decorar melhor",
+    "depois": "This is a <b>magnified image</b> of {{c1::pylorus}}",
     "semelhanca": 0.68
    }
   ]
@@ -2843,8 +2837,8 @@
  {
   "key": "terminacoes",
   "origem": "Autoral",
-  "frente_html": "Nerve endings are either sensory, acting as {{c1::receptors}}, or <b>motor</b>, such as the endings on muscle fibers",
-  "verso_html": "Sensory endings start the afferent path and motor endings close the efferent one.",
+  "frente_html": "Nerve endings are either sensory receptors or <b>effector endings</b> on muscle fibers, the {{c1::motor end plates}}",
+  "verso_html": "Sensory endings start the afferent path, motor endings close the efferent one.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
@@ -2856,7 +2850,7 @@
     "card": "O neurônio sensitivo do gânglio espinal é {{c1::pseudounipolar}}: um axônio {{c2::periférico}} vem do receptor e um axônio {{c3::central}} entra na medula",
     "davi": "CARD ruim: melhor uma imagem de um neurônio assim e uma explicação melhor",
     "depois": "Os <b>neurônios sensitivos do gânglio espinal</b> são {{c1::pseudounipolares}}.",
-    "semelhanca": 0.72
+    "semelhanca": 0.74
    },
    {
     "veredito": "reprovado",
@@ -2876,17 +2870,17 @@
     "card": "During peristalsis, the circular muscle on the oral side of the bolus {{c1::contracts}} while the segment just aboral to it relaxes",
     "davi": "há a resposta por oposição aqui",
     "depois": "During <b>peristalsis</b>, circular muscle immediately <u>behind the bolus</u> {{c1::<b>contracts</b>}}.",
-    "semelhanca": 0.69
+    "semelhanca": 0.7
    },
    {
     "veredito": "reprovado",
     "padroes": [
-     "nao-ensina"
+     "contexto-sigla"
     ],
-    "card": "Pepsinogen is secreted in response to {{c1:: vagal stimulation }} and {{c2:: local H + }}",
-    "davi": "esse comentário do tab com 1, 2 3 e 4 não gostei dá para achar formas melhores de explicar com storytelling",
-    "depois": null,
-    "semelhanca": 0.66
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.67
    }
   ]
  }

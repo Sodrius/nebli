@@ -1,0 +1,2656 @@
+{
+ "revisor": {
+  "identidade": "claude-sonnet-5-5 (subagente revisor único, config/revisor-unico.md e config/revisor-autorais.md)",
+  "execucao": "2026-11-20 01:12 revisor-unico-hi09-20261120"
+ },
+ "plan_hash_revisado": "7f3dd10033469b90",
+ "completude": [
+  {
+   "item": "L1",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L2",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L3",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L4",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L5",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L6",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L7",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L8",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L9",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L9b",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L10",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L11",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L12",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L13",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L14",
+   "veredito": "ok",
+   "o_que_falta": "Segunda passada: sem figura nas fontes nem IO do Kenhub; o motivo escrito (aceito) precisa constar no relato.",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L15",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L15b",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L16",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L17",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L18",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L19",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L19b",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L20",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L21",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L22",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p3",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p4",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p5",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p6",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p7",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p8",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p10",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p11",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p12",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p13",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p14",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p15",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p16",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p17",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p18",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p20",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p21",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p22",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p23",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p24",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p25",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p27",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p28",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p29",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p30",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p1",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p2",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p3",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p4",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p5",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p6",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p7",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p8",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p9",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p10",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p11",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F5p1",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F5p2",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F5p3",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F5p4",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F44p15",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F44p16",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F44p17",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F44p18",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F44p19",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F44p20",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F44p21",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F44p22",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F44p23",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F44p24",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F44p25",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F44p26",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F44p27",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F27p1",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F27p2",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F27p3",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F27p4",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F27p5",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F27p6",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F27p7",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F16p2",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F17p6",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F17p8",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F17p11",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F17p15",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F18p1",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F18p3",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F18p6",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F18p8",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F18p11",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F20p7",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F20p8",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F20p9",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F20p10",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F21p143",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F21p144",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F21p145",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F21p146",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F21p147",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F21p148",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F21p149",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F21p150",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F21p151",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F21p152",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F21p153",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F21p154",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F21p155",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F21p156",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F21p157",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F21p158",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F21p159",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F21p160",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F21p161",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F21p162",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F21p163",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F21p164",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F41p170",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F41p171",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F41p173",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F41p174",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F41p175",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F41p176",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F41p177",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F41p178",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F41p179",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F41p180",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F41p181",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F41p182",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F41p184",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F41p185",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F41p186",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F41p187",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F41p188",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F41p189",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F41p193",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  }
+ ],
+ "cards": [
+  {
+   "key": "snc-snp",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: ok. O verso passou a trazer as funções do sistema nervoso (L1 coberto). A frente não mudou.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "b0ebf78ba28ba2b2e7a6972d839b20591bb070682220591d32cccd654d410d0f",
+    "clareza": "Contexto (SNC contra SNP), ação (formar) e alvo (o terceiro componente) estão concretos; o card funciona sozinho daqui a meses e a frente não traz sigla.",
+    "lacunas": [
+     {
+      "resposta": "ganglia",
+      "pista": "The brain and spinal cord form the central nervous system, while nerves, nerve endings and",
+      "alternativa": "nerves",
+      "porque_nao": "Nerves já está escrito na frente ao lado de nerve endings, então a peça que falta é o gânglio (Junqueira p. 186 lista nervos, gânglios e terminações); nerves não pode ser a resposta porque já está visível."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "peripheral",
+       "funcao": "Contrasta com 'central' da primeira oração e delimita o sistema que a lacuna completa; sem ele as duas metades da frase se misturam."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "glia-origem",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: ok. O verso passou a trazer neuroblasto e glioblasto (L2 coberto, na medida em que o slide 2 pede); a frente não mudou.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "a19dfbbe6cec1d22ed5d0106f423384be82fb6404dc5a84cb1517786e1eaa207",
+    "clareza": "Contexto (origem embrionária da glia), contraste (micróglia como exceção) e razão (é macrófago) estão visíveis; o alvo é um folheto, resposta única.",
+    "lacunas": [
+     {
+      "resposta": "mesoderm",
+      "pista": "as they are macrophages",
+      "alternativa": "mesenchyme",
+      "porque_nao": "Mesenchyme é o mesmo tecido embrionário em outra palavra (o slide 2 desenha células mesenquimais gerando a micróglia), e bone marrow é a origem dos precursores, que o verso diz; o contraste com neural tube e crest pede o folheto embrionário, e só mesoderm responde a isso."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "neural tube",
+       "funcao": "Fixa a origem comum de neurônios e glia (tubo e crista neural) para a lacuna cobrar a exceção; é o contraste que faz 'mesoderm' ser o dado a lembrar."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "tipos-org",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Julgado ok como organizador (T4): três tipos por critério visível, c1 nos três, grupo real da aula. Ressalva leve: a linha do bipolar lista retina e mucosa olfatória, mas bipolares estão também nos gânglios coclear e vestibular (verso); não vale reprovar, pois o verso cobre.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "d2831e78be71d2e6e4e8106be3b27b65d40dc001dcfa103eb16e623c97d32a53",
+    "clareza": "O título dá o critério (prolongamentos), cada linha traz a forma e o local típico, e as três respostas são tipos distintos; recupera o conjunto sem precisar do verso.",
+    "lacunas": [
+     {
+      "resposta": "multipolar",
+      "pista": "Many dendrites and one axon, most neurons:",
+      "alternativa": "pseudounipolar",
+      "porque_nao": "Pseudounipolar tem um único prolongamento que se divide em dois, e a linha fala de muitos dendritos, o que só o multipolar tem (Junqueira p. 171)."
+     },
+     {
+      "resposta": "bipolar",
+      "pista": "One dendrite and one axon, retina and olfactory mucosa:",
+      "alternativa": "unipolar",
+      "porque_nao": "O resumo da monitoria chama de unipolares as células da retina e da mucosa olfatória, mas slides, livro e laminário dão bipolares, e a linha descreve dendrito e axônio separados, o que um prolongamento único exclui."
+     },
+     {
+      "resposta": "pseudounipolar",
+      "pista": "One process that splits in two, sensory ganglia:",
+      "alternativa": "unipolar",
+      "porque_nao": "Unipolar teria um prolongamento sem divisão; 'splits in two' em gânglios sensitivos é a definição do pseudounipolar (slide 3, Junqueira p. 171)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Neuron types",
+       "funcao": "Nomeia o eixo do organizador (número de prolongamentos) para as três linhas serem lidas como um conjunto; é título, único negrito do card."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "pseudounipolar",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: ok. A lacuna agora é o corpo celular que o sinal não atravessa (Junqueira p. 171); 'ganglion' em negrito situa o neurônio, e o verso traz o desenvolvimento bipolar e a entrada dorsal (F41p171 coberto).",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "18b5a8b5ab0482db59b0814a271b2dbe9017bfa675ae431b020a144123868c3c",
+    "clareza": "Contexto (neurônio sensitivo pseudounipolar de gânglio), trajeto (ramo periférico para o central) e alvo (o corpo celular não atravessado) estão concretos; o verso explica a origem bipolar.",
+    "lacunas": [
+     {
+      "resposta": "cell body",
+      "pista": "passes into the central branch without crossing the",
+      "alternativa": "ganglion",
+      "porque_nao": "Ganglion já está na frase (o neurônio está num gânglio); o sinal passa pelo gânglio, e o que ele não cruza é o corpo celular, segundo Junqueira p. 171."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "ganglion",
+       "funcao": "Situa o neurônio no gânglio sensitivo, contexto que localiza o corpo celular; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "funcao-org",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: ok. O verso agora diz corno ventral e que o corpo celular dos interneurônios fica sempre no SNC.",
+   "padroes": [
+    "verso"
+   ],
+   "revisao_feedback": {
+    "sha256": "404b0bf2239d1747a84b802a25f6184ad1bf98bd6a7d66dc462dbb40fed59555",
+    "clareza": "O título dá o critério (função), cada linha descreve o papel na via e a resposta é um tipo distinto; o verso corrigido liga função a forma e a local do corpo celular.",
+    "lacunas": [
+     {
+      "resposta": "sensory",
+      "pista": "Carry stimuli toward the brain and cord:",
+      "alternativa": "afferent",
+      "porque_nao": "Afferent é o mesmo conceito com outro nome (o slide 4 diz 'aferentes ou sensitivos'); a resposta continua única em conteúdo e o título da linha pede o neurônio que leva estímulo ao SNC."
+     },
+     {
+      "resposta": "interneurons",
+      "pista": "Link other neurons, the most numerous:",
+      "alternativa": "association neurons",
+      "porque_nao": "Neurônio associativo é sinônimo de interneurônio (slide 4); não é outro tipo, e o verso do resumo dá interneurônios como a maior parte dos neurônios."
+     },
+     {
+      "resposta": "motor",
+      "pista": "Command muscles and glands:",
+      "alternativa": "efferent",
+      "porque_nao": "Eferente é sinônimo de motor (slide 4: 'eferentes ou motores'); a linha pede o neurônio que comanda músculos e glândulas, e o nome ensinado na aula é motor."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Neurons by function",
+       "funcao": "Nomeia o eixo do organizador (função na via) para as três linhas serem lidas como um conjunto; é título, único negrito do card."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "nissl",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: ok. O verso agora diz 'most abundant in motor neurons', como Junqueira p. 173.",
+   "padroes": [
+    "verso"
+   ],
+   "revisao_feedback": {
+    "sha256": "6d6e9dc881ff5ba5ef51d87b2c5123f21d9eae7d00fca703cc5f68199a1e6f22",
+    "clareza": "Contexto (manchas basófilas do pericário), nome técnico e alvo (o que as forma) estão concretos; o verso dá a função, a síntese proteica, e agora o vizinho certo (neurônios motores).",
+    "lacunas": [
+     {
+      "resposta": "rough endoplasmic reticulum",
+      "pista": "are stacks of",
+      "alternativa": "Golgi apparatus",
+      "porque_nao": "O Golgi fica só no pericário, em cisternas em torno do núcleo, sem ribossomos livres entre elas; 'basophilic patches' e 'free ribosomes' só descrevem o retículo rugoso (Junqueira p. 173 e 174)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Nissl bodies",
+       "funcao": "Nomeia a estrutura cuja composição a lacuna cobre; é contexto fora da resposta e separa o corpúsculo de Nissl de outras manchas do citoplasma."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "nucleo-neuronio",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Julgado ok: a frente explica a palidez (cromatina frouxa) e a lacuna cobra o nucléolo evidente, o traço que a lâmina e a questão do resumo pedem (F1p5, F1p12). O verso liga as duas características a uma célula ativa na síntese.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "f4e5ae0f50ab5e630f6d052858ae31a58a6198ff1325c7012e75f981220b0406",
+    "clareza": "Contexto (núcleo do neurônio), causa (cromatina frouxa) e alvo (nucléolo único, grande e central) estão explícitos; o verso fecha com o significado funcional.",
+    "lacunas": [
+     {
+      "resposta": "nucleolus",
+      "pista": "and it shows one big, central",
+      "alternativa": "Barr body",
+      "porque_nao": "A cromatina sexual aparece só no sexo feminino, como grânulo junto ao nucléolo ou à membrana (Junqueira p. 173), e não é 'big, central'; a lâmina cobra o nucléolo grande, central e bem corado."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "chromatin is loose",
+       "funcao": "Dá a causa visível da palidez (cromatina frouxa), para ligar núcleo claro a célula ativa; fica fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "pericario-trofico",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Terceira passada: ok. A frente agora diz que o corpo celular abastece o que os prolongamentos não fazem, o que exclui synthetic.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "8d1a758fe2054211202ffde5079b7413cc2cb9abc114dc5137231d78fad3b543",
+    "clareza": "Contexto (corpo celular ou pericário), causa (o abastecimento dos prolongamentos) e alvo (centro trófico) estão concretos; o verso acrescenta receber e integrar e a lipofuscina.",
+    "lacunas": [
+     {
+      "resposta": "trophic",
+      "pista": "supplies the dendrites and axon with the proteins they cannot make, so it is the neuron's",
+      "alternativa": "synthetic",
+      "porque_nao": "Synthetic descreve só a produção; a frase fala em abastecer prolongamentos que não produzem, que é a ideia de centro trófico (slide 5 e Junqueira p. 171), e o verso lembra as funções receptora e integradora, que synthetic não cobre."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "perikaryon",
+       "funcao": "Nomeia o corpo celular pelo termo técnico que a prova usa, lado a lado com 'cell body', sem entrar na lacuna; é contexto."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "dendritos",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: ok como fato-chave (T5). O verso novo não repete o número de purkinje.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "8f8465529fdea6e71a6ee14d8adc19e1ca18a994a05e7679251636cfc8eba5fa",
+    "clareza": "Contexto (dendrito contra corpo celular), função e alvo (o organela ausente) estão concretos; o verso dá a escala (Purkinje, 200 mil terminais).",
+    "lacunas": [
+     {
+      "resposta": "Golgi",
+      "pista": "unlike the cell body, have no",
+      "alternativa": "Nissl bodies",
+      "porque_nao": "Os dendritos grossos têm corpúsculos de Nissl (Junqueira p. 171, Figura 9.2), então Nissl não é uma ausência; o complexo de Golgi fica exclusivamente no pericário (p. 174)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "receiving surface",
+       "funcao": "Dá a função (aumentar a superfície de recepção), relação que explica por que os dendritos se afinam ao ramificar; fica fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "espinhas",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Terceira passada: ok. A raiz de dendritic spines saiu da frente.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "55fa5f13cc29ed643bf0af501b5b6dad8a2bf6714bf610d9f70760b72fff747a",
+    "clareza": "Contexto (projeções de actina onde o neurônio processa primeiro o sinal), função (plasticidade) e alvo (o nome da estrutura) estão concretos.",
+    "lacunas": [
+     {
+      "resposta": "dendritic spines",
+      "pista": "Small actin-based protrusions where a neuron first processes incoming signals, the basis of",
+      "alternativa": "axon terminals",
+      "porque_nao": "Terminais axônicos são do neurônio pré-sináptico e não são projeções de base de actina; a pista actin-based e primeiro local de processamento é a espinha (Junqueira p. 174)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "neuronal plasticity",
+       "funcao": "Nomeia a função que a estrutura sustenta (plasticidade neuronal), contexto fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "cone-implantacao",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: ok. O verso novo usa 'trigger zone' (nome da aula) e a soma das entradas.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "45184bad4bd0a95f804094fc5e8bd717bd5d3e6c86f3ce84f5f737453a1074b2",
+    "clareza": "Contexto (cone e segmento inicial), causa (canais iônicos) e alvo (o potencial de ação) formam a cadeia local, e o verso acrescenta a soma das entradas.",
+    "lacunas": [
+     {
+      "resposta": "action potential",
+      "pista": "is where the",
+      "alternativa": "nerve impulse",
+      "porque_nao": "Impulso nervoso é o mesmo fenômeno com outro nome (slide 6 liga zona de disparo e impulso nervoso), então a resposta continua única em conteúdo; sodium influx ou depolarization seriam etapas do evento, e a pista pede o evento que nasce no segmento."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "initial segment",
+       "funcao": "Delimita o segmento do axônio que a frase descreve (rico em canais) como contexto, para a lacuna cobrar o evento que nasce nele."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "axonio",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Terceira passada: ok. Frente e verso concordam em mostly.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "a5e49ad405827c7bd176b3ce7b8c18f6cf154a8f27ff4f2efb295f842c6ed684",
+    "clareza": "Contexto (axônio contra dendritos), atributos (calibre constante, ramificação terminal) e alvo (a parte ramificada) estão concretos.",
+    "lacunas": [
+     {
+      "resposta": "telodendron",
+      "pista": "and branches mostly at its end, the",
+      "alternativa": "terminal arborization",
+      "porque_nao": "Terminal arborization é o mesmo conceito (a aula e o IO do Kenhub usam arborização terminal para o telodendro); axon terminal seria cada botão, e a frase pede o conjunto ramificado final."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "constant diameter",
+       "funcao": "Contrasta o axônio com os dendritos (que afinam ao ramificar), contexto do atributo; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "axoplasma",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Terceira passada: ok. A pista cannot make proteins exclui o Golgi.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "08916c6bf3c6e01370da84419e3432a9816864eed9e0313eeb5496ec15736649",
+    "clareza": "Contexto (axoplasma), causa (sem retículo rugoso nem polirribossomos) e consequência (depende do corpo celular) estão na frente; o verso dá a degeneração do coto distal.",
+    "lacunas": [
+     {
+      "resposta": "polyribosomes",
+      "pista": "The axoplasm cannot make proteins because it lacks rough reticulum and",
+      "alternativa": "Golgi apparatus",
+      "porque_nao": "O Golgi também falta no axônio, mas processa proteínas em vez de traduzi-las; 'cannot make proteins' pede o que impede a tradução, os polirribossomos (Junqueira p. 175)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "cell body",
+       "funcao": "Marca a origem das proteínas, o contexto causal da dependência; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "transporte-org",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Julgado ok como organizador (T4) de dois sentidos com o motor de cada um como pista; o verso traz a aplicação (vírus da raiva, Junqueira p. 175). A dineína está visível aqui e é a resposta da cópia viva 1794532774613; os dois testam direção e motor em sentidos opostos, sem prejuízo.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "100158a342f2d8142e6f502d0226e0ca19ca464b7e6d6590a29d73fb8c1e1173",
+    "clareza": "O título dá o fenômeno, cada linha traz direção e motor, e as duas respostas são os dois sentidos; o verso conecta o sentido retrógrado à raiva.",
+    "lacunas": [
+     {
+      "resposta": "anterograde",
+      "pista": "From cell body to terminal, by kinesin:",
+      "alternativa": "retrograde",
+      "porque_nao": "Retrógrado é o sentido oposto, ligado à dineína e dito na linha de baixo; a linha pede o sentido do corpo celular ao terminal com cinesina."
+     },
+     {
+      "resposta": "retrograde",
+      "pista": "From terminal back to the cell body, by dynein:",
+      "alternativa": "anterograde",
+      "porque_nao": "Anterógrado é o sentido do corpo ao terminal, com cinesina, dito na linha de cima; esta linha diz 'back to the cell body'."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Axonal transport",
+       "funcao": "Nomeia o eixo do organizador (transporte axonal sobre microtúbulos) para as duas linhas serem lidas como par; é título."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "anestesico",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Julgado ok: a frente liga o canal bloqueado ao efeito (sem potencial de ação não há sinal de dor, Junqueira p. 175) e o verso dá a base elétrica (bomba de sódio e potássio, −65 mV, entrada de sódio) que cobre o item L8. É clínica de 1 card, dentro do limite.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "7bb42ba2b1f2989db3130a41d3e9afc90352631ea1a6c31ec592105003d659af",
+    "clareza": "Contexto (anestésico local no axônio), efeito (bloqueio do sinal de dor) e alvo (o canal) estão concretos; o verso entrega o potencial de repouso e o papel do sódio.",
+    "lacunas": [
+     {
+      "resposta": "sodium",
+      "pista": "Local anesthetics bind the axon's",
+      "alternativa": "potassium",
+      "porque_nao": "Bloquear canais de potássio não impede o potencial de ação (o potássio só repolariza), e o livro diz que anestésicos locais se ligam aos canais de sódio; cálcio é o íon do terminal sináptico, não do axônio."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "pain signal",
+       "funcao": "Mostra a consequência (sem potencial de ação não há sinal de dor), contexto que a lacuna explica; fora da resposta."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "sinapse-calcio",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: ok. O verso passou a nomear sinapses excitatórias e inibitórias (F21p148 coberto).",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "88abfcb8b249fcb9d8811b62f6c6ec59aaa9d98d3b024ce67426aeb4dca1f107",
+    "clareza": "Contexto (terminal pré-sináptico), cadeia (despolarização, canal, íon, exocitose) e alvo (cálcio) estão na frente; o verso acrescenta a ação do neurotransmissor.",
+    "lacunas": [
+     {
+      "resposta": "calcium",
+      "pista": "and that ion's entry triggers exocytosis of the synaptic vesicles",
+      "alternativa": "sodium",
+      "porque_nao": "A despolarização do terminal abre canais de cálcio dependentes de voltagem (slide 9, Junqueira p. 177); o sódio abre canais ao longo do axônio e não dispara a exocitose das vesículas."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "voltage-gated",
+       "funcao": "Qualifica o canal pelo gatilho (a despolarização), o que exclui canais ligante-dependentes e mantém a resposta única; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "sinapse-tipos",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: ok. Virou organizador de três tipos por alvo (Junqueira p. 175 e 176, Liao p. 148), c1 nos três; o título 'Synapses' é o único negrito. A dedução pelo prefixo é a que a aula pede.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "76b05d62082df0e29c13ea8b7c278eb01cf5f879971eb40456762dc837a0d6c0",
+    "clareza": "O título dá o critério (alvo), cada linha traz o par de estruturas e as três respostas são tipos distintos; o verso traz as sinapses elétricas como contraste.",
+    "lacunas": [
+     {
+      "resposta": "axodendritic",
+      "pista": "Axon to dendrite:",
+      "alternativa": "axospinous",
+      "porque_nao": "Axoespinosa (Liao p. 148) é axônio sobre espícula; a linha diz dendrito e o livro nomeia axodendrítica."
+     },
+     {
+      "resposta": "axosomatic",
+      "pista": "Axon to cell body:",
+      "alternativa": "axocellular",
+      "porque_nao": "Axocellular não é termo de histologia; Junqueira e Liao escrevem axossomática."
+     },
+     {
+      "resposta": "axoaxonic",
+      "pista": "Axon to axon:",
+      "alternativa": "axodendritic",
+      "porque_nao": "Axodendrítica é a linha de cima, axônio sobre dendrito; esta linha diz axônio sobre axônio."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Synapses",
+       "funcao": "Nomeia o eixo (alvo do axônio) para as três linhas serem lidas como conjunto; é título."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "glia-snc-org",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Julgado ok como organizador (T4) com as três glias centrais cobradas em prova (F18p1); a ependimária, quarta célula da glia central, fica de fora por causa do limite de 3 lacunas e está no verso e em card próprio. Aceito: o título diz 'by their job' e não promete lista completa.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "24a3dcb33ff43a028d0fc3aac074c3cbc99fa8c73c6dadace9f6ce95092f6ef7",
+    "clareza": "O título dá o escopo (glia central), cada linha traz a função distintiva e as três respostas são células distintas; recupera o conjunto sem precisar do verso.",
+    "lacunas": [
+     {
+      "resposta": "astrocytes",
+      "pista": "Link neurons to capillaries and help form the blood-brain barrier:",
+      "alternativa": "pericytes",
+      "porque_nao": "Pericitos fazem parte da parede capilar e não ligam neurônios a capilares; a ligação neurônio-capilar e os pés vasculares são dos astrócitos (slide 10)."
+     },
+     {
+      "resposta": "oligodendrocytes",
+      "pista": "Myelinate segments of several axons:",
+      "alternativa": "Schwann cells",
+      "porque_nao": "Schwann mieliniza um segmento de um único axônio e só no SNP, e o título é glia central."
+     },
+     {
+      "resposta": "microglia",
+      "pista": "Phagocytose debris as the brain's macrophages:",
+      "alternativa": "astrocytes",
+      "porque_nao": "Astrócitos sustentam e reparam por proliferação, mas não são os macrófagos do encéfalo; esse papel e a origem mesodérmica são da micróglia (slide 12)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Central glia",
+       "funcao": "Nomeia o eixo (glia central, por função) para as três linhas serem lidas como conjunto; é título."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "glia-snp-org",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: ok. O verso agora descreve a satélite e a Schwann amielínica.",
+   "padroes": [
+    "verso",
+    "repeticao"
+   ],
+   "revisao_feedback": {
+    "sha256": "cdab6408957e5a9037d1de7cec67003b4d4a19edbfa3f02338b9d970b056b1de",
+    "clareza": "O título dá o escopo (glia periférica), cada linha traz a função distintiva e as respostas são as duas células do SNP; o verso passa a descrever a satélite e a Schwann amielínica.",
+    "lacunas": [
+     {
+      "resposta": "Schwann cells",
+      "pista": "Myelinate one segment of a single axon:",
+      "alternativa": "oligodendrocytes",
+      "porque_nao": "Oligodendrócitos mielinizam vários axônios e são centrais; o título é glia periférica e a linha fala de um segmento de um só axônio."
+     },
+     {
+      "resposta": "satellite cells",
+      "pista": "Surround neuron cell bodies in ganglia:",
+      "alternativa": "Schwann cells",
+      "porque_nao": "Schwann envolve axônios, não corpos celulares; em gânglios quem envolve o pericário é a célula satélite (slide 15)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Peripheral glia",
+       "funcao": "Nomeia o eixo (glia periférica, por função) para as duas linhas serem lidas como par; é título."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "glia-volume",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: ok. A lacuna 'ten' existe agora (o card gera cartão). 'Half' ficou sem lacuna, o que aceito: um número por card.",
+   "padroes": [
+    "sem-cloze"
+   ],
+   "revisao_feedback": {
+    "sha256": "83d316c153d135e19c920a694b1e134b1a4eff637c432ea14d2b9fc1b348158f",
+    "clareza": "Contexto (SNC), contraste (muitas células, mas pequenas) e alvos (dez por neurônio, metade do volume) estão concretos; o verso liga ao motivo de a glia exigir impregnação.",
+    "lacunas": [
+     {
+      "resposta": "ten",
+      "pista": "glial cells per neuron, yet, being small,",
+      "alternativa": "twenty",
+      "porque_nao": "A fonte dá dez células da glia por neurônio (slide 9, Junqueira p. 178); vinte não tem apoio, e 'yet, being small' só faz sentido com muito mais glia que neurônios, que é o que 'ten' cobre."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "tissue volume",
+       "funcao": "Nomeia a grandeza medida (volume do tecido) para a fração ser lida como volume, não contagem; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "astrocito-tipos",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: ok. Organizador com a figura (753 px, dois astrócitos numerados, já aberta) e critério visível por linha; local típico passou ao verso.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "d4fdc33ab633dd4e2826473efb7934cd90d22bb0fef59c87a31c881e34a643e3",
+    "clareza": "O título dá o critério, cada linha cruza o número da célula na figura com o padrão dos prolongamentos e as respostas são os dois tipos; o verso dá o local.",
+    "lacunas": [
+     {
+      "resposta": "fibrous",
+      "pista": "Astrocyte 1, fewer, longer, little-branched:",
+      "alternativa": "protoplasmic",
+      "porque_nao": "O protoplasmático tem prolongamentos numerosos, curtos e muito ramificados, que é a linha de baixo."
+     },
+     {
+      "resposta": "protoplasmic",
+      "pista": "Astrocyte 2, many, short, much branched:",
+      "alternativa": "fibrous",
+      "porque_nao": "O fibroso tem poucos prolongamentos longos e pouco ramificados, que é a linha de cima."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Astrocytes",
+       "funcao": "Nomeia o eixo (astrócitos na impregnação por prata, pelos prolongamentos) para as duas linhas serem lidas junto da figura; é título."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "gliose",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Terceira passada: ok. Rarely divide e scar-forming resolvem o absoluto e o negrito.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "d435c1c70aacc4a68206aa22078456342e1265e25b92fe23ff6dd01400d5c478",
+    "clareza": "Contexto (perda de neurônios no encéfalo), causa (neurônios raramente se dividem) e consequência (astrócitos proliferam, gliose) estão na frente; o verso contrasta com a glia periférica.",
+    "lacunas": [
+     {
+      "resposta": "rarely divide",
+      "pista": "so the spaces of dead neurons are filled by proliferating astrocytes, a scar-forming process called gliosis",
+      "alternativa": "do not regenerate",
+      "porque_nao": "Regenerar é outra propriedade; Junqueira p. 193 liga a perda permanente à divisão (neurônios geralmente não se dividem), e a pista 'proliferating astrocytes' contrasta proliferação da glia com a divisão do neurônio."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "scar-forming",
+       "funcao": "Descreve a natureza do processo (cicatriz) depois de o nome já estar na frase; contexto fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "oligo-poucos",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Julgado ok como critério de identificação (T3): na impregnação, poucos prolongamentos separam o oligodendrócito do astrócito fibroso (monitoria questão 8, p. 8). O verso 'Oligo- means few' dá o mnemônico, e a lacuna cobra a quantidade, não o nome.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "89a1efbc117bbab021126fe658f6129fd1a6af9b31d32260ae142ca5670aed5c",
+    "clareza": "Contexto (impregnação por prata, oligodendrócito contra astrócito fibroso), critério e alvo (few) estão concretos.",
+    "lacunas": [
+     {
+      "resposta": "few",
+      "pista": "oligodendrocytes are told from fibrous astrocytes by their",
+      "alternativa": "short",
+      "porque_nao": "Os prolongamentos longos são dos astrócitos fibrosos; o critério da questão 8 e da lâmina é a quantidade (poucos), não o comprimento."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "processes",
+       "funcao": "Nomeia o atributo comparado (prolongamentos) como contexto, para a lacuna cobrar a quantidade."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "bhe",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: ok. Virou organizador dos três componentes (endotélio com junções de oclusão, lâmina basal contínua, pés vasculares; slide 11, monitoria 11, Junqueira p. 185), c1 nos três. Ainda repete as cópias vivas 1794508486127 e 1793889229430, agora com o ganho de conjunto; entra na lista de risco.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "aab6f130de631ea75ab756e506e027b8e094062d2b71cddbb1f5a3a79ba545a3",
+    "clareza": "O título dá o escopo, cada linha traz a camada e o vizinho e as três respostas são componentes distintos; o verso dá a função.",
+    "lacunas": [
+     {
+      "resposta": "occluding junctions",
+      "pista": "Capillary endothelium sealed by:",
+      "alternativa": "desmosomes",
+      "porque_nao": "Desmossomos não selam o espaço entre células endoteliais; Junqueira p. 185 e a monitoria 11 dão junções oclusivas (tight)."
+     },
+     {
+      "resposta": "basal lamina",
+      "pista": "Under the endothelium, continuous:",
+      "alternativa": "pericytes",
+      "porque_nao": "Pericito é célula, não uma camada contínua; sob o endotélio, contínua, é a lâmina basal (slide 11, monitoria 11)."
+     },
+     {
+      "resposta": "vascular feet",
+      "pista": "Around it, astrocyte:",
+      "alternativa": "processes",
+      "porque_nao": "Processes é genérico; o nome ensinado é pés vasculares (slide 10 e Junqueira p. 178)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Blood-brain barrier",
+       "funcao": "Nomeia o conjunto (componentes da barreira hematoencefálica) para as três linhas serem lidas como conjunto; é título."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "microglia-nucleo",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Terceira passada: ok. Sem a cláusula de contraste, elongated deixa de sair por oposição.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "72521653b2d32ccb7991b5a76a6994c9ce5cef7b167f4f709f5ea24c47c51431",
+    "clareza": "Contexto (coloração HE), critério (núcleo pequeno, escuro e alongado) e alvo (a célula) estão concretos; o verso dá a ativação em macrófago.",
+    "lacunas": [
+     {
+      "resposta": "elongated",
+      "pista": "by their small, dark nuclei, which are",
+      "alternativa": "round",
+      "porque_nao": "Round é o aspecto dos núcleos das outras glias (Junqueira p. 179); a pista 'spotted among the other glia' pede o que diferencia a micróglia delas."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "other glia",
+       "funcao": "Marca o grupo de comparação (as outras glias), contexto do atributo que a lacuna cobra; fora da resposta."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "ependimarias",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: ok. A lacuna agora é 'cilia' (os cílios movem o líquor, Junqueira p. 179); a repetição de 'ependymal' com a cópia viva saiu. O verso liga o canal central ao tubo neural.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "8337767a0354a36f52c87cda4f4b5420e593880c56ba23a51b52325ffc6b22c2",
+    "clareza": "Contexto (células cúbicas a colunares do ventrículo e do canal central), função (mover o líquor) e alvo (os cílios) estão concretos.",
+    "lacunas": [
+     {
+      "resposta": "cilia",
+      "pista": "move the cerebrospinal fluid with their",
+      "alternativa": "microvilli",
+      "porque_nao": "Microvilosidades absorvem e não movem fluido; Junqueira p. 179 e o slide 12 dão cílios para movimentar o líquor."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "ependymal cells",
+       "funcao": "Nomeia a célula já dada, para a lacuna cobrar a organela móvel; fora da resposta."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "mielina-celulas",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: ok. Organizador do nódulo de Ranvier por sistema: central coberto por astrócitos (slide 14, Liao p. 154) e periférico por processos de Schwann com lâmina basal (Junqueira p. 187). O contraste oligodendrócito × Schwann segue em glia-snc-org, glia-snp-org e nas cópias vivas.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "8e18d669f480217bda90df7eba5e027c46d5c833f57a50ecc83306626346e1d8",
+    "clareza": "O título dá a estrutura, cada linha traz o sistema e a cobertura e as respostas são distintas; o verso dá o nódulo como intervalo entre segmentos.",
+    "lacunas": [
+     {
+      "resposta": "astrocytes",
+      "pista": "Central, often covered by processes of:",
+      "alternativa": "oligodendrocytes",
+      "porque_nao": "Oligodendrócitos formam a mielina que termina no nódulo; Liao p. 154 e o slide 14 mostram o nódulo central coberto por pés terminais de astrócitos."
+     },
+     {
+      "resposta": "basal lamina",
+      "pista": "Peripheral, covered by interdigitating Schwann cell processes and their",
+      "alternativa": "myelin",
+      "porque_nao": "A mielina é interrompida no nódulo, então não o cobre; o que cobre o nódulo periférico, além dos processos de Schwann, é a lâmina basal (slide 14)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Node of Ranvier",
+       "funcao": "Nomeia o eixo (o nódulo de Ranvier em cada sistema) para as duas linhas serem lidas como par; é título."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "mielina-isolante",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Terceira passada: ok. P0 e PLP com expansão no verso.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "bbd4a08a884441146c29ff9a19cf67caf1092adc441161240bfec504a9b71888",
+    "clareza": "Contexto (bainha de mielina), causa (membrana rica em lipídios) e consequências (isolamento, dissolução na lâmina) estão concretos; o alvo é o componente, resposta única.",
+    "lacunas": [
+     {
+      "resposta": "lipids",
+      "pista": "Myelin is many wrapped layers of a membrane rich in",
+      "alternativa": "proteins",
+      "porque_nao": "A frase diz que a mielina isola e se dissolve na rotina histológica, o que vem dos lipídios (Junqueira p. 187: maior proporção de lipídios que as membranas em geral); proteína não se dissolve nos solventes da técnica."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "dissolved",
+       "funcao": "Marca a consequência observável na lâmina (espaços vazios), que só o caráter lipídico explica; fica fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "mesaxonio",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: card novo, ok. Cobre a falta L13 (Junqueira p. 186 e 187); lacuna de uma palavra, sem raiz visível, e o verso diz que toda fibra tem mesaxônio.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "4dba22f37ba52786f9cb02e9f8960d0adc11e3a0461a6f910e1c9be731871f2e",
+    "clareza": "Contexto (membranas que ligam axônio e superfície da Schwann), forma (interna e externa) e alvo (mesaxônio) estão concretos.",
+    "lacunas": [
+     {
+      "resposta": "mesaxon",
+      "pista": "The paired membranes that link the axon to the surface of its",
+      "alternativa": "node of Ranvier",
+      "porque_nao": "O nódulo é a interrupção da bainha entre dois segmentos, não as membranas pareadas que ligam o axônio à superfície da célula; Junqueira p. 186 chama essas membranas de mesaxônios, interno e externo."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Schwann cell",
+       "funcao": "Identifica a célula cujas membranas formam o mesaxônio, contexto que o separa do oligodendrócito; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "saltatoria",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: ok. A lacuna é 'continuous' (contraste do slide 14, sem repetir a cópia viva do saltatório). Ressalva leve: 'jumps between them' deixa o contraste evidente, mas é a explicação que o card quer.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "ceedf770b0bd8294b83eeff0580dcf5773cb7415240bcabcacf949610bd172bd",
+    "clareza": "Contexto (mielina interrompida nos nódulos), mecanismo (o impulso salta) e alvo (a condução contínua do amielínico) estão concretos.",
+    "lacunas": [
+     {
+      "resposta": "continuous",
+      "pista": "so the impulse jumps between them, while in unmyelinated axons conduction is slow and",
+      "alternativa": "saltatory",
+      "porque_nao": "Saltatory é o que a frase descreve com 'jumps' nos axônios mielinizados; o axônio amielínico, lento, é o contínuo (slide 14)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "nodes of Ranvier",
+       "funcao": "Marca onde a mielina se interrompe, causa do salto do impulso; contexto fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "amielinica",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Terceira passada: ok. A pista de interrupção da bainha individualiza o nódulo.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "1dba6531ca1addf93d2dceba4014e54ec506b3b794ab3de8c3a4d2008c082d38",
+    "clareza": "Contexto (fibras amielínicas), mecanismo (várias fibras em dobras de uma Schwann, sem espiral) e alvo (o que falta na bainha contínua) estão concretos; o verso liga calibre e voltas.",
+    "lacunas": [
+     {
+      "resposta": "nodes of Ranvier",
+      "pista": "so their sheath has no interruptions, the",
+      "alternativa": "Schmidt-Lanterman incisures",
+      "porque_nao": "As incisuras são fendas de citoplasma dentro da mielina, não interrupções da bainha; a interrupção regular da bainha é o nódulo de Ranvier (Junqueira p. 187)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Schwann cell",
+       "funcao": "Identifica a célula que forma a bainha também nas fibras amielínicas, contexto que evita confundir com o oligodendrócito; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "schmidt",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Julgado ok: a frente dá forma (fendas em cone) e origem (citoplasma retido no enrolamento, Junqueira p. 187) e a lacuna é o epônimo, nome técnico indivisível. Sem figura nem IO: ver a falta em L14.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "cd6dcb7b66abbd969af73ee633fd78b8eb618dbb666ffd098ee627084d6c722f",
+    "clareza": "Contexto (mielina periférica), forma (fendas em cone), causa (citoplasma retido) e alvo (o epônimo) estão concretos.",
+    "lacunas": [
+     {
+      "resposta": "Schmidt-Lanterman",
+      "pista": "stayed trapped during wrapping, are the",
+      "alternativa": "nodes of Ranvier",
+      "porque_nao": "Nódulos são interrupções da bainha entre duas células de Schwann, não fendas em cone dentro da mielina; a frase descreve cunhas com citoplasma retido."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Schwann cytoplasm",
+       "funcao": "Dá a origem das fendas (citoplasma retido), a relação que a lacuna nomeia; fora da resposta."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "satelites",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: aceito com a duplicação declarada. A resposta repete glia-snp-org e kh-satelite; o ganho é o critério visual (anel de núcleos escuros em torno do pericário) e a variação do anel no verso. Entra na lista de risco.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "c18ca8ce523e1b0f9cd0789d905afaa322e9de2dc0ab02662a98df1d21d75b5f",
+    "clareza": "Contexto (corpo celular de neurônio em gânglio), critério (anel de núcleos escuros) e alvo (a célula) estão concretos, mas o conjunto já é cobrado em outros dois cards.",
+    "lacunas": [
+     {
+      "resposta": "satellite",
+      "pista": "around each neuron cell body in a ganglion are the",
+      "alternativa": "Schwann cells",
+      "porque_nao": "Schwann envolve axônios e não corpos celulares; um anel de núcleos escuros em torno do pericário no gânglio é da célula satélite (slide 15, Junqueira p. 188)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "ring of dark nuclei",
+       "funcao": "Dá o critério visual da lâmina (anel de núcleos escuros) que a lacuna nomeia; contexto fora da resposta."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "substancias-org",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: ok. O verso passou a trazer núcleos e tratos (F1p4 coberto); 'outside it' fica ambíguo, melhor 'outside the central nervous system'.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "a4714c484335e025cdde5c87e36044faf9744a939b03da00ef43d896a150378a",
+    "clareza": "O título dá o escopo (HE), cada linha traz o critério visual e as duas respostas são os dois tipos de substância; o verso explica a cor pela mielina.",
+    "lacunas": [
+     {
+      "resposta": "gray matter",
+      "pista": "Large cells with pale nuclei and big nucleoli, a dotted look:",
+      "alternativa": "white matter",
+      "porque_nao": "A substância branca não tem corpos de neurônios, só núcleos pequenos de glia, então células grandes de núcleo claro e nucléolo aparente só cabem à cinzenta."
+     },
+     {
+      "resposta": "white matter",
+      "pista": "Only small glial nuclei in a fibrous, holey background:",
+      "alternativa": "gray matter",
+      "porque_nao": "A cinzenta tem pericários e glia misturados num aspecto pontilhado; o fundo fibroso e esburacado com só núcleos pequenos é a branca (mielina dissolvida)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Central nervous tissue",
+       "funcao": "Nomeia o eixo (tecido nervoso central em HE) para as duas linhas serem lidas como par; é título."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "cortex-cerebral",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: ok. O verso lista as seis camadas e a função do cerebelo (L16 coberto).",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "296a8f975e9bf134ad409bfc1c76fcb87eb14d2845d9193ae6352fd639ee752c",
+    "clareza": "Contexto (córtex cerebral é substância cinzenta em camadas), contraste (cerebelar com três) e alvo (seis) estão concretos; o verso dá a função.",
+    "lacunas": [
+     {
+      "resposta": "six",
+      "pista": "is gray matter arranged in",
+      "alternativa": "three",
+      "porque_nao": "Three já está escrito para o córtex cerebelar; o cerebral tem seis camadas (slide 15, Junqueira p. 180), então a resposta única é seis."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "cerebral cortex",
+       "funcao": "Nomeia o córtex cuja contagem se pede, para separá-lo do cerebelar citado depois; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "impregnacao",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Julgado ok: a frente explica por que (HE mostra só núcleos, Junqueira p. 178) e a lacuna cobra o metal; o verso traz Golgi e Cajal e o Luxol fast blue (F1p8). Junqueira cita prata ou ouro, mas slides e apostila dão só prata; se o executor quiser, pôr 'or gold' no verso.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "684b1e881e4f90e4b02ffe8e7a3b0f00704bfdd1f025ecd12d9ffe63f5649149",
+    "clareza": "Contexto (HE só mostra núcleos), causa (formas invisíveis) e alvo (o metal da impregnação) estão concretos; o verso dá o marco histórico e a coloração da mielina.",
+    "lacunas": [
+     {
+      "resposta": "silver",
+      "pista": "so the shapes of neurons and glia are revealed by",
+      "alternativa": "gold",
+      "porque_nao": "Junqueira p. 178 cita prata ou ouro, mas os slides 10 e 16, a apostila e a figura do método de Golgi só dão prata; o verso cita Golgi e Cajal, que usaram prata."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "impregnation",
+       "funcao": "Nomeia a técnica depois da lacuna, o que deixa 'silver' como o metal da impregnação sem trocar a classe da resposta."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "cerebelo-org",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Julgado ok como leitura de figura com organizador (T6/T4). Figura aberta: núcleos pequenos e compactos no topo (caixa vermelha, granular), uma fileira de neurônios grandes (verde, Purkinje) e fundo claro com poucas células e dendritos (amarela, molecular); setas no dendrito. 515x701, legível a 390 px, sem crédito. Leve: o verso poderia dizer que a figura está invertida (substância branca no topo) e dar a função do cerebelo (equilíbrio e coordenação), falta em L16. Entra na lista de risco por oito cards sobre as mesmas três camadas.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "836431da52dda7ec5920ec2bc9707d9c036309bf89bb4a0aafcb53781b63d5f9",
+    "clareza": "O título dá o escopo, cada linha cruza a cor da caixa com o aspecto celular e as três respostas são camadas distintas; o verso dá a ordem externa a interna.",
+    "lacunas": [
+     {
+      "resposta": "granular",
+      "pista": "Red, densely packed tiny neurons:",
+      "alternativa": "molecular",
+      "porque_nao": "A camada molecular tem poucas células entre dendritos grandes e é a caixa amarela; o vermelho no topo da figura mostra núcleos pequenos e compactos, o aspecto da granular."
+     },
+     {
+      "resposta": "Purkinje",
+      "pista": "Green, one row of large neurons:",
+      "alternativa": "granular",
+      "porque_nao": "Os neurônios grandes em fileira única, com dendrito em leque, são as células de Purkinje (setas na figura); a camada granular tem neurônios minúsculos."
+     },
+     {
+      "resposta": "molecular",
+      "pista": "Yellow, few cells among large dendrites:",
+      "alternativa": "Purkinje cell",
+      "porque_nao": "A camada de Purkinje é a faixa verde, de neurônios grandes; a amarela tem poucas células porque os dendritos de Purkinje ocupam a maior parte dela (Junqueira p. 181)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Cerebellar cortex",
+       "funcao": "Nomeia o eixo (camadas do córtex cerebelar, por caixa de cor) para as três linhas serem lidas junto da figura; é título."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "purkinje",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: ok. A lacuna agora é 200,000 (slide 5, Junqueira p. 174) com a forma do leque e a função na frente; o verso de dendritos não repete o número.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "f43895a6e21ff3f86811a8569fc5773294b2c7a95ea7decd6ed37bebc95e2af2",
+    "clareza": "Contexto (célula de Purkinje, camada molecular), função (integrar o cerebelo) e alvo (200 mil sinapses) estão concretos.",
+    "lacunas": [
+     {
+      "resposta": "200,000",
+      "pista": "Each Purkinje cell receives up to",
+      "alternativa": "20,000",
+      "porque_nao": "O livro (p. 174) calcula até 200 mil terminações por célula de Purkinje, e slide 5 e monitoria repetem; a ordem de grandeza de um leque enorme exclui 20 mil."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "fan of dendrites",
+       "funcao": "Dá a forma que explica o número de sinapses (dendritos em leque na camada molecular); contexto fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "medula-invertida",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: ok. Organizador gray e white com o critério por linha (dentro em H com corpos de neurônios, fora só fibras); o contraste com o encéfalo está no título e o canal central no verso.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "166c58e430beec999a51c28074d3e69cc7fd84bbb5fc9acc3a2757616dc10e24",
+    "clareza": "O título dá o corte e o contraste, cada linha traz a posição e o conteúdo e as duas respostas são as substâncias; o verso dá o canal central.",
+    "lacunas": [
+     {
+      "resposta": "gray",
+      "pista": "Inside, H-shaped, with neuron cell bodies:",
+      "alternativa": "white",
+      "porque_nao": "A substância branca não tem corpos de neurônios e fica fora, na medula; dentro, em H, com pericários, é a cinzenta."
+     },
+     {
+      "resposta": "white",
+      "pista": "Outside, only fibers:",
+      "alternativa": "gray",
+      "porque_nao": "A cinzenta tem pericários e dendritos; a que fica fora e só tem fibras é a branca."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Spinal cord",
+       "funcao": "Nomeia o eixo (a medula em corte transversal, inverso do encéfalo) para as duas linhas serem lidas como par; é título."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "cornos",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Julgado ok: a frente liga corno anterior, neurônios multipolares grandes e raízes ventrais, e a lacuna cobra o tipo funcional (Junqueira p. 181, simulado F5p1 itens 3 e 4); o verso dá o corno posterior com as fibras dos gânglios das raízes dorsais.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "080f71f6f0941fe669c0c6d3f756c625f8024b8f7c08535c9c06ad617837a3ff",
+    "clareza": "Contexto (corno anterior da cinzenta), forma (multipolares grandes), via (raízes ventrais) e alvo (motor) estão concretos; o verso dá o corno posterior.",
+    "lacunas": [
+     {
+      "resposta": "motor",
+      "pista": "whose axons form the",
+      "alternativa": "sensory",
+      "porque_nao": "As raízes ventrais carregam fibras eferentes; as sensitivas entram pelas raízes dorsais e chegam ao corno posterior, dito no verso."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "ventral roots",
+       "funcao": "Dá a via de saída dos axônios (raiz ventral), relação que liga corno anterior a neurônio motor; contexto fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "meninges",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: ok. Organizador das três camadas com critério distinto por linha (Junqueira p. 181, 182 e 184); as respostas estão escondidas, e a eliminação deixou de valer.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "950c0968612fa7317393353b9c66f1ea559d6598ed4f5d8096186215a1870f4b",
+    "clareza": "O título dá a ordem, cada linha traz um critério distinto e as respostas são as três camadas; o verso dá o espaço subaracnóideo.",
+    "lacunas": [
+     {
+      "resposta": "dura mater",
+      "pista": "Dense connective tissue joined to the skull periosteum:",
+      "alternativa": "arachnoid",
+      "porque_nao": "A aracnoide é a camada média, de membrana e traves; a de conjuntivo denso ligada ao periósteo é a dura-máter (Junqueira p. 182)."
+     },
+     {
+      "resposta": "arachnoid",
+      "pista": "Membrane with trabeculae over the fluid-filled space:",
+      "alternativa": "pia mater",
+      "porque_nao": "A pia-máter é aderente e sem traves; a membrana com trabéculas sobre o espaço com líquido é a aracnoide."
+     },
+     {
+      "resposta": "pia mater",
+      "pista": "Delicate and vascular, clinging to the nervous tissue:",
+      "alternativa": "dura mater",
+      "porque_nao": "A dura é densa e externa; a delicada, vascular e aderente ao tecido nervoso é a pia-máter (Junqueira p. 184)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Meninges",
+       "funcao": "Nomeia o conjunto e a ordem (de fora para dentro) para as três linhas serem lidas em sequência; é título."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "liquor",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Terceira passada: ok. CS é dito rótulo da figura.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "fe893ed03ce0f7db2d31d5cb03aaa485091b250494e5a1b0201193935c9bc07d",
+    "clareza": "Contexto (figura de plexo em HE), estrutura (pia-máter com capilares dilatados e epitélio cúbico) e alvo (o plexo) estão concretos; o verso dá a drenagem do líquor.",
+    "lacunas": [
+     {
+      "resposta": "choroid plexus",
+      "pista": "covered by a simple cuboidal epithelium form the",
+      "alternativa": "arachnoid villi",
+      "porque_nao": "As vilosidades aracnóideas absorvem o líquor, não o secretam, e não são dobras de pia-máter com capilares dilatados; quem secreta é o plexo coróide (Junqueira p. 185)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "cerebrospinal fluid",
+       "funcao": "Dá a função do plexo (secretar o líquor) como contexto depois da lacuna, para a resposta ficar única; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "fibra-nervosa",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Terceira passada: ok. O verso agora traz fibra amielínica e mielínica; alvo ainda previsível por enveloping, aceito.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "cc5ac363abacc90d503faa6f2f3605b4ab76951c0dbea25eb7c2df04be7b0969",
+    "clareza": "Contexto (fibra nervosa), definição (axônio com bainhas) e alvo (sheaths) estão concretos, mas o alvo é quase dado por 'enveloping'; o verso passa a trazer a fibra amielínica e a mielínica.",
+    "lacunas": [
+     {
+      "resposta": "sheaths",
+      "pista": "A nerve fiber is an axon with its enveloping",
+      "alternativa": "coverings",
+      "porque_nao": "Coverings é paráfrase coloquial do mesmo alvo; o termo da aula e do livro (p. 186) é bainhas (sheaths), então a resposta continua única em conteúdo."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "oligodendrocytes",
+       "funcao": "Identifica a célula envoltória do SNC já na frase, contexto da definição; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "envoltorios-org",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Julgado ok como organizador (T4) dos três envoltórios, cobrado em simulado (F5p3), monitoria e prova (F27p1, F27p3, F27p4); critério de alcance por linha e c1 nos três. O verso traz o colágeno de cada um. Entra na lista de risco (o conjunto tem as cópias vivas de perineuro e endoneuro e três IOs).",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "2024dab211e29459ac9efe33c3a892c549c085c3d4d39bc25380404c89d710d6",
+    "clareza": "O título dá o critério (alcance), cada linha traz o tecido e as três respostas são camadas distintas; o verso dá o colágeno.",
+    "lacunas": [
+     {
+      "resposta": "epineurium",
+      "pista": "The whole nerve, dense connective tissue:",
+      "alternativa": "perineurium",
+      "porque_nao": "O perineuro envolve cada fascículo com células achatadas; só o epineuro envolve o nervo inteiro, de conjuntivo denso."
+     },
+     {
+      "resposta": "perineurium",
+      "pista": "Each fascicle, flattened cells:",
+      "alternativa": "endoneurium",
+      "porque_nao": "O endoneuro envolve cada fibra, com fibras reticulares; a linha diz fascículo e células achatadas, que é o perineuro."
+     },
+     {
+      "resposta": "endoneurium",
+      "pista": "Each fiber, reticular fibers:",
+      "alternativa": "epineurium",
+      "porque_nao": "O epineuro envolve o nervo inteiro com conjuntivo denso; a linha diz fibra e fibras reticulares, que é o endoneuro."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Nerve sheaths",
+       "funcao": "Nomeia o eixo (o que cada envoltório reveste) para as três linhas serem lidas como conjunto; é título."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "perineuro-barreira",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Terceira passada: ok. Voltou a lacuna barrier, ganho de estrutura e função.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "1ed7cca82d4186cd9363c31b25daf1c1628151395ca92c8201246ad1179d86d6",
+    "clareza": "Contexto (células do perineuro), causa (junções de oclusão) e alvo (a função de barreira) estão concretos; o verso liga a proteção dos axônios.",
+    "lacunas": [
+     {
+      "resposta": "barrier",
+      "pista": "so the sheath around each fascicle acts as a",
+      "alternativa": "filter",
+      "porque_nao": "Filtro sugeriria seleção ativa; o livro (p. 187) diz barreira à passagem de muitas macromoléculas, e o verso dá a proteção como consequência da barreira."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "occluding junctions",
+       "funcao": "Dá a causa estrutural (junções de oclusão) da barreira, elo que o aluno liga à lacuna; fora da resposta."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "nervo-misto",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Terceira passada: ok. Aferente e eferente como lacunas; o negrito em mixed marca o termo definido, aceito.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "413b99dd466952604addc412648ef7b0697c919de4b57c24a80b76a7170a151a",
+    "clareza": "Contexto (nervo misto), critério (carrega os dois tipos de fibra) e alvo (aferente e eferente) estão concretos.",
+    "lacunas": [
+     {
+      "resposta": "afferent",
+      "pista": "Most nerves are called mixed because they carry both",
+      "alternativa": "sensory",
+      "porque_nao": "Sensory é o mesmo conceito para a fibra aferente (slide 4 'aferentes ou sensitivos'); o par aferente e eferente é o vocabulário de nervo no Junqueira p. 187, e o verso de funcao-org traz os dois nomes."
+     },
+     {
+      "resposta": "efferent",
+      "pista": "fibers, myelinated and unmyelinated",
+      "alternativa": "motor",
+      "porque_nao": "Motor é sinônimo de eferente (slide 4); a frase pede o par afferent e efferent, e a ordem 'both ... and' fixa o segundo como o tipo que leva impulso aos efetores."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "mixed",
+       "funcao": "Marca o termo que a frase define (mixed), contexto fora das lacunas aferente e eferente, sem revelar a resposta."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "nervo-longitudinal",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Terceira passada: ok. Os dois tecidos de confusão são a lacuna.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "56c4dc1ab63c6a9f0088a4d57e57a43c882337c5af2b931258f5759a196f1d49",
+    "clareza": "Contexto (corte longitudinal de nervo mielínico), causa (mielina dissolvida, aspecto rendilhado) e alvo (os dois tecidos confundíveis) estão concretos; o verso dá os nódulos de Ranvier.",
+    "lacunas": [
+     {
+      "resposta": "smooth muscle",
+      "pista": "looks lace-like because its myelin dissolved",
+      "alternativa": "skeletal muscle",
+      "porque_nao": "Músculo esquelético tem estriações e núcleos periféricos; a apostila e o livro apontam músculo liso e conjuntivo denso modelado como as confusões do corte longitudinal (monitoria p. 11)."
+     },
+     {
+      "resposta": "dense regular connective",
+      "pista": "looks lace-like because its myelin dissolved",
+      "alternativa": "loose connective",
+      "porque_nao": "O tecido frouxo não tem fibras paralelas em feixe; o corte longitudinal rendilhado se confunde com o conjuntivo denso modelado, de fibras paralelas (monitoria p. 11)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "lace-like",
+       "funcao": "Dá o aspecto visual que causa a confusão (efeito da mielina dissolvida), contexto que a lacuna usa para pedir os tecidos parecidos."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "ganglios",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Julgado ok como contraste (T3) entre gânglio sensitivo (pseudounipolares, anel completo de satélites) e autônomo (multipolares), Junqueira p. 188 e 189; o verso dá os gânglios intramurais sem cápsula. Leve: a frase não dá a razão da diferença de forma.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "8a10ed5e9ae54ce34d407e4f9ba49eec8fb54c0af6bbab92ccc9e0411eb460e1",
+    "clareza": "Contexto (gânglios sensitivos contra autônomos), contraste (pseudounipolares com anel completo) e alvo (o tipo de neurônio autonômico) estão concretos.",
+    "lacunas": [
+     {
+      "resposta": "multipolar",
+      "pista": "Sensory ganglia hold large pseudounipolar neurons inside a full ring of satellite cells, while",
+      "alternativa": "stellate",
+      "porque_nao": "Estrelado é o aspecto dos neurônios autonômicos ao corte (Junqueira p. 189), mas o termo de classificação em contraste com pseudounipolar é multipolar, que a aula e o resumo usam."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "autonomic ganglia",
+       "funcao": "Marca o segundo termo do contraste (gânglios autônomos) para a lacuna cobrar o tipo de neurônio deles; fora da resposta."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "terminacoes",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Terceira passada: ok. A raiz motor saiu da frente.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "f7bc05b06be2009920838edf7a608ce288a47300a899e669435cf9f0d0975b93",
+    "clareza": "Contexto (terminações sensitivas e eferentes), alvo (a placa motora na fibra muscular) estão concretos.",
+    "lacunas": [
+     {
+      "resposta": "motor end plates",
+      "pista": "Nerve endings are either sensory receptors or effector endings on muscle fibers, the",
+      "alternativa": "neuromuscular junctions",
+      "porque_nao": "É o mesmo conceito com outro nome; a aula e o livro (p. 171) dizem placas motoras, e a placa motora é a sinapse com a fibra muscular."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "effector endings",
+       "funcao": "Marca o tipo eferente sem repetir 'motor', contexto fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  }
+ ],
+ "risco_leech": [
+  {
+   "key": "cerebelo-org",
+   "posicao": 1,
+   "criterio": "familia",
+   "organizador_que_absorve": "As camadas granular, de Purkinje e molecular têm oito cards: cerebelo-org, as cópias vivas 1792344676226, 1792344675723, 1792344676724 e 1794225835795, e os IOs kh-molecular, kh-purkinje e kh-granulosa. cerebelo-org absorve os três posicionais compartilhados; se aparecer leech, suspender essas cópias (a nota viva de UC07 não se edita) e manter o organizador com a figura e os IOs.",
+   "resolucao": ""
+  },
+  {
+   "key": "mielina-celulas",
+   "posicao": 2,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Oligodendrócito × Schwann × função aparece em glia-snc-org, glia-snp-org, mielina-celulas, fibra-nervosa, nas cópias vivas 1793889229423 e 1793889229424 e no IO kh-oligodendrocito. Os dois organizadores absorvem os pares isolados; fibra-nervosa sai e mielina-celulas fica só como contraste de contagem (vários axônios × um segmento).",
+   "resolucao": ""
+  },
+  {
+   "key": "glia-snc-org",
+   "posicao": 3,
+   "criterio": "familia",
+   "organizador_que_absorve": "Astrócito × (GFAP, pés vasculares, K+, neurotransmissor, gliose, sustentação, BHE, tipos, nódulo) soma muitos cards entre autorais, AnKing e cópias vivas. glia-snc-org absorve a função geral; se aparecer leech, um organizador 'astrocyte roles' com no máximo três lacunas absorve potássio, neurotransmissor e gliose.",
+   "resolucao": ""
+  },
+  {
+   "key": "bhe",
+   "posicao": 4,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "'Occluding junctions' era a resposta de bhe, perineuro-barreira e da cópia viva 1794508486127. Com bhe pedindo 'fenestrated' o cruzamento fica em perineuro-barreira e na cópia; se os dois se confundirem, o verso de bhe já traz 'tight' como sinônimo.",
+   "resolucao": ""
+  },
+  {
+   "key": "satelites",
+   "posicao": 5,
+   "criterio": "duplica-organizador",
+   "organizador_que_absorve": "A resposta 'satellite cells' está em glia-snp-org, satelites e kh-satelite, e 'ganglion' em snc-snp e ganglios. glia-snp-org (com o verso corrigido) absorve a descrição; satelites sai.",
+   "resolucao": ""
+  },
+  {
+   "key": "ependimarias",
+   "posicao": 6,
+   "criterio": "familia",
+   "organizador_que_absorve": "'Ependymal' é resposta de ependimarias, da cópia viva 1793966747219 e do IO kh-ependimarias, e o CSF é resposta de ak1479430557351. Sem organizador novo; se virar leech, suspender a cópia 1793966747219 (já coberta pelo autoral).",
+   "resolucao": ""
+  },
+  {
+   "key": "pseudounipolar",
+   "posicao": 7,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Pseudounipolar × gânglio × ramo periférico e central aparece em tipos-org, funcao-org, ganglios, pseudounipolar, kh-pseudounipolar e kh-processo-pseudo. tipos-org e funcao-org absorvem o par tipo e função; com a lacuna em 'cell body' o card pseudounipolar deixa de repetir 'ganglion'.",
+   "resolucao": ""
+  },
+  {
+   "key": "purkinje",
+   "posicao": 8,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Purkinje × (camada, leque, 200 mil, integração) tem cerebelo-org, purkinje, o verso de dendritos e três IOs. cerebelo-org absorve a camada; trocar o verso de dendritos para não repetir o número.",
+   "resolucao": ""
+  },
+  {
+   "key": "envoltorios-org",
+   "posicao": 9,
+   "criterio": "familia",
+   "organizador_que_absorve": "Epineuro, perineuro e endoneuro têm o organizador, duas cópias vivas (1792265021492, 1792265021741) e três IOs. O organizador absorve as cópias; manter por serem de aula e prova.",
+   "resolucao": ""
+  },
+  {
+   "key": "meninges",
+   "posicao": 10,
+   "criterio": "familia",
+   "organizador_que_absorve": "As três meninges têm meninges (agora organizador), kh-dura, kh-aracnoide, kh-pia e kh-subaracnoideo. O organizador corrigido absorve a ordem; os IOs ficam por serem imagem.",
+   "resolucao": ""
+  }
+ ],
+ "deck": {
+  "media_palavras": 22.4,
+  "cards_com_figura": 10,
+  "autorais_ok": 49,
+  "autorais_corrigir": 0,
+  "autorais_graves": 0,
+  "profundidade_descreve": 30,
+  "faltas_completude": 0,
+  "notas": "Segunda passada: nenhuma falta aberta (L14 aceita por motivo escrito). Graves da primeira passada: glia-volume, medula-invertida, meninges, astrocito-gfap, gliose, bhe, todos resolvidos. Antes: Graves: glia-volume (card sem lacuna), medula-invertida (resposta dita duas vezes), meninges (resposta por eliminação), astrocito-gfap, gliose, bhe (repetem cópias vivas e entregam pela raiz ou pelo nome). Divergências de fonte a levar ao relato: (1) o resumo e a monitoria chamam de unipolares as células da retina e da mucosa olfatória, enquanto slides, livro e laminário dão bipolares; (2) o resumo põe as células de Purkinje 'nos núcleos cerebelares', e elas ficam na camada intermediária do córtex; (3) o gabarito do simulado de células (F44 p. 26) escreve 'camada glomerular' onde a aula diz granular; (4) o slide diz que todo axônio adulto é envolvido por dobra de célula envoltória, e Junqueira p. 187 diz que os amielínicos do SNC ficam livres; (5) a aula diz que o axônio só se ramifica na ponta, e Junqueira p. 175 dá colaterais em ângulo reto; (6) o slide 10 dá os astrócitos em 20 a 30% do volume cerebral e o slide 9 dá a glia toda em metade; (7) a monitoria chama cada envoltório de 'fascícula'. Figuras abertas: hi09-astrocitos (nítida, 753 px, os dois astrócitos numerados), hi09-cerebelo (515x701, caixas vermelha, verde e amarela sobre as três camadas, setas no dendrito de Purkinje), hi09-plexo (1273 px, rótulos CS e ponta de seta no epitélio); as figuras AnKing dos cards 22, 31, 51 a 54 e 56 não estão na pasta img e não foram abertas, e fa0aa5b3 repete em quatro cromatólise e em lesão-perto-do-corpo, a_9e08e3b8 em dois cards AnKing (originais preservados). Os IOs do Kenhub não estão em arquivo e não foram abertos. Conferência morfológica: toda estrutura citada tem IO, figura ou card de texto, exceto mesaxônio, incisuras (L14) e neurofilamentos, apontados como faltas; a placa motora está no deck hi07. As revisao_feedback dos cards em corrigir julgam o texto proposto (frente e verso do campo 'frente' e 'verso'), não o atual; sha256 em branco, a preencher após as correções."
+ },
+ "plan_hash_final": "ad72c4841632129e",
+ "segunda_passada": {
+  "execucao": "2026-11-20 01:12 revisor-unico-hi09-segunda-20261120",
+  "plan_hash": "7f3dd10033469b90",
+  "terceira": {
+   "execucao": "2026-11-20 01:20 revisor-unico-hi09-terceira-20261120",
+   "plan_hash": "ad72c4841632129e"
+  }
+ }
+}

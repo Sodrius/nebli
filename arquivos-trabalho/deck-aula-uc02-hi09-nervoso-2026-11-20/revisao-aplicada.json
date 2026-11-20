@@ -1,0 +1,138 @@
+{
+ "glia-volume": [
+  "In the central nervous system there are about {{c1::ten}} glial cells per neuron, yet, being small, they fill only about half of the <b>tissue volume</b>",
+  ""
+ ],
+ "mielina-celulas": [
+  "<div data-nebli-organizacao=\"true\"><b>Node of Ranvier</b> by nervous system:<br><br>Central, often covered by processes of: {{c1::astrocytes}}<br>Peripheral, covered by interdigitating Schwann cell processes and their {{c1::basal lamina}}</div>",
+  "In both, the node is the gap between two myelin segments, where the membrane depolarizes."
+ ],
+ "gliose": [
+  "Neurons in the brain {{c1::rarely divide}}, so the spaces of dead neurons are filled by proliferating astrocytes, a <b>scar-forming</b> process called gliosis",
+  "Peripheral glia, Schwann and satellite cells, also proliferate well."
+ ],
+ "saltatoria": [
+  "Myelin is interrupted at the <b>nodes of Ranvier</b>, so the impulse jumps between them, while in unmyelinated axons conduction is slow and {{c1::continuous}}",
+  "Only the nodes depolarize in myelinated fibers, which makes them fast."
+ ],
+ "espinhas": [
+  "Small actin-based protrusions where a neuron first processes incoming signals, the basis of <b>neuronal plasticity</b>, are the {{c1::dendritic spines}}",
+  "They are seen only with silver stains."
+ ],
+ "astrocito-tipos": [
+  "<img src=\"hi09-astrocitos.png\" style=\"width:100%;max-width:850px;height:auto\"><br><div data-nebli-organizacao=\"true\"><b>Astrocytes</b> in silver stain by their processes:<br><br>Astrocyte 1, fewer, longer, little-branched: {{c1::fibrous}}<br>Astrocyte 2, many, short, much branched: {{c1::protoplasmic}}</div>",
+  "Fibrous astrocytes are typical of white matter, protoplasmic ones of gray matter."
+ ],
+ "ependimarias": [
+  "Cuboidal to columnar cells lining the ventricles and the central canal of the spinal cord, the <b>ependymal cells</b>, move the cerebrospinal fluid with their {{c1::cilia}}",
+  "The central canal is the lumen of the embryonic neural tube."
+ ],
+ "axoplasma": [
+  "The axoplasm cannot make proteins because it lacks rough reticulum and {{c1::polyribosomes}}, so the axon depends on the <b>cell body</b>",
+  "That is why the part of a cut axon separated from the cell body degenerates."
+ ],
+ "pseudounipolar": [
+  "In a sensory pseudounipolar neuron, sitting in a <b>ganglion</b>, the signal caught by the peripheral branch passes into the central branch without crossing the {{c1::cell body}}",
+  "It begins as a bipolar neuron whose two processes fuse near the cell body.<br>Both branches are axons, and the central one enters the spinal cord dorsally."
+ ],
+ "fibra-nervosa": [
+  "A nerve fiber is an axon with its enveloping {{c1::sheaths}}, made by <b>oligodendrocytes</b> in the brain and cord and by Schwann cells in nerves",
+  "A single fold of the enveloping cell wraps thin axons, and a spiral of folds, the myelin sheath, wraps thick ones."
+ ],
+ "nervo-longitudinal": [
+  "In a longitudinal section a myelinated nerve looks <b>lace-like</b> because its myelin dissolved, and can be mistaken for {{c1::smooth muscle}} or {{c1::dense regular connective}} tissue",
+  "Nodes of Ranvier show as narrowings between two Schwann cells."
+ ],
+ "purkinje": [
+  "Each Purkinje cell receives up to {{c1::200,000}} synapses on its <b>fan of dendrites</b> in the molecular layer, so it integrates the signals of the cerebellum",
+  "The granular layer neurons, the smallest in the body, relay incoming signals to them."
+ ],
+ "perineuro-barreira": [
+  "Perineurial cells are joined by <b>occluding junctions</b>, so the sheath around each fascicle acts as a {{c1::barrier}} to many macromolecules",
+  "It protects the axons against harmful agents."
+ ],
+ "sinapse-tipos": [
+  "<div data-nebli-organizacao=\"true\"><b>Synapses</b> by their target:<br><br>Axon to dendrite: {{c1::axodendritic}}<br>Axon to cell body: {{c1::axosomatic}}<br>Axon to axon: {{c1::axoaxonic}}</div>",
+  "Electrical synapses, by gap junctions, are rare in mammals."
+ ],
+ "bhe": [
+  "<div data-nebli-organizacao=\"true\"><b>Blood-brain barrier</b> components:<br><br>Capillary endothelium sealed by: {{c1::occluding junctions}}<br>Under the endothelium, continuous: {{c1::basal lamina}}<br>Around it, astrocyte: {{c1::vascular feet}}</div>",
+  "It keeps many drugs, metabolites and toxins out of the brain."
+ ],
+ "cone-implantacao": [
+  "",
+  "The course calls it the trigger zone, where the inputs are summed into one decision to fire."
+ ],
+ "nervo-misto": [
+  "Most nerves are called <b>mixed</b> because they carry both {{c1::afferent}} and {{c1::efferent}} fibers, myelinated and unmyelinated",
+  "Nerves are whitish because of their myelin and collagen."
+ ],
+ "mielina-isolante": [
+  "Myelin is many wrapped layers of a membrane rich in {{c1::lipids}}, so it insulates the axon and is <b>dissolved</b> in routine slides, leaving empty spaces",
+  "Its proteins include myelin basic protein, with protein zero (P0) in nerves and proteolipid protein (PLP) in the brain and cord.<br>Its thickness grows with axon diameter but is constant along one axon."
+ ],
+ "meninges": [
+  "<div data-nebli-organizacao=\"true\"><b>Meninges</b> from outside in:<br><br>Dense connective tissue joined to the skull periosteum: {{c1::dura mater}}<br>Membrane with trabeculae over the fluid-filled space: {{c1::arachnoid}}<br>Delicate and vascular, clinging to the nervous tissue: {{c1::pia mater}}</div>",
+  "Cerebrospinal fluid fills the subarachnoid space, a fluid cushion against trauma."
+ ],
+ "terminacoes": [
+  "Nerve endings are either sensory receptors or <b>effector endings</b> on muscle fibers, the {{c1::motor end plates}}",
+  "Sensory endings start the afferent path, motor endings close the efferent one."
+ ],
+ "dendritos": [
+  "",
+  "Their branches receive most of the axon terminals that reach the neuron."
+ ],
+ "nissl": [
+  "",
+  "They serve the intense protein synthesis of the neuron and are most abundant in motor neurons."
+ ],
+ "funcao-org": [
+  "",
+  "Sensory neurons are pseudounipolar and motor neurons multipolar, in the ventral horn.<br>Interneuron cell bodies are always in the central nervous system."
+ ],
+ "glia-snp-org": [
+  "",
+  "Satellite cells are flattened, and Schwann cells also wrap unmyelinated axons without spiraling."
+ ],
+ "axonio": [
+  "Unlike dendrites, the single axon keeps a <b>constant diameter</b> and branches mostly at its end, the {{c1::telodendron}}",
+  "It branches mostly at its end, with a few side collaterals.<br>Motor axons to the foot reach about 1 m."
+ ],
+ "snc-snp": [
+  "",
+  "The system detects stimuli, analyzes and transmits information and coordinates motor, visceral and endocrine functions."
+ ],
+ "glia-origem": [
+  "",
+  "Neuroepithelial cells give neuroblasts and glioblasts, while microglia precursors reach the brain through the blood."
+ ],
+ "pericario-trofico": [
+  "The cell body, or <b>perikaryon</b>, supplies the dendrites and axon with the proteins they cannot make, so it is the neuron's {{c1::trophic}} center",
+  "It also receives and integrates stimuli.<br>Its neurofilaments, stained by silver, appear as neurofibrils, and lipofuscin builds up with age."
+ ],
+ "cortex-cerebral": [
+  "",
+  "From outside in: molecular, external granular, external pyramidal, internal granular, internal pyramidal and fusiform layers.<br>The cerebellum controls balance and coordination of movement."
+ ],
+ "substancias-org": [
+  "",
+  "White matter is pale because of myelin and has no neuron cell bodies.<br>In the brain neurons cluster in nuclei and axons run in tracts, outside it in ganglia and nerves."
+ ],
+ "sinapse-calcio": [
+  "",
+  "The neurotransmitter then depolarizes the postsynaptic membrane at excitatory synapses, or hyperpolarizes it at inhibitory ones."
+ ],
+ "microglia-nucleo": [
+  "In hematoxylin and eosin, microglia are spotted among the <b>other glia</b> by their small, dark nuclei, which are {{c1::elongated}}",
+  "When activated they retract their processes and act as antigen-presenting macrophages."
+ ],
+ "amielinica": [
+  "In unmyelinated fibers one <b>Schwann cell</b> holds several thin axons in folds with no spiral wrapping, so their sheath has no interruptions, the {{c1::nodes of Ranvier}}",
+  "The thicker the axon, the more turns of wrapping it gets."
+ ],
+ "liquor": [
+  "<img src=\"hi09-plexo.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Folds of pia mater with dilated blood capillaries (labeled CS in the figure) covered by a simple cuboidal epithelium form the {{c1::choroid plexus}}, which secretes the <b>cerebrospinal fluid</b>",
+  "The fluid returns to the blood through arachnoid villi into the venous sinuses."
+ ]
+}
