@@ -1,0 +1,58 @@
+# -*- coding: utf-8 -*-
+"""Correções do revisor — lote 4 (B4: terapia dirigida)."""
+from pathlib import Path
+p = Path("spec_b4.py"); s = p.read_text()
+F = [
+("'A <b>cytotoxic</b> drug only tells the tumour apart by how fast it <u>divides</u>, while <b>targeted</b> therapy tells it apart by the {{c1::mutation}} the normal cell does not carry'",
+ "'<b>Chemotherapy</b> spots a tumour only by how fast it <u>divides</u>, while <b>targeted</b> therapy aims at the {{c1::molecular event}} that keeps the cell transformed'"),
+("extra='Cisplatin and taxol hit any dividing cell, and healthy tissue pays for it.<br>A target only the tumour carries widens the safety margin.',",
+ "extra='Cisplatin and taxol hit <b>any dividing cell</b>, so healthy tissue pays<br>A tumour-only target widens the safety margin',"),
+("'The <b>Philadelphia</b> chromosome fuses BCR to ABL, and the hybrid kinase loses the end that used to {{c1::regulate}} it, so it signals without pause'",
+ "'In the <b>Philadelphia</b> chromosome the hybrid BCR-ABL kinase loses its <u>regulatory end</u> and is {{c1::constitutively}} active'"),
+("extra='Present in about 90% of chronic myeloid leukaemia.<br>Constant signal drives proliferation and blocks apoptosis.'",
+ "extra='Present in about <b>90%</b> of chronic myeloid leukaemia<br>Constant signal drives proliferation and blocks apoptosis'"),
+("'<b>Imatinib</b> sits in the ATP pocket of the BCR-ABL kinase, a protein that exists only in the leukaemic cell, which is why it works without {{c1::harming}} normal cells'",
+ "'<b>Imatinib</b> occupies the {{c1::ATP}} pocket of BCR-ABL, a kinase <u>only the leukaemic cell makes</u>, so normal cells are spared'"),
+("extra='Five-year survival went from about 30% to about 90%.<br>The target is a protein the healthy cell never makes.',",
+ "extra='Five-year survival rose from about <b>30% to 90%</b><br>The target is a protein the healthy cell never makes',"),
+("'A tumour becomes <b>addicted</b> to the oncogene it started with, so blocking that one protein can {{c1::kill}} it instead of merely slowing it down'",
+ "'A tumour becomes {{c1::addicted}} to the oncogene it started with, so blocking that <u>one protein</u> kills it instead of merely slowing it down'"),
+("extra='Later adaptations are built on top of that first signal.<br>Remove it and the cell cannot run on what remains.',",
+ "extra='Later adaptations are built <b>on top of</b> that first signal<br>Remove it and the cell cannot run on what remains',"),
+("'Resistance appears when a <b>second mutation</b> in the kinase domain stops the drug from {{c1::binding}}, and the same genetic instability that built the tumour produces it'",
+ "'<b>Imatinib</b> resistance appears when a second mutation in the <b>BCR-ABL</b> kinase domain stops the drug {{c1::binding}}'"),
+("extra='Treatment is one more selective pressure on a heterogeneous tumour.<br>Second-generation inhibitors target those mutants.',",
+ "extra='The same <b>genetic instability</b> that built the tumour produces it<br>Treatment is one more selective pressure; second-generation inhibitors target these mutants',"),
+("'When <b>HER2</b> is amplified the receptor pairs up and signals with no ligand, which is why those tumours answer to an {{c1::antibody}} against the receptor'",
+ "'When <b>HER2</b> is amplified the receptor pairs up and signals <u>with no ligand</u>, which is why those tumours answer to the antibody {{c1::trastuzumab}}'"),
+("extra='Overexpressed in 20-30% of breast cancers and in some gastric ones.<br>Lapatinib blocks the same pathway from inside.',",
+ "extra='HER2 is <b>human epidermal growth factor receptor 2</b>, overexpressed in 20-30% of breast cancers<br>Lapatinib blocks the same pathway from inside',"),
+("'Blocking <b>HER2</b> stops working when the pathway is reactivated <u>below</u> the receptor, by PTEN loss or a {{c1::PIK3CA}} mutation'",
+ "'<b>Trastuzumab</b> fails when the pathway is reactivated <u>below</u> the receptor, by PTEN loss or by a {{c1::PIK3CA}} mutation'"),
+("extra='Pertuzumab blocks the HER2-HER3 pair instead.<br>A downstream signal makes the upstream block irrelevant.',",
+ "extra='Pertuzumab blocks the <b>HER2-HER3 pair</b> instead<br>A downstream signal makes the upstream block irrelevant',"),
+("extra='The exam argues backwards: inhibiting it helps, so it was an oncogene.<br>Blocking the step that is altered cuts the signal.',",
+ "extra='If inhibiting a protein helps, it was driving growth: an <b>oncogene</b><br>Blocking the altered step cuts the signal',"),
+("'Lung tumours with a mutated <b>EGFR</b> respond to its inhibitor, which gives the receptor back its dependence on the {{c1::ligand}} it was ignoring'",
+ "'Lung tumours with an activating <b>EGFR</b> mutation signal with no EGF bound, so an EGFR kinase inhibitor ({{c1::erlotinib}}) switches off the signal they depend on'"),
+("extra='The mutated receptor signals with no EGF bound.<br>Blocking it removes a stimulus the normal cell barely uses.',",
+ "extra='EGFR is the <b>epidermal growth factor receptor</b><br>The tumour depends on that signal, so blocking it kills the cell',"),
+("'A cell without <b>BRCA</b> has only one repair route left, so a <u>PARP inhibitor</u> is lethal to it and nearly harmless to the normal cell, which still has {{c1::two}}'",
+ "'A cell without <b>BRCA</b> has only the PARP route left to repair DNA, so a PARP inhibitor kills it and spares normal cells: {{c1::synthetic lethality}}'"),
+("extra='Normal cells repair single-strand breaks by recombination when PARP is blocked.<br>The tumour cannot, and dies.',",
+ "extra='PARP is <b>poly-ADP-ribose polymerase</b><br>Normal cells still repair by recombination; the BRCA-null tumour cannot, and dies',"),
+("'Between two antitumour compounds the better one is the one whose curves are <b>farthest apart</b>: it kills the tumour at a concentration that still {{c1::spares}} the normal cell'",
+ "'Tumour cells: #1 = A, #2 = B. Normal cells: #3 = B, #4 = A. The better candidate is compound {{c1::A}}'"),
+("extra='Killing the tumour cell is not enough on its own.<br>That distance between the curves is the safety margin.',",
+ "extra='Curves <b>#1 and #4</b> are the farthest apart<br>A kills the tumour at a concentration that still spares normal cells' + IMG('pt76-curvas-q7.png'),"),
+("'A <b>molecular profile</b> points to its own target: a mutated EGFR to an anti-EGFR antibody, high VEGF to an {{c1::antiangiogenic}} agent, PD-L1 to a checkpoint blocker'",
+ "'Targeted therapy follows the <b>tumour\\'s alteration</b>:<br><br>High <u>VEGF</u> (vascular endothelial growth factor): {{c1::antiangiogenic}}<br><u>PD-L1</u> on tumour cells: {{c1::checkpoint}} blocker'"),
+("extra='Each target has to be an alteration the tumour uses and the normal cell does not.<br>The justification matters more than the drug name.',",
+ "extra='The target has to be an alteration the tumour <b>uses</b> and normal cells lack',"),
+("'The first chemotherapy came from <b>mustard gas</b>, noticed for dropping the white-cell count, which is why it was tried in {{c1::leukaemias}}'",
+ "'The first chemotherapy came from <b>mustard gas</b>, noticed for <u>dropping the white-cell count</u>, which is why it was tried in {{c1::leukaemias}}'"),
+]
+for a, b in F:
+    assert a in s, a[:70]
+    s = s.replace(a, b)
+p.write_text(s); print("lote 4 ok")

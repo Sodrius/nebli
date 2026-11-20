@@ -1,0 +1,58 @@
+# -*- coding: utf-8 -*-
+"""Correções do revisor — lote 3 (B3: supressores, Rb, p53)."""
+from pathlib import Path
+p = Path("spec_b3.py"); s = p.read_text()
+F = [
+("'A <b>tumour suppressor</b> encodes the stop signal of the tissue: it brakes the cycle or orders {{c1::apoptosis}} when something is wrong'",
+ "'A <b>tumour suppressor</b> encodes a <u>stop</u> signal: it brakes the cycle or triggers {{c1::apoptosis}}'"),
+("extra='Cells receive both go and stop signals.<br>Losing the stop is as dangerous as forcing the go.',",
+ "extra='Cells receive <b>go</b> and <b>stop</b> signals<br>Forcing the go (oncogene) or losing the stop (suppressor) both end in growth',"),
+("itens=['L32', 'EX3'],", "itens=['L32', 'EX3', 'L21', 'L22', 'L34', 'F3p23', 'AB1138'],"),
+("'A suppressor needs <b>both</b> copies lost: with one intact allele the cell still makes enough protein to {{c1::brake}} the cycle'",
+ "'A <b>suppressor</b> needs <u>both copies</u> lost: one intact allele still makes enough protein to brake the cycle, so the mutation is {{c1::recessive}}'"),
+("'In the <b>familial</b> form the first hit is already in every cell, so a single somatic event is enough and the disease looks {{c1::dominant}} in the pedigree'",
+ "'In <b>familial retinoblastoma</b> the first hit is already in every cell, so one somatic event is enough and the pedigree looks {{c1::dominant}}'"),
+("extra='The gene is still recessive inside the cell.<br>Hence bilateral and early tumours in the inherited form.',",
+ "extra='The gene is still <b>recessive</b> inside the cell<br>Hence bilateral and early tumours in the inherited form',"),
+("'Retinoblastoma appears up to about age <b>6</b> because the tumour can only start while the {{c1::retinoblasts}} are still dividing'",
+ "'Retinoblastoma appears up to about <b>age 6</b> because the tumour can only start while the {{c1::retinoblasts}} are <u>still dividing</u>'"),
+("extra='After the retina stops proliferating there is no target cell left.<br>About 1 in 20,000 children is affected.',",
+ "extra='After the retina stops proliferating there is <b>no target cell</b> left<br>About 1 in 20,000 children is affected',"),
+("extra='Phosphorylating Rb was the only job of that complex.<br>Oncogenic HPV E7 reaches the same end by degrading Rb.',",
+ "extra='Phosphorylating Rb is the <b>main job</b> of cyclin D with CDK4 and CDK6<br>Oncogenic HPV E7 reaches the same end by degrading Rb',"),
+("'Tumours that lose <b>p16</b> progress faster: without it CDK4/6 stays free, Rb is phosphorylated and the G1 brake is {{c1::gone}}'",
+ "'Tumours that lose <b>p16</b> progress faster: <u>CDK4 and CDK6</u> escape inhibition and keep phosphorylating {{c1::Rb}}, so the G1 brake is released'"),
+("extra='The exam uses expression to classify the gene: less protein, more tumour, so it is a suppressor.<br>More p16, longer survival.',",
+ "extra='Less p16 means more tumour, so it behaves as a <b>suppressor</b><br>More p16, longer survival',"),
+("'The <b>p53</b> response reads the size of the damage: repairable damage buys time through {{c1::p21}}, unrepairable damage ends in {{c1::apoptosis}}'",
+ "'The <b>p53</b> response reads the damage: <u>repairable</u> damage buys time through {{c1::p21}}, <u>unrepairable</u> damage ends in {{c1::apoptosis}}'"),
+("'<b>p53</b> is the most mutated gene in cancer because almost every tumour cell lives under stress that an intact p53 would answer by {{c1::killing}} it'",
+ "'<b>p53</b> is the most mutated gene in cancer: tumour cells live under DNA damage, {{c1::hypoxia}} and oncogenic overdrive, which an intact p53 would answer with arrest or death'"),
+("extra='Hypoxia, DNA damage and excess oncogenic signal all raise p53.<br>Losing it is almost a requirement for the tumour to survive.',",
+ "extra='Losing p53 lets the cell <b>survive</b> that stress<br>It is lost in more than half of human tumours',"),
+("'Elephants have <b>20 copies</b> of p53 and die of cancer far less than humans, although they have many more cells: more {{c1::p53}} offsets more divisions'",
+ "'Bigger animals have more cells yet no more cancer: <b>elephants</b>, with <u>20 copies</u> of {{c1::p53}}, die of it far less than humans (3.1% against 22%)'"),
+("extra='Body size should multiply the risk; it does not.<br>The compensation is a stronger DNA damage response.',",
+ "extra='This is <b>Peto\\'s paradox</b><br>More p53 means a stronger DNA damage response',"),
+("'A suppressor can be switched off with its sequence intact, by <b>promoter methylation</b> or heterochromatin, and the silencing is passed on at every {{c1::division}}'",
+ "'A suppressor can be silenced <u>without any mutation</u>, by {{c1::methylation}} of its promoter or packaging into {{c1::heterochromatin}}, inherited by the daughter cells'"),
+("extra='This is the second hit in many tumours.<br>No sequence change means nothing shows on sequencing.'",
+ "extra='Cancer is genetic <b>and</b> epigenetic: this silencing is the second hit in many tumours<br>No sequence change, so sequencing shows nothing'"),
+("itens=['L35', 'AB1138'],", "itens=['L35', 'L13'],"),
+("'<b>SMAD4</b> carries the TGF-β stop signal into the nucleus, so losing it makes the cell deaf to the {{c1::anti-growth}} signal'",
+ "'<b>SMAD4</b> relays the signal of the anti-growth cytokine {{c1::TGF-β}} to the nucleus, so a cell without it ignores that brake'"),
+("extra='TGF-β normally holds epithelial proliferation back.<br>With SMAD4 gone the brake never reaches the nucleus.',",
+ "extra='TGF-β is <b>transforming growth factor beta</b>, which holds epithelial proliferation back<br>Without SMAD4 the brake never reaches the nucleus',"),
+("'<b>PTEN</b> undoes the phosphorylation made by PI3K, so losing it leaves the Akt/mTOR growth pathway {{c1::switched on}}'",
+ "'<b>PI3K</b> turns PIP<sub>2</sub> into PIP<sub>3</sub> and the suppressor {{c1::PTEN}} <u>turns it back</u>, so losing it keeps the Akt/mTOR growth pathway on'"),
+("extra='PI3K writes the signal, PTEN erases it.<br>Without the eraser the cell grows without an external factor.',",
+ "extra='PIP<sub>3</sub> activates <b>Akt</b> and <b>mTOR</b><br>Without the eraser the cell grows with no external signal',"),
+("'An <b>MST2</b> isoform that lost a single coding block no longer binds Mob, and the cells overgrow: alternative {{c1::splicing}} alone can inactivate a suppressor'",
+ "'The <b>MST2</b> isoform lacking {{c1::exon 7}} cannot bind Mob, so the cells overgrow: a tumour suppressor inactivated by <u>alternative splicing</u>'"),
+("extra='The gene is intact and still transcribed.<br>Hippo kinases normally stop proliferation and allow death.',",
+ "extra='The gene is <b>intact</b> and still transcribed<br>Hippo kinases normally stop proliferation and allow death',"),
+]
+for a, b in F:
+    assert a in s, a[:70]
+    s = s.replace(a, b)
+p.write_text(s); print("lote 3 ok")

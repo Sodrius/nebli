@@ -1,0 +1,20 @@
+import json
+def it(I,id_,fonte,ref,bloco,saber,tipo,porque="",arquivo=None,paginas=None,fora=""):
+    d={"id":id_,"fonte":fonte,"ref":ref,"bloco":bloco,"saber":saber,"tipo":tipo,"porque":porque,"fora":fora}
+    if arquivo: d["arquivo"]=arquivo
+    if paginas: d["paginas"]=paginas
+    I.append(d)
+I=[]
+# apostilas e mega-resumo de veterano
+it(I,"F14p57a","resumo","Apostila BM, aula 8 (p. 57): experimento de Weinberg detalhado","B2","No experimento de Weinberg o DNA tumoral humano fragmentado foi posto em fibroblastos de camundongo e o fragmento que transformou as celulas era RAS mutado","T2","cada fibroblasto recebe poucos genes, entao a colonia transformada identifica qual fragmento humano carrega o poder de transformar",arquivo="F14",paginas=[57])
+it(I,"F14p57b","resumo","Apostila BM, aula 8 (p. 57): one-hit e two-hits","B3","Oncogene se expressa com one-hit (um alelo) e supressor exige two-hits (os dois alelos); na predisposicao hereditaria um dos hits ja vem herdado","T1","e a consequencia direta de ganho contra perda de funcao: a proteina hiperativa age sozinha, a ausencia do freio precisa que nenhuma copia reste",arquivo="F14",paginas=[57])
+it(I,"F24p553","resumo","Mega-resumo UC3 (p. 553): duas previsoes do modelo clonal","B1","Do modelo de evolucao clonal saem duas previsoes testaveis: todo tumor vem de uma unica celula parental e o risco de cancer cresce com a idade","T4","um modelo so vale se preve algo verificavel; a prova do X inativo e a curva de incidencia por idade confirmam as duas",arquivo="F24",paginas=[553])
+it(I,"F24p555","resumo","Mega-resumo UC3 (p. 555): celulas MEF ja imortalizadas","B2","No ensaio de transformacao os fibroblastos usados ja eram imortalizados; em celula totalmente normal o RAS mutado leva a senescencia","T1","um oncogene sozinho numa celula normal dispara a resposta de estresse e senescencia, o que reforca que o cancer precisa de varios eventos",arquivo="F24",paginas=[555])
+it(I,"F24p557","resumo","Mega-resumo UC3 (p. 557): Rb, E2F e predisposicao hereditaria","B3","Rb inibe a passagem de G1 para S segurando E2F e e inativada por fosforilacao quando ha sinal de crescimento; no caso familiar (como BRCA1) basta um hit somatico","T1","a fosforilacao e o interruptor fisiologico do freio; a mutacao faz o mesmo efeito de forma permanente e sem sinal",arquivo="F24",paginas=[557])
+it(I,"F24p558","resumo","Mega-resumo UC3 (p. 558): p53 responde a dano e a proliferacao anormal","B3","p53 e fator de transcricao que para o ciclo para dar tempo de reparo e, se o dano for grande, induz apoptose; mais de 50 por cento dos tumores humanos tem p53 mutada","T1","a decisao entre parar e morrer depende da intensidade do dano, e e essa escolha que o tumor precisa desligar",arquivo="F24",paginas=[558])
+it(I,"F28p65","resumo","Apostila de Patologia (p. 65): proto-oncogene como receptor de fator de crescimento","B2","Funcionalmente, o proto-oncogene tipico codifica um receptor de fator de crescimento que so sinaliza com ligante; o produto do oncogene sinaliza o tempo todo","T1","a diferenca nao e a presenca da proteina, e a dependencia do ligante: perdida essa dependencia, o estimulo vira permanente",arquivo="F28",paginas=[65])
+# bibliografia da aula (F62) - revisao HER2
+it(I,"F62p1","apostila","Bibliografia da aula, revisao HER2 (p. 1-2)","B4","HER2 esta amplificado ou superexpresso em cerca de 15 por cento dos canceres de mama e, sem terapia dirigida, marcava pior prognostico","T1","o receptor em excesso sinaliza proliferacao continua, o que explica a doenca mais agressiva antes do trastuzumabe",arquivo="F62",paginas=[1,2])
+it(I,"F62p6","apostila","Bibliografia da aula, revisao HER2 (p. 5-6): pertuzumabe e resistencia","B4","Pertuzumabe bloqueia a dimerizacao de HER2 com HER3 e a ativacao da via PI3K/Akt (por perda de PTEN ou mutacao de PIK3CA) causa resistencia ao trastuzumabe","T1","se a via e reativada abaixo do receptor, bloquear o receptor deixa de interromper o sinal",arquivo="F62",paginas=[5,6])
+json.dump(I,open("itens-res.json","w"),ensure_ascii=False,indent=1)
+print(len(I))
