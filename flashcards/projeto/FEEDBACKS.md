@@ -2282,3 +2282,23 @@ Depois da análise (formato em camadas, prova que junta as cinco insuficiências
 > prioriza anking sempre
 
 Aplicação: [PLANO-UC21-DIC](PLANO-UC21-DIC.md) (forma em seis camadas, como o pipeline v20 lê a UC21, casos, eixos de diferenciação, conferência própria); regra no MEMORY §2; `nebli/rotulos.py` com UC21 no primeiro semestre; `nebli/fontes.py` acha a pasta `Não compartilhar/Menores/UC21` e usa o texto oficial do caso como lâminas. Pasta da UC21 no Drive pessoal organizada por caso (`Caso 0N - …`, arquivos soltos renomeados; cópia idêntica do relatório do Caso 5 foi para a Lixeira do Mac). Caso 1 espera o texto oficial; fila 02 → 03 → 04 → 05. O deck de 15/10 do Caso 5 não existe mais no Anki (19 notas próprias ausentes), então entra na fila como deck novo. Deck de integração: proposto, sem resposta.
+
+
+## F-20261121-CLAUDE-02 — UC21: fechar o Caso 01 e revisar todos os casos (completude, prova, ordem do mecanismo, organizador causa → desfecho)
+
+Davi, literal (21/11, depois dos Casos 02–05 entregues):
+
+> quantos decks faltam para fecharmos todas as psatas no drive? de todas ass aulas que já tive
+> coloquei o último caso que faltava
+> roda para fechra
+>
+> depois, roda uma revisão de todos os decks para garantir completude do deck, negrito, cards comparativos para o que é principal ao aluno que está aprendendo
+> considera a prova que há como modelo de tipos de coisas que é bom saber e complementa de acordo também
+> lembra de puxar bem anking
+> coloca cada deck na ordem mais intenressante para compreender o mecanismo fisiopatológico de cada insuficiência
+> coloca um card organizador com causa --> mecanismo --> desfecho tratamento para cada. card sucinto pro aluno ter noção só
+>
+> garante que tem card para a resposta de todas as perguntas de cada caso também
+> faz a revisão de trás para frente, começando por metab
+
+Aplicação: PLANO-UC21-DIC §2 e §6. (1) Toda pergunta orientadora do caso tem card que dá a resposta (a lista já tem um item por pergunta; a revisão confere pergunta a pergunta). (2) A prova única da UC21 é modelo do tipo de conhecimento cobrado: a revisão lê as questões e acrescenta o que, no mesmo estilo, valeria para cada insuficiência. (3) AnKing de novo nas seções do órgão, com as seções Bootcamp/B&B/Pathoma do tema. (4) Ordem do deck = ordem de compreensão do mecanismo (normal → causa → mecanismo → achados → formas comparadas → complicações e desfecho → ética), não a ordem das páginas do caso. (5) Um organizador por caso, sucinto: causa → mecanismo → desfecho → tratamento (o tratamento entra aqui só como noção, uma linha; o resto da conduta segue fora). (6) Negrito e comparativos conferidos card a card. Ordem da revisão: 05 → 04 → 03 → 02 → 01.
