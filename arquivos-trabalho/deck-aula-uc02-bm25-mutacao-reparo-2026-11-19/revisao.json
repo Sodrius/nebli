@@ -219,70 +219,80 @@
   },
   {
    "key": "timina-uracila",
-   "veredito": "corrigir",
+   "veredito": "ok",
    "profundidade": "explica",
    "gravidade": "leve",
-   "problema": "'Removed by ___' também cabia ao caminho (base excision repair), então a lacuna tinha duas respostas certas; 'the enzyme' fixa o alvo da pergunta. A raiz 'uracil' no nome da enzima é aceitável porque o card ensina a cadeia causa → enzima (HDAC).",
+   "problema": "revisão profunda 20/11",
    "padroes": [
     "lacuna-ruim"
    ],
-   "frente": "Because cytosine spontaneously deaminates to uracil, DNA uses <b>thymine</b> instead, so any uracil in DNA is recognized as damage and removed by the enzyme {{c1::uracil-DNA glycosylase}}",
-   "verso": "The glycosylase starts base excision repair, and the gap is then filled and sealed.",
-   "resolucao": "aplicado: frente e verso do revisor",
+   "frente": "Because cytosine spontaneously deaminates to uracil, DNA uses <b>thymine</b> instead, so any uracil in DNA is recognized as damage and removed by uracil-DNA {{c1::glycosylase}}",
+   "verso": "<b>Em português</b><br>glycosylase = glicosilase<br><br>The glycosylase starts base excision repair, and the gap is then filled and sealed.",
+   "resolucao": "texto final no plano após as passadas 1 e 2 do revisor-mestre (revisão profunda 20/11)",
    "revisao_feedback": {
-    "sha256": "0ee16d56d1325921c60d9c305a548be152b44c4a81ca400adeeb726f2d334f18",
-    "clareza": "Contexto: por que o DNA tem timina e não uracila; agente: desaminação espontânea da citosina; ação: a uracila denuncia dano; alvo: a enzima que remove essa base. Causa e enzima estão na mesma frase.",
+    "clareza": "Contexto: DNA e a desaminação espontânea da citosina; agente: a glicosilase de uracila; ação: remover a base da ligação com o açúcar; alvo: o nome da enzima. A causa (C vira U, por isso o DNA usa T) está na frente e a lacuna cobra só a enzima, sem a pista 'cut from the sugar' que entregava a resposta por química.",
     "lacunas": [
      {
-      "resposta": "uracil-DNA glycosylase",
-      "pista": "is recognized as damage and removed by the enzyme",
-      "alternativa": "base excision repair",
-      "porque_nao": "Base excision repair é o caminho e não uma enzima; a frente agora pede a enzima que remove a base danificada, e só uma glicosilase faz isso antes de a cadeia ser cortada."
+      "resposta": "glycosylase",
+      "pista": "removed by uracil-DNA",
+      "alternativa": "nuclease",
+      "porque_nao": "Uma nuclease corta o esqueleto de açúcar-fosfato depois que a base já saiu; quem remove a base da ligação com o açúcar é a glicosilase, nome que 'uracil-DNA ___' exige e a química geral não fornece."
      }
     ],
     "destaques": {
      "Text": [
       {
        "trecho": "thymine",
-       "funcao": "Marca a base que o DNA usa no lugar da uracila, para a uracila virar a base fora do lugar que sinaliza dano, o elo causal que o card ensina."
+       "funcao": "Marca a timina como a base que o DNA usa no lugar da uracila, o fato que explica por que a uracila vira sinal de dano."
       }
      ],
-     "Extra": []
-    }
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Rótulo do bloco de tradução da enzima; só orienta a leitura."
+      }
+     ]
+    },
+    "sha256": "96d624431f1fdde274b0524cd2bc44cfa59ba16984f1986eb3d3eda56b8d0d7b"
    }
   },
   {
    "key": "5bu",
-   "veredito": "corrigir",
+   "veredito": "ok",
    "profundidade": "explica",
-   "gravidade": "grave",
-   "problema": "A frente terminava em 'turning an A-T pair into G-C', que entrega a resposta (G) antes do cloze. O resultado vai para o verso e a frente diz só que o análogo pareia errado.",
+   "gravidade": "leve",
+   "problema": "revisão profunda 20/11",
    "padroes": [
     "resposta-visivel"
    ],
    "frente": "<b>5-Bromouracil</b> is built into DNA in place of thymine, but its bromine shifts its electrons so that it later mispairs with {{c1::guanine}}",
-   "verso": "At the next replication an A-T pair becomes G-C.<br>2-aminopurine and hypoxanthine are other base analogs that also mispair.",
-   "resolucao": "aplicado: frente e verso do revisor",
+   "verso": "<b>Em português</b><br>5-bromouracil = 5-bromouracila<br>guanine = guanina<br><br>At the next replication an A-T pair becomes G-C.<br>2-aminopurine is another base analog that mispairs.",
+   "resolucao": "texto final no plano após as passadas 1 e 2 do revisor-mestre (revisão profunda 20/11)",
    "revisao_feedback": {
-    "sha256": "fdf0c7001de452180ba781bd32dd31fc11e1836c8745dafe01161fefb111ee8a",
-    "clareza": "Contexto: mutação induzida quimicamente na replicação; agente: o análogo de timina 5-bromouracil; ação: pareia errado por causa do bromo; alvo: a base parceira. O resultado A-T→G-C foi para o verso.",
+    "clareza": "Contexto: DNA em replicação; agente: o análogo 5-bromouracil no lugar da timina; ação: o bromo desloca os elétrons e muda o pareamento; alvo: a base com que pareia depois. A frente diz o mecanismo e a lacuna cobra só a guanina; o verso mostra a consequência (A-T vira G-C).",
     "lacunas": [
      {
       "resposta": "guanine",
-      "pista": "its bromine shifts its electrons so that it later mispairs with",
+      "pista": "in place of thymine",
       "alternativa": "cytosine",
-      "porque_nao": "A lâmina 12 e a Q5 dizem que o 5-BU, análogo de T que deveria parear com A, reconhece G; a citosina não produziria a transição A-T→G-C que define a mutação."
+      "porque_nao": "A forma enólica favorecida pelo bromo reconhece guanina (lâmina 12, Zaha p.141), e a timina normal pareia com adenina, então citosina não é o par errado que a lâmina ensina."
      }
     ],
     "destaques": {
      "Text": [
       {
        "trecho": "5-Bromouracil",
-       "funcao": "Nomeia o análogo cuja distribuição eletrônica alterada é a pista, separando-o da timina, que ele substitui e que pareia com adenina."
+       "funcao": "Marca o agente mutagênico do card (o análogo da timina) para o aluno ligar o mecanismo ao nome antes de chegar à lacuna."
       }
      ],
-     "Extra": []
-    }
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Rótulo do bloco de tradução dos termos 5-bromouracil e guanine; só orienta a leitura do verso."
+      }
+     ]
+    },
+    "sha256": "417e7f29395a66101426773345b7d0585965672be7dcf33a4988f064f8374370"
    }
   },
   {
@@ -332,44 +342,49 @@
   },
   {
    "key": "uvr-corte",
-   "veredito": "corrigir",
+   "veredito": "ok",
    "profundidade": "descreve",
-   "gravidade": "grave",
-   "problema": "A frente trazia '4 on the 3' side' e '12-nucleotide piece', então o 8 em branco era 12 menos 4, entrega aritmética. Ambas as distâncias viram lacuna e a soma vai para o verso. 'UvrABC' ganha 'excinuclease' ao lado da sigla. Card visual sem figura: a lâmina 20 está coberta pela faixa 'Mostre esquematicamente'; usar esquema de NER do Liao ou do Zaha, ou recorte diferente do painel do AnKing pol-ligase (T5 aceita descrever, o verso dá o processo).",
+   "gravidade": "leve",
+   "problema": "revisão profunda 20/11",
    "padroes": [
     "resposta-visivel",
     "contexto-sigla",
     "imagem"
    ],
    "frente": "To remove a thymine dimer, E. coli <b>UvrABC</b> excinuclease cuts the damaged strand {{c1::8}} nucleotides on the 5' side and {{c1::4}} on the 3' side",
-   "verso": "The two cuts free a 12-nucleotide piece.<br>UvrA recognizes the distortion, UvrB and UvrC make the cuts, a helicase removes the piece and DNA polymerase I refills it from the intact strand.",
-   "resolucao": "aplicado: frente e verso do revisor",
+   "verso": "<b>Em português</b><br>excinuclease = nuclease de excisão<br><br>The two cuts free a 12-nucleotide piece<br>Uvr stands for UV resistance",
+   "resolucao": "texto corrigido na pré-conferência independente e reavaliado pelo revisor-mestre (revisão profunda 21/11)",
    "revisao_feedback": {
-    "sha256": "34410160ad51455587af69bb0f2b14d7112c73f785e65cd923926f19bafcc55f",
-    "clareza": "Contexto: reparo bacteriano por excisão de nucleotídeos de um dímero de timina por UV; agente: excinuclease UvrABC; ação: dois cortes na fita lesada; alvo: as distâncias 5' e 3'. A soma de 12 nucleotídeos foi para o verso.",
+    "clareza": "Contexto: E. coli, dímero de timina; agente: a excinuclease UvrABC; ação: duas incisões assimétricas; alvo: os números 8 (lado 5') e 4 (lado 3'). O verso fecha os 12 nucleotídeos e agora dá o significado da sigla Uvr, que antes aparecia sozinha.",
     "lacunas": [
      {
       "resposta": "8",
-      "pista": "nucleotides on the 5' side and",
-      "alternativa": "4",
-      "porque_nao": "Trocar o par poria 4 nucleotídeos no lado 5', mas a lâmina 18 e o Liao p. 8 dão o corte assimétrico 8 para o 5' e 4 para o 3', somando o fragmento de 12."
+      "pista": "on the 5' side",
+      "alternativa": "12",
+      "porque_nao": "O total de 12 nt só aparece no verso e um número único não responde ao lado 5'; a lâmina 18 dá 8 nesse lado."
      },
      {
       "resposta": "4",
       "pista": "on the 3' side",
-      "alternativa": "8",
-      "porque_nao": "Dois cortes de 8 retirariam 16 nucleotídeos e não os 12 da lâmina 18 e do Exercícios II; o corte do lado 3' fica mais perto da lesão, a 4 nucleotídeos."
+      "alternativa": "5",
+      "porque_nao": "O Zaha p.150 dá 4 a 5 nt no lado 3', mas a lâmina 18 e o simulado usam 4; o par cobrado é 8 e 4."
      }
     ],
     "destaques": {
      "Text": [
       {
        "trecho": "UvrABC",
-       "funcao": "Nomeia o complexo bacteriano cujos cortes assimétricos são cobrados, separando-o da enzima humana de 29 nucleotídeos do card vizinho."
+       "funcao": "Marca o nome da enzima que faz os cortes, o agente que a prova pede para esquematizar."
       }
      ],
-     "Extra": []
-    }
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Rótulo do bloco de tradução; só separa a tradução do restante do verso."
+      }
+     ]
+    },
+    "sha256": "2bced2a0e929b6c02182f90c6c800102a17ff501835947705ca2a86500ee58cb"
    }
   },
   {
@@ -444,30 +459,38 @@
    "key": "xp",
    "veredito": "ok",
    "profundidade": "explica",
-   "problema": "",
+   "problema": "revisão profunda 20/11",
    "padroes": [],
-   "resolucao": "ok",
+   "resolucao": "texto corrigido na pré-conferência independente e reavaliado pelo revisor-mestre (revisão profunda 21/11)",
    "revisao_feedback": {
-    "sha256": "d6bb1d2eca49bd9086224f15ddbdd2cfe03c61df50d00a9ed9b922aed5251898",
-    "clareza": "Contexto: doença de reparo por UV ensinada só pelo mecanismo; agente: enzimas de corte ausentes; ação: dímeros de timina sem reparo a cada exposição ao sol; alvo: mutações que levam a câncer de pele precoce.",
+    "clareza": "Contexto: xeroderma pigmentoso; agente: dímeros de timina da luz solar; ação: ficam no DNA porque o reparo por excisão de nucleotídeos falha; alvo: qual via falha. A frente traz a cadeia causal e a lacuna cobra o defeito de reparo, não o quadro; o verso diz que em humanos é a única via que remove os dímeros.",
     "lacunas": [
      {
-      "resposta": "skin cancer",
-      "pista": "every sun exposure leaves unrepaired dimers that become mutations and early",
-      "alternativa": "melanoma",
-      "porque_nao": "Melanoma é um tipo de câncer de pele; a lâmina 25 e o verso falam de câncer de pele em várias áreas sem nomear o tipo, então a expressão ampla é a resposta e um tipo isolado estaria errado."
+      "resposta": "nucleotide excision",
+      "pista": "stay in the DNA because",
+      "alternativa": "photoreactivation",
+      "porque_nao": "Humanos placentários perderam a fotoliase (q-0355), então a fotorreativação não existe neles; a via que remove os dímeros é a excisão de nucleotídeos, que o verso e a lâmina 25 dão."
      }
     ],
     "destaques": {
      "Text": [
       {
        "trecho": "xeroderma pigmentosum",
-       "funcao": "Nomeia a doença cujo reparo por excisão defeituoso é a causa, ancorando a cadeia lesão → câncer numa só condição sem acrescentar clínica."
+       "funcao": "Marca a doença cujo defeito o card ensina."
       }
      ],
-     "Extra": []
-    }
-   }
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Rótulo do bloco de tradução; só separa a tradução do restante do verso."
+      }
+     ]
+    },
+    "sha256": "dbfbbda573ba6bac770acfb4c2f3f80e7442c9f4be38cf12227a943ad0d6e765"
+   },
+   "gravidade": "leve",
+   "frente": "In <b>xeroderma pigmentosum</b>, <u>thymine dimers</u> made by sunlight stay in the DNA because {{c1::nucleotide excision}} repair is defective, so skin cancer starts early",
+   "verso": "<b>Em português</b><br>xeroderma pigmentosum = xeroderma pigmentoso<br>nucleotide excision repair = reparo por excisão de nucleotídeos<br><br>In humans it is the only pathway that removes thymine dimers<br>Autosomal recessive"
   },
   {
    "key": "sos-genes",
@@ -587,48 +610,53 @@
   },
   {
    "key": "dna-movel",
-   "veredito": "corrigir",
-   "profundidade": "explica",
+   "veredito": "ok",
+   "profundidade": "descreve",
    "gravidade": "leve",
-   "problema": "A linha do transposon usava 'its own transposase', cuja raiz entrega 'transposon' (o lint apontou). A linha passa a trazer a propriedade que a aula ensina: replicação passiva, sem origem própria (lâmina 40; Q18 do simulado, item falso). Isso também fecha a falta da lâmina 40 na lista.",
+   "problema": "revisão profunda 20/11",
    "padroes": [
     "resposta-visivel"
    ],
-   "frente": "<div data-nebli-organizacao=\"true\"><b>Mobile DNA</b>, elements that move between or within genomes:<br><br>Circular, with its own origin of replication, outside the chromosome: {{c1::plasmid}}<br>No origin of its own, jumps and is copied passively with the chromosome: {{c1::transposon}}<br>Viral genome integrated into the bacterial chromosome: {{c1::prophage}}</div>",
-   "verso": "Together they are the mobilome of a genome.<br>They let bacteria gain new genes without waiting for mutation.",
-   "resolucao": "aplicado: frente e verso do revisor",
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Bacterial</b> mobilome, DNA that moves within or between genomes:<br><br><u>Outside chromosome</u>: {{c1::plasmid}}<br><u>Jumps</u>: {{c1::transposon}}<br><u>Integrated virus</u>: {{c1::prophage}}</div>",
+   "verso": "<b>Em português</b><br>mobilome = mobiloma<br>plasmid = plasmídeo<br>prophage = prófago<br><br>They let bacteria gain new genes without waiting for mutation",
+   "resolucao": "texto corrigido na pré-conferência independente e reavaliado pelo revisor-mestre (revisão profunda 21/11)",
    "revisao_feedback": {
-    "sha256": "8327772a977eea00d490026cf52d9d95a41fe3e7a219121b312fa4acc3d88313",
-    "clareza": "Contexto: os três tipos de DNA móvel da aula; cada linha traz um critério concreto (origem própria e localização, cópia passiva, genoma viral integrado) antes da lacuna, então o termo vem do comportamento do elemento.",
+    "clareza": "Contexto: DNA móvel de bactérias (mobiloma); agente: plasmídeo, transposon, prófago; ação: mover-se; alvo: o nome de cada um. O título 'Bacterial mobilome' põe o mobiloma na frente e tira o provírus como alternativa; as pistas têm 1 a 2 palavras.",
     "lacunas": [
      {
       "resposta": "plasmid",
-      "pista": "Circular, with its own origin of replication, outside the chromosome",
+      "pista": "Outside chromosome",
       "alternativa": "episome",
-      "porque_nao": "Episome é o plasmídeo que pode se integrar ao genoma, então não ficaria 'outside the chromosome'; plasmid é o termo geral que a aula usa para o replicon circular (lâmina 35)."
+      "porque_nao": "O epissomo é o plasmídeo que se integra; a aula trata plasmídeos como replicons extracromossômicos."
      },
      {
       "resposta": "transposon",
-      "pista": "No origin of its own, jumps and is copied passively with the chromosome",
-      "alternativa": "insertion sequence",
-      "porque_nao": "Insertion sequence é só o tipo simples de transposon; a linha descreve a classe inteira, que a lâmina 40 chama de jumping genes que se replicam passivamente nos cromossomos."
+      "pista": "Jumps",
+      "alternativa": "retrotransposon",
+      "porque_nao": "O retrotransposon é um subtipo copiado por RNA; a linha pede o grupo geral que pula."
      },
      {
       "resposta": "prophage",
-      "pista": "Viral genome integrated into the bacterial chromosome",
-      "alternativa": "bacteriophage",
-      "porque_nao": "Bacteriophage é a partícula viral inteira; o genoma integrado e mantido no cromossomo bacteriano é o prophage (profago, lâmina 45)."
+      "pista": "Integrated virus",
+      "alternativa": "provirus",
+      "porque_nao": "'Provirus' é de vírus de eucariotos; o título diz Bacterial, e a lâmina 45 chama de profago o vírus integrado na bactéria."
      }
     ],
     "destaques": {
      "Text": [
       {
-       "trecho": "Mobile DNA",
-       "funcao": "Nomeia o eixo do organizador, DNA que se move, para cada linha abaixo ser lida como um dos três tipos."
+       "trecho": "Bacterial",
+       "funcao": "Marca a palavra que restringe o mobiloma a bactérias, o que elimina provírus como resposta."
       }
      ],
-     "Extra": []
-    }
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Rótulo do bloco de tradução; só separa a tradução do restante do verso."
+      }
+     ]
+    },
+    "sha256": "7abf97aabcee0b06a8181f7735e7a6dc3135d317615394b03e7b18998384cce2"
    }
   },
   {
@@ -828,36 +856,42 @@
   },
   {
    "key": "lambda-att",
-   "veredito": "corrigir",
+   "veredito": "ok",
    "profundidade": "explica",
    "gravidade": "leve",
-   "problema": "'Always integrates' é absoluto (a aula diz um sítio específico, com attB perto de gal); reescrito.",
+   "problema": "revisão profunda 20/11",
    "padroes": [
     "precisao"
    ],
-   "frente": "Phage λ integrates at a specific site next to the E. coli <b>gal</b> genes because its integrase recombines the phage attP site with the bacterial {{c1::attB}} site",
-   "verso": "Leaving the chromosome needs a second protein, an excisionase, working with the integrase.<br><br><img src=\"u2bm01-s48.png\" style=\"width:100%;max-width:700px;height:auto\">",
-   "resolucao": "aplicado: frente e verso do revisor",
+   "frente": "<b>Phage λ</b> recombines its attP site with the <u>bacterial attB</u> site, integrating into the E. coli chromosome between the {{c1::gal}} and {{c1::bio}} genes",
+   "verso": "att sites are attachment sites, gal and bio the galactose and biotin genes<br>Leaving the chromosome needs a second protein, an excisionase, working with the integrase<br><br><img src=\"u2bm01-s48.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "texto corrigido na pré-conferência independente e reavaliado pelo revisor-mestre (revisão profunda 21/11)",
    "revisao_feedback": {
-    "sha256": "7d3ccac3cb4181e38dd1739db0081afafd6f4fbcec0446a7df52f05a26c50cb8",
-    "clareza": "Contexto: lisogenia do fago lambda em E. coli; agente: a integrase; ação: recombinar attP do fago com o sítio bacteriano; alvo: o nome do sítio, que fica ao lado dos genes gal. A figura do verso mostra gal e bio ladeando attB.",
+    "clareza": "Contexto: bacteriófago λ integrando-se ao cromossomo de E. coli; agente: recombinação attP × attB; ação: integrar-se; alvo: entre quais genes. A frente traz os dois sítios e o negrito no fago; as siglas att, gal e bio são explicadas no verso, e a figura recortada mostra gal e bio dos dois lados.",
     "lacunas": [
      {
-      "resposta": "attB",
-      "pista": "because its integrase recombines the phage attP site with the bacterial",
-      "alternativa": "attL",
-      "porque_nao": "attL e attR são os sítios híbridos que flanqueiam o profago depois da integração, enquanto o sítio do cromossomo bacteriano que pareia com o attP do fago antes da integração é o attB (lâmina 47, Q18)."
+      "resposta": "gal",
+      "pista": "integrating into the E. coli chromosome between the",
+      "alternativa": "lac",
+      "porque_nao": "O profago fica entre gal e bio na lâmina 48 e o operon lac não aparece na aula; gal vem da lâmina 46."
+     },
+     {
+      "resposta": "bio",
+      "pista": "Phage λ recombines its attP site",
+      "alternativa": "bio",
+      "porque_nao": "bio está no mesmo c1; os dois nomes se pedem juntos e a figura os mostra; 'lac' ou 'trp' não servem."
      }
     ],
     "destaques": {
      "Text": [
       {
-       "trecho": "gal",
-       "funcao": "Marca os genes de uso da galactose que ladeiam o attB, o ponto de referência que diz onde o fago se integra."
+       "trecho": "Phage λ",
+       "funcao": "Marca o fago, o sujeito que se integra, para o olho começar pelo agente e chegar aos sítios."
       }
      ],
      "Extra": []
-    }
+    },
+    "sha256": "30b1a47dbac1b7274257af9d0a57a69677e1bd9bf7eab9bf85ac17f9ca5eec52"
    }
   },
   {
@@ -1051,74 +1085,94 @@
   {
    "key": "tres-reparos",
    "veredito": "ok",
-   "profundidade": "explica",
-   "gravidade": "",
-   "problema": "card proposto pelo revisor na completude; texto dele",
-   "resolucao": "ok; Revisor Mestre F01: ajuste aceito",
+   "profundidade": "descreve",
+   "gravidade": "leve",
+   "problema": "revisão profunda 20/11",
+   "resolucao": "texto corrigido na pré-conferência independente e reavaliado pelo revisor-mestre (revisão profunda 21/11)",
    "revisao_feedback": {
-    "sha256": "585645e4ae59f3f607e9cae1a81e185b0ad0bf59042855d5698b75a3cfcd00c4",
-    "clareza": "Critério por linha (desfazer, cortar e repor, religar) concreto; a lacuna é a via.",
+    "clareza": "Contexto: classificação dos reparos em três modos; agente: as enzimas de cada modo; ação: reverter, excisar ou reparar a quebra; alvo: a palavra que diz o modo. As lacunas têm uma palavra com o resto do termo visível, as pistas vão em negrito e o verso dá a lógica de cada via.",
     "lacunas": [
      {
-      "resposta": "direct reversal",
-      "pista": "Photolyase and the O6-methylguanine methyltransferase:",
-      "alternativa": "excision",
-      "porque_nao": "excisão corta o DNA; aqui a lesão é desfeita sem corte"
+      "resposta": "direct",
+      "pista": "Photolyase, methyltransferase",
+      "alternativa": "chemical",
+      "porque_nao": "'Reversão química' não é o termo da lâmina 30 ('Reparo direto') nem do simulado Q12 (reversão direta); a resposta única é 'direct'."
      },
      {
       "resposta": "excision",
-      "pista": "UvrABC excinuclease and DNA glycosylases:",
-      "alternativa": "mismatch",
-      "porque_nao": "mal pareamento corrige erro de replicação, não base danificada em geral"
+      "pista": "UvrABC, glycosylases",
+      "alternativa": "base",
+      "porque_nao": "'Base excision' cobre só as glicosilases; a linha junta UvrABC (nucleotídeo) e glicosilases (base) e a palavra comum às duas é 'excision'."
      },
      {
-      "resposta": "double-strand break",
-      "pista": "RecA-driven recombination and end joining:",
-      "alternativa": "end joining",
-      "porque_nao": "end joining é um dos dois modos do reparo de quebra dupla"
+      "resposta": "double-strand",
+      "pista": "Recombination, end joining",
+      "alternativa": "single-strand",
+      "porque_nao": "Recombinação e junção de extremidades tratam a quebra das duas fitas; a das fitas simples é a excisão da linha de cima."
      }
     ],
     "destaques": {
      "Text": [
       {
-       "trecho": "DNA repair",
-       "funcao": "nomeia o eixo do organizador, que as três linhas dividem por modo de reparo"
+       "trecho": "Photolyase, methyltransferase",
+       "funcao": "Marca as enzimas da linha que definem o modo."
+      },
+      {
+       "trecho": "UvrABC, glycosylases",
+       "funcao": "Marca as enzimas da linha que definem o modo."
+      },
+      {
+       "trecho": "Recombination, end joining",
+       "funcao": "Marca as enzimas da linha que definem o modo."
       }
      ],
-     "Extra": []
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Rótulo do bloco de tradução; só separa a tradução do restante do verso."
+      }
+     ]
     },
-    "autor": "executor, card novo da falta do revisor"
-   }
+    "sha256": "bdd1eabe81a51d76b86e8c273906abc60a34b73b837a2743a71f8c39dcc46a1a"
+   },
+   "frente": "<div data-nebli-organizacao=\"true\">DNA repair works in three main ways:<br><br><b>Photolyase, methyltransferase</b>: {{c1::direct}} reversal<br><b>UvrABC, glycosylases</b>: {{c1::excision}} repair<br><b>Recombination, end joining</b>: {{c1::double-strand}} break repair</div>",
+   "verso": "<b>Em português</b><br>direct reversal = reversão direta<br>excision repair = reparo por excisão<br>double-strand break = quebra de dupla fita<br><br>Excision refills the gap from the intact strand<br>A double-strand break has none, so it needs recombination or end joining"
   },
   {
    "key": "mal-pareamento",
    "veredito": "ok",
    "profundidade": "explica",
-   "gravidade": "",
-   "problema": "card proposto pelo revisor na completude; texto dele",
-   "resolucao": "ok; Revisor Mestre F01: ajuste aceito",
+   "gravidade": "leve",
+   "problema": "revisão profunda 20/11",
+   "resolucao": "texto corrigido na pré-conferência independente e reavaliado pelo revisor-mestre (revisão profunda 21/11)",
    "revisao_feedback": {
-    "sha256": "6c7de0ba137e9f8636e02133772e4a30951c71e454996aa3a2cbd8c84800cd84",
-    "clareza": "Agente (proteínas atrás da forquilha) e ação (cortar o nucleotídeo errado) concretos; a lacuna é a fita corrigida.",
+    "clareza": "Contexto: erros que escaparam da revisão da pol III em E. coli; agente: o reparo de pareamento; ação: remover nucleotídeos só da fita nova; alvo: o nome da via. A frente dá a ação e o negrito 'new strand', e o verso traz o porquê (a parental guarda a sequência certa e é a metilada em GATC).",
     "lacunas": [
      {
-      "resposta": "newly synthesized",
-      "pista": "behind the replication fork",
-      "alternativa": "template",
-      "porque_nao": "a fita molde é a referência certa; o erro está na nova"
+      "resposta": "mismatch",
+      "pista": "Errors that escape",
+      "alternativa": "nucleotide excision",
+      "porque_nao": "A excisão de nucleotídeos trata lesões volumosas como dímeros e corta dos dois lados da lesão; erros de replicação sem lesão em fita nova são do reparo de pareamento (lâmina 18 e Zaha p.146)."
      }
     ],
     "destaques": {
      "Text": [
       {
-       "trecho": "mismatch repair",
-       "funcao": "nomeia o sistema que separa este reparo da revisão da polimerase"
+       "trecho": "new strand",
+       "funcao": "Marca a fita nova, o alvo da remoção e o fato que o reparo precisa distinguir; leva o olho ao que a lacuna pressupõe."
       }
      ],
-     "Extra": []
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Rótulo do bloco de tradução; só separa a tradução do restante do verso."
+      }
+     ]
     },
-    "autor": "executor, card novo da falta do revisor"
-   }
+    "sha256": "38a5825bd535c526dca43430e414754001e71b853eed4da3dbc274cefddc30b2"
+   },
+   "frente": "Errors that escape <u>proofreading</u> by DNA polymerase III are fixed by {{c1::mismatch}} repair, which removes nucleotides only from the <b>new strand</b>",
+   "verso": "<b>Em português</b><br>mismatch = mal pareamento<br>proofreading = revisão de leitura<br><br>The parental strand still holds the correct sequence<br>In E. coli only the parental strand is methylated at GATC sites"
   },
   {
    "key": "silenciamento",
@@ -1149,6 +1203,198 @@
     },
     "autor": "executor, card novo da falta do revisor"
    }
+  },
+  {
+   "key": "rp-hipoxantina",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "revisao_feedback": {
+    "clareza": "Contexto: DNA e a desaminação de uma base; agente: perda do grupo amino da adenina; ação: forma uma base que muda de parceiro; alvo: o nome dessa base. A frente já diz a consequência (pareia com citosina em vez de timina) e a lacuna cobra só o nome, que o verso fecha com a troca A-T por G-C.",
+    "lacunas": [
+     {
+      "resposta": "hypoxanthine",
+      "pista": "a base that pairs with",
+      "alternativa": "xanthine",
+      "porque_nao": "A xantina vem da desaminação da guanina e continua pareando com citosina; a frente diz adenina e 'instead of thymine', o que fixa a hipoxantina (Zaha p.138; Alberts p.272)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Deamination of adenine",
+       "funcao": "Marca a desaminação da adenina, o evento e o substrato, para o olho começar pelo que gera a base."
+      }
+     ],
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Rótulo do bloco de tradução do nome da base; só orienta a leitura."
+      }
+     ]
+    },
+    "sha256": "4492fe3135701770d61c5b9bb3005ac7f9a78a503cb0fc220caa2f4414d1238f"
+   },
+   "resolucao": "texto final no plano após as passadas 1 e 2 do revisor-mestre (revisão profunda 20/11)",
+   "gravidade": "leve",
+   "problema": "revisão profunda 20/11",
+   "frente": "<b>Deamination of adenine</b> gives {{c1::hypoxanthine}}, a base that pairs with <u>cytosine</u> instead of thymine",
+   "verso": "<b>Em português</b><br>hypoxanthine = hipoxantina<br><br>At the next replication an A-T pair becomes G-C"
+  },
+  {
+   "key": "rp-uvr-papeis",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "revisao_feedback": {
+    "clareza": "Contexto: reparo por excisão em E. coli, uma proteína por tarefa; agente: as proteínas Uvr; ação: varrer e sair, ou remover o fragmento cortado; alvo: qual proteína. 'Scans, then leaves' separa UvrA de UvrB e 'Removes the cut piece' separa UvrD de UvrC e do complexo A2B; o verso explica Uvr e o papel de UvrB, UvrC e da pol I.",
+    "lacunas": [
+     {
+      "resposta": "UvrA",
+      "pista": "Scans, then leaves",
+      "alternativa": "UvrB",
+      "porque_nao": "UvrB também varre no complexo A2B, mas fica no DNA enquanto UvrA se dissocia (Zaha p.149), então só UvrA sai."
+     },
+     {
+      "resposta": "UvrD",
+      "pista": "Removes the cut piece",
+      "alternativa": "UvrC",
+      "porque_nao": "UvrC faz a incisão com UvrB e não remove o fragmento; quem o libera, com a pol I, é a helicase UvrD (Zaha p.149-150)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "E. coli excision repair",
+       "funcao": "Marca o nome da via bacteriana para o aluno saber que as quatro proteínas pertencem à mesma excisão."
+      }
+     ],
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Rótulo do bloco de tradução; só separa a tradução do restante do verso."
+      }
+     ]
+    },
+    "sha256": "a768ecbcc4cfc48e4859c3c88f043304dda71bc30873746461c8d3e5088503ae"
+   },
+   "resolucao": "texto corrigido na pré-conferência independente e reavaliado pelo revisor-mestre (revisão profunda 21/11)",
+   "gravidade": "leve",
+   "problema": "revisão profunda 20/11",
+   "frente": "<div data-nebli-organizacao=\"true\"><b>E. coli excision repair</b>:<br><br><u>Scans, then leaves</u>: {{c1::UvrA}}<br><u>Removes the cut piece</u>: {{c1::UvrD}}</div>",
+   "verso": "<b>Em português</b><br>excision repair = reparo por excisão<br><br>Uvr stands for UV resistance<br>UvrB stays on the DNA and UvrC joins it for the two cuts<br>DNA polymerase I then refills the gap"
+  },
+  {
+   "key": "rp-recomb-pos-rep",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "revisao_feedback": {
+    "clareza": "Contexto: E. coli, dímero de timina que a polimerase pulou; agente: a proteína que emparelha a lacuna com uma cópia intacta; ação: troca de fitas; alvo: o nome da proteína. A frente descreve a função sem usar a palavra recombinação (evita a raiz Rec-) e fixa a bactéria, e o verso diz quando a via é usada.",
+    "lacunas": [
+     {
+      "resposta": "RecA",
+      "pista": "which pairs it with an intact copy and swaps strands",
+      "alternativa": "Rad51",
+      "porque_nao": "Rad51 faz a mesma troca de fitas em eucariotos, mas a frente fixa E. coli, cuja proteína é a RecA (Zaha p.153-154; Alberts p.275 Fig. 5-48)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "gap",
+       "funcao": "Marca a lacuna deixada na fita nova, o objeto que a proteína vem preencher."
+      }
+     ],
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Rótulo do bloco de tradução do nome da via; só orienta a leitura."
+      }
+     ]
+    },
+    "sha256": "103ba2f5d43dda256e21d327ace4bec1045a7e267ce64ed0f96e9bd9dc22a277"
+   },
+   "resolucao": "texto final no plano após as passadas 1 e 2 do revisor-mestre (revisão profunda 20/11)",
+   "gravidade": "leve",
+   "problema": "revisão profunda 20/11",
+   "frente": "In E. coli, the <b>gap</b> left when the polymerase skips a thymine dimer is repaired by {{c1::RecA}}, which <u>pairs it with an intact copy</u> and swaps strands",
+   "verso": "<b>Em português</b><br>postreplication repair = reparo pós-replicação<br><br>Used when excision repair has no intact opposite strand to copy"
+  },
+  {
+   "key": "rp-dsb-molde",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "revisao_feedback": {
+    "clareza": "Contexto: quebra das duas fitas; agente: a via de reparo; ação: copiar a cromátide-irmã ou juntar as pontas; alvo: o nome de cada via. O verso traz a causa (nenhuma fita intacta) e a consequência, agora com 'often loses', sem o absoluto falso.",
+    "lacunas": [
+     {
+      "resposta": "homologous recombination",
+      "pista": "Sister chromatid",
+      "alternativa": "translesion synthesis",
+      "porque_nao": "A síntese translesão replica sobre a lesão e não repara a quebra de dupla fita; o título fixa o dano."
+     },
+     {
+      "resposta": "nonhomologous end joining",
+      "pista": "No template",
+      "alternativa": "mismatch repair",
+      "porque_nao": "O reparo de pareamento corrige erros de uma fita e precisa da fita molde; sem molde e com as duas fitas quebradas resta a junção das pontas."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Double-strand break repair",
+       "funcao": "Marca o dano que o card cobre, a quebra de dupla fita, para separar das demais vias do deck."
+      }
+     ],
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Rótulo do bloco de tradução; só separa a tradução do restante do verso."
+      }
+     ]
+    },
+    "sha256": "8e6e6f7b5e1538d8b0ee6465812403aeb8d0bf9eddd9958b9d770e776f23a25e"
+   },
+   "resolucao": "texto corrigido na pré-conferência independente e reavaliado pelo revisor-mestre (revisão profunda 21/11)",
+   "gravidade": "leve",
+   "problema": "revisão profunda 20/11",
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Double-strand break repair</b>:<br><br><u>Sister chromatid</u>: {{c1::homologous recombination}}<br><u>No template</u>: {{c1::nonhomologous end joining}}</div>",
+   "verso": "<b>Em português</b><br>homologous recombination = recombinação homóloga<br>nonhomologous end joining = união de extremidades não homólogas<br><br>A break in both strands leaves no intact strand to copy<br>Recombination restores the sequence, end joining often loses a few nucleotides"
+  },
+  {
+   "key": "rp-ames",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "revisao_feedback": {
+    "clareza": "Contexto: teste de mutagenicidade em bactéria; agente: o composto testado; ação: reverter o defeito de uma cepa de Salmonella que não faz um aminoácido; alvo: qual aminoácido. A frente diz que a cepa volta a crescer sem ele (mutação reversa) e o verso explica o extrato de fígado e que a maioria dos carcinógenos é mutagênica.",
+    "lacunas": [
+     {
+      "resposta": "histidine",
+      "pista": "a Salmonella strain that cannot make",
+      "alternativa": "tryptophan",
+      "porque_nao": "As cepas de Ames são auxotróficas para histidina (Lehninger p.1027, Fig. 25-20); o triptofano é de outro ensaio com E. coli, e 'Salmonella' com 'Ames test' fixa a histidina."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Ames test",
+       "funcao": "Marca o nome do teste, o universo do card, para o aluno ligar o ensaio à reversão que a frase descreve."
+      }
+     ],
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Rótulo do bloco de tradução do aminoácido; só orienta a leitura."
+      }
+     ]
+    },
+    "sha256": "8ec2348d3b9885ebb80cfbe5e5cd549d769f39e49b0a148635c5ed326dd05ae1"
+   },
+   "resolucao": "texto final no plano após as passadas 1 e 2 do revisor-mestre (revisão profunda 20/11)",
+   "gravidade": "leve",
+   "problema": "revisão profunda 20/11",
+   "frente": "In the <b>Ames test</b>, a mutagen <u>reverses</u> the defect of a Salmonella strain that cannot make {{c1::histidine}}, so it grows without it",
+   "verso": "<b>Em português</b><br>histidine = histidina<br><br>Rat liver extract is added because many chemicals turn mutagenic only after being metabolized<br>Most carcinogens score as mutagens"
   }
  ],
  "risco_leech": [
@@ -1192,5 +1438,5 @@
   "media_palavras": 41.5,
   "cards_com_figura": 11
  },
- "plan_hash_final": "ef30fdf53e1b7ba0"
+ "plan_hash_final": "0effd53171f7f118"
 }

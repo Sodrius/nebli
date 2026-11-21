@@ -976,6 +976,72 @@
    "tipo": "T3",
    "fora": "",
    "porque": "o mecanismo decide se o elemento se multiplica"
+  },
+  {
+   "id": "RP1",
+   "fonte": "exercicio",
+   "ref": "Ex.3 Q1",
+   "arquivo": "F25",
+   "bloco": "B1",
+   "tipo": "T1",
+   "saber": "Lesões por agentes químicos, espécies reativas de oxigênio e UV: depurinação, desaminação e oxidação de bases",
+   "porque": "cada agente altera a base de um jeito, e o reparo precisa reconhecer cada tipo",
+   "fora": ""
+  },
+  {
+   "id": "RP2",
+   "fonte": "exercicio",
+   "ref": "Ex.3 Q4",
+   "arquivo": "F25",
+   "bloco": "B1",
+   "tipo": "T1",
+   "saber": "Etapas do reparo por excisão de base: glicosilase, AP-endonuclease, polimerase e ligase",
+   "porque": "a glicosilase remove só a base, e o sítio AP precisa ser cortado e preenchido",
+   "fora": ""
+  },
+  {
+   "id": "RP3",
+   "fonte": "exercicio",
+   "ref": "Ex.3 Q6",
+   "arquivo": "F25",
+   "bloco": "B1",
+   "tipo": "T1",
+   "saber": "No reparo de mal pareamento, a fita nova é reconhecida por ainda não estar metilada em GATC",
+   "porque": "a metilação marca a fita-molde, que guarda a sequência correta",
+   "fora": ""
+  },
+  {
+   "id": "RP4",
+   "fonte": "exercicio",
+   "ref": "Ex.3 Q7",
+   "arquivo": "F25",
+   "bloco": "B1",
+   "tipo": "T1",
+   "saber": "Um alelo defeituoso de gene de reparo aumenta o risco de câncer porque basta perder o outro (dois acertos)",
+   "porque": "sem reparo as mutações se acumulam nas células que se dividem",
+   "fora": ""
+  },
+  {
+   "id": "RP5",
+   "fonte": "exercicio",
+   "ref": "Ex.3 Q8",
+   "arquivo": "F25",
+   "bloco": "B1",
+   "tipo": "T1",
+   "saber": "Teste de Ames: reversão de Salmonella dependente de histidina, com extrato de fígado",
+   "porque": "muitos químicos só viram mutagênicos depois de metabolizados",
+   "fora": ""
+  },
+  {
+   "id": "RP6",
+   "fonte": "exercicio",
+   "ref": "Ex.3 Q10",
+   "arquivo": "F25",
+   "bloco": "B1",
+   "tipo": "T1",
+   "saber": "Elemento móvel que se insere num gene pode interrompê-lo e mudar sua expressão",
+   "porque": "a inserção desloca a fase de leitura ou separa o gene do promotor",
+   "fora": ""
   }
  ],
  "laminas_sem_conteudo": {

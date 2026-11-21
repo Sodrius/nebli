@@ -1,0 +1,1963 @@
+{
+ "lesson": "2026-uc02-biologia-molecular-01-mutacao-lesao-reparo",
+ "deck": "NEBLI::Primeiro ano::Primeiro semestre::UC02::P2::Biologia Molecular::12 DNA mutação, lesão e reparo",
+ "notas": {
+  "tipos-mutacao": {
+   "nid": 1795105946059,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo",
+    "NEBLI::author::uc02-u2bm01-tipos-mutacao",
+    "NEBLI::cor::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bm01",
+    "NEBLI::ordem::u2bm01-01",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bm01-20261119a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Mutations</b> change the base sequence in three ways:<br><br>One base is swapped for another: {{c1::substitution}}<br>One or more bases are lost: {{c1::deletion}}<br>Bases are added to the new copy: {{c1::insertion}}</div>",
+    "Extra": "Sickle cell anemia is a substitution, GAG to GTG, that swaps glutamate for valine.<br>A one-base deletion or insertion shifts the reading frame.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795105946060
+    }
+   ]
+  },
+  "fase-leitura": {
+   "nid": 1795105946311,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo",
+    "NEBLI::author::uc02-u2bm01-fase-leitura",
+    "NEBLI::cor::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bm01",
+    "NEBLI::ordem::u2bm01-06",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bm01-20261119a"
+   ],
+   "fields": {
+    "Text": "Because codons are read three bases at a time, a single-base <b>deletion</b> changes every codon after it by shifting the {{c1::reading frame}}",
+    "Extra": "Glu His Leu Trp Gly becomes Glu His His Gly Glu after one base is lost.<br>An insertion shifts the frame the same way.<br><br><img src=\"u2bm01-s4.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795105946311
+    }
+   ]
+  },
+  "rara": {
+   "nid": 1795105946562,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo",
+    "NEBLI::author::uc02-u2bm01-rara",
+    "NEBLI::cor::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bm01",
+    "NEBLI::ordem::u2bm01-08",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bm01-20261119a"
+   ],
+   "fields": {
+    "Text": "<b>Spontaneous mutations</b> occur only about once per {{c1::billion}} bases replicated, because DNA polymerase III proofreads as it copies and DNA polymerase I edits behind it",
+    "Extra": "Proofreading is the 3'→5' exonuclease that removes a wrong nucleotide before synthesis goes on.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795105946562
+    }
+   ]
+  },
+  "mal-pareamento": {
+   "nid": 1795105946885,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo",
+    "NEBLI::author::uc02-u2bm01-mal-pareamento",
+    "NEBLI::cor::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bm01",
+    "NEBLI::ordem::u2bm01-11",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bm01-20261119a"
+   ],
+   "fields": {
+    "Text": "In E. coli, <b>mismatch repair</b> proteins travel along the DNA behind the replication fork and cut out wrong nucleotides from the {{c1::newly synthesized}} strand",
+    "Extra": "The older strand is the template, so the information to correct the error is still in the DNA.<br>In E. coli the new strand is not yet methylated at GATC sites, which marks it for cutting.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795105946885
+    }
+   ]
+  },
+  "selecao": {
+   "nid": 1795105947133,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo",
+    "NEBLI::author::uc02-u2bm01-selecao",
+    "NEBLI::cor::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bm01",
+    "NEBLI::ordem::u2bm01-12",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bm01-20261119a"
+   ],
+   "fields": {
+    "Text": "Most mutations that change a function are harmful, so carriers are eliminated by {{c1::natural selection}}, while the rare useful ones supply the variability for <b>evolution</b>",
+    "Extra": "That is why the mutation rate is kept low but never zero.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795105947133
+    }
+   ]
+  },
+  "espontanea-induzida": {
+   "nid": 1795105947388,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo",
+    "NEBLI::author::uc02-u2bm01-espontanea-induzida",
+    "NEBLI::cor::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bm01",
+    "NEBLI::ordem::u2bm01-14",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bm01-20261119a"
+   ],
+   "fields": {
+    "Text": "Mutations from replication errors or mobile elements at the basal rate are called {{c1::spontaneous}}, whereas those raised above it by agents such as <b>ionizing radiation</b> are called {{c1::induced}}",
+    "Extra": "Physical mutagens such as X-rays and alpha rays are typical inducers.<br>Chemical mutagens include base analogs, such as 5-bromouracil.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795105947388
+    }
+   ]
+  },
+  "timina-uracila": {
+   "nid": 1795105947637,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo",
+    "NEBLI::author::uc02-u2bm01-timina-uracila",
+    "NEBLI::cor::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bm01",
+    "NEBLI::ordem::u2bm01-17",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bm01-20261119a"
+   ],
+   "fields": {
+    "Text": "Because cytosine spontaneously deaminates to uracil, DNA uses <b>thymine</b> instead, so any uracil in DNA is recognized as damage and removed by the enzyme {{c1::uracil-DNA glycosylase}}",
+    "Extra": "The glycosylase starts base excision repair, and the gap is then filled and sealed.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795105947638
+    }
+   ]
+  },
+  "5bu": {
+   "nid": 1795105947887,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo",
+    "NEBLI::author::uc02-u2bm01-5bu",
+    "NEBLI::cor::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bm01",
+    "NEBLI::ordem::u2bm01-19",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bm01-20261119a"
+   ],
+   "fields": {
+    "Text": "<b>5-Bromouracil</b> is built into DNA in place of thymine, but its bromine shifts its electrons so that it later mispairs with {{c1::guanine}}",
+    "Extra": "At the next replication an A-T pair becomes G-C.<br>2-aminopurine and hypoxanthine are other base analogs that also mispair.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795105947887
+    }
+   ]
+  },
+  "uv-pele": {
+   "nid": 1795105948137,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo",
+    "NEBLI::2026-uc03-patologia-77-carcinogenos-fisicos-quimicos",
+    "NEBLI::author::uc02-u2bm01-uv-pele",
+    "NEBLI::compartilhado::pt77",
+    "NEBLI::cor::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo::azul",
+    "NEBLI::cor::2026-uc03-patologia-77-carcinogenos-fisicos-quimicos::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bm01",
+    "NEBLI::ordem::pt77-80",
+    "NEBLI::ordem::u2bm01-21",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bm01-20261119a"
+   ],
+   "fields": {
+    "Text": "Of the ultraviolet light reaching the ground, <b>shorter-wavelength</b> {{c1::UV-B}} stops in the epidermis, <b>longer-wavelength</b> {{c1::UV-A}} reaches the dermis, and UV-C is absorbed by ozone",
+    "Extra": "UV-B is 280 to 315 nm and UV-A 315 to 400 nm.<br>Longer wavelengths penetrate deeper.<br><br><img src=\"u2bm01-s16.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795105948137
+    }
+   ]
+  },
+  "uvr-corte": {
+   "nid": 1795105948386,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo",
+    "NEBLI::author::uc02-u2bm01-uvr-corte",
+    "NEBLI::cor::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bm01",
+    "NEBLI::ordem::u2bm01-25",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bm01-20261119a"
+   ],
+   "fields": {
+    "Text": "To remove a thymine dimer, E. coli <b>UvrABC</b> excinuclease cuts the damaged strand {{c1::8}} nucleotides on the 5' side and {{c1::4}} on the 3' side",
+    "Extra": "The two cuts free a 12-nucleotide piece.<br>UvrA recognizes the distortion, UvrB and UvrC make the cuts, a helicase removes the piece and DNA polymerase I refills it from the intact strand.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795105948386
+    }
+   ]
+  },
+  "pol-ligase": {
+   "nid": 1795105948704,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Molecular,_Cellular,_Genetics",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::vy0ASi",
+    "#AK_Step1_v12::#B&B::07_Cell_Bio::01_Molecular::03_DNA_Repair",
+    "#AK_Step1_v12::#Bootcamp::Genetics::03_DNA_Mutations,_Damage,_and_Repair::02_Single_Stranded_Repair",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::01_Molecular::07_DNA_repair::02_Single_strand::*Nucleotide_Excision_Repair",
+    "#AK_Step1_v12::#Low/HighYield::2-RelativelyHighYield",
+    "#AK_Step1_v12::#OME::01_Biochemistry::01_DNA_To_Protein::06_DNA_Synthesis_Repair",
+    "#AK_Step1_v12::#OME::PreClinical::01_Biochemistry::01_DNA_To_Protein::06_DNA_Synthesis_Repair",
+    "#AK_Step1_v12::#SketchyBiochem::03_Molecular_Biology::01_DNA::04_DNA_Repair_Mechanisms",
+    "#AK_Step1_v12::^Systems::Biochem::Molecular",
+    "NEBLI::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo",
+    "NEBLI::cor::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bm01",
+    "NEBLI::ordem::u2bm01-26",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bm01-20261119a",
+    "NEBLI::source::nid-1467819708854"
+   ],
+   "fields": {
+    "Text": "<div><div>The enzymes that <u>repair</u> <b>pyrimidine dimer</b> mutations are {{c1::DNA polymerase}} and {{c1::DNA ligase}}</div></div>",
+    "Extra": "<div><img style=\"width:100%;max-width:700px;height:auto\" alt=\"Illustration shows a D N A strand in which a thymine dimer has formed. Excision repair enzyme cut out the section of D N A that contains the dimer so it can be replaced with normal base pairs.  Nuclease cuts the D N A on each side of the dimer, and removes the single strand of D N A containing the dimer.  DNA Polymerase synthesizes new D N A to repair the hole.  D N A ligase forms the final phosphidiester bond between the new D N A and old D N A.\" src=\"77dcb585cdcb660562acd4075b866252.webp\"></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795105948704
+    }
+   ]
+  },
+  "pola1": {
+   "nid": 1795105948962,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo",
+    "NEBLI::author::uc02-u2bm01-pola1",
+    "NEBLI::cor::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bm01",
+    "NEBLI::ordem::u2bm01-27",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bm01-20261119a"
+   ],
+   "fields": {
+    "Text": "E. coli <b>polA1</b> mutants are hypersensitive to UV because the gap left after a thymine dimer is cut out is filled poorly without active {{c1::DNA polymerase I}}",
+    "Extra": "The mutation removes the polymerase activity of DNA polymerase I, so the gap left by UvrABC stays open.<br>It keeps its 5'→3' exonuclease, which sits in a separate domain.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795105948962
+    }
+   ]
+  },
+  "humano-29": {
+   "nid": 1795105949212,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo",
+    "NEBLI::author::uc02-u2bm01-humano-29",
+    "NEBLI::cor::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-u2bm01",
+    "NEBLI::ordem::u2bm01-29",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bm01-20261119a"
+   ],
+   "fields": {
+    "Text": "Human excision repair, helped by a <b>helicase</b>, removes a piece of about {{c1::29}} nucleotides, much longer than the 12 of the E. coli UvrABC excinuclease",
+    "Extra": "DNA polymerase then fills the gap and DNA ligase seals it, as in bacteria.<br><br><img src=\"u2bm01-s21.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 5,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795105949212
+    }
+   ]
+  },
+  "uv-carcinogenese": {
+   "nid": 1795105949460,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Immunology_+_General_Pathology::Pathoma_Chapter_3_(Neoplasia)",
+    "#AK_Other::^EXPN::BGadd",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::Dy01hi",
+    "#AK_Step1_v12::#AMBOSS::vy0ASi",
+    "#AK_Step1_v12::#B&B::07_Cell_Bio::01_Molecular::03_DNA_Repair",
+    "#AK_Step1_v12::#Bootcamp::Genetics::03_DNA_Mutations,_Damage,_and_Repair::01_DNA_Mutations_and_Damage",
+    "#AK_Step1_v12::#Bootcamp::Genetics::03_DNA_Mutations,_Damage,_and_Repair::02_Single_Stranded_Repair",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::01_Molecular::07_DNA_repair",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::01_Molecular::07_DNA_repair::02_Single_strand::*Nucleotide_Excision_Repair",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::01_Molecular::07_DNA_repair::02_Single_strand::*Xeroderma_Pigmentosum",
+    "#AK_Step1_v12::#FirstAid::04_Pathology::03_Neoplasia::10_Carcinogens::*Radiation::Nonionizing",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#OME::01_Biochemistry::01_DNA_To_Protein::06_DNA_Synthesis_Repair",
+    "#AK_Step1_v12::#OME::PreClinical::01_Biochemistry::01_DNA_To_Protein::06_DNA_Synthesis_Repair",
+    "#AK_Step1_v12::#Pathoma::03_Neoplasia::02_Carcinogenesis::1_Important_Carcinogens",
+    "#AK_Step1_v12::#Pathoma::03_Neoplasia::02_Carcinogenesis::1_Important_Carcinogens::Table_3.2_Important_Carcinogens::Radiation",
+    "#AK_Step1_v12::#Pathoma::03_Neoplasia_Alt_Tagging::BlueGalaxies::02_Carcinogenesis::1_Important_Carcinogens",
+    "#AK_Step1_v12::#Pathoma::03_Neoplasia_Alt_Tagging::BlueGalaxies::02_Carcinogenesis::1_Important_Carcinogens::Radiation",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::10_DNA_Repair::02_Xeroderma_Pigmentosum",
+    "#AK_Step1_v12::#SketchyBiochem::03_Molecular_Biology::01_DNA::04_DNA_Repair_Mechanisms",
+    "#AK_Step1_v12::#UWorld::COMLEX::23995",
+    "#AK_Step1_v12::#UWorld::COMLEX::24588",
+    "#AK_Step1_v12::#UWorld::Step::1477",
+    "#AK_Step1_v12::#UWorld::Step::883",
+    "#AK_Step1_v12::^Systems::Biochem::Molecular",
+    "NEBLI::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo",
+    "NEBLI::2026-uc03-patologia-77-carcinogenos-fisicos-quimicos",
+    "NEBLI::compartilhado::pt77",
+    "NEBLI::cor::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo::verde",
+    "NEBLI::cor::2026-uc03-patologia-77-carcinogenos-fisicos-quimicos::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bm01",
+    "NEBLI::ordem::pt77-76",
+    "NEBLI::ordem::u2bm01-30",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bm01-20261119a",
+    "NEBLI::source::nid-1496159950271"
+   ],
+   "fields": {
+    "Text": "<b>Non-ionizing radiation</b> causes carcinogenesis by generating {{c1::pyrimidine dimers}}",
+    "Extra": "- These are normally excised by the nucleotide excision repair (NER) pathway, but excess UV-B can overwhelm this system<br><br><div>- Patients who have xeroderma pigmentosum have a faulty NER pathway, thus are very susceptible to non-ionizing radiation</div><div> </div><div><i> </i></div><div><i><img style=\"width:100%;max-width:700px;height:auto\" src=\"2fcf88fce41bb10e82e29d762fba501b.webp\"></i></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795105949460
+    }
+   ]
+  },
+  "xp": {
+   "nid": 1795105949710,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo",
+    "NEBLI::author::uc02-u2bm01-xp",
+    "NEBLI::cor::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bm01",
+    "NEBLI::ordem::u2bm01-32",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bm01-20261119a"
+   ],
+   "fields": {
+    "Text": "In <b>xeroderma pigmentosum</b> the enzymes that cut DNA next to thymine dimers are missing, so every sun exposure leaves unrepaired dimers that become mutations and early {{c1::skin cancer}}",
+    "Extra": "It is autosomal recessive.<br>It shows that skin cancer from UV depends on how well excision repair works.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795105949711
+    }
+   ]
+  },
+  "sos-genes": {
+   "nid": 1795105949963,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo",
+    "NEBLI::author::uc02-u2bm01-sos-genes",
+    "NEBLI::cor::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bm01",
+    "NEBLI::ordem::u2bm01-34",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bm01-20261119a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>SOS response</b>, examples of genes switched on once the repressor LexA is cleaved:<br><br>Excinuclease subunits that recognize the dimer: {{c1::uvrA and uvrB}}<br>Protein that pairs DNA strands and triggers LexA cleavage: {{c1::recA}}<br>Subunits of the error-prone bypass DNA polymerase: {{c1::umuC and umuD}}</div>",
+    "Extra": "All share a LexA operator, so one signal switches them on together.<br>The bypass polymerase keeps replication going at the cost of new mutations.<br>sulA, which delays cell division, and polB (DNA polymerase II) are also induced.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795105949964
+    }
+   ]
+  },
+  "fotoliase": {
+   "nid": 1795105950212,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo",
+    "NEBLI::author::uc02-u2bm01-fotoliase",
+    "NEBLI::cor::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bm01",
+    "NEBLI::ordem::u2bm01-36",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bm01-20261119a"
+   ],
+   "fields": {
+    "Text": "Instead of cutting DNA, {{c1::photolyase}} binds a thymine dimer in the dark and uses light absorbed by its <b>folate-derived chromophore</b> to split it back into two thymines",
+    "Extra": "This is direct reversal, with no excision.<br>Placental mammals, humans included, have lost photolyase.<br><br><img src=\"u2bm01-s29.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795105950212
+    }
+   ]
+  },
+  "tres-reparos": {
+   "nid": 1795105950461,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo",
+    "NEBLI::author::uc02-u2bm01-tres-reparos",
+    "NEBLI::cor::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bm01",
+    "NEBLI::ordem::u2bm01-38",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bm01-20261119a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>DNA repair</b> works in three main ways:<br><br>Photolyase and the O6-methylguanine methyltransferase: {{c1::direct reversal}}<br>UvrABC excinuclease and DNA glycosylases: {{c1::excision}} repair<br>RecA-driven recombination and end joining: {{c1::double-strand break}} repair</div>",
+    "Extra": "Direct reversal undoes the lesion in place without cutting the DNA.<br>Excision cuts out the damage and refills the gap from the intact strand.<br>Double-strand breaks have no intact partner strand, so they need recombination or end joining.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795105950461
+    }
+   ]
+  },
+  "mgmt": {
+   "nid": 1795105950783,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo",
+    "NEBLI::author::uc02-u2bm01-mgmt",
+    "NEBLI::cor::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bm01",
+    "NEBLI::ordem::u2bm01-40",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bm01-20261119a"
+   ],
+   "fields": {
+    "Text": "<b>O6-methylguanine</b> mispairs with thymine, but a methyltransferase reverses it directly by moving the methyl group onto its own {{c1::cysteine}}, which inactivates the enzyme",
+    "Extra": "Each enzyme fixes a single lesion and is then degraded, so the cell must keep making new ones.<br><br><img src=\"u2bm01-s31.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795105950783
+    }
+   ]
+  },
+  "dna-movel": {
+   "nid": 1795105951033,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo",
+    "NEBLI::author::uc02-u2bm01-dna-movel",
+    "NEBLI::cor::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bm01",
+    "NEBLI::ordem::u2bm01-43",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bm01-20261119a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Mobile DNA</b>, elements that move between or within genomes:<br><br>Circular, with its own origin of replication, outside the chromosome: {{c1::plasmid}}<br>No origin of its own, jumps and is copied passively with the chromosome: {{c1::transposon}}<br>Viral genome integrated into the bacterial chromosome: {{c1::prophage}}</div>",
+    "Extra": "Together they are the mobilome of a genome.<br>They let bacteria gain new genes without waiting for mutation.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795105951034
+    }
+   ]
+  },
+  "f-receptora": {
+   "nid": 1795105951285,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo",
+    "NEBLI::author::uc02-u2bm01-f-receptora",
+    "NEBLI::cor::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bm01",
+    "NEBLI::ordem::u2bm01-50",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bm01-20261119a"
+   ],
+   "fields": {
+    "Text": "In conjugation, a <b>recipient</b> cell takes in {{c1::one strand}} of the fertility (F) plasmid through the pilus and, after rebuilding the plasmid, becomes a donor itself",
+    "Extra": "Both cells rebuild the complementary strand, so the donor keeps its plasmid and the recipient ends up with its own whole copy.<br>That is how an F plasmid spreads through a bacterial population.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795105951285
+    }
+   ]
+  },
+  "mcclintock": {
+   "nid": 1795105951539,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo",
+    "NEBLI::author::uc02-u2bm01-mcclintock",
+    "NEBLI::cor::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-u2bm01",
+    "NEBLI::ordem::u2bm01-52",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bm01-20261119a"
+   ],
+   "fields": {
+    "Text": "In the 1950s, <b>Barbara McClintock</b> showed in maize that genes can move within the genome, the discovery of {{c1::transposons}}",
+    "Extra": "Her idea was rejected for decades, and molecular biologists confirmed it in the late 1970s.<br>She received the Nobel Prize in 1983.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 5,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795105951539
+    }
+   ]
+  },
+  "genoma-45": {
+   "nid": 1795105951786,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo",
+    "NEBLI::author::uc02-u2bm01-genoma-45",
+    "NEBLI::cor::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-u2bm01",
+    "NEBLI::ordem::u2bm01-53",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bm01-20261119a"
+   ],
+   "fields": {
+    "Text": "Transposon-derived sequences make up about {{c1::45}}% of the <b>human genome</b>, far more than the 1 to 1.5% that codes for protein",
+    "Extra": "Most are inactive remnants that can no longer jump.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 5,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795105951786
+    }
+   ]
+  },
+  "jumping": {
+   "nid": 1795105952035,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Lolnotacop::Etc::Boards_and_Beyond_Micro::Basics_of_Micro",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::14_Infectious_Disease::01_Basics_of_Microbiology::06_Growth_and_Genetics",
+    "#AK_Step1_v12::#Bootcamp::Microbiology::02_Bacterial_Genetics::05_Transposition",
+    "#AK_Step1_v12::#FirstAid::03_Microbiology::01_Basic_Bacteriology::14_Bacterial_genetics",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#NBME::18",
+    "#AK_Step1_v12::#NinjaNerd::03_Microbiology::01_Basics::03_Bacterial_Genetics",
+    "#AK_Step1_v12::#OME::03_Immune::01_Microbiology::01_Bacteria::02_Bacterial_Genetics",
+    "#AK_Step1_v12::#OME::PreClinical::03_Immune::01_Microbiology::01_Bacteria::02_Bacterial_Genetics",
+    "#AK_Step1_v12::#Physeo::06_Micro::01_Fundamentals::03_Bacterial_Genetics",
+    "NEBLI::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo",
+    "NEBLI::cor::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bm01",
+    "NEBLI::ordem::u2bm01-54",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bm01-20261119a",
+    "NEBLI::source::nid-1500740499801"
+   ],
+   "fields": {
+    "Text": "{{c1::Transposition}} describes a(n) {{c2::transposon}} of <b>bacterial DNA</b> that can \"<i>jump</i>\" from one location to another (e.g., <u>bacterial DNA or even a plasmid</u>)",
+    "Extra": "- Bacterial resistance can be conferred this way - a bacterium that is resistant to a certain antibiotic can encode for this resistance via a transposon<br>- The transposon can jump to a plasmid and this plasmid can be transferred to another bacterium via <b>conjugation</b><br>- This transposon can then jump back from the plasmid to the new bacterial DNA, conferring antibiotic resistance in the new bacterium",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795105952035
+    },
+    {
+     "ord": 1,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795105952036
+    }
+   ]
+  },
+  "transposon-passivo": {
+   "nid": 1795105952391,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo",
+    "NEBLI::author::uc02-u2bm01-transposon-passivo",
+    "NEBLI::cor::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bm01",
+    "NEBLI::ordem::u2bm01-56",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bm01-20261119a"
+   ],
+   "fields": {
+    "Text": "Unlike a plasmid, a <b>transposon</b> has no {{c1::origin of replication}} of its own, so it is copied passively whenever the DNA it sits in is replicated",
+    "Extra": "Plasmids are replicons because they carry their own origin.<br>Transposons are the simplest molecular parasites.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795105952391
+    }
+   ]
+  },
+  "resistencia-transposicao": {
+   "nid": 1795105952702,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Lolnotacop::Etc::Boards_and_Beyond_Micro::Basics_of_Micro",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::WVaPtj",
+    "#AK_Step1_v12::#B&B::14_Infectious_Disease::01_Basics_of_Microbiology::06_Growth_and_Genetics::Extra",
+    "#AK_Step1_v12::#Bootcamp::Microbiology::02_Bacterial_Genetics::05_Transposition",
+    "#AK_Step1_v12::#FirstAid::03_Microbiology::01_Basic_Bacteriology::14_Bacterial_genetics",
+    "#AK_Step1_v12::#Low/HighYield::2-RelativelyHighYield",
+    "#AK_Step1_v12::#NinjaNerd::03_Microbiology::01_Basics::03_Bacterial_Genetics",
+    "#AK_Step1_v12::#OME::03_Immune::01_Microbiology::01_Bacteria::02_Bacterial_Genetics",
+    "#AK_Step1_v12::#OME::PreClinical::03_Immune::01_Microbiology::01_Bacteria::02_Bacterial_Genetics",
+    "NEBLI::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo",
+    "NEBLI::cor::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bm01",
+    "NEBLI::ordem::u2bm01-57",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bm01-20261119a",
+    "NEBLI::source::nid-1500740845951"
+   ],
+   "fields": {
+    "Text": "<b>Transposition of bacterial DNA</b> allows for <u>transfer of bacterial DNA</u> amongst different strains, such as <i>resistance</i> to {{c1::antibiotics}}",
+    "Extra": "",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795105952702
+    }
+   ]
+  },
+  "repeticoes-diretas": {
+   "nid": 1795105952961,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo",
+    "NEBLI::author::uc02-u2bm01-repeticoes-diretas",
+    "NEBLI::cor::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bm01",
+    "NEBLI::ordem::u2bm01-62",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bm01-20261119a"
+   ],
+   "fields": {
+    "Text": "A transposon enters a <b>staggered cut</b> at the target site, and filling the single-stranded gaps on both sides creates short {{c1::direct repeats}} of the target sequence",
+    "Extra": "Each end of the transposon itself carries inverted repeats, which the transposase recognizes.<br><br><img src=\"u2bm01-s42.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795105952961
+    }
+   ]
+  },
+  "retro": {
+   "nid": 1795105953209,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo",
+    "NEBLI::author::uc02-u2bm01-retro",
+    "NEBLI::cor::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bm01",
+    "NEBLI::ordem::u2bm01-63",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bm01-20261119a"
+   ],
+   "fields": {
+    "Text": "Most DNA transposons are cut out and pasted elsewhere, whereas <b>retrotransposons</b> are copied through an RNA intermediate that {{c1::reverse transcriptase}} turns back into DNA, so their number grows",
+    "Extra": "Landing inside a gene, either kind can disrupt it and cause a mutation.<br><br><img src=\"u2bm01-s43.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795105953209
+    }
+   ]
+  },
+  "silenciamento": {
+   "nid": 1795105953462,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo",
+    "NEBLI::author::uc02-u2bm01-silenciamento",
+    "NEBLI::cor::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-u2bm01",
+    "NEBLI::ordem::u2bm01-64",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bm01-20261119a"
+   ],
+   "fields": {
+    "Text": "Genomes limit the mutations caused by <b>transposition</b> by silencing transposable elements through histone modification, RNA interference and {{c1::DNA methylation}}",
+    "Extra": "Methylation and histone marks keep the element's DNA closed, so no transposase or reverse transcriptase is made.<br>RNA interference degrades the transcripts that escape.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 5,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795105953462
+    }
+   ]
+  },
+  "litico": {
+   "nid": 1795105953709,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Lolnotacop::Etc::Boards_and_Beyond_Micro::Basics_of_Micro",
+    "#AK_Other::AnKing_Image::AhmedA",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::14_Infectious_Disease::01_Basics_of_Microbiology::06_Growth_and_Genetics::Extra",
+    "#AK_Step1_v12::#Bootcamp::Microbiology::02_Bacterial_Genetics::04_Transduction",
+    "#AK_Step1_v12::#FirstAid::03_Microbiology::01_Basic_Bacteriology::14_Bacterial_genetics",
+    "#AK_Step1_v12::#FirstAid::03_Microbiology::05_Virology::02_Viral_genetics",
+    "#AK_Step1_v12::#Low/HighYield::2-RelativelyHighYield",
+    "#AK_Step1_v12::#NinjaNerd::03_Microbiology::01_Basics::03_Bacterial_Genetics",
+    "#AK_Step1_v12::#OME::03_Immune::01_Microbiology::01_Bacteria::02_Bacterial_Genetics",
+    "#AK_Step1_v12::#OME::PreClinical::03_Immune::01_Microbiology::01_Bacteria::02_Bacterial_Genetics",
+    "#AK_Step1_v12::#Physeo::06_Micro::01_Fundamentals::02_Virulence",
+    "#AK_Step1_v12::#Physeo::06_Micro::01_Fundamentals::03_Bacterial_Genetics",
+    "#AK_Step1_v12::#Physeo::06_Micro::01_Fundamentals::06_Viral_Structures",
+    "#AK_Step1_v12::#UWorld::Step::6729",
+    "NEBLI::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo",
+    "NEBLI::cor::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bm01",
+    "NEBLI::ordem::u2bm01-65",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bm01-20261119a",
+    "NEBLI::source::nid-1500739563441"
+   ],
+   "fields": {
+    "Text": "The {{c1::lytic::lytic or lysogenic}} cycle is when a <b>phage injects</b> <u>nuclear material</u> <i>into preexisting bacterial DNA, </i><b>multiplies,</b> and then <u>lyses the cell</u>, releasing the new viruses",
+    "Extra": "During <u style=\"font-weight: bold;\">generalized transduction</u>, the new viruses may be carrying bacterial DNA<br><br><img style=\"width:100%;max-width:700px;height:auto\" src=\"0e098e1e8dac09740f43faed6f460a08.webp\"><br><br><img style=\"width:100%;max-width:700px;height:auto\" src=\"660b45bbbe06f28ae632de2a4366e498.jpg\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795105953709
+    }
+   ]
+  },
+  "genes-liticos": {
+   "nid": 1795105953962,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo",
+    "NEBLI::author::uc02-u2bm01-genes-liticos",
+    "NEBLI::cor::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bm01",
+    "NEBLI::ordem::u2bm01-66",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bm01-20261119a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Phage lytic cycle</b>, what each gene group codes:<br><br>Early genes: {{c1::regulatory}} proteins<br>Intermediate genes: phage DNA {{c1::replication}} proteins<br>Late genes: {{c1::capsid}} proteins and cell lysis</div>",
+    "Extra": "Each group switches on the next, so the cycle runs one way until the cell lyses.<br>The host machinery transcribes the early genes right after the phage genome enters.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795105953962
+    }
+   ]
+  },
+  "imunidade": {
+   "nid": 1795105954212,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo",
+    "NEBLI::author::uc02-u2bm01-imunidade",
+    "NEBLI::cor::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bm01",
+    "NEBLI::ordem::u2bm01-68",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bm01-20261119a"
+   ],
+   "fields": {
+    "Text": "A λ <b>prophage</b> keeps its own lytic genes repressed, and the same repressor blocks a new infection by the same phage: lysogenic {{c1::immunity}}",
+    "Extra": "The prophage is copied with the bacterial chromosome at every division.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795105954212
+    }
+   ]
+  },
+  "lambda-att": {
+   "nid": 1795105954463,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo",
+    "NEBLI::author::uc02-u2bm01-lambda-att",
+    "NEBLI::cor::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bm01",
+    "NEBLI::ordem::u2bm01-69",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bm01-20261119a"
+   ],
+   "fields": {
+    "Text": "Phage λ integrates at a specific site next to the E. coli <b>gal</b> genes because its integrase recombines the phage attP site with the bacterial {{c1::attB}} site",
+    "Extra": "Leaving the chromosome needs a second protein, an excisionase, working with the integrase.<br><br><img src=\"u2bm01-s48.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795105954463
+    }
+   ]
+  },
+  "sitio-especifico": {
+   "nid": 1795105954785,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo",
+    "NEBLI::author::uc02-u2bm01-sitio-especifico",
+    "NEBLI::cor::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bm01",
+    "NEBLI::ordem::u2bm01-70",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bm01-20261119a"
+   ],
+   "fields": {
+    "Text": "Recombination that needs <b>long</b> matching sequences, paired by RecA, is {{c1::homologous}}, whereas swapping <b>short</b> sequences recognized by a recombinase, as in λ integration, is {{c1::site-specific}}",
+    "Extra": "RecA (Rad51 in eukaryotes) uses single-stranded DNA to find the matching molecule.<br>In site-specific recombination the recombinase, not long homology, selects the site, as the integrase does at attP and attB.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795105954785
+    }
+   ]
+  },
+  "profago-uv": {
+   "nid": 1795105955036,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo",
+    "NEBLI::author::uc02-u2bm01-profago-uv",
+    "NEBLI::cor::2026-uc02-biologia-molecular-01-mutacao-lesao-reparo::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bm01",
+    "NEBLI::ordem::u2bm01-71",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bm01-20261119a"
+   ],
+   "fields": {
+    "Text": "<b>UV damage</b> to the host DNA activates {{c1::RecA}}, which promotes cleavage of the λ repressor, so the prophage leaves the chromosome and the phage turns lytic",
+    "Extra": "The phage escapes a cell whose DNA is failing.<br>The same RecA signal switches on the SOS response.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795105955037
+    }
+   ]
+  }
+ },
+ "associadas": [
+  {
+   "nid": 1791163035024,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<b>Small DNA</b> <i>within</i> the <u>cells of bacteria</u> that <b>replicate independently</b> are known as {{c1::plasmids}}",
+    "Extra": "- Can contain genes for <u>antibiotic resistance</u> or <u>toxins</u><div><br><div>- Can be transferred from one bacteria to another</div></div><br><div><div><img src=\"7945d371628f5694f65cd0390be225fd.webp\"></div></div><br><br>- Present in some isolates of a species and absent in others"
+   }
+  },
+  {
+   "nid": 1791576667593,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<b>Plasmids, flagella, pili, capsule and spores</b> are {{c1::<b>non-essential</b>}} bacterial structures, present only in some bacteria",
+    "Extra": "Essential: cytoplasmic membrane, ribosomes, nucleoid"
+   }
+  },
+  {
+   "nid": 1791576677366,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "{{c1::Conjugation}} involves bacteria extending a <b>sex pilus</b>, allowing <u>exchange of DNA</u> between two different strains",
+    "Extra": "<img src=\"8b36e81878cc01caaaf0df403c7b137b.webp\" width=\"1744\"><br><br>- Plasmids carrying resistance genes spread this way"
+   }
+  },
+  {
+   "nid": 1791666344741,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<b>UV light</b> kills microbes by forming {{c1::<b>thymine dimers</b>}} in their <b>DNA</b>",
+    "Extra": "Germicidal lamps emit about 260 nm, the wavelength DNA absorbs best"
+   }
+  },
+  {
+   "nid": 1791668525265,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<b>Resistance genes</b> on {{c1::<b>plasmids</b>}} spread between bacteria by <b>conjugation</b>",
+    "Extra": "Transformation (free DNA) and transduction (phages) are the other routes"
+   }
+  },
+  {
+   "nid": 1791730465284,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<b>Plasmids</b> replicate autonomously from their <b>own origin</b>, so each one is a(n) {{c1::<b>replicon</b>}}",
+    "Extra": "Plasmid copies are shared between the daughter cells"
+   }
+  },
+  {
+   "nid": 1791730467335,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div><div><div><b>DNA polymerase III </b>pauses and checks (\"<b>proof-reads</b>\") via {{c1::3' → 5' exonuclease}} activity</div><div></div></div></div>",
+    "Extra": "- This proofreading lowers the error rate of replication"
+   }
+  },
+  {
+   "nid": 1791730468009,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<b>Spontaneous replication errors</b> arise because bases undergo {{c1::<b>tautomeric</b>}} shifts that make them <b>pair incorrectly</b>",
+    "Extra": "Proofreading still lets one wrong base slip through per about 10<sup>8</sup> bases"
+   }
+  },
+  {
+   "nid": 1791730468183,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div>Which type of <b>DNA</b> <b>mutation</b> causes the <u>least</u> severe damage? </div><br><div>{{c1::Silent mutations}}</div>",
+    "Extra": "Silent &lt;&lt; missense &lt; nonsense &lt; frameshift<br><br><div><img src=\"3e10ea936cd479ca470dcc96005f2278.webp\"></div>"
+   }
+  },
+  {
+   "nid": 1791730468311,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div>A(n) {{c1::<b>nonsense</b>}}<b> mutation</b> occurs when a nucleotide substitution codes for a <b>stop</b> codon</div>",
+    "Extra": "<div>- \"<u>STOP</u> the <u>NON</u>sense\"<br><br>- Usually results in a nonfunctional protein</div><br>\n<div><img src=\"6b8c804ef96916c2473391830804133b.jpg\"><br></div>"
+   }
+  },
+  {
+   "nid": 1791730468435,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "A <b>point mutation</b> that changes one codon into the codon of <b>another amino acid</b> is a(n) {{c1::<b>missense</b>}} mutation",
+    "Extra": "Insertions or deletions not in multiples of three shift the reading frame"
+   }
+  },
+  {
+   "nid": 1791730468558,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div><div>Which type of <b>DNA</b> <b>mutation</b> causes the <u>most</u> severe damage? </div><br><div>{{c1::Frameshift mutations}}</div></div>",
+    "Extra": "Frameshift &gt; nonsense &gt; missense &gt;&gt; silent<br><br><div><img src=\"3e10ea936cd479ca470dcc96005f2278.webp\"></div>"
+   }
+  },
+  {
+   "nid": 1791730469059,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "UV-induced <b>pyrimidine dimers</b> distort the strand and {{c1::<b>block</b>}} DNA <b>replication</b>",
+    "Extra": "Covalent bonds join adjacent pyrimidines on the same strand"
+   }
+  },
+  {
+   "nid": 1791730469810,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "When <b>lesions</b> overwhelm repair, the polymerase loses <b>proofreading</b> and inserts any base, a process called {{c1::<b>lesion tolerance</b>}} that generates mutants",
+    "Extra": "Without any repair the cell dies, and with correct repair the DNA is restored"
+   }
+  },
+  {
+   "nid": 1791730469935,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "In the <b>SOS response</b>, RecA activated by single-stranded DNA triggers self-cleavage of the {{c1::<b>LexA</b>}} repressor, derepressing <b>DNA repair genes</b>",
+    "Extra": "UV is the main inducer of the SOS system"
+   }
+  },
+  {
+   "nid": 1791730470106,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<b>DNA photolyase</b>, activated by <b>visible light</b>, repairs {{c1::<b>pyrimidine dimers</b>}}",
+    "Extra": "Pyrimidine dimers are the only DNA lesion that visible light reverses, with no nucleotides removed"
+   }
+  },
+  {
+   "nid": 1791730470233,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div><div>What form of <b>DNA repair</b> fixes mutations induced by <u>UV radiation</u>?</div><br><div>{{c1::Nucleotide excision repair}}</div></div>",
+    "Extra": "<div><img alt=\"Illustration shows a D N A strand in which a thymine dimer has formed. Excision repair enzyme cut out the section of D N A that contains the dimer so it can be replaced with normal base pairs.  Nuclease cuts the D N A on each side of the dimer, and removes the single strand of D N A containing the dimer.  DNA Polymerase synthesizes new D N A to repair the hole.  D N A ligase forms the final phosphidiester bond between the new D N A and old D N A.\" src=\"77dcb585cdcb660562acd4075b866252.webp\" width=\"511\"></div><br><br>- Photolyase repairs the same lesion only in the presence of visible light"
+   }
+  },
+  {
+   "nid": 1791730470358,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div><div>The enzyme that <u>recognizes</u> and <u>excises</u> <b>pyrimidine dimer</b> mutations is {{c1::excision endonuclease}}</div></div>",
+    "Extra": "Nucleotide excision repair<br><br><div><img alt=\"Illustration shows a D N A strand in which a thymine dimer has formed. Excision repair enzyme cut out the section of D N A that contains the dimer so it can be replaced with normal base pairs.  Nuclease cuts the D N A on each side of the dimer, and removes the single strand of D N A containing the dimer.  DNA Polymerase synthesizes new D N A to repair the hole.  D N A ligase forms the final phosphidiester bond between the new D N A and old D N A.\" src=\"77dcb585cdcb660562acd4075b866252.webp\" width=\"546\"></div>"
+   }
+  },
+  {
+   "nid": 1791730470611,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<b>Xeroderma pigmentosum</b> is an inherited pathology due to a defective {{c1::nucleotide excision repair}} pathway",
+    "Extra": "- This is inherited in an <b>autosomal recessive </b>manner <br><br>- Can diagnose by measurement of repair mechanisms in WBCs<br><br><div>Corneal scarring/ulceration, hyperkeratotic lesions, freckles, etc.:<br></div><div><img alt=\"File:Xeroderma pigmentosum 01.jpg\" class=\"blur\" src=\"a5d5727749730253e068d1a59c39f78c.jpg\" width=\"500\"></div>"
+   }
+  },
+  {
+   "nid": 1791730471358,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<b>General (homologous) recombination</b> in <b>bacteria</b> depends on the {{c1::<b>RecA</b>}} protein",
+    "Extra": "Site-specific recombination does not need RecA"
+   }
+  },
+  {
+   "nid": 1791730472458,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<b>Transposons</b> are mobile DNA segments flanked by <b>inverted repeats</b> that encode {{c1::<b>transposase</b>}}, the enzyme that inserts them at a new site",
+    "Extra": "Antibiotic resistance genes are often carried as cargo between the repeats"
+   }
+  },
+  {
+   "nid": 1791730472583,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<b>Class I (composite) transposons</b> have a <b>marker gene</b> flanked by two copies of an {{c1::<b>insertion sequence (IS)</b>}}",
+    "Extra": "Class II transposons are flanked by inverted repeats without IS elements"
+   }
+  },
+  {
+   "nid": 1791730472958,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<b>Transposon Tn3</b> carries resistance to {{c1::<b>ampicillin</b>}} through a <b>β-lactamase</b> gene",
+    "Extra": "Tn3 also carries the transposase and resolvase genes"
+   }
+  },
+  {
+   "nid": 1791730473084,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<b>Transposon Tn5</b> carries resistance to {{c1::<b>kanamycin</b>}}",
+    "Extra": "Tn4 carries ampicillin, streptomycin and sulfonamide resistance"
+   }
+  },
+  {
+   "nid": 1791730473335,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "In <u>transposition of bacterial DNA</u>, a(n) {{c1::<b>transposon</b>}} can move to a(n) {{c2::<b>plasmid</b>}}, allowing <i>transfer to another bacterium</i> via {{c3::<u>conjugation</u>}}",
+    "Extra": "- This is how resistance genes spread between plasmids and chromosomes"
+   }
+  },
+  {
+   "nid": 1791730474857,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "The {{c1::lysogenic::lytic or lysogenic}} cycle is when a phage injects its genetic material into the bacterial cell and it is incorporated into the host DNA",
+    "Extra": "May later become excised and enter the lytic phase - certain triggers such as UV light can causes lysis and release the phages<br><br><img src=\"cb8fd6734e4e38c9593bbdb655d0d03b.jpg\" width=\"838\"><img src=\"0e098e1e8dac09740f43faed6f460a08.webp\">"
+   }
+  },
+  {
+   "nid": 1791730475484,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "The <b>F (fertility) plasmid</b> encodes the <b>sex pilus</b> and the machinery for its own {{c1::<b>transfer</b>}}",
+    "Extra": "An F⁺ cell donates, and an F⁻ cell receives"
+   }
+  },
+  {
+   "nid": 1791746128225,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "Most <b>virulence genes</b> spread between bacteria by {{c1::<b>horizontal gene transfer</b>}}",
+    "Extra": "They travel on plasmids, phages, transposons and pathogenicity islands"
+   }
+  },
+  {
+   "nid": 1792241903896,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div><div>Which forms of <b>DNA repair</b> repairs double-stranded breaks (due to <u>ionizing radiation)</u>?</div><br><div>{{c1::Nonhomologous end joining (NHEJ)}} and {{c2::homologous recombination}}</div></div>",
+    "Extra": "<img src=\"777605f6ccb5c18b5a351073a6291a9d.jpg\"><img src=\"70a5984927d318aa18d17404f9f8e194.jpg\" width=\"550\"><span style=\"font-size: 10pt;\"><br></span></div><br><br>- V(D)J recombination uses NHEJ to join the broken ends"
+   }
+  },
+  {
+   "nid": 1792241905673,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div><div>{{c1::Deamination (e.g., cytosine to uracil)}} is a mutation that may occur <u>spontaneously</u> or due to <u>heat</u> or <u>nitrates</u> </div></div>",
+    "Extra": "- AID does this on purpose in the variable regions of activated B cells"
+   }
+  },
+  {
+   "nid": 1792241905921,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "What form of <b>DNA repair</b> fixes mutations due to spontaneous/toxic <u>deamination</u>?<br><br>{{c1::Base excision repair}}",
+    "Extra": "i.e., deamination, oxidation, etc.<br><br>- In hypermutation, error-prone repair of the uracil adds mutations"
+   }
+  },
+  {
+   "nid": 1794534571458,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "Some <b>DNA polymerase I</b> mutants lose polymerase activity but keep a normal {{c1::5'→3'}} exonuclease, because the two activities sit in separate domains",
+    "Extra": "The 5'→3' exonuclease has its own domain, so losing the polymerase does not remove it.<br>The 3'→5' proofreading site lies next to the polymerase site."
+   }
+  },
+  {
+   "nid": 1794621410416,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div>A(n) {{c1::frameshift}}<b> mutation</b> occurs when there is a <u>deletion</u> or <u>insertion</u> of a number of nucleotides <b>not divisible by </b>{{c2::3}}, resulting in misreading of all nucleotides downstream</div>",
+    "Extra": "<div>Protein may be shorter or longer, and its function may be disrupted or altered</div><br><div><img style=\"width:100%;max-width:700px;height:auto\" src=\"bd2dc2064d3349c145f89a36cac2a610.jpg\" alt=\"File:Frameshift mutations (13080927393).jpg\"></div>"
+   }
+  },
+  {
+   "nid": 1794631767182,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div><b>Sickle cell anemia</b> occurs due to a <u>point mutation</u> that substitutes {{c1::glutamic acid}} (hydrophilic) with {{c1::valine}} (hydrophobic) </div>",
+    "Extra": "<b>Glutamic acid</b> (HbA) is <u>negatively</u> charged; <b>valine</b> (HbS) is <u>neutral</u><br><br><img src=\"c90c27ad75edb2deffa7d7056144e203.webp\" width=\"574\"><img src=\"82a25df46bf59fc8911e61782e7a85b6.webp\" width=\"805\"><br><br><img src=\"484adf2aec0098e649abe50564cbd6ae.webp\" width=\"888\">"
+   }
+  },
+  {
+   "nid": 1795087767266,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<b>Alkylation at O⁶ of guanine</b> can be reversed by transferring the methyl group from the base to {{c1::MGMT}}.",
+    "Extra": "O⁶-methylguanine-DNA methyltransferase is inactivated by accepting the methyl group. Other alkylation lesions can require base excision repair or other pathways."
+   }
+  },
+  {
+   "nid": 1795087768370,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div><div><div>What form of <b>DNA repair</b> fixes mutations due to DNA replication errors?</div><br><div>{{c1::Mismatch repair}}</div></div></div>",
+    "Extra": "- Very important for maintaining <b>microsatellite stability</b> (DNA slippage can occur easily at these sites)<br><br>- Problems with this can lead to <u>colon cancer</u>"
+   }
+  }
+ ]
+}

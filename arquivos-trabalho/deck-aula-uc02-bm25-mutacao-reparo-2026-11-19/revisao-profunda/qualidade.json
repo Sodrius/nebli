@@ -1,0 +1,1481 @@
+{
+ "revisor": {
+  "identidade": "revisor-mestre/sonnet",
+  "execucao": "rm-p2-bm25-2026-11-21T00:18:57"
+ },
+ "aprendizado_lido_sha": "ed5ce6d649a60adf7fe5f8337723d41ae312447140e5ad0a31374b95a3691bc3",
+ "cards": {
+  "tipos-mutacao": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapadas, sobra o critério de cada linha (uma base trocada, bases perdidas, bases acrescentadas). Alternativa plausível por linha: 'replacement' (troca), 'removal' (perda). Teste: o critério é a definição da lâmina 2 e o termo é o vocabulário a decorar, como nos AnKing 'silent/missense'; sinônimo existe, mas não há palavra melhor a esconder. Ressalva F1: pistas de 5 a 6 palavras (ajuste opcional, card antigo)."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Só 'Mutations' em negrito (tema do card, rótulo do organizador) e nenhum destaque nas linhas; falta de negrito não reprova card antigo (calibração 15/11). Ajuste opcional: sublinhar swapped, lost, added."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso: sickle cell como substituição (GAG→GTG, glutamato por valina) e a mudança de fase; dá o exemplo que a lâmina 9 mostra. Checado contra a lâmina 9."
+    }
+   },
+   "profundidade": "descreve"
+  },
+  "fase-leitura": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapada 'reading frame', sobra 'codons are read three bases at a time … shifting the ___'. Alternativa: 'genetic code'. Não serve: a frente diz que a leitura em trincas é o que desloca, e o código não muda. A raiz 'read/reading' vem acompanhada da causa (lê de três em três), e é o caso 'agente → ação → efeito' aprovado por Davi (HDAC)."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'deletion', o que separa esta mutação da inserção; é a palavra que carrega a relação."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso mostra Glu His Leu Trp Gly virando Glu His His Gly Glu e diz que a inserção desloca igual; confere com a lâmina 4."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "u2bm01-s4 (1380×698): a 390 px as legendas 'Glu His Leu Trp Gly' e 'ALELO NORMAL / DELEÇÃO DE UMA ÚNICA BASE' leem-se (letras de 8 a 9 px); é o painel da lâmina 4 e mostra a deleção do G; rótulos em português vêm da lâmina."
+    }
+   },
+   "profundidade": "explica"
+  },
+  "rara": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapada 'billion', sobra 'only about once per ___ bases replicated, because Pol III proofreads and Pol I edits'. Alternativa: 'million'. Não serve: a lâmina 7 e o simulado dão 1 em 1 bilhão; as polimerases explicam por que é tão rara, e a ordem de grandeza não sai por química. Resposta única."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito só em 'Spontaneous mutations', o sujeito do card; não leva o olho ao número nem às duas polimerases. Ajuste opcional: negrito em DNA polymerase III e I (causas). Não reprova card antigo."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso define proofreading (exonuclease 3'→5') e acrescenta o mecanismo que a frente só cita; sem metatexto."
+    }
+   },
+   "profundidade": "explica"
+  },
+  "mal-pareamento": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapada 'mismatch', sobra 'Errors that escape proofreading … are fixed by ___ repair, which removes nucleotides only from the new strand'. Alternativas: 'nucleotide excision' (não serve: o erro é de pareamento, sem lesão) e 'excision' (genérica). 'Daughter/new/unmethylated' deixaram de caber. Ainda sai de 'errors' para quem sabe a via, mas é matéria."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Sublinhado em 'proofreading' (a camada anterior) e negrito em 'new strand' (o alvo): o olho chega ao contexto e ao que separa esta via."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso: parental guarda a sequência e só ela é metilada em GATC (Zaha p.147, PDF 155); PT; sem sigla solta."
+    }
+   },
+   "profundidade": "explica",
+   "revisao_feedback": {
+    "clareza": "Contexto: erros que escaparam da revisão da pol III em E. coli; agente: o reparo de pareamento; ação: remover nucleotídeos só da fita nova; alvo: o nome da via. A frente dá a ação e o negrito 'new strand', e o verso traz o porquê (a parental guarda a sequência certa e é a metilada em GATC).",
+    "lacunas": [
+     {
+      "resposta": "mismatch",
+      "pista": "Errors that escape",
+      "alternativa": "nucleotide excision",
+      "porque_nao": "A excisão de nucleotídeos trata lesões volumosas como dímeros e corta dos dois lados da lesão; erros de replicação sem lesão em fita nova são do reparo de pareamento (lâmina 18 e Zaha p.146)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "new strand",
+       "funcao": "Marca a fita nova, o alvo da remoção e o fato que o reparo precisa distinguir; leva o olho ao que a lacuna pressupõe."
+      }
+     ],
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Rótulo do bloco de tradução; só separa a tradução do restante do verso."
+      }
+     ]
+    }
+   }
+  },
+  "selecao": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapada 'natural selection', sobra 'carriers are eliminated by ___'. Alternativa: 'purifying selection'. Sai por senso comum (é o princípio da lâmina 8, não detalhe); aceito em card de princípio. Resposta única."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito só em 'evolution' (fim da frase); o olho não chega à pista 'harmful' nem à resposta. Ajuste opcional: negrito em 'harmful'."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso 'That is why the mutation rate is kept low but never zero' é frase solta e não dá o porquê de a maioria ser deletéria; ajuste opcional: 'A change at random in a gene that already works is far more likely to harm than help' (Zaha p.133-134, PDF 141-142). Sem bloco Em português; card antigo, só ao ser tocado."
+    }
+   },
+   "profundidade": "explica"
+  },
+  "espontanea-induzida": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapadas 'spontaneous' e 'induced' (mesmo c1), sobra 'at the basal rate' e 'raised above it by agents'. Alternativa: 'natural' e 'acquired'. Não servem: a lâmina 10 e o simulado Q4 usam os dois termos. Sem a aula, 'induced' sai de 'raised above it by agents' (derivável do verbo 'induzir'), mas é vocabulário definicional, como o AnKing."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'ionizing radiation', exemplo, e não em 'basal rate' / 'raised above it', que separam as duas classes; ajuste opcional, card antigo."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso dá os mutagênicos físicos e os análogos de base; confere com a lâmina 10. Sem porquê, mas o card é de vocabulário."
+    }
+   },
+   "profundidade": "descreve"
+  },
+  "timina-uracila": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "Tapada 'glycosylase', sobra 'its base is cut from the sugar by uracil-DNA ___'. 'Cut from the sugar' é a ligação N-glicosídica: quem sabe química de nucleotídeo acerta sem a aula (proposta minha da passada 1 que não passou no meu próprio teste). Alternativa 'nuclease' perde só por estar fora do vocabulário do reparo. Padrão 3."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'thymine', o objeto que explica o card (por que T e não U); a lacuna não leva negrito."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso com bloco Em português e a continuação do BER; 44 palavras; sem metatexto."
+    }
+   },
+   "profundidade": "explica",
+   "proposta": "Frente: Because cytosine spontaneously deaminates to uracil, DNA uses <b>thymine</b> instead, so any uracil in DNA is recognized as damage and removed by uracil-DNA {{c1::glycosylase}}. Verso igual ao do plano. Teste por escrito: sem a aula e sem 'cut from the sugar', 'uracil-DNA ___' pede o nome da enzima de remoção, que não sai por química nem por raiz; a pergunta 'um aluno de biologia molecular sem a aula acerta?' tem resposta 'só se já viu a família das glicosilases, que é matéria'. Conferido: Alberts p.269 e p.272-273 (PDF 304 e 307-308: glicosilases removem a base; por que T e não U), Zaha p.148 (PDF 156).",
+   "revisao_feedback": {
+    "clareza": "Contexto: DNA e a desaminação espontânea da citosina; agente: a glicosilase de uracila; ação: remover a base da ligação com o açúcar; alvo: o nome da enzima. A causa (C vira U, por isso o DNA usa T) está na frente e a lacuna cobra só a enzima, sem a pista 'cut from the sugar' que entregava a resposta por química.",
+    "lacunas": [
+     {
+      "resposta": "glycosylase",
+      "pista": "removed by uracil-DNA",
+      "alternativa": "nuclease",
+      "porque_nao": "Uma nuclease corta o esqueleto de açúcar-fosfato depois que a base já saiu; quem remove a base da ligação com o açúcar é a glicosilase, nome que 'uracil-DNA ___' exige e a química geral não fornece."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "thymine",
+       "funcao": "Marca a timina como a base que o DNA usa no lugar da uracila, o fato que explica por que a uracila vira sinal de dano."
+      }
+     ],
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Rótulo do bloco de tradução da enzima; só orienta a leitura."
+      }
+     ]
+    }
+   }
+  },
+  "5bu": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapada 'guanine', sobra 'built into DNA in place of thymine … later mispairs with ___'. Alternativa: 'cytosine'. Não serve: a forma enólica do bromo pareia com G (lâmina 12; Zaha p.141, PDF 149). Resposta única; não sai por oposição porque 'thymine' pareia com A, que não aparece."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em '5-Bromouracil', o agente; a lacuna não leva negrito. A relação (bromo desloca elétrons) fica sem destaque; ajuste opcional."
+    },
+    "verso": {
+     "veredito": "defeito",
+     "evidencia": "Verso corrigido (hipoxantina saiu e 2-aminopurina ficou como outro análogo), mas sem o bloco Em português para 'guanine' e '5-bromouracil' (regra F5 de 20/11, card editado)."
+    }
+   },
+   "profundidade": "explica",
+   "proposta": "Extra: <b>Em português</b><br>5-bromouracil = 5-bromouracila<br>guanine = guanina<br><br>At the next replication an A-T pair becomes G-C.<br>2-aminopurine is another base analog that mispairs. (frente igual; 38 palavras)",
+   "revisao_feedback": {
+    "clareza": "Contexto: DNA em replicação; agente: o análogo 5-bromouracil no lugar da timina; ação: o bromo desloca os elétrons e muda o pareamento; alvo: a base com que pareia depois. A frente diz o mecanismo e a lacuna cobra só a guanina; o verso mostra a consequência (A-T vira G-C).",
+    "lacunas": [
+     {
+      "resposta": "guanine",
+      "pista": "in place of thymine",
+      "alternativa": "cytosine",
+      "porque_nao": "A forma enólica favorecida pelo bromo reconhece guanina (lâmina 12, Zaha p.141), e a timina normal pareia com adenina, então citosina não é o par errado que a lâmina ensina."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "5-Bromouracil",
+       "funcao": "Marca o agente mutagênico do card (o análogo da timina) para o aluno ligar o mecanismo ao nome antes de chegar à lacuna."
+      }
+     ],
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Rótulo do bloco de tradução dos termos 5-bromouracil e guanine; só orienta a leitura do verso."
+      }
+     ]
+    }
+   }
+  },
+  "uv-pele": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapadas 'UV-B' e 'UV-A' (mesmo c1), sobra 'shorter-wavelength … stops in the epidermis, longer-wavelength … reaches the dermis, UV-C absorbed by ozone'. Alternativa: trocar a ordem. Não serve: UV-B é a mais curta (280-315) e fica na epiderme (lâmina 14 e 16). Com UV-C visível a letra ajuda, mas a ordem C<B<A é matéria. Aceito."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'shorter-wavelength' e 'longer-wavelength', o que discrimina as duas; correto."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso com as faixas em nm e o porquê (comprimento maior penetra mais); 40 palavras."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "u2bm01-s16 (1087×855): a 390 px 'UV-A rays / UV-B rays', 'epiderme, derme, hipoderme' e as setas leem-se (≥ 9 px); é a imagem da lâmina 16 e mostra UV-B na epiderme e UV-A mais fundo, o que a lacuna cobra. Rótulos em português vêm da lâmina."
+    }
+   },
+   "profundidade": "descreve"
+  },
+  "pol-ligase": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original: tapadas 'DNA polymerase' e 'DNA ligase' (mesmo c1), sobra 'enzymes that repair pyrimidine dimer mutations'. Alternativa: 'excinuclease' (não preenche nem sela). Preservar original."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Destaques do AnKing preservados (pyrimidine dimer em negrito, repair sublinhado)."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Extra só com a figura; o porquê (molde é a fita oposta) está na própria figura ('using the other strand as template')."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "77dcb… (800×821): a 390 px 'Nuclease / DNA Polymerase / DNA Ligase' e as frases leem-se (≥ 9 px); crédito já tirado; a figura mostra os três passos que o card cobra."
+    }
+   }
+  },
+  "pola1": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapada 'DNA polymerase I', sobra 'polA1 mutants are hypersensitive to UV because the gap … is filled poorly without active ___'. Alternativa: 'DNA polymerase III'. Não serve: a pol I preenche o gap do NER (lâmina 19; Lehninger p.1017, PDF 1047). Conflito de fonte já registrado (gabarito do simulado diz exonuclease 3'→5'; polA1 perde as duas, o que o verso não diz). Aceito."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'polA1', o identificador do mutante; correto."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso explica o mecanismo (pol I sem polimerase, 5'→3' em outro domínio, Lehninger p.1017). 56 palavras: card antigo longo, não reprova só por tamanho."
+    }
+   },
+   "profundidade": "explica"
+  },
+  "humano-29": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapada '29', sobra 'removes a piece of about ___ nucleotides, much longer than the 12 of UvrABC'. Alternativa: '30' (Alberts p.270, PDF 305). O 29 é o número da lâmina 21; 'much longer than 12' não dá o número. Duas contas leves (Zaha p.152 diz 24 a 32 nt): ajuste opcional no verso."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'helicase', passo que a figura mostra; correto."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso fecha polimerase e ligase como nas bactérias; confere com a lâmina 21."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "u2bm01-s21 (1065×1069): a 390 px 'human excinuclease', 'DNA helicase', '29 mer', 'DNA polymerase ε', 'DNA ligase' leem-se (≥ 9 px); é a lâmina 21 inteira e mostra os 4 passos e o 29-mer."
+    }
+   },
+   "profundidade": "descreve"
+  },
+  "uv-carcinogenese": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original: tapado 'pyrimidine dimers', sobra 'non-ionizing radiation causes carcinogenesis by generating ___'. Derivável pelo deck, mas é original (nota, não proposta)."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Destaques do AnKing preservados."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Extra original: NER normalmente remove, xeroderma. Coerente com a aula."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "2fcf8… (439×293): a 390 px 'Before / After / Incoming UV photon' leem-se (≥ 8 px); é um desenho simples da dupla hélice distorcida, sem crédito dentro; aceitável para o conceito."
+    }
+   }
+  },
+  "xp": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapado 'nucleotide excision' com 'repair' visível. Alternativas 'base excision' (não serve: dímero distorce a hélice, NER) e 'photoreactivation'. 'Endonuclease' deixou de caber e o '-nuclease' soletrado saiu. Sobreposição com a associada sh-1791730470611 (mesmo fato), aceita pela cadeia causal."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito na doença e sublinhado em 'thymine dimers', a lesão que a via remove."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso: só a excisão remove dímeros em humanos (sem fotoliase) e herança recessiva; PT; 'only' vale porque placentários não têm fotoliase (q-0355)."
+    }
+   },
+   "profundidade": "explica",
+   "revisao_feedback": {
+    "clareza": "Contexto: xeroderma pigmentoso; agente: dímeros de timina da luz solar; ação: ficam no DNA porque o reparo por excisão de nucleotídeos falha; alvo: qual via falha. A frente traz a cadeia causal e a lacuna cobra o defeito de reparo, não o quadro; o verso diz que em humanos é a única via que remove os dímeros.",
+    "lacunas": [
+     {
+      "resposta": "nucleotide excision",
+      "pista": "stay in the DNA because",
+      "alternativa": "photoreactivation",
+      "porque_nao": "Humanos placentários perderam a fotoliase (q-0355), então a fotorreativação não existe neles; a via que remove os dímeros é a excisão de nucleotídeos, que o verso e a lâmina 25 dão."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "xeroderma pigmentosum",
+       "funcao": "Marca a doença cujo defeito o card ensina."
+      }
+     ],
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Rótulo do bloco de tradução; só separa a tradução do restante do verso."
+      }
+     ]
+    }
+   }
+  },
+  "sos-genes": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapadas 'uvrA and uvrB', 'recA', 'umuC and umuD', sobra a função de cada linha. Alternativas: 'lexA' na linha 2 (não serve: LexA é o repressor clivado, dito no título) e 'dinB' na linha 3 (também serve na vida real; a lâmina 27 e o Zaha p.155 listam dinB como pol IV: ajuste do verso). Sem a aula, nenhum nome sai por química ou raiz."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Só 'SOS response' em negrito; as linhas sem destaque. Pistas de 6 a 8 palavras (F1 pede ≤ 2) e 80 palavras: card antigo, não reprova só por isso; ajuste opcional na próxima edição."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso com o porquê (um operador LexA liga todos), a polimerase de desvio e sulA e polB; confere com a lâmina 27 e o Zaha p.155 (PDF 163, Tabela 7.4)."
+    }
+   },
+   "profundidade": "descreve"
+  },
+  "fotoliase": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapada 'photolyase', sobra 'Instead of cutting DNA, ___ binds a thymine dimer in the dark and uses light … to split it back'. Alternativas: 'DNA ligase', 'UvrABC' (não servem: não usam luz e a frente diz que não corta). 'photo' + 'lyase' (luz e dividir) sai pela etimologia para quem sabe a enzima; é matéria, não derivação de palavra da frente. Aceito."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'folate-derived chromophore', o fato da lâmina 29 que identifica a enzima; correto."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso: reversão direta, placentários sem fotoliase (q-0355). Duas contas leves: a lâmina diz cofator derivado do folato e o Zaha p.149 (PDF 157) cita FADH2 e pterina; ajuste opcional."
+    },
+    "imagem": {
+     "veredito": "defeito",
+     "vista": true,
+     "evidencia": "u2bm01-s29 (730×1170): a 390 px o recorte legível, mas o rótulo '3 Clivagem de ligações cruzad…' está cortado na borda direita (herdado do recorte do painel da lâmina 29) e os rótulos estão em português. Alternativa limpa: Zaha Fig. 7.13 (p.148, PDF 156, mesmo mecanismo em inglês de livro) ou recortar o painel inteiro da lâmina."
+    }
+   },
+   "profundidade": "explica"
+  },
+  "tres-reparos": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapadas 'direct', 'excision', 'double-strand', com 'reversal', 'repair' e 'break repair' visíveis. Alternativas 'chemical', 'base', 'single-strand'; excluídas pelas pistas e pela lâmina 30. 'Direct reversal' sem resposta única era a falha que eu deixei passar na proposta da passada 2 (o conferente a viu). A raiz excinuclease saiu da pista."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito nas pistas (as enzimas), título sem negrito; o olho vai às enzimas que levam à lacuna."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso com o porquê de excisão e de quebra de dupla fita; PT; 44 palavras."
+    }
+   },
+   "profundidade": "descreve",
+   "revisao_feedback": {
+    "clareza": "Contexto: classificação dos reparos em três modos; agente: as enzimas de cada modo; ação: reverter, excisar ou reparar a quebra; alvo: a palavra que diz o modo. As lacunas têm uma palavra com o resto do termo visível, as pistas vão em negrito e o verso dá a lógica de cada via.",
+    "lacunas": [
+     {
+      "resposta": "direct",
+      "pista": "Photolyase, methyltransferase",
+      "alternativa": "chemical",
+      "porque_nao": "'Reversão química' não é o termo da lâmina 30 ('Reparo direto') nem do simulado Q12 (reversão direta); a resposta única é 'direct'."
+     },
+     {
+      "resposta": "excision",
+      "pista": "UvrABC, glycosylases",
+      "alternativa": "base",
+      "porque_nao": "'Base excision' cobre só as glicosilases; a linha junta UvrABC (nucleotídeo) e glicosilases (base) e a palavra comum às duas é 'excision'."
+     },
+     {
+      "resposta": "double-strand",
+      "pista": "Recombination, end joining",
+      "alternativa": "single-strand",
+      "porque_nao": "Recombinação e junção de extremidades tratam a quebra das duas fitas; a das fitas simples é a excisão da linha de cima."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Photolyase, methyltransferase",
+       "funcao": "Marca as enzimas da linha que definem o modo."
+      },
+      {
+       "trecho": "UvrABC, glycosylases",
+       "funcao": "Marca as enzimas da linha que definem o modo."
+      },
+      {
+       "trecho": "Recombination, end joining",
+       "funcao": "Marca as enzimas da linha que definem o modo."
+      }
+     ],
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Rótulo do bloco de tradução; só separa a tradução do restante do verso."
+      }
+     ]
+    }
+   }
+  },
+  "mgmt": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapada 'cysteine', sobra 'methyltransferase … moving the methyl group onto its own ___, which inactivates the enzyme'. Alternativa: 'serine'. Não serve: lâmina 31 e Zaha p.148 (PDF 156) dizem cisteína. Não sai de 'inactivates' sem saber. Resposta única."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'O6-methylguanine', a lesão; correto."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso: enzima suicida, cada molécula conserta uma lesão (Liao p.6). Confere."
+    },
+    "imagem": {
+     "veredito": "defeito",
+     "vista": true,
+     "evidencia": "u2bm01-s31 (1170×393): a 390 px a figura fica com 131 px de altura e as letras caem a 5 a 6 px ('methyltransferase', 'Cys-SH active', 'inactive', 'Guanine nucleotide' ilegíveis). Conferido contra a lâmina 31: mesma figura, correta, só pequena. Proposta: recompor o painel em duas linhas (antes e depois) para chegar a ≥ 9 px, ou recortar Zaha Fig. 7.14 (p.148, PDF 156)."
+    }
+   },
+   "profundidade": "explica"
+  },
+  "dna-movel": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapadas as três respostas. 'Bacterial' exclui 'provirus' (correção do conferente, que eu tinha deixado como risco no teste). 'Jumps' entrega 'transposon' só a quem conhece jumping genes (matéria)."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'Bacterial' e pistas sublinhadas; o olho chega ao recorte e às pistas."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso com o ganho de genes sem esperar mutação e PT de mobiloma, plasmídeo e prófago; 30 palavras."
+    }
+   },
+   "profundidade": "descreve",
+   "revisao_feedback": {
+    "clareza": "Contexto: DNA móvel de bactérias (mobiloma); agente: plasmídeo, transposon, prófago; ação: mover-se; alvo: o nome de cada um. O título 'Bacterial mobilome' põe o mobiloma na frente e tira o provírus como alternativa; as pistas têm 1 a 2 palavras.",
+    "lacunas": [
+     {
+      "resposta": "plasmid",
+      "pista": "Outside chromosome",
+      "alternativa": "episome",
+      "porque_nao": "O epissomo é o plasmídeo que se integra; a aula trata plasmídeos como replicons extracromossômicos."
+     },
+     {
+      "resposta": "transposon",
+      "pista": "Jumps",
+      "alternativa": "retrotransposon",
+      "porque_nao": "O retrotransposon é um subtipo copiado por RNA; a linha pede o grupo geral que pula."
+     },
+     {
+      "resposta": "prophage",
+      "pista": "Integrated virus",
+      "alternativa": "provirus",
+      "porque_nao": "'Provirus' é de vírus de eucariotos; o título diz Bacterial, e a lâmina 45 chama de profago o vírus integrado na bactéria."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Bacterial",
+       "funcao": "Marca a palavra que restringe o mobiloma a bactérias, o que elimina provírus como resposta."
+      }
+     ],
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Rótulo do bloco de tradução; só separa a tradução do restante do verso."
+      }
+     ]
+    }
+   }
+  },
+  "f-receptora": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapada 'one strand', sobra 'a recipient takes in ___ of the F plasmid through the pilus and, after rebuilding the plasmid, becomes a donor'. Alternativa: 'a copy'. 'After rebuilding' sugere uma fita só (inferência leve), mas 'one strand' é o fato da figura da lâmina 37 (3'→5'). Aceito."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'recipient', quem recebe; correto."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso: as duas células refazem a fita complementar e o F se espalha pela população. 59 palavras (antigo). Confere com RESUMO P1 p.19."
+    }
+   },
+   "profundidade": "explica"
+  },
+  "mcclintock": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapada 'transposons', sobra 'McClintock showed in maize that genes can move within the genome, the discovery of ___'. Alternativa: 'jumping genes' (mesma coisa). 'Genes can move' entrega o nome por senso: é card de história (R-detalhe da lista) e fica, mas é o mais raso do deck; sem proposta melhor que um fato-chave sem porquê."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito no nome da autora; ajuste opcional."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso com a rejeição, a redescoberta e o Nobel de 1983; é o que a lâmina 39 diz."
+    }
+   },
+   "profundidade": "descreve"
+  },
+  "genoma-45": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapada '45', sobra 'about ___% of the human genome, far more than 1 to 1.5% that codes for protein'. Alternativa: '50'. O número é o de RESUMO P1 p.20; não sai pelo contexto. Resposta única."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'human genome', o universo; correto."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso: a maioria são restos inativos; é o porquê de o genoma não se desfazer."
+    }
+   },
+   "profundidade": "descreve"
+  },
+  "jumping": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original: dois clozes (transposition c1, transposon c2). Preservar."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Destaques do AnKing preservados."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Extra original com a cadeia transposon → plasmídeo → conjugação."
+    }
+   }
+  },
+  "transposon-passivo": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapada 'origin of replication', sobra 'a transposon has no ___ of its own, so it is copied passively whenever the DNA it sits in is replicated'. Alternativa: 'replication machinery'. Não serve: a lâmina 40 e o simulado Q18 ligam a cópia passiva à falta de origem própria. O efeito visível aponta para a causa, mas é o encadeamento ensinado."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'transposon', o sujeito; correto."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso: plasmídeos são replicons e transposons são parasitas moleculares simples; confere com a lâmina 40."
+    }
+   },
+   "profundidade": "explica"
+  },
+  "resistencia-transposicao": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original: tapado 'antibiotics'. Preservar."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Destaques do AnKing preservados."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Extra vazio no original; ganho já dado por 'jumping'."
+    }
+   }
+  },
+  "repeticoes-diretas": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapada 'direct repeats', sobra 'staggered cut … filling the gaps creates short ___ of the target sequence'. Alternativa: 'inverted repeats' (que estão no verso, nas pontas do transposon). Não serve: o preenchimento copia o alvo na mesma orientação (lâmina 42, painel d). Resposta única."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'staggered cut', a causa; correto."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso: as repetições invertidas das pontas e a transposase que as reconhece."
+    },
+    "imagem": {
+     "veredito": "defeito",
+     "vista": true,
+     "evidencia": "u2bm01-s42 (1350×1012): a 390 px as barras rosa dos alvos e 'Target site direct repeats' aparecem, mas as sequências ACGT e os rótulos têm 5 a 6 px e 'Transposon' está cortado na borda superior esquerda. Conferido contra a lâmina 42: mesmo painel. Aceitável pela cor; melhor recortar os painéis (c) e (d)."
+    }
+   },
+   "profundidade": "explica"
+  },
+  "retro": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapada 'reverse transcriptase', sobra 'retrotransposons are copied through an RNA intermediate that ___ turns back into DNA'. Alternativa: 'RNA polymerase'. Não serve: RNA→DNA exige transcriptase reversa (Zaha p.202, PDF 210). O nome sai de quem sabe o que a enzima faz, que é matéria. Resposta única."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'retrotransposons', o que separa do corta-e-cola; correto."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso: o transposon que cai num gene o interrompe (frase que a PAE Q10 e a figura pedem, só no verso). Aceito."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "u2bm01-s43 (1230×1080): a 390 px 'End sequence', 'Gene for transposon enzyme', 'Transposon is cut out and inserted at new location', 'Disrupted gene' leem-se (≥ 10 px); é a lâmina 43 e mostra o gene interrompido que o verso diz."
+    }
+   },
+   "profundidade": "explica"
+  },
+  "silenciamento": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapada 'DNA methylation', sobra 'silencing through histone modification, RNA interference and ___'. Alternativa: 'chromatin remodeling'. Não serve: Zaha p.202 lista metilação do DNA, modificação de histonas e RNAi como os três. Lista com uma lacuna é T5."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'transposition', tema do card; não leva o olho à lacuna (ajuste opcional)."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso com o porquê (marcas mantêm o elemento fechado; RNAi degrada o que escapa). Confere com Zaha p.202."
+    }
+   },
+   "profundidade": "explica"
+  },
+  "litico": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original: tapado 'lytic' com dica 'lytic or lysogenic'. Preservar."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Destaques do AnKing preservados."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Extra original (transdução generalizada) não é desta aula; preservar."
+    },
+    "imagem": {
+     "veredito": "defeito",
+     "vista": true,
+     "evidencia": "0e098… (3500×1014): a 390 px as letras caem a 4 a 5 px e a figura é de transdução (não do ciclo lítico), com crédito 'AMBOSS / Illustration by Ahmed Afifi' dentro; 660b4… (2482×1102, OpenStax Fig. 6.7) lê-se a 390 px (≥ 8 px) e mostra as 5 etapas do ciclo lítico. Proposta: manter só a 660b4 na cópia NEBLI, ou pôr uma linha NEBLI acima citando a figura de transdução."
+    }
+   }
+  },
+  "genes-liticos": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapadas 'regulatory', 'replication', 'capsid', sobra o grupo (early, intermediate, late) e a função parcial. Alternativas: 'structural' (late) e 'transcription' (early); não servem: lâmina e F19 p.2-3 dão regulatórias, replicação e cápsula/lise. Sem a aula, 'capsid' sai de 'cell lysis'?: não. Título revisitado e mantido: 'what each gene group codes' nomeia o eixo; não pôr 'host machinery' no título porque a F19 diz que o hospedeiro só transcreve os genes iniciais (os outros vêm das proteínas reguladoras)."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Só 'Phage lytic cycle' em negrito; Early, Intermediate e Late sem destaque (ajuste opcional: sublinhar)."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso com o encadeamento (cada grupo liga o próximo) e o papel do hospedeiro nos genes iniciais; confere com F19 p.2."
+    }
+   },
+   "profundidade": "descreve"
+  },
+  "imunidade": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapada 'immunity', sobra 'the same repressor blocks a new infection by the same phage: lysogenic ___'. Sai do verbo 'blocks a new infection'; é o vocabulário da 'região de imunidade' (F19 p.3). Alternativa: 'resistance'. Aceito como vocabulário."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'prophage', o sujeito; correto."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso: o profago é copiado com o cromossomo a cada divisão; confere com F19 p.3."
+    }
+   },
+   "profundidade": "explica"
+  },
+  "lambda-att": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapados gal e bio (mesmo c1). Alternativa 'lac' excluída pela figura. Quem acerta sem a aula só se conhece o mapa gal-bio, que é matéria."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'Phage λ' e sublinhado em 'bacterial attB': o par attP/attB fica à vista e o negrito leva ao sujeito. A versão anterior não levava à resposta (achado do conferente)."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso explica att, gal e bio por extenso e a excisionase; sem sigla solta."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "u2bm01-s48 (1395×871) a 390 px: attP, gal, bio, Integration/Excision e λ Prophage leem-se (≥ 9 px); moldura cortada, sem fio; é a lâmina 48."
+    }
+   },
+   "profundidade": "explica",
+   "revisao_feedback": {
+    "clareza": "Contexto: bacteriófago λ integrando-se ao cromossomo de E. coli; agente: recombinação attP × attB; ação: integrar-se; alvo: entre quais genes. A frente traz os dois sítios e o negrito no fago; as siglas att, gal e bio são explicadas no verso, e a figura recortada mostra gal e bio dos dois lados.",
+    "lacunas": [
+     {
+      "resposta": "gal",
+      "pista": "integrating into the E. coli chromosome between the",
+      "alternativa": "lac",
+      "porque_nao": "O profago fica entre gal e bio na lâmina 48 e o operon lac não aparece na aula; gal vem da lâmina 46."
+     },
+     {
+      "resposta": "bio",
+      "pista": "Phage λ recombines its attP site",
+      "alternativa": "bio",
+      "porque_nao": "bio está no mesmo c1; os dois nomes se pedem juntos e a figura os mostra; 'lac' ou 'trp' não servem."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Phage λ",
+       "funcao": "Marca o fago, o sujeito que se integra, para o olho começar pelo agente e chegar aos sítios."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  "sitio-especifico": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapadas 'homologous' e 'site-specific' (mesmo c1), sobra 'long matching sequences, paired by RecA' e 'short sequences recognized by a recombinase, as in λ integration'. Alternativas: 'general' e 'specialized'. 'Matching' é quase sinônimo de 'homologous', mas a lacuna é o critério da definição (PAE Q9); 'site-specific' não tem 'site' na frente. Aceito."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'long' e 'short', o que separa os dois tipos; correto."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso: RecA e Rad51, a recombinase escolhe o sítio. 56 palavras (antigo)."
+    }
+   },
+   "profundidade": "descreve"
+  },
+  "profago-uv": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapada 'RecA', sobra 'UV damage … activates ___, which promotes cleavage of the λ repressor'. Alternativa: 'LexA'. Não serve: LexA é o repressor da SOS; a coprotease é a RecA, que também cliva repressores de fagos lisogênicos (Lehninger p.1170, PDF 1200). Resposta única."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'UV damage', a causa; correto."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso: o fago escapa de uma célula que falha e o mesmo sinal liga a SOS; confere com Lehninger p.1170."
+    }
+   },
+   "profundidade": "explica"
+  },
+  "rp-silenciosa": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing 1467771968226 original: tapado 'silent', sobra 'substitution codes for the same amino acid'. Preservar."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Destaques do AnKing preservados (mutation em negrito, same sublinhado)."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Extra: 'often a base change in the 3rd position (tRNA wobble)' é o porquê da silenciosa; confere com a lâmina 3 e o Zaha p.135."
+    },
+    "imagem": {
+     "veredito": "defeito",
+     "vista": true,
+     "evidencia": "ed115… (481×613): ERRO FACTUAL na figura. Lê-se 'AUG CAG UCG CAG = Met Gln Ala Glu' (e as variantes): UCG é Ser (não Ala) e o último CAG é Gln (não Glu); a figura traz ainda o crédito 'ultrabem.com' dentro. Conferido na tabela de códons do Lehninger (PDF 1137): UCU/UCC/UCA/UCG = Ser, CAG = Gln. Proposta: tirar a figura da cópia NEBLI e pôr o recorte da lâmina 3 (Met-Val-His-Leu-Thr-Pro-Glu, com o stop UAA e a troca GUG→GGG; códons conferidos), citando a divergência no relatório do AnKing."
+    }
+   },
+   "proposta": "Tirar a figura ed115… do Extra e acrescentar, acima, uma linha NEBLI: 'One substitution can swap an amino acid (GUG to GGG, Val to Gly) or create a stop codon (UAA)' com o recorte limpo da lâmina 3 (visual/lamina-03.png), cujos códons e aminoácidos coincidem com a tabela do Lehninger (PDF 1137)."
+  },
+  "rp-deslize-insercao": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing 1547940537506 original: tapado 'insertion', sobra 'slippage in a replicated strand will cause a(n) ___'. Alternativa: 'deletion' (a outra resposta possível, dada no verso como o par); a frente fixa 'replicated strand'. Resposta única (Zaha p.136, PDF 144). Preservar."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Destaques do AnKing preservados."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso é o card espelho (deleção no molde); espelhado entre dois originais, não é defeito do deck."
+    }
+   }
+  },
+  "rp-deslize-delecao": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing 1547940439819 original: tapado 'deletion', sobra 'slippage in a template strand will cause a(n) ___'. Resposta única; par do anterior. Preservar."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Destaques do AnKing preservados."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso espelha o card anterior; aceito (original AnKing espelhado)."
+    }
+   }
+  },
+  "rp-depurinacao": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing 1547940805273 original: tapado 'purine', sobra 'depurination results in the loss of ___ bases'. 'De-purin' entrega 'purine' pela raiz (nota, não proposta: original). Preservar."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Destaques do AnKing preservados."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso: milhares por dia e esqueleto açúcar-fosfato que fica; confere com Alberts p.267-268 (PDF 302-303: 18.000 purinas por dia)."
+    }
+   }
+  },
+  "rp-5mc-timina": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing 1548203728170 original: tapado 'thymine', sobra 'deamination of 5-methyl cytosine forms ___'. Alternativa: 'uracil' (é o do verso, para a citosina; a frente diz 5-metil). Resposta única. Preservar."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Destaques do AnKing preservados."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso compara com a desaminação da citosina; liga-se a timina-uracila. Confere com Alberts p.273 Fig. 5-43B (PDF 308)."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "1cc62… (504×248): a 390 px 'Pyrimidines / Cytosine / Thymine (in DNA) / Uracil (in RNA)' e as estruturas leem-se (≥ 9 px); mostra T com o metil, mas não a 5-metilcitosina; aceitável como apoio de T × U."
+    }
+   }
+  },
+  "rp-hipoxantina": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapada 'hypoxanthine', sobra 'Deamination of adenine gives ___, a base that pairs with cytosine instead of thymine'. Alternativas: 'inosine' (é o nucleosídeo; a frente diz 'base') e 'xanthine' (vem da guanina). Sem a aula o nome só sai de quem conhece a via das purinas, e não sai por raiz. Resposta única."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'Deamination of adenine', o agente e o substrato; sublinhado em 'cytosine', a consequência de pareamento; correto."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso: na replicação seguinte A-T vira G-C (a consequência) e bloco Em português; 23 palavras. Conferido: Zaha p.138 (PDF 146) e Alberts p.272 (PDF 307)."
+    }
+   },
+   "profundidade": "explica",
+   "revisao_feedback": {
+    "clareza": "Contexto: DNA e a desaminação de uma base; agente: perda do grupo amino da adenina; ação: forma uma base que muda de parceiro; alvo: o nome dessa base. A frente já diz a consequência (pareia com citosina em vez de timina) e a lacuna cobra só o nome, que o verso fecha com a troca A-T por G-C.",
+    "lacunas": [
+     {
+      "resposta": "hypoxanthine",
+      "pista": "a base that pairs with",
+      "alternativa": "xanthine",
+      "porque_nao": "A xantina vem da desaminação da guanina e continua pareando com citosina; a frente diz adenina e 'instead of thymine', o que fixa a hipoxantina (Zaha p.138; Alberts p.272)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Deamination of adenine",
+       "funcao": "Marca a desaminação da adenina, o evento e o substrato, para o olho começar pelo que gera a base."
+      }
+     ],
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Rótulo do bloco de tradução do nome da base; só orienta a leitura."
+      }
+     ]
+    }
+   }
+  },
+  "rp-ap-endonuclease": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing 1467819801792 original: tapado 'AP-endonuclease', sobra 'BER enzyme that removes nucleotides at the 5' end'. Alternativa: 'lyase' (é a do 3', dada no card irmão). Resposta única. Preservar."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Destaques do AnKing preservados (GEL PLease)."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Extra com a mnemônica das 5 etapas; é a cadeia que faltava (Alberts p.269, Zaha p.148)."
+    }
+   }
+  },
+  "rp-ap-liase": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing 1467819810778 original: tapado 'Lyase', sobra 'BER enzyme that removes nucleotides at the 3' end'. Resposta única. Preservar."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Destaques do AnKing preservados."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Extra repete a mnemônica do card irmão; aceito (original)."
+    }
+   }
+  },
+  "rp-ner-ber": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing-MCAT 1554351978294 original: c1 'Nucleotide excision repair', c2 'helix-deforming lesions', c3 'thymine dimers'. No cartão c3, 'helix-deforming lesions … such as ___' entrega os dímeros (nota, original). Preservar."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Destaques do original preservados."
+    },
+    "verso": {
+     "veredito": "defeito",
+     "evidencia": "ERRO FACTUAL no Extra: 'Thymine dimers … caused by UV radiation in sunlight and smoking'. O fumo (benzopireno) causa adutos volumosos que o NER também repara, mas não dímeros de timina (Alberts p.270, PDF 305). A frase 'This a deletion of a whole nucleotide' também é imprecisa (o BER tira só a base). Texto do AnKing preservado; correção pela linha NEBLI."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "03ade… (1086×1210): a 390 px 'Proofreading / Mismatch repair / Nucleotide Excision' e os rótulos leem-se (≥ 9 px); mostra as três vias de uma vez e o recorte inclui as duas primeiras que não são o foco do card; aceitável."
+    }
+   },
+   "proposta": "Linha NEBLI acima da figura: 'Thymine dimers come from UV light. Bulky adducts from tobacco smoke (benzopyrene) are also repaired by NER, but they are not dimers (Alberts p.270).' Manter o Extra original abaixo."
+  },
+  "rp-ber-ner": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing-MCAT 1554352281811 original: c1 'Base excision repair', c2 'nondeforming lesions', c3 'cytosine deamination' e 'removing the base'. Preservar."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Destaques do original preservados."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Extra: AP endonuclease remove a sequência e a lacuna é preenchida; coerente com Alberts p.269. Typos do original ('dieamination', 'convertion') ficam."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "78314… (906×1198): a 390 px as frases ('Damaged base (AP site)', 'Detects damaged base and removes it', 'The gap is filled') leem-se (≥ 9 px); o rótulo 'glycolsylase' tem erro de digitação no original; mostra o BER na ordem do deck."
+    }
+   }
+  },
+  "rp-mmr-metilacao": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing 1467682225986 original: tapado 'DNA methylation', sobra 'process used by mismatch repair enzymes to distinguish old and new strands in prokaryotes'. Resposta única; não sai por química. Preservar."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Destaques do AnKing preservados."
+    },
+    "verso": {
+     "veredito": "defeito",
+     "evidencia": "ERRO FACTUAL leve no Extra: 'Template strand cytosine and adenine are methylated'. Em E. coli o reparo usa a metilação da ADENINA nas sequências GATC (Dam); a citosina não participa (Zaha p.147, PDF 155; Lehninger p.1029 Fig. 25-21, PDF 1059). Texto do AnKing preservado; correção por linha NEBLI."
+    }
+   },
+   "proposta": "Linha NEBLI acima do Extra: 'In E. coli the methylated base is adenine in GATC sites: right after the fork passes, only the template strand is methylated (Zaha p.147).'"
+  },
+  "rp-uvr-papeis": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapadas UvrA e UvrD. Alternativas UvrB e UvrC, excluídas pelas pistas; a pista 'Helicase' foi trocada porque UvrA2B também tem atividade de helicase (achado do conferente, que eu não vi: minha proposta da passada 2 estava errada)."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Título em negrito e pistas sublinhadas."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso com o significado de Uvr, UvrB/UvrC e a pol I; sigla explicada; 36 palavras."
+    }
+   },
+   "profundidade": "descreve",
+   "revisao_feedback": {
+    "clareza": "Contexto: reparo por excisão em E. coli, uma proteína por tarefa; agente: as proteínas Uvr; ação: varrer e sair, ou remover o fragmento cortado; alvo: qual proteína. 'Scans, then leaves' separa UvrA de UvrB e 'Removes the cut piece' separa UvrD de UvrC e do complexo A2B; o verso explica Uvr e o papel de UvrB, UvrC e da pol I.",
+    "lacunas": [
+     {
+      "resposta": "UvrA",
+      "pista": "Scans, then leaves",
+      "alternativa": "UvrB",
+      "porque_nao": "UvrB também varre no complexo A2B, mas fica no DNA enquanto UvrA se dissocia (Zaha p.149), então só UvrA sai."
+     },
+     {
+      "resposta": "UvrD",
+      "pista": "Removes the cut piece",
+      "alternativa": "UvrC",
+      "porque_nao": "UvrC faz a incisão com UvrB e não remove o fragmento; quem o libera, com a pol I, é a helicase UvrD (Zaha p.149-150)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "E. coli excision repair",
+       "funcao": "Marca o nome da via bacteriana para o aluno saber que as quatro proteínas pertencem à mesma excisão."
+      }
+     ],
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Rótulo do bloco de tradução; só separa a tradução do restante do verso."
+      }
+     ]
+    }
+   }
+  },
+  "rp-recomb-pos-rep": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "Tapada 'RecA', sobra 'the protein that pairs the gap with an intact copy and swaps strands'. Alternativa: 'Rad51' (mesma função em eucariotos; a frente não diz E. coli). 'Left behind a skipped thymine dimer' é frase estranha. 46 palavras de frente e verso, acima de 45 num autoral novo."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'gap' e sublinhado na função de RecA; segue o padrão (objeto em negrito, atributo sublinhado)."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso: usado quando a excisão não tem fita intacta; RecA também ativa LexA; bloco Em português. A segunda linha é repetição da SOS (cortar)."
+    }
+   },
+   "profundidade": "explica",
+   "proposta": "Frente: In E. coli, the <b>gap</b> left when the polymerase skips a thymine dimer is repaired by {{c1::RecA}}, which <u>pairs it with an intact copy</u> and swaps strands. Extra: <b>Em português</b><br>postreplication repair = reparo pós-replicação<br><br>Used when excision repair has no intact opposite strand to copy. (27+11 = 38 palavras). Teste por escrito: com 'E. coli' a alternativa Rad51 cai; 'pairs … and swaps strands' não contém 'recombination' (sem a raiz Rec-); 'um aluno de biologia molecular sem a aula acerta?' só se conhece RecA, que é matéria. Conferido: Zaha p.153-154 (PDF 161-162, Fig. 7.18), Liao p.9.",
+   "revisao_feedback": {
+    "clareza": "Contexto: E. coli, dímero de timina que a polimerase pulou; agente: a proteína que emparelha a lacuna com uma cópia intacta; ação: troca de fitas; alvo: o nome da proteína. A frente descreve a função sem usar a palavra recombinação (evita a raiz Rec-) e fixa a bactéria, e o verso diz quando a via é usada.",
+    "lacunas": [
+     {
+      "resposta": "RecA",
+      "pista": "which pairs it with an intact copy and swaps strands",
+      "alternativa": "Rad51",
+      "porque_nao": "Rad51 faz a mesma troca de fitas em eucariotos, mas a frente fixa E. coli, cuja proteína é a RecA (Zaha p.153-154; Alberts p.275 Fig. 5-48)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "gap",
+       "funcao": "Marca a lacuna deixada na fita nova, o objeto que a proteína vem preencher."
+      }
+     ],
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Rótulo do bloco de tradução do nome da via; só orienta a leitura."
+      }
+     ]
+    }
+   }
+  },
+  "rp-dsb-molde": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapadas as duas vias (mesmo c1). Pistas de 2 palavras sem os nomes; alternativas excluídas pelo título."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Título em negrito, pistas sublinhadas."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso com causa e consequência; 'often loses' corrige o absoluto (a união pode ser exata em pontas coesivas; Alberts p.273 diz 'generally'); União no PT; 38 palavras."
+    }
+   },
+   "profundidade": "explica",
+   "revisao_feedback": {
+    "clareza": "Contexto: quebra das duas fitas; agente: a via de reparo; ação: copiar a cromátide-irmã ou juntar as pontas; alvo: o nome de cada via. O verso traz a causa (nenhuma fita intacta) e a consequência, agora com 'often loses', sem o absoluto falso.",
+    "lacunas": [
+     {
+      "resposta": "homologous recombination",
+      "pista": "Sister chromatid",
+      "alternativa": "translesion synthesis",
+      "porque_nao": "A síntese translesão replica sobre a lesão e não repara a quebra de dupla fita; o título fixa o dano."
+     },
+     {
+      "resposta": "nonhomologous end joining",
+      "pista": "No template",
+      "alternativa": "mismatch repair",
+      "porque_nao": "O reparo de pareamento corrige erros de uma fita e precisa da fita molde; sem molde e com as duas fitas quebradas resta a junção das pontas."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Double-strand break repair",
+       "funcao": "Marca o dano que o card cobre, a quebra de dupla fita, para separar das demais vias do deck."
+      }
+     ],
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Rótulo do bloco de tradução; só separa a tradução do restante do verso."
+      }
+     ]
+    }
+   }
+  },
+  "rp-ames": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "Tapada 'histidine', sobra 'a mutagen if it makes a Salmonella strain that cannot make ___ grow again'. A frase 'makes a strain that cannot make X grow again' é ambígua (quem cresce?) e 'cannot make ___' admite outros aminoácidos auxotróficos (alternativa 'tryptophan'); a cepa de Ames é his− (Lehninger p.1027). 46 palavras, acima de 45."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'Ames test' e sublinhado em 'cannot make'; correto."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso: extrato de fígado ativa os pró-mutagênicos e a maioria dos carcinógenos é mutagênica; bloco Em português. A opção 'liver' na lacuna foi trocada pelo executor com razão."
+    }
+   },
+   "profundidade": "explica",
+   "proposta": "Frente: In the <b>Ames test</b>, a mutagen <u>reverses</u> the defect of a Salmonella strain that cannot make {{c1::histidine}}, so it grows without it. Extra: <b>Em português</b><br>histidine = histidina<br><br>Rat liver extract is added because many chemicals turn mutagenic only after being metabolized<br>Most carcinogens score as mutagens. (24+19 = 43 palavras). Teste por escrito: 'strain that cannot make ___' ainda aceita outros aminoácidos, mas 'Salmonella' e 'Ames' fixam a cepa his− (Lehninger p.1027-1028, Fig. 25-20, PDF 1057-1058); não sai por química. Conferido também em Alberts p.1128 (PDF 1163).",
+   "revisao_feedback": {
+    "clareza": "Contexto: teste de mutagenicidade em bactéria; agente: o composto testado; ação: reverter o defeito de uma cepa de Salmonella que não faz um aminoácido; alvo: qual aminoácido. A frente diz que a cepa volta a crescer sem ele (mutação reversa) e o verso explica o extrato de fígado e que a maioria dos carcinógenos é mutagênica.",
+    "lacunas": [
+     {
+      "resposta": "histidine",
+      "pista": "a Salmonella strain that cannot make",
+      "alternativa": "tryptophan",
+      "porque_nao": "As cepas de Ames são auxotróficas para histidina (Lehninger p.1027, Fig. 25-20); o triptofano é de outro ensaio com E. coli, e 'Salmonella' com 'Ames test' fixa a histidina."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Ames test",
+       "funcao": "Marca o nome do teste, o universo do card, para o aluno ligar o ensaio à reversão que a frase descreve."
+      }
+     ],
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Rótulo do bloco de tradução do aminoácido; só orienta a leitura."
+      }
+     ]
+    }
+   }
+  },
+  "uvr-corte": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapados 8 e 4 (mesmo c1). Alternativas '12' e '5'; não servem (lâmina 18, Zaha p.150). Par assimétrico sem mecanismo, risco de leech, mas é o que a prova cobra."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'UvrABC', a enzima."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso com tradução útil e a sigla explicada ('Uvr stands for UV resistance', Lehninger lista uvr como resistência à UV, PDF 1045); 33 palavras."
+    }
+   },
+   "profundidade": "descreve",
+   "revisao_feedback": {
+    "clareza": "Contexto: E. coli, dímero de timina; agente: a excinuclease UvrABC; ação: duas incisões assimétricas; alvo: os números 8 (lado 5') e 4 (lado 3'). O verso fecha os 12 nucleotídeos e agora dá o significado da sigla Uvr, que antes aparecia sozinha.",
+    "lacunas": [
+     {
+      "resposta": "8",
+      "pista": "on the 5' side",
+      "alternativa": "12",
+      "porque_nao": "O total de 12 nt só aparece no verso e um número único não responde ao lado 5'; a lâmina 18 dá 8 nesse lado."
+     },
+     {
+      "resposta": "4",
+      "pista": "on the 3' side",
+      "alternativa": "5",
+      "porque_nao": "O Zaha p.150 dá 4 a 5 nt no lado 3', mas a lâmina 18 e o simulado usam 4; o par cobrado é 8 e 4."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "UvrABC",
+       "funcao": "Marca o nome da enzima que faz os cortes, o agente que a prova pede para esquematizar."
+      }
+     ],
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Rótulo do bloco de tradução; só separa a tradução do restante do verso."
+      }
+     ]
+    }
+   }
+  }
+ },
+ "deck": {
+  "fio": "Lidas em ordem, as frentes contam a aula: tipos de mutação e fase de leitura → raridade (pol III e I) e mal pareamento → seleção e espontânea × induzida → lesões (T-U, 5-BU, UV) → excisão de nucleotídeos (corte, pol-ligase, 29 nt, xeroderma) → SOS, fotoliase, MGMT, três modos de reparo → DNA móvel (plasmídeo, F, transposons, fago, lambda). Os 15 cards novos fecham os elos que faltavam (BER em três passos, HR × NHEJ, recombinação pós-replicação, papéis das Uvr, hipoxantina, Ames, metilação do reparo de pareamento, silenciosa e deslize). O fio continua à frente de todos os exemplos (a UV e o xeroderma são o caso do reparo; Davi não pediu o quadro).",
+  "duplicados": "Sem duplicado a retirar. Espelhos aceitos: rp-deslize-insercao × rp-deslize-delecao (dois originais AnKing espelhados) e rp-ap-endonuclease × rp-ap-liase (Extra repete a mnemônica). Sobreposições com ganho: mal-pareamento (verso com GATC) × rp-mmr-metilacao (frente com a metilação); rp-dsb-molde × sh-1792241903896 (nomes das vias) e sh-1792786398382 (NHEJ sujeito a erro); timina-uracila × sh-1792241905673/5921. Clínica nova: sh Lynch, BRCA e dois acertos = 3 de 101 notas (≈ 3%, dentro do limite).",
+  "organizadores": "Organizadores: tipos-mutacao, sos-genes, tres-reparos, dna-movel, genes-liticos, rp-uvr-papeis, rp-dsb-molde. Pistas > 2 palavras (F1) em tipos-mutacao, sos-genes, tres-reparos (proposta pronta) e dna-movel (proposta pronta); genes-liticos tem pistas curtas e lacunas de uma palavra por linha; rp-uvr-papeis e rp-dsb-molde têm pistas de 1 a 3 palavras e uma lacuna por linha. Nenhuma linha sem lacuna. tres-reparos: raiz excinuclease → excision.",
+  "peso_principio_exemplo": "O princípio pesa mais que o exemplo: reparo e tipos de mutação ocupam a maior parte; só xp, uv-carcinogenese e as associadas de Lynch e BRCA são exemplos de defeito de reparo (um por via, sem quadro nem tratamento). O bloco de DNA móvel tem 17 notas de 50 (34%), compatível com as 17 de 49 lâminas dele. Nenhum card de Tn2571 nem de quadro clínico.",
+  "imagens": "Medidas a 390 px e conferidas com a lâmina de origem: ok u2bm01-s4, s16, s21, s43, s48 e as AnKing pol-ligase, uv-carcinogenese, rp-ner-ber, rp-ber-ner, rp-5mc-timina, 660b4… Defeitos: rp-silenciosa (erro factual no código e crédito dentro, grave), mgmt s31 (5-6 px, grave), repeticoes-diretas s42 (5-6 px, borda cortada), fotoliase s29 (rótulo cortado), litico 0e098… (4-5 px, crédito). Nenhuma figura repetida entre cards da aula; s48 e as figuras do Kenhub não se aplicam."
+ },
+ "achados": [
+  {
+   "dimensao": "imagem",
+   "localizador": "rp-silenciosa (AnKing 1467771968226), figura ed115…",
+   "evidencia": "Figura: 'AUG CAG UCG CAG = Met Gln Ala Glu' com 'ultrabem.com' no canto",
+   "impacto": "Erro factual: UCG codifica Ser (não Ala) e o último CAG codifica Gln (não Glu), conferido na tabela de códons do Lehninger (PDF 1137); crédito dentro da imagem. A figura ensina o código genético errado numa aula que cobra substituição silenciosa",
+   "gravidade": "grave",
+   "proposta": "Tirar a figura da cópia NEBLI e usar o recorte da lâmina 3 (Met-Val-His-Leu-Thr-Pro-Glu, GUG→GGG, UAA); linha NEBLI: 'One substitution can swap an amino acid (GUG to GGG, Val to Gly) or create a stop codon (UAA)'; registrar a divergência no relatório do AnKing.",
+   "decisao": "aceito",
+   "motivo_decisao": "figura com códons errados retirada (STRIP_IMG); o recorte da lâmina 3 não mostra a mutação, então o card ficou sem figura"
+  },
+  {
+   "dimensao": "verso",
+   "localizador": "rp-ner-ber (AnKing-MCAT 1554351978294), Extra",
+   "evidencia": "'Thymine dimers → 2 thymines accidentally covalently bonding together, caused by UV radiation in sunlight and smoking' e 'This a deletion of a whole nucleotide'",
+   "impacto": "Erro factual: o fumo causa adutos volumosos (benzopireno) que o NER repara, não dímeros de timina (Alberts p.270, PDF 305); e o BER remove só a base, não o nucleotídeo",
+   "gravidade": "grave",
+   "proposta": "Manter o texto do AnKing e acrescentar acima da figura a linha NEBLI: 'Thymine dimers come from UV light. Bulky adducts from tobacco smoke (benzopyrene) are also repaired by NER, but they are not dimers (Alberts p.270).'",
+   "decisao": "aceito",
+   "motivo_decisao": "linha NEBLI acima do Extra AnKing corrigindo fumo × dímeros"
+  },
+  {
+   "dimensao": "verso",
+   "localizador": "rp-mmr-metilacao (AnKing 1467682225986), Extra",
+   "evidencia": "'Template strand cytosine and adenine are methylated for this very purpose'",
+   "impacto": "Em E. coli a marca é a adenina nas sequências GATC (Dam); a citosina não participa (Zaha p.147, PDF 155; Lehninger p.1029, PDF 1059)",
+   "gravidade": "leve",
+   "proposta": "Linha NEBLI acima do Extra: 'In E. coli the methylated base is adenine in GATC sites: right after the fork passes, only the template strand is methylated (Zaha p.147).'",
+   "decisao": "aceito",
+   "motivo_decisao": "linha NEBLI: em E. coli a base metilada é a adenina de GATC"
+  },
+  {
+   "dimensao": "imagem",
+   "localizador": "mgmt, figura u2bm01-s31",
+   "evidencia": "Figura de 1170×393 px; a 390 px mede 131 px de altura e as letras caem a 5 a 6 px",
+   "impacto": "'methyltransferase', 'Cys-SH active', 'inactive' e 'Guanine nucleotide' não se leem no celular; conferida contra a lâmina 31: é a mesma figura, correta",
+   "gravidade": "grave",
+   "proposta": "Recompor o painel em duas linhas (antes e depois) para ≥ 9 px a 390 px, ou recortar Zaha Fig. 7.14 (p.148, PDF 156).",
+   "decisao": "adiado",
+   "motivo_decisao": "figura fraca não mexida nesta volta; pendência no relato (recompor ou Zaha Fig. 7.14)"
+  },
+  {
+   "dimensao": "imagem",
+   "localizador": "repeticoes-diretas, figura u2bm01-s42",
+   "evidencia": "Letras ACGT e rótulos de 5 a 6 px a 390 px; 'Transposon' cortado na borda superior esquerda",
+   "impacto": "As barras rosa dos alvos se veem, mas a leitura da sequência não; borda cortada herdada do recorte",
+   "gravidade": "leve",
+   "proposta": "Recortar só os painéis (c) e (d) da lâmina 42, com 'Target site direct repeats' inteiro.",
+   "decisao": "adiado",
+   "motivo_decisao": "figura fraca não mexida nesta volta; pendência no relato"
+  },
+  {
+   "dimensao": "imagem",
+   "localizador": "fotoliase, figura u2bm01-s29",
+   "evidencia": "Rótulo '3 Clivagem de ligações cruzad…' cortado na borda direita",
+   "impacto": "O corte vem do recorte do painel da lâmina 29; rótulos em português; a figura mostra o mecanismo certo",
+   "gravidade": "leve",
+   "proposta": "Recortar o painel inteiro da lâmina 29 ou usar Zaha Fig. 7.13 (p.148, PDF 156).",
+   "decisao": "adiado",
+   "motivo_decisao": "rótulo cortado na borda; pendência no relato"
+  },
+  {
+   "dimensao": "imagem",
+   "localizador": "litico (AnKing 1500739563441), figura 0e098…",
+   "evidencia": "Figura de 3500×1014 px com letras de 4 a 5 px a 390 px, de transdução, com 'AMBOSS / Illustration by Ahmed Afifi'",
+   "impacto": "Ilegível no celular, não é do ciclo lítico e leva crédito dentro; a 660b4… (OpenStax Fig. 6.7) é legível e correta",
+   "gravidade": "leve",
+   "proposta": "Deixar só a 660b4… na cópia NEBLI; a de transdução vira linha NEBLI ou sai.",
+   "decisao": "adiado",
+   "motivo_decisao": "figura AnKing ilegível com crédito AMBOSS; pendência no relato"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "xp, frente",
+   "evidencia": "'every sun exposure leaves unrepaired dimers that become mutations and early {{c1::skin cancer}}'",
+   "impacto": "'Sun' e 'mutations' entregam 'skin cancer' sem a aula (padrão 1, caso 5); a lacuna cobra o quadro e não o defeito de reparo, que Davi pediu",
+   "gravidade": "grave",
+   "proposta": "In <b>xeroderma pigmentosum</b> the {{c1::excinuclease}} that cuts next to thymine dimers is defective, so every sun exposure leaves unrepaired dimers that become mutations and early skin cancer | Extra: <b>Em português</b><br>xeroderma pigmentosum = xeroderma pigmentoso<br>excinuclease = nuclease de excisão<br><br>Autosomal recessive<br>Skin cancer from UV depends on how well excision repair works",
+   "decisao": "ajustado",
+   "motivo_decisao": "proposta aplicada e corrigida na pré-conferência: lacuna em nucleotide excision"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "timina-uracila (edição do executor sobre minha proposta)",
+   "evidencia": "'its base is cut from the sugar by uracil-DNA {{c1::glycosylase}}'",
+   "impacto": "'Cut from the sugar' é a ligação N-glicosídica e entrega 'glycosylase' por química; minha proposta da passada 1 não passou no meu teste (padrão 3)",
+   "gravidade": "grave",
+   "proposta": "Because cytosine spontaneously deaminates to uracil, DNA uses <b>thymine</b> instead, so any uracil in DNA is recognized as damage and removed by uracil-DNA {{c1::glycosylase}}",
+   "decisao": "aceito",
+   "motivo_decisao": "lacuna 'removed by uracil-DNA glycosylase' aplicada"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "lambda-att (edição do executor)",
+   "evidencia": "'integrates next to the {{c1::gal}} genes'",
+   "impacto": "A figura da lâmina 48 mostra o profago entre gal e bio; 'bio' também serve, e o verso exibe os dois (resposta não única)",
+   "gravidade": "grave",
+   "proposta": "Phage λ integrates into the E. coli chromosome between the {{c1::gal}} and {{c1::bio}} genes, by recombining its <u>attP</u> site with the bacterial <b>attB</b> site",
+   "decisao": "ajustado",
+   "motivo_decisao": "gal e bio aplicados; a pré-conferência reescreveu destaques e siglas e a s48 foi recortada"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "tres-reparos, linha 2",
+   "evidencia": "'UvrABC excinuclease and DNA glycosylases: {{c1::excision}} repair'",
+   "impacto": "A raiz de 'excinuclease' entrega 'excision' (padrão 2); pistas de 7 a 8 palavras",
+   "gravidade": "grave",
+   "proposta": "<div data-nebli-organizacao=\"true\"><b>DNA repair</b> works in three main ways:<br><br><u>Photolyase, methyltransferase</u>: {{c1::direct reversal}}<br><u>UvrABC, glycosylases</u>: {{c1::excision}} repair<br><u>Recombination, end joining</u>: {{c1::double-strand break}} repair</div> | Extra: <b>Em português</b><br>direct reversal = reversão direta<br>excision repair = reparo por excisão<br>double-strand break = quebra de dupla fita<br><br>Excision refills the gap from the intact strand<br>A double-strand break has none, so it needs recombination or end joining",
+   "decisao": "ajustado",
+   "motivo_decisao": "proposta aplicada e depois corrigida na pré-conferência: lacunas de uma palavra, pistas em negrito, título sem negrito"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "rp-uvr-papeis (card novo)",
+   "evidencia": "'Scans distortions: {{c1::UvrA}}' e 'Frees piece: {{c1::UvrD}}'",
+   "impacto": "UvrB também varre (complexo A2B, Zaha p.149) e UvrC também 'libera' o fragmento ao cortá-lo: duas alternativas plausíveis; minha proposta da passada 1 (padrão 3)",
+   "gravidade": "grave",
+   "proposta": "<div data-nebli-organizacao=\"true\"><b>E. coli excision repair</b>:<br><br><u>Scans, then leaves</u>: {{c1::UvrA}}<br><u>Helicase</u>: {{c1::UvrD}}</div>",
+   "decisao": "ajustado",
+   "motivo_decisao": "proposta aplicada; a pista Helicase foi trocada por 'Removes the cut piece' na pré-conferência"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "rp-recomb-pos-rep (card novo)",
+   "evidencia": "'the protein that pairs the gap with an intact copy and swaps strands is {{c1::RecA}}'",
+   "impacto": "Rad51 também serve (a frente não diz E. coli); 'left behind a skipped thymine dimer' é frase estranha; 46 palavras num autoral novo (> 45)",
+   "gravidade": "grave",
+   "proposta": "In E. coli, the <b>gap</b> left when the polymerase skips a thymine dimer is repaired by {{c1::RecA}}, which <u>pairs it with an intact copy</u> and swaps strands | Extra: <b>Em português</b><br>postreplication repair = reparo pós-replicação<br><br>Used when excision repair has no intact opposite strand to copy",
+   "decisao": "aceito",
+   "motivo_decisao": "proposta de 38 palavras com 'In E. coli' aplicada"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "rp-ames (card novo)",
+   "evidencia": "'makes a Salmonella strain that <u>cannot make</u> {{c1::histidine}} grow again'",
+   "impacto": "Frase ambígua (quem cresce?) e 'cannot make ___' aceita outros aminoácidos; 46 palavras (> 45)",
+   "gravidade": "grave",
+   "proposta": "In the <b>Ames test</b>, a mutagen <u>reverses</u> the defect of a Salmonella strain that cannot make {{c1::histidine}}, so it grows without it | Extra: <b>Em português</b><br>histidine = histidina<br><br>Rat liver extract is added because many chemicals turn mutagenic only after being metabolized<br>Most carcinogens score as mutagens",
+   "decisao": "aceito",
+   "motivo_decisao": "proposta de 43 palavras aplicada"
+  },
+  {
+   "dimensao": "verso",
+   "localizador": "rp-dsb-molde (card novo)",
+   "evidencia": "Verso: 'Recombination restores the sequence, end joining loses a few nucleotides' e PT 'junção de extremidades não homólogas'",
+   "impacto": "Falta a causa (a quebra nas duas fitas não deixa fita intacta para copiar), o porquê do card; 'união' é o termo do Zaha p.156 e da PAE",
+   "gravidade": "leve",
+   "proposta": "Extra: <b>Em português</b><br>homologous recombination = recombinação homóloga<br>nonhomologous end joining = união de extremidades não homólogas<br><br>A break in both strands leaves no intact strand to copy<br>Recombination restores the sequence, end joining loses a few nucleotides",
+   "decisao": "ajustado",
+   "motivo_decisao": "verso aplicado; 'often loses' pela pré-conferência"
+  },
+  {
+   "dimensao": "verso",
+   "localizador": "uvr-corte e 5bu (edições do executor)",
+   "evidencia": "uvr-corte: 'excinuclease = excinuclease'; 5bu: sem bloco Em português",
+   "impacto": "Tradução idêntica sem informação; card editado sem tradução de '5-bromouracil' e 'guanine' (regra F5)",
+   "gravidade": "leve",
+   "proposta": "uvr-corte Extra: <b>Em português</b><br>excinuclease = nuclease de excisão<br><br>The two cuts free a 12-nucleotide piece. | 5bu Extra: <b>Em português</b><br>5-bromouracil = 5-bromouracila<br>guanine = guanina<br><br>At the next replication an A-T pair becomes G-C.<br>2-aminopurine is another base analog that mispairs.",
+   "decisao": "ajustado",
+   "motivo_decisao": "traduções aplicadas; 'Uvr stands for UV resistance' pela pré-conferência"
+  },
+  {
+   "dimensao": "deck",
+   "localizador": "dna-movel (título retomado) e genes-liticos (título retomado)",
+   "evidencia": "dna-movel: 'Mobile DNA, elements that move…' com pistas de 6 a 11 palavras e 'mobilome' só no Extra; genes-liticos: 'Phage lytic cycle, what each gene group codes'",
+   "impacto": "dna-movel: título passa a 'Mobilome' (M12, F19 p.2) e pistas curtas. genes-liticos: título mantido; não pôr 'host machinery' nele porque a F19 p.2 diz que o hospedeiro só transcreve os genes iniciais (os intermediários vêm das proteínas reguladoras)",
+   "gravidade": "leve",
+   "proposta": "dna-movel: <div data-nebli-organizacao=\"true\"><b>Mobilome</b>, DNA that moves within or between genomes:<br><br><u>Outside chromosome</u>: {{c1::plasmid}}<br><u>Jumps</u>: {{c1::transposon}}<br><u>Integrated virus</u>: {{c1::prophage}}</div> | Extra: <b>Em português</b><br>mobilome = mobiloma<br>plasmid = plasmídeo<br>prophage = prófago<br><br>They let bacteria gain new genes without waiting for mutation | genes-liticos: manter.",
+   "decisao": "aceito",
+   "motivo_decisao": "dna-movel virou 'Bacterial mobilome' (pré-conferência); genes-liticos mantido"
+  }
+ ]
+}

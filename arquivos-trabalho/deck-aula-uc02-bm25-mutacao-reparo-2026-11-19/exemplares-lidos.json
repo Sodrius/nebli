@@ -1,22 +1,23 @@
 {
  "leitura_aprendizados": {
   "MEMORY.md": [
-   "§2 sem clínica: xeroderma pigmentoso e câncer de pele entram só como consequência do reparo por excisão que falha (lâminas 23-25), um card de mecanismo; incidência, metástase e idade de morte ficam fora.",
-   "§2 tudo da aula: o slide tem três partes (tipos de mutação e suas causas, reparo de dímero de timina, fotoliase e O6-metilguanina, e DNA móvel: plasmídeo, conjugação, transposon e fago lambda lítico × lisogênico); cada bloco vira item.",
-   "§4: a UC01 Replicação e a UC03 Microbiologia/Virologia já têm cópias vivas de fidelidade da DNA polimerase, plasmídeo, conjugação, transposon e ciclo lisogênico; entram associadas por sh, sem repetir."
+   "Revisão profunda (§8) da aula de DNA: mutação, lesão e reparo: deck vivo como base, toda página das fontes auditada, cada questão respondida só com os cards; tipos de lesão, de mutação e cada via de reparo com o sinal que a ativa, as etapas e as enzimas.",
+   "§2 ciclo básico: síndromes de defeito de reparo (xeroderma, Lynch, Fanconi) só como exemplo do mecanismo que a aula dá; quadro clínico e tratamento fora.",
+   "Comando Shift e regra de 20/11: negrito e sublinhado levantam o critério que distingue a resposta; nunca o tema do deck.",
+   "Cores das pastas no Drive (F-20261120-CODEX-13): depois de cada revisão de deck, nebli.cores_drive reconcilia a cor da pasta da aula; revisar mantém a data da primeira instalação; o relato diz o resultado ou a pendência (hoje: falta autorizar a API do Drive)."
   ],
   "flashcards/projeto/MODELOS-AUTORAL.md": [
-   "A1b: 'UV causes thymine dimers' descreve; o card explica que a UV é absorvida pelas bases e liga timinas vizinhas, o que distorce a hélice e trava a polimerase.",
-   "B3 17/11: na deleção de uma base, 'frameshift' sai do contexto se a frente disser 'shifts the reading frame'; a pista tem de ser o efeito (todos os códons seguintes mudam) e a lacuna o nome.",
-   "C4: as etapas do reparo por excisão (reconhece, corta 12 nucleotídeos, DNA polimerase I preenche, ligase sela) passam de 3, então viram organizador de 3 lacunas com o corte visível."
+   "Padrões consolidados: química geral, raiz e conta entregam a resposta, e é o defeito das propostas do próprio revisor em cinco decks; em biologia molecular o vazamento típico é o nome da via derivável da lesão (excision of bases → base excision repair) e a enzima derivável do substrato.",
+   "Parte F e G: organizador com pista de até 2 palavras e lacuna em toda linha; autoral novo ≤ 45 palavras com Em português; figura medida a 390 px e conferida contra o fato do verso."
   ],
   "flashcards/projeto/GUIA-4-AULA.md": [
-   "Pergunta 1: a aula ensina por que o DNA muda (erro de replicação, análogo de base, UV) e como a célula corrige (excisão, fotoliase, transferência do metil); o xeroderma é o exemplo que prova o reparo.",
-   "Pergunta 2: os elementos móveis (plasmídeo, transposon, fago) são um segundo bloco de princípio, não exemplo: explicam como o genoma bacteriano ganha resistência e genes novos."
+   "§3b.1 toda prova e todo livro citado: o Marzzoco foi descartado sem leitura em três decks seguidos; agora a trava do manifesto exige ler o livro que já está extraído na cache (Alberts e Liao Biologia Molecular aqui).",
+   "§2 fio da aula: lesão → mutação → reparo, com o porquê de cada via existir (o tipo de dano que ela reconhece) e o que acontece quando falha."
   ],
   "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
-   "Passo 2: slide em pptx no Drive pessoal e PDF da turma (Aula 01 - Mutação e Reparo de DNA); o Liao e os três blocos de exercícios de Biologia Molecular entram pela busca da UC.",
-   "Gate 11: lista nova com revisao_feedback 1; o revisor analisa cada lacuna (pista, alternativa, exclusão) e cada negrito dos autorais de DNA."
+   "Ciclo com pré-conferência: build --delta → mesclar → gates → conferente no plano → instalar → formatação final nos campos vivos → fecho do revisor → verificar.",
+   "Se a gravação de um parecer for negada pelo controle de permissões, parar esse passo e avisar Davi, sem gravar no lugar do agente.",
+   "F-20261120-CLAUDE-14: figura extraída por número de lâmina só entra depois de aberta, e a lâmina de origem fica declarada; os recortes desta revisão são abertos e registrados em IMAGENS_VISTAS com a lâmina."
   ]
  },
  "guias_aprendizados": {
@@ -39,16 +40,16 @@
    "Gate 11: lista nova com revisao_feedback 1; o revisor analisa cada lacuna (pista, alternativa, exclusão) e cada negrito dos autorais de DNA."
   ]
  },
- "feedbacks_lidos_ate": "F-20261119-CODEX-02",
+ "feedbacks_lidos_ate": "F-20261120-CLAUDE-15",
  "leitura_sha256": {
-  "MEMORY.md": "39b8ecb341f6d241bfbaa23b4855fe594e9f72b819b8f752e3e56359b5b65c3e",
-  "flashcards/projeto/MODELOS-AUTORAL.md": "18f2711be69fcac50cf1d873ee2aef41df479aba552a8e6dfbfd79f7d79daccd",
+  "MEMORY.md": "6d05f282179e3f3c4759392d71190bc3cc2a2ac2ce3c4c7d700dd448c87dc5c3",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "5ae6cb7e8a8977a13268ca0e8f55884ec1470f1587439d09e384529db5103034",
   "flashcards/projeto/GUIA-4-AULA.md": "43a6ff8069edb00fec9186b039d07740d9bd6c200c7d1e51ba757a3f11feaf4e",
-  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "13afb3d0cca045fd298d0ab632f56f2b00a8c800a84b9733b7da4aa201275011"
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "15950bb728f098c1fa36957f2a4d17d7dba66bd84d6c8785ecc38257dc3af7b7"
  },
  "guias_sha256": {
-  "GUIA-1-REGRAS.md": "70c0bd385bba02d515e0ef399036ef0145f36e036812958315a0a88cf8b2cfc1",
-  "MODELOS-AUTORAL.md": "18f2711be69fcac50cf1d873ee2aef41df479aba552a8e6dfbfd79f7d79daccd"
+  "GUIA-1-REGRAS.md": "d22750ff5aa3468d2c276f30afb037c0f76e9949ba290e137311cbb941167e0d",
+  "MODELOS-AUTORAL.md": "5ae6cb7e8a8977a13268ca0e8f55884ec1470f1587439d09e384529db5103034"
  },
  "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007"
 }

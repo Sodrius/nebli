@@ -12,12 +12,12 @@
   "Physical mutagens such as X-rays and alpha rays are typical inducers.<br>Chemical mutagens include base analogs, such as 5-bromouracil."
  ],
  "timina-uracila": [
-  "Because cytosine spontaneously deaminates to uracil, DNA uses <b>thymine</b> instead, so any uracil in DNA is recognized as damage and removed by the enzyme {{c1::uracil-DNA glycosylase}}",
-  "The glycosylase starts base excision repair, and the gap is then filled and sealed."
+  "Because cytosine spontaneously deaminates to uracil, DNA uses <b>thymine</b> instead, so any uracil in DNA is recognized as damage and removed by uracil-DNA {{c1::glycosylase}}",
+  "<b>Em português</b><br>glycosylase = glicosilase<br><br>The glycosylase starts base excision repair, and the gap is then filled and sealed."
  ],
  "5bu": [
   "<b>5-Bromouracil</b> is built into DNA in place of thymine, but its bromine shifts its electrons so that it later mispairs with {{c1::guanine}}",
-  "At the next replication an A-T pair becomes G-C.<br>2-aminopurine and hypoxanthine are other base analogs that also mispair."
+  "<b>Em português</b><br>5-bromouracil = 5-bromouracila<br>guanine = guanina<br><br>At the next replication an A-T pair becomes G-C.<br>2-aminopurine is another base analog that mispairs."
  ],
  "uv-pele": [
   "Of the ultraviolet light reaching the ground, <b>shorter-wavelength</b> {{c1::UV-B}} stops in the epidermis, <b>longer-wavelength</b> {{c1::UV-A}} reaches the dermis, and UV-C is absorbed by ozone",
@@ -25,7 +25,7 @@
  ],
  "uvr-corte": [
   "To remove a thymine dimer, E. coli <b>UvrABC</b> excinuclease cuts the damaged strand {{c1::8}} nucleotides on the 5' side and {{c1::4}} on the 3' side",
-  "The two cuts free a 12-nucleotide piece.<br>UvrA recognizes the distortion, UvrB and UvrC make the cuts, a helicase removes the piece and DNA polymerase I refills it from the intact strand."
+  "<b>Em português</b><br>excinuclease = nuclease de excisão<br><br>The two cuts free a 12-nucleotide piece<br>Uvr stands for UV resistance"
  ],
  "pola1": [
   "E. coli <b>polA1</b> mutants are hypersensitive to UV because the gap left after a thymine dimer is cut out is filled poorly without active {{c1::DNA polymerase I}}",
@@ -48,8 +48,8 @@
   "Each enzyme fixes a single lesion and is then degraded, so the cell must keep making new ones.<br><br><img src=\"u2bm01-s31.png\" style=\"width:100%;max-width:700px;height:auto\">"
  ],
  "dna-movel": [
-  "<div data-nebli-organizacao=\"true\"><b>Mobile DNA</b>, elements that move between or within genomes:<br><br>Circular, with its own origin of replication, outside the chromosome: {{c1::plasmid}}<br>No origin of its own, jumps and is copied passively with the chromosome: {{c1::transposon}}<br>Viral genome integrated into the bacterial chromosome: {{c1::prophage}}</div>",
-  "Together they are the mobilome of a genome.<br>They let bacteria gain new genes without waiting for mutation."
+  "<div data-nebli-organizacao=\"true\"><b>Bacterial</b> mobilome, DNA that moves within or between genomes:<br><br><u>Outside chromosome</u>: {{c1::plasmid}}<br><u>Jumps</u>: {{c1::transposon}}<br><u>Integrated virus</u>: {{c1::prophage}}</div>",
+  "<b>Em português</b><br>mobilome = mobiloma<br>plasmid = plasmídeo<br>prophage = prófago<br><br>They let bacteria gain new genes without waiting for mutation"
  ],
  "f-receptora": [
   "In conjugation, a <b>recipient</b> cell takes in {{c1::one strand}} of the fertility (F) plasmid through the pilus and, after rebuilding the plasmid, becomes a donor itself",
@@ -68,8 +68,8 @@
   "Landing inside a gene, either kind can disrupt it and cause a mutation.<br><br><img src=\"u2bm01-s43.png\" style=\"width:100%;max-width:700px;height:auto\">"
  ],
  "lambda-att": [
-  "Phage λ integrates at a specific site next to the E. coli <b>gal</b> genes because its integrase recombines the phage attP site with the bacterial {{c1::attB}} site",
-  "Leaving the chromosome needs a second protein, an excisionase, working with the integrase.<br><br><img src=\"u2bm01-s48.png\" style=\"width:100%;max-width:700px;height:auto\">"
+  "<b>Phage λ</b> recombines its attP site with the <u>bacterial attB</u> site, integrating into the E. coli chromosome between the {{c1::gal}} and {{c1::bio}} genes",
+  "att sites are attachment sites, gal and bio the galactose and biotin genes<br>Leaving the chromosome needs a second protein, an excisionase, working with the integrase<br><br><img src=\"u2bm01-s48.png\" style=\"width:100%;max-width:700px;height:auto\">"
  ],
  "sitio-especifico": [
   "Recombination that needs <b>long</b> matching sequences, paired by RecA, is {{c1::homologous}}, whereas swapping <b>short</b> sequences recognized by a recombinase, as in λ integration, is {{c1::site-specific}}",
@@ -78,5 +78,17 @@
  "transposon-passivo": [
   "Unlike a plasmid, a <b>transposon</b> has no {{c1::origin of replication}} of its own, so it is copied passively whenever the DNA it sits in is replicated",
   "Plasmids are replicons because they carry their own origin.<br>Transposons are the simplest molecular parasites."
+ ],
+ "mal-pareamento": [
+  "Errors that escape <u>proofreading</u> by DNA polymerase III are fixed by {{c1::mismatch}} repair, which removes nucleotides only from the <b>new strand</b>",
+  "<b>Em português</b><br>mismatch = mal pareamento<br>proofreading = revisão de leitura<br><br>The parental strand still holds the correct sequence<br>In E. coli only the parental strand is methylated at GATC sites"
+ ],
+ "xp": [
+  "In <b>xeroderma pigmentosum</b>, <u>thymine dimers</u> made by sunlight stay in the DNA because {{c1::nucleotide excision}} repair is defective, so skin cancer starts early",
+  "<b>Em português</b><br>xeroderma pigmentosum = xeroderma pigmentoso<br>nucleotide excision repair = reparo por excisão de nucleotídeos<br><br>In humans it is the only pathway that removes thymine dimers<br>Autosomal recessive"
+ ],
+ "tres-reparos": [
+  "<div data-nebli-organizacao=\"true\">DNA repair works in three main ways:<br><br><b>Photolyase, methyltransferase</b>: {{c1::direct}} reversal<br><b>UvrABC, glycosylases</b>: {{c1::excision}} repair<br><b>Recombination, end joining</b>: {{c1::double-strand}} break repair</div>",
+  "<b>Em português</b><br>direct reversal = reversão direta<br>excision repair = reparo por excisão<br>double-strand break = quebra de dupla fita<br><br>Excision refills the gap from the intact strand<br>A double-strand break has none, so it needs recombination or end joining"
  ]
 }

@@ -99,7 +99,7 @@ CARDS = [
  # B4 — DNA móvel e recombinação
  au('dna-movel', ORG('<b>Mobile DNA</b>, elements that move between or within genomes:<br><br>Circular, copied from its own origin outside the chromosome: {{c1::plasmid}}<br>Jumps to a new site using its own transposase: {{c1::transposon}}<br>Viral genome that can integrate into the host chromosome: {{c1::prophage}}'),
     'V-pilar', A_, 'tipos de DNA móvel', 33, "lâminas 33 e 34; Exercícios II p. 2; simulado Q17; RESUMO P1 p. 18",
-    extra='Together they are the mobilome of a genome.<br>They let bacteria gain new genes without waiting for mutation.', itens=['L33', 'L34', 'M12', 'M19'], organizador=True, lacuna=LAC_),
+    extra='Together they are the mobilome of a genome.<br>They let bacteria gain new genes without waiting for mutation.', itens=['L33', 'L34', 'M12', 'M19', 'RP6'], organizador=True, lacuna=LAC_),
  sh(1791746128225, 'azul', A_, 'transferência horizontal de genes', 34, "lâmina 34 (NEBLI UC03 Microbiologia 35)", itens=['L34']),
  sh(1791163035024, 'azul', A_, 'plasmídeo replica independente', 35, "lâmina 35 (NEBLI UC03 Microbiologia 26)", itens=['L35']),
  sh(1791730465284, 'verde', A_, 'plasmídeo é replicon', 36, "lâmina 36; RESUMO P1 p. 18; simulado Q18 (NEBLI UC03 Microbiologia 34)", itens=['L36', 'M6', 'M19']),
@@ -156,6 +156,50 @@ CARDS = [
  au('silenciamento', "Genomes limit the mutations caused by <b>transposition</b> by silencing transposable elements through histone modification, RNA interference and {{c1::DNA methylation}}",
     'R-detalhe', A_, 'silenciamento de transposons', 43, "Zaha cap. 9 (falta do revisor)", extra="Methylation and histone marks keep the element's DNA closed, so no transposase or reverse transcriptase is made.<br>RNA interference degrades the transcripts that escape.", itens=['M34'], lacuna=LAC_),
  ak('uv-carcinogenese', 1496159950271, 'A-aula', A_, 'radiação não ionizante forma dímeros', 23, "lâmina 23 (falta do revisor)", itens=['L23', 'L15']),
+ # 20/11 — revisão profunda (F-20261120-CLAUDE-11): faltas da auditoria das fontes, cópias vivas e AnKing primeiro
+ ak('rp-silenciosa', 1467771968226, 'R-detalhe', A_, 'mutação silenciosa', 3, "lâmina 3 (revisão profunda 20/11)", itens=['L3']),
+ ak('rp-deslize-insercao', 1547940537506, 'R-detalhe', A_, 'deslize na fita nova: inserção', 5, "lâminas 4-5; Zaha p. 136 (revisão profunda 20/11)", itens=['L5', 'L4']),
+ ak('rp-deslize-delecao', 1547940439819, 'R-detalhe', A_, 'deslize na fita-molde: deleção', 5, "lâminas 4-5; Zaha p. 136 (revisão profunda 20/11)", itens=['L5', 'L4']),
+ ak('rp-depurinacao', 1547940805273, 'A-aula', A_, 'depurinação espontânea', 9, "lâmina 9; Alberts p. 267-268; PAE Ex.3 Q1 (revisão profunda 20/11)", itens=['L9', 'RP1']),
+ ak('rp-5mc-timina', 1548203728170, 'A-aula', A_, '5-metilcitosina desaminada vira timina', 9, "lâmina 9; Alberts p. 267-268 (revisão profunda 20/11)", itens=['L9', 'RP1']),
+ sh(1792117369568, 'azul', A_, 'radicais livres oxidam o DNA', 9, "PAE Ex.3 Q1 (NEBLI UC03; revisão profunda 20/11)", itens=['RP1']),
+ sh(1792238914224, 'azul', A_, 'radiação ionizante lesa o DNA', 9, "PAE Ex.3 Q1 (NEBLI UC03; revisão profunda 20/11)", itens=['RP1']),
+ au('rp-hipoxantina', '<b>Deamination of adenine</b> gives {{c1::hypoxanthine}}, a base that pairs with <u>cytosine</u> instead of thymine',
+    'R-detalhe', A_, 'adenina desaminada vira hipoxantina', 11, "lâmina 11; Zaha p. 138; Alberts p. 272 (revisão profunda 20/11)",
+    extra='<b>Em português</b><br>hypoxanthine = hipoxantina<br><br>At the next replication an A-T pair becomes G-C', itens=['L11'], lacuna=LAC_),
+ sh(1792241906173, 'azul', A_, 'glicosilase cria o sítio AP', 14, "PAE Ex.3 Q4; simulado Q14 (NEBLI; revisão profunda 20/11)", itens=['RP2', 'M18']),
+ ak('rp-ap-endonuclease', 1467819801792, 'A-aula', A_, 'AP-endonuclease corta 5\' do sítio AP', 14, "Alberts p. 269; Zaha p. 148; PAE Ex.3 Q4 (revisão profunda 20/11)", itens=['RP2', 'M18']),
+ ak('rp-ap-liase', 1467819810778, 'R-detalhe', A_, 'liase corta 3\' do sítio AP', 14, "Alberts p. 269 (revisão profunda 20/11)", itens=['RP2']),
+ ak('rp-ner-ber', 1554351978294, 'A-aula', A_, 'NER para lesão que deforma a hélice', 14, "Alberts p. 269-270 (revisão profunda 20/11)", itens=['M18'], origin=M_,
+    fields_override={'Extra': '<div>A cut-and-patch process. Excision Endonuclease<br><br><u>Thymine dimers</u> → 2 thymines accidentally covalently bonding together, caused by <u>UV radiation in sunlight</u> and <u>smoking</u>.</div><br><div>Different for deamination of cytosine, which leads to a base repair. This a deletion of a whole nucleotide.&nbsp;</div>Thymine dimers come from UV light. Bulky adducts from tobacco smoke are also repaired by NER, but they are not dimers<br><br><div><img style="width:100%;max-width:700px;height:auto" src="03aded2ea37428c3969cac824d951437.png"></div>'}),
+ ak('rp-ber-ner', 1554352281811, 'A-aula', A_, 'BER para lesão que não deforma', 14, "Alberts p. 269-270 (revisão profunda 20/11)", itens=['M18'], origin=M_,
+    fields_override={'Text': '<div>{{c1::Base excision repair::... repair}} fixes {{c2::nondeforming lesions::type of lesions}}&nbsp;of the DNA helix such as {{c3::cytosine deamination}}&nbsp;by {{c3::removing the base}}, leaving an apurinic/apyrimidinic (AP) site.</div>'}),
+ ak('rp-mmr-metilacao', 1467682225986, 'V-pilar', A_, 'MMR distingue a fita nova pela metilação', 16, "Zaha p. 146-147; Lehninger p. 1029; PAE Ex.3 Q6 (revisão profunda 20/11)", itens=['M2', 'M31', 'RP3'],
+    fields_override={'Extra': 'In E. coli the methylated base is adenine in GATC sites, and right after the fork passes only the template strand is methylated<br><br>Template strand <b>cytosine</b> and <b>adenine</b> are methylated for this very purpose'}),
+ au('rp-uvr-papeis', ORG('<b>E. coli excision repair</b>:<br><br><u>Scans, then leaves</u>: {{c1::UvrA}}<br><u>Removes the cut piece</u>: {{c1::UvrD}}'),
+    'A-aula', A_, 'papel de cada proteína Uvr', 19, "lâminas 18-20; Zaha p. 149-150 (revisão profunda 20/11)",
+    extra='<b>Em português</b><br>excision repair = reparo por excisão<br><br>Uvr stands for UV resistance<br>UvrB stays on the DNA and UvrC joins it for the two cuts<br>DNA polymerase I then refills the gap',
+    itens=['M9', 'M10', 'L19'], organizador=True, lacuna=LAC_),
+ au('rp-recomb-pos-rep', 'In E. coli, the <b>gap</b> left when the polymerase skips a thymine dimer is repaired by {{c1::RecA}}, which <u>pairs it with an intact copy</u> and swaps strands',
+    'A-aula', A_, 'reparo por recombinação pós-replicação', 21, "Zaha p. 153-154; Liao p. 9 (revisão profunda 20/11)",
+    extra='<b>Em português</b><br>postreplication repair = reparo pós-replicação<br><br>Used when excision repair has no intact opposite strand to copy',
+    itens=['M26', 'L21'], lacuna=LAC_),
+ au('rp-dsb-molde', ORG('<b>Double-strand break repair</b>:<br><br><u>Sister chromatid</u>: {{c1::homologous recombination}}<br><u>No template</u>: {{c1::nonhomologous end joining}}'),
+    'A-aula', A_, 'recombinação homóloga × junção de extremidades', 23, "Alberts p. 273-275; Zaha p. 156-158; simulado Q15 (revisão profunda 20/11)",
+    extra='<b>Em português</b><br>homologous recombination = recombinação homóloga<br>nonhomologous end joining = união de extremidades não homólogas<br><br>A break in both strands leaves no intact strand to copy<br>Recombination restores the sequence, end joining often loses a few nucleotides',
+    itens=['M18', 'L23'], organizador=True, lacuna=LAC_),
+ sh(1792241904246, 'azul', A_, 'recombinação homóloga usa a cromátide-irmã', 23, "simulado Q15 (NEBLI; revisão profunda 20/11)", itens=['M18']),
+ sh(1792786398382, 'azul', A_, 'NHEJ junta pontas com perda', 23, "simulado Q15 (NEBLI; revisão profunda 20/11)", itens=['M18']),
+ sh(1792241904671, 'azul', A_, 'quebra dupla de fita', 23, "simulado Q15 (NEBLI; revisão profunda 20/11)", itens=['M18']),
+ sh(1795205209626, 'azul', A_, 'Lynch: defeito herdado do reparo de pareamento', 16, "PAE Ex.3 Q7 (NEBLI UC03; revisão profunda 20/11)", itens=['RP4']),
+ sh(1795185236707, 'azul', A_, 'dois acertos', 16, "PAE Ex.3 Q7 (NEBLI UC03; revisão profunda 20/11)", itens=['RP4']),
+ sh(1795185235447, 'azul', A_, 'BRCA1/2 e recombinação homóloga', 23, "PAE Ex.3 Q7 (NEBLI UC03; revisão profunda 20/11)", itens=['RP4']),
+ au('rp-ames', 'In the <b>Ames test</b>, a mutagen <u>reverses</u> the defect of a Salmonella strain that cannot make {{c1::histidine}}, so it grows without it',
+    'A-aula', A_, 'teste de Ames', 27, "Lehninger p. 1027-1028; Alberts p. 1128; PAE Ex.3 Q8 (revisão profunda 20/11)",
+    extra='<b>Em português</b><br>histidine = histidina<br><br>Rat liver extract is added because many chemicals turn mutagenic only after being metabolized<br>Most carcinogens score as mutagens',
+    itens=['RP5'], lacuna=LAC_),
+ sh(1791730475735, 'rosa', A_, 'conjugação normal transfere só o plasmídeo', 37, "lâmina 37 (NEBLI; revisão profunda 20/11)", itens=['L37']),
+ sh(1791743759736, 'rosa', A_, 'Hfr transfere o cromossomo', 37, "lâmina 37 (NEBLI; revisão profunda 20/11)", itens=['L37']),
 ]
 
 for _k, (_f, _v) in _json.loads((HERE / "etapas" / "correcoes-revisor.json").read_text()).items():  # correções do revisor único, texto pronto
@@ -165,7 +209,8 @@ for _k, (_f, _v) in _json.loads((HERE / "etapas" / "correcoes-revisor.json").rea
 finalizar(CARDS, HERE, BUSCA)
 
 # sem figura repetida: cada figura do acervo num card só (preenchido após o build, se houver repetição)
-STRIP_IMG = {}
+STRIP_IMG = {'rp-silenciosa': ['ed1155779fa9c89d2c8b3d4c248072fc.png']}
+REESCRITA_MOTIVOS_RP = {'rp-silenciosa': {'Extra': 'figura retirada: traduzia UCG como Ala e CAG como Glu (Lehninger, tabela do código) e tinha marca de site dentro (revisão profunda 20/11)'}, 'rp-mmr-metilacao': {'Extra': 'linha acrescentada acima da figura: em E. coli a base metilada é a adenina de GATC (Zaha p. 147; revisão profunda 20/11)'}, 'rp-ner-ber': {'Extra': 'linha acrescentada acima da figura corrigindo o Extra original: fumo dá adutos volumosos, não dímeros de timina (Alberts p. 270; revisão profunda 20/11)'}, 'rp-ber-ner': {'Text': 'lacuna reduzida a removing the base; o sítio AP fica visível (MODELOS-AUTORAL B4; revisão profunda 20/11)'}}
 for c in CARDS:
     if c["kind"] == "autoral" and not c.get("busca"):
         c["busca"] = BUSCA + LAC_ + "."
@@ -174,8 +219,10 @@ REESCRITA_MOTIVOS = {c["key"]: {"Extra": "créditos de imagem tirados do fim, la
                      for c in CARDS if c["kind"] == "text"}
 _SH = {"Text": "nota NEBLI viva de outra aula; esta corrida não a altera", "Extra": "nota NEBLI viva de outra aula; esta corrida não a altera"}
 REESCRITA_MOTIVOS.update({c["key"]: dict(_SH) for c in CARDS if c["kind"] == "compartilhado"})
+for _k, _v in REESCRITA_MOTIVOS_RP.items():
+    REESCRITA_MOTIVOS[_k] = {**REESCRITA_MOTIVOS.get(_k, {}), **_v}
 VERSO = {}
-DUPLICACAO = {"profago-uv": "ganho: o dano por UV induz a saída do profago; litico define o ciclo"}
+DUPLICACAO = {"silenciamento": "ganho: metilação marca a fita-molde no reparo de pareamento; silenciamento cobra a metilação que cala transposons", "profago-uv": "ganho: o dano por UV induz a saída do profago; litico define o ciclo"}
 for _k, _v in DUPLICACAO.items():
     next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v
 IMAGENS_VISTAS = {"u2bm01-s4.png": "lâmina 4: alelo normal e deleção de uma base mudando Glu His Leu Trp Gly para Glu His His Gly Glu", "u2bm01-s16.png": "lâmina 16: UV-A até a derme e UV-B na epiderme", "u2bm01-s21.png": "lâmina 21: excinuclease humana, helicase retirando 29-mer, polimerase e ligase", "u2bm01-s28.png": "lâmina 28: timinas adjacentes formando dímero de ciclobutano e fotoproduto 6-4", "u2bm01-s29.png": "lâmina 29: fotoliase liga-se ao dímero, absorve luz azul, cliva as ligações e se libera", "u2bm01-s31.png": "lâmina 31: metiltransferase leva o metil da O6-metilguanina para sua cisteína e fica inativa", "u2bm01-s37.png": "lâmina 37: conjugação, F+ passa uma fita do fator F à F- e as duas viram F+", "u2bm01-s42.png": "lâmina 42: transposon com repetições invertidas entra em corte escalonado e gera repetições diretas do alvo (molduras vermelhas do slide apagadas)", "u2bm01-s43.png": "lâmina 43: transposase recorta o transposon e o insere em novo local, interrompendo um gene", "u2bm01-s48.png": "lâmina 48: λ circular com attP recombinando com attB entre gal e bio, profago integrado"}
