@@ -273,8 +273,8 @@
    "local": "fontes/aula/Origami do Embrião.pdf",
    "texto": "fontes/aula/Origami do Embrião.txt",
    "paginas": 30,
-   "estado": "descartado",
-   "motivo": "apesar do nome, são slides da outra turma sobre fertilização, clivagem e compactação (Embriologia I e II), sem neurulação nem dobramento",
+   "estado": "lido",
+   "motivo": "apesar do nome, são slides da outra turma sobre fertilização, clivagem e compactação (Embriologia I e II), sem neurulação nem dobramento | reaberto na revisão profunda de 21/11: p. 19-30 são neurulação, crista e dobramento",
    "caracteres": 11020
   },
   {
@@ -326,7 +326,7 @@
    "texto": ".cache/fontes/UC02/0646d43f947f-Monitoria - Embriologia (B).txt",
    "paginas": 1,
    "estado": "descartado",
-   "motivo": "sem conteúdo de neurulação ou dobramento (busca de 7 termos ou material de outra aula)",
+   "motivo": "mapa mental legível como imagem (página girada), de fecundação e blastocisto: outra aula (revisão profunda 21/11)",
    "caracteres": 990
   },
   {
@@ -391,7 +391,7 @@
    "texto": null,
    "paginas": 0,
    "estado": "descartado",
-   "motivo": "Langman sem texto extraível"
+   "motivo": "Langman com camada de texto codificada; o revisor decodificou e leu as p. 118-148 (neurulação, crista, somitos, dobramento), citadas nos cards novos (revisão profunda 21/11)"
   }
  ],
  "busca_uc": {

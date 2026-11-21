@@ -421,6 +421,81 @@
    "tipo": "T1",
    "fora": "",
    "porque": "a neurulação começa pelo espessamento"
+  },
+  {
+   "id": "L22",
+   "fonte": "lamina",
+   "ref": "22",
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "Subdivisões do mesoderma: paraxial (somitos: vértebras, costelas, derme, músculo), intermediário, placa lateral somática e visceral, notocorda",
+   "porque": "cada faixa fica numa posição em relação à notocorda e forma um grupo de órgãos",
+   "fora": ""
+  },
+  {
+   "id": "L23",
+   "fonte": "lamina",
+   "ref": "23",
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "Derivados: paraxial → músculo, esqueleto e derme; intermediário → rins e gônadas; lateral → vasos, sangue, serosas e anexos",
+   "porque": "a posição de cada faixa determina o que ela forma",
+   "fora": ""
+  },
+  {
+   "id": "L35",
+   "fonte": "lamina",
+   "ref": "35",
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "Corte da neurulação: dobras neurais e ectoderma de superfície sobre o mesoderma",
+   "porque": "as dobras sobem enquanto o ectoderma de superfície fica por fora",
+   "fora": ""
+  },
+  {
+   "id": "L36",
+   "fonte": "lamina",
+   "ref": "36",
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "Corte com tubo neural, notocorda, mesoderma intermediário e esplancnopleura",
+   "porque": "as faixas do mesoderma se organizam ao redor do tubo e da notocorda",
+   "fora": ""
+  },
+  {
+   "id": "L37",
+   "fonte": "lamina",
+   "ref": "37",
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "Mesoderma intermediário, somitos e placa lateral somática e visceral",
+   "porque": "a placa lateral se divide em duas folhas que formam as paredes do corpo e do intestino",
+   "fora": ""
+  },
+  {
+   "id": "RP1",
+   "fonte": "lamina",
+   "ref": "Origami p. 22, 25",
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "Crista neural na borda entre placa neural e epiderme (BMP intermediário); falha da crista nos arcos 1 e 2 dá Treacher Collins e síndrome aurículo-condilar",
+   "porque": "a crista migra para formar ossos da face; sem ela os arcos ficam hipoplásicos",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    22,
+    25
+   ]
+  },
+  {
+   "id": "RP2",
+   "fonte": "livro",
+   "ref": "Langman p. 123-124",
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "A notocorda induz a placa neural secretando noggin e chordin, que bloqueiam BMP",
+   "porque": "sem BMP o ectoderma vira neural; com BMP vira epiderme",
+   "fora": ""
   }
  ],
  "laminas_sem_conteudo": {
@@ -433,11 +508,6 @@
   "7": "outra aula: Embriologia II (implantação e gastrulação)",
   "8": "outra aula: Embriologia II (implantação e gastrulação)",
   "9": "outra aula: Embriologia II (implantação e gastrulação)",
-  "22": "outra aula: Embriologia II (implantação e gastrulação)",
-  "23": "outra aula: Embriologia II (implantação e gastrulação)",
-  "35": "outra aula: Embriologia II (implantação e gastrulação)",
-  "36": "outra aula: Embriologia II (implantação e gastrulação)",
-  "37": "outra aula: Embriologia II (implantação e gastrulação)",
   "38": "outra aula: Embriologia II (implantação e gastrulação)",
   "10": "título de seção (neurulação e dobramento do corpo) sem conteúdo",
   "24": "repete a sequência de eventos (gastrulação a expansão do âmnion)",
@@ -447,6 +517,36 @@
  "paginas_sem_conteudo": {
   "F20": {
    "45": "página em branco"
+  },
+  "F18": {
+   "1": "conteúdo das Embriologias 24 e 26 (zigoto, clivagem, blastocisto, gastrulação), coberto lá",
+   "2": "conteúdo das Embriologias 24 e 26 (zigoto, clivagem, blastocisto, gastrulação), coberto lá",
+   "3": "conteúdo das Embriologias 24 e 26 (zigoto, clivagem, blastocisto, gastrulação), coberto lá",
+   "4": "conteúdo das Embriologias 24 e 26 (zigoto, clivagem, blastocisto, gastrulação), coberto lá",
+   "5": "conteúdo das Embriologias 24 e 26 (zigoto, clivagem, blastocisto, gastrulação), coberto lá",
+   "6": "conteúdo das Embriologias 24 e 26 (zigoto, clivagem, blastocisto, gastrulação), coberto lá",
+   "7": "conteúdo das Embriologias 24 e 26 (zigoto, clivagem, blastocisto, gastrulação), coberto lá",
+   "8": "conteúdo das Embriologias 24 e 26 (zigoto, clivagem, blastocisto, gastrulação), coberto lá",
+   "9": "conteúdo das Embriologias 24 e 26 (zigoto, clivagem, blastocisto, gastrulação), coberto lá",
+   "10": "conteúdo das Embriologias 24 e 26 (zigoto, clivagem, blastocisto, gastrulação), coberto lá",
+   "11": "conteúdo das Embriologias 24 e 26 (zigoto, clivagem, blastocisto, gastrulação), coberto lá",
+   "12": "conteúdo das Embriologias 24 e 26 (zigoto, clivagem, blastocisto, gastrulação), coberto lá",
+   "13": "conteúdo das Embriologias 24 e 26 (zigoto, clivagem, blastocisto, gastrulação), coberto lá",
+   "14": "conteúdo das Embriologias 24 e 26 (zigoto, clivagem, blastocisto, gastrulação), coberto lá",
+   "15": "conteúdo das Embriologias 24 e 26 (zigoto, clivagem, blastocisto, gastrulação), coberto lá",
+   "16": "conteúdo das Embriologias 24 e 26 (zigoto, clivagem, blastocisto, gastrulação), coberto lá",
+   "17": "conteúdo das Embriologias 24 e 26 (zigoto, clivagem, blastocisto, gastrulação), coberto lá",
+   "18": "conteúdo das Embriologias 24 e 26 (zigoto, clivagem, blastocisto, gastrulação), coberto lá",
+   "19": "título com a sequência dos eventos, coberto pelo item L11",
+   "20": "notocorda induz a placa neural, coberto pelos itens L12 e RP2",
+   "21": "fechamento do tubo neural, coberto pelos itens L14-L16",
+   "23": "migração da crista neural, coberta pelos itens L18-L20",
+   "24": "tubo neural se separa do ectoderma e EMT da crista, coberto pelos itens L16 e L18",
+   "26": "subdivisões do mesoderma, coberto pelos itens L22 e L23",
+   "27": "dobramento céfalo-caudal, coberto pelo item L29",
+   "28": "título com a sequência dos eventos, sem conteúdo novo",
+   "29": "dobramento lateral e mesoderma somático e esplâncnico, coberto pelos itens L30-L32",
+   "30": "link de vídeo, sem conteúdo"
   }
  },
  "trechos": {
