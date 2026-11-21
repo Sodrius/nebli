@@ -82,6 +82,12 @@ ALT = {
  "kinase": ("transcription factor", "fator de transcrição age no núcleo; o ABL fosforila substratos no citoplasma"),
 }
 ALT.update({
+ "positive": ("negative", "se fosse retroalimentação negativa o vaso novo frearia o tumor; ela é positiva, mais vaso dá mais crescimento"),
+ "tips": ("creates", "criar o lado pró seria inventar maquinaria nova; o tumor apenas inclina a balança que já existe"),
+ "first": ("strongest", "força não é o critério: o que faz do VEGF o alvo é ser o primeiro mecanismo ligado"),
+ "endogenous": ("synthetic", "sintético seria o fármaco que não existe; a hipótese é fazer a célula produzir os inibidores endógenos"),
+ "incomplete": ("fenestrated", "fenestrado descreve o poro; o que deixa a célula entrar é o revestimento incompleto"),
+ "heterogeneity": ("quantity", "quantidade é justamente o que não falta: milhares caem por dia; o que separa é a heterogeneidade"),
  "apoptosis": ("necrosis", "necrose é morte abrupta por isquemia; a falta lenta de nutriente mata por apoptose"),
  "anaerobic": ("oxidative", "a via oxidativa é justamente a que falta oxigênio; o desvio possível é o anaeróbio"),
  "diffusion": ("perfusion", "perfusão exige vaso, que é o que o tumor dormente não tem; ele vive de difusão"),

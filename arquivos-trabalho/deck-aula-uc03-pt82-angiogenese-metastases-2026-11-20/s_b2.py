@@ -1,7 +1,7 @@
  # ──────────────── B2 · o equilíbrio de moduladores (lâminas 6-12, 25-27; transcrição p. 16-26, 48-52) ────────────────
- au('saldo-pro-anti', 'Angiogenesis is decided by a balance: with the <b>antiangiogenic</b> side ahead the vessel {{c1::matures}}; with the <b>pro</b> side ahead many immature vessels form',
+ au('saldo-pro-anti', 'Angiogenesis is decided by a balance: with the <b>pro</b> side ahead many <u>immature</u> vessels form, and the tumor does not create that side, it {{c1::tips}} the balance',
     'V-pilar', B2, 'o princípio que organiza o bloco', 9, 'lâminas 7 a 9 e transcrição p. 18: o equilíbrio',
-    extra='The tumor does not create the pro side: it <b>tips the balance</b>' + IMG('pt82-balanca-inclinada.png'),
+    extra='With the antiangiogenic side ahead the vessel <b>matures</b>' + IMG('pt82-balanca-inclinada.png'),
     itens=['L7', 'F3p18'],
     lacuna=L('o acervo lista fatores pró e anti; nenhum card trata a angiogênese como saldo entre os dois')),
  au('duas-vias-ganhar', 'A clone gains <b>angiogenesis</b> two ways: by <u>raising</u> pro factors like VEGF, or by <u>lowering</u> the {{c1::antiangiogenic}} ones like angiostatin',
@@ -22,7 +22,7 @@
     extra='<b>Em português</b><br>endostatina, angiostatina, trombospondina<br><br>Three ways to stop the <b>same sprout</b>, made mostly by the endothelium itself',
     itens=['F3p26', 'F3p20'],
     lacuna=L('o AnKing cita os inibidores como nomes; nenhum card separa o ponto de ação de cada um')),
- au('vegf-evento-inicial', '<b>VEGF</b> is the <u>first</u> angiogenic mechanism a neoplasm turns on and stays present all cycle long, so the drugs aim at it and not at {{c1::FGF}}',
+ au('vegf-evento-inicial', '<b>VEGF</b> is the {{c1::first}} angiogenic mechanism a neoplasm turns on, and it <u>stays present all cycle long</u>, so the drugs aim at it and not at the later FGF',
     'V-pilar', B2, 'por que o VEGF é o alvo e não os outros', 10, 'transcrição p. 22 e p. 28: o evento inicial',
     extra='FGF and TGF come later, when the growing tumor destroys neighbouring tissue and induces fibrosis' + IMG('pt82-vegf-ciclo.png'),
     itens=['F3p22', 'F3p28'],
@@ -37,15 +37,15 @@
     extra='VHL is the Von Hippel-Lindau protein<br>A germline mutation in it gives <b>more vascular</b> tumors',
     itens=['F3p50'],
     lacuna=L('o acervo tem VHL na síndrome; falta o mecanismo que explica por que o HIF é regulado por oxigênio')),
- au('gatilho-angiogenico', 'In small tumors the <b>antiangiogenic</b> side prevails; the switch that raises VEGF may be a mutation in {{c1::p53}} or in the VEGF gene itself',
+ au('gatilho-angiogenico', 'In small tumors the <b>antiangiogenic</b> side prevails; losing the suppressor {{c1::p53}}, which stimulates those factors, frees VEGF',
     'A-aula', B2, 'quando e como a virada acontece', 26, 'transcrição p. 48 e Robbins: o switch angiogênico',
-    extra='Normal p53 <b>stimulates</b> antiangiogenic factors, so losing it frees VEGF<br>The switch belongs to progression; its exact trigger is unknown',
+    extra='The switch may also be a mutation in the VEGF gene itself<br>It belongs to <b>progression</b>; its exact trigger is unknown',
     itens=['F3p48', 'F65rob'],
     lacuna=L('nenhum card do acervo trata o switch angiogênico nem liga p53 aos dois lados do saldo')),
  au('etapas-angiogenese', ORG('<b>Angiogenesis</b> steps:<br><br>'
     '<u>Widens</u>: {{c1::vasodilation}}<br>'
-    '<u>Frees the sprout</u>: {{c1::pericyte}} detachment<br>'
-    '<u>Leads, then multiplies</u>: {{c1::endothelial}} cells<br>'
+    '<u>Frees sprout</u>: {{c1::pericyte}} detachment<br>'
+    '<u>Leads, multiplies</u>: {{c1::endothelial}} cells<br>'
     '<u>Closes</u>: {{c1::suppression}}'),
     'A-aula', B2, 'a sequência que transforma fazer vaso num processo', 6, 'apostila guia de Patologia, aula 18: as etapas nomeadas',
     extra='<b>Em português</b><br>vasodilatação, pericito, supressão<br><br>Nitric oxide widens and VEGF raises permeability',

@@ -1,5 +1,5 @@
  # ──────────────── B6 · a cascata metastática (lâminas 29, 36-43; transcrição p. 72-87) ────────────────
- au('metastase-ineficiente', 'Thousands of tumor cells reach the circulation <u>every day</u> and only a few form metastases, because of the <b>heterogeneity</b> of the cells: most lack a full {{c1::combination}} of abilities',
+ au('metastase-ineficiente', 'Thousands of <b>tumor cells</b> reach the circulation <u>every day</u> and only a few form metastases, because of cell {{c1::heterogeneity}}: most lack the full set of abilities',
     'V-pilar', B6, 'por que a metástase é rara por célula que sai', 36, 'lâmina 36 e transcrição p. 73',
     extra='Each cell must invade, survive in the blood, adhere and then grow',
     itens=['L36'],
@@ -73,11 +73,11 @@
     '<u>VEGF up</u>: {{c2::angiogenesis}}<br>'
     '<u>Angiostatin down</u>: brake {{c2::lifted}}'),
     'V-pilar', B6, 'o que a prova pede no perfil molecular', 38, 'prova P4 2024 Q1.4, com o gabarito comentado',
-    extra='Molecule, <b>direction</b> and effect: that is the format<br>Angiostatin falls too',
+    extra='Molecule, <b>direction</b> and effect: that is the format<br>Adhesion and matrix on one side, vessels on the other',
     itens=['P59q14', 'P56q41'],
     lacuna=L('o acervo tem as moléculas; falta o formato de resposta que a prova cobra')),
  au('excecoes-metastase', '<b>Benign</b> neoplasms never metastasize, and among the malignant the exceptions that essentially do not are {{c1::gliomas}} and {{c1::basal cell}} carcinomas of the skin',
     'A-aula', B6, 'as duas exceções que a prova usa', 29, 'apostila guia de Patologia, aula 18, cap. 4',
-    extra='Metastasis is <b>proof</b> of malignancy, but its absence proves nothing',
+    extra='<b>Em português</b><br>gliomas, carcinomas basocelulares<br><br>Metastasis is <b>proof</b> of malignancy, but its absence proves nothing',
     itens=['F29p70'],
     lacuna=L('o acervo tem a regra; faltam as duas exceções nomeadas')),

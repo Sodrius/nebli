@@ -1,5 +1,5 @@
  # ──────────────── B5 · invasão local (lâminas 28-35, 42; transcrição p. 54-72) ────────────────
- au('porque-invadir', 'What pushes a growing tumor to <b>invade</b> is running out of {{c1::space}}: it compresses the tissue and needs room to keep growing',
+ au('porque-invadir', 'What pushes a growing tumor to <b>invade</b> is running out of {{c1::space}}: compressing the tissue is no longer enough to keep growing',
     'V-pilar', B5, 'o motivo da invasão', 28, 'transcrição p. 54: a falta de espaço como motor',
     extra='The same logic returns for metastasis, when the <b>connective tissue</b> also runs out',
     itens=['F3p54'],
@@ -29,9 +29,9 @@
     extra='No single <b>gene of metastasis</b> was ever identified<br>These two act by silencing the adhesion the cell needs to stay put',
     itens=['F25p599'],
     lacuna=L('nenhum card do acervo nomeia SNAIL e TWIST, que a cruzada cobra como oncogene metastático')),
- au('mmp2-colageno-iv', '<b>MMP-2</b> is collagenase IV: it cleaves the {{c1::type IV}} collagen of the basement membrane, which is how the cell opens its gap',
+ au('mmp2-colageno-iv', '<b>MMP-2</b> opens the gap by cleaving the main collagen of the basement membrane, {{c1::type IV}} collagen',
     'V-prova', B5, 'a enzima e o substrato que ela ataca', 34, 'lâmina 34 e cruzadas: o colágeno da membrana basal',
-    extra='Higher protease levels track with invasion and worse outcome<br>That motivated the <b>anti-metalloproteinase</b> drugs',
+    extra='MMP-2 is also called collagenase IV<br>Higher protease levels track with invasion and worse outcome<br>That motivated the <b>anti-metalloproteinase</b> drugs',
     itens=['L34'],
     lacuna=L('o AnKing tem as MMP na remodelação; falta o par enzima-substrato que a cruzada cobra')),
  au('migracao-destrutiva', '<b>Migration</b> repeats the stop-and-go of the inflammatory cell on adhesion molecules, but the neoplastic cell also {{c1::destroys}} the matrix to open its way',
@@ -47,7 +47,7 @@
  au('etapas-invasao', ORG('<b>Invasion</b>, in the order of the lecture:<br><br>'
     '<u>Loosens</u>: {{c1::detachment}}<br>'
     '<u>Re-anchors</u>: {{c1::attachment}}<br>'
-    '<u>Opens a gap</u>: {{c1::degradation}}<br>'
+    '<u>Opens gap</u>: {{c1::degradation}}<br>'
     '<u>Moves</u>: {{c1::migration}}'),
     'V-pilar', B5, 'a espinha do bloco da invasão', 32, 'lâmina 32: as quatro etapas da aula',
     extra='E-cadherin, laminin and fibronectin, metalloproteinase, integrin<br>The <b>Robbins</b> puts degradation before attachment' + IMG('pt82-cascata.png', 500),
