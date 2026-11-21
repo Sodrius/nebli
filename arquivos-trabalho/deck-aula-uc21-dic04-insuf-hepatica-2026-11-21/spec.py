@@ -19,7 +19,7 @@ SHORT = "dic04"
 LESSON = "2026-uc21-dic-04-insuficiencia-hepatica"
 DECK = "NEBLI::UC21::Grandes insuficiências::04 Insuficiência hepática"
 CRITERIOS = "MEMORY + MODELOS-AUTORAL + GUIA-4 + pipeline v20 + PLANO-UC21-DIC (visão geral e comparações), 21/11/2026"
-FIGS = ["dic04-ictericia.png", "dic04-spiders.png", "dic04-ginecomastia-ascite.png", "dic04-colateral.png", "dic04-liquido-ascitico.png", "dic04-varizes.png", "dic04-cirrose-nodulos.png", "dic04-hepatite-alcoolica.png", "dic04-us-figado.png", "dic04-eda-varizes.png"]
+FIGS = ["dic04-spiders.png", "dic04-ginecomastia-ascite.png", "dic04-liquido-ascitico.png", "dic04-cirrose-nodulos.png", "dic04-hepatite-alcoolica.png", "dic04-eda-varizes.png"]
 MEDIA = {n: f"img/{n}" for n in FIGS}
 BUSCA = ("Três caminhos (21/11/2026): 22 seções do AnKing do tema (91 HY decididos em busca/varredura-anking.json; tratamento e detalhe laboratorial fora pelo pedido de Davi); "
          "palavra e significado para os itens sem HY (busca/semantica.jsonl); cópias NEBLI vivas entram associadas. ")
@@ -163,6 +163,14 @@ for n in _RA["new"]:
     CARDS.append(au(n["key"], n["text"], n["cod"], n["bloco"], n["alvo"], n["slide"], "falta apontada pelo revisor único: " + n["alvo"],
                     extra=n["extra"], itens=n["itens"], lacuna=L("o revisor achou o item sem card que explique; o acervo só nomeia")))
 
+import re as _re_ff
+_FF = _json.loads((HERE / "formatacao-aplicada.json").read_text())
+for c in CARDS:
+    if c["key"] in _FF:
+        t, x = _FF[c["key"]]
+        if t: c["text"] = t
+        if x: c["extra"] = x
+
 finalizar(CARDS, HERE, BUSCA)
 REESCRITA_MOTIVOS = _json.loads((HERE / "reescrita-motivos.json").read_text()) if (HERE / "reescrita-motivos.json").exists() else {}
 OV = _json.loads((HERE / "extra-override.json").read_text()) if (HERE / "extra-override.json").exists() else {}
@@ -174,14 +182,10 @@ DUPLICACAO = {"sangue-amonia": "ganho: o AnKing 1486522695665 diz que a amônia 
 for _k, _v in DUPLICACAO.items():
     next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v
 IMAGENS_VISTAS = {
- "dic04-us-figado.png": "ultrassom do fígado pequeno de contorno irregular (figura 6 do caso)",
  "dic04-eda-varizes.png": "varizes esofágicas na endoscopia (figura 8 do caso)",
- "dic04-ictericia.png": "esclera amarela do paciente (figura 1 do caso)",
  "dic04-spiders.png": "aranhas vasculares no tórax (figura 2 do caso)",
  "dic04-ginecomastia-ascite.png": "ginecomastia e ascite (figura 4 do caso)",
- "dic04-colateral.png": "abdome distendido com circulação colateral (figura 5 do caso)",
  "dic04-liquido-ascitico.png": "líquido ascítico amarelo-citrino do paciente (figura 7A)",
- "dic04-varizes.png": "varizes esofágicas na endoscopia, uma sangrando (figura 8)",
  "dic04-cirrose-nodulos.png": "fibrose em ponte com nódulos de regeneração (figura 9B)",
  "dic04-hepatite-alcoolica.png": "inflamação e hepatócitos lesados com Mallory (figura 9A)",
 }
