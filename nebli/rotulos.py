@@ -25,6 +25,7 @@ SEMESTRE = {
     "UC07": "Primeiro ano::Segundo semestre",
     "UC08": "Primeiro ano::Segundo semestre",
     "UC19": "Primeiro ano::Segundo semestre",
+    "UC21": "Primeiro ano::Primeiro semestre",  # DIC I, casos de fev–mai/2026 (Davi, 20/11)
 }
 
 

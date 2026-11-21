@@ -145,6 +145,8 @@ def coletar(run: Path, uc: str, componente: str, aula: str, turma_componente=Non
     cache_uc.mkdir(parents=True, exist_ok=True)
     arquivos, buscas = [], []
     uc_pessoal = PESSOAL / "Material de estudo" / "A - Primeiro ano (2026)" / uc
+    if not uc_pessoal.is_dir() and (PESSOAL / "Não compartilhar" / "Menores" / uc).is_dir():
+        uc_pessoal = PESSOAL / "Não compartilhar" / "Menores" / uc  # UC21 (DIC): um caso por pasta, "Caso NN - …" (20/11)
     comp = _achar_pasta(uc_pessoal, componente) if componente else uc_pessoal  # UC sem nível de matéria (UC19: UC19/02 - Aula)
     pasta_aula = _achar_pasta(comp, aula) if comp else None
     buscas.append({"onde": "drive pessoal: pasta da aula", "caminho": str(pasta_aula or (comp or uc_pessoal) / aula), "existe": bool(pasta_aula)})
@@ -186,7 +188,9 @@ def coletar(run: Path, uc: str, componente: str, aula: str, turma_componente=Non
     slides = [a for a in arquivos if a["categoria"] == "aula" and str(a["original"]).lower().endswith((".pdf", ".pptx"))
               and (re.search(r"slide|aula|lamina", _norm(Path(a["original"]).name)) or a["origem"] == "turma")
               and not re.search(r"etapas|exercic|lista|gabarito", _norm(Path(a["original"]).name))]
-    slide = next((a for a in slides if a["origem"] == "pessoal"), slides[0] if slides else None)
+    # UC21 (DIC, 20/11): a "aula" é o texto oficial do caso; ele faz o papel das lâminas (uma linha da lista por página)
+    oficiais = [a for a in arquivos if a["categoria"] == "aula" and re.search(r"caso clinico oficial", _norm(Path(a["original"]).name))]
+    slide = oficiais[0] if oficiais else next((a for a in slides if a["origem"] == "pessoal"), slides[0] if slides else None)
     if slide and slide.get("local"):
         src = run / slide["local"]
         if src.suffix == ".pptx":  # 13/11 (BM24): lâminas só em .pptx eram tratadas como "aula sem lâmina"

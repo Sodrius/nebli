@@ -2266,3 +2266,19 @@ Davi pediu que Shift sinalize “negrito e sublinhado nesse card está ruim, cor
 **A trava.** `gates_v20.figura_sem_lamina` (gate 8, corridas congeladas a partir de 20/11 à noite): cada figura declara em `imagens-vistas.json` a **lâmina de onde saiu**, e essa lâmina tem de bater com a evidência (`Slide N`) do card que a usa. Declarar é o ato de ter olhado. Três testes em `nebli/tests/test_gates_v20.py` (figura de outra lâmina reprova, figura sem declaração reprova, figura certa passa); 22/22 passam.
 
 **A regra, em uma linha:** figura extraída por número de lâmina tem de ser aberta antes de entrar no card, e a lâmina de origem fica declarada.
+
+## F-20261120-CLAUDE-15 — UC21 (DIC): deck-guia por caso; preparar todos; AnKing sempre
+
+Davi, literal (20/11):
+
+> vamos começar a montar os decks da dic (uc21)
+> vou querer que seja um deck guia para o caso específico que foi tratado, ajudando principalmente a criar uma visão geral da doença, compreensã da fisiopatologia como um todo e diferenciação dos aspectos mais importantes das diferentes formas de apresentação de cada forma. o que acha?
+> analisa a matéria e me diz como poderíamso montar bons decks para ela
+
+Depois da análise (formato em camadas, prova que junta as cinco insuficiências num paciente novo, proposta de deck de integração):
+
+> deixa preapardo para conseguir fazer de todos
+> se não tiver o caso no drive, não faz ainda, começa outros
+> prioriza anking sempre
+
+Aplicação: [PLANO-UC21-DIC](PLANO-UC21-DIC.md) (forma em seis camadas, como o pipeline v20 lê a UC21, casos, eixos de diferenciação, conferência própria); regra no MEMORY §2; `nebli/rotulos.py` com UC21 no primeiro semestre; `nebli/fontes.py` acha a pasta `Não compartilhar/Menores/UC21` e usa o texto oficial do caso como lâminas. Pasta da UC21 no Drive pessoal organizada por caso (`Caso 0N - …`, arquivos soltos renomeados; cópia idêntica do relatório do Caso 5 foi para a Lixeira do Mac). Caso 1 espera o texto oficial; fila 02 → 03 → 04 → 05. O deck de 15/10 do Caso 5 não existe mais no Anki (19 notas próprias ausentes), então entra na fila como deck novo. Deck de integração: proposto, sem resposta.
