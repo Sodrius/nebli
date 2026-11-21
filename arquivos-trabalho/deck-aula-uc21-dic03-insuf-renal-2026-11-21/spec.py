@@ -58,7 +58,7 @@ CARDS += [
     extra="That is why chronic kidney failure brings <b>anemia</b> and bone disease" + PT(("erythropoietin", "eritropoetina"), ("calcitriol", "calcitriol, vitamina D ativa")),
     itens=["L1a", "F5p8", "F5p17"], lacuna=L("o AnKing tem cada hormônio solto; nenhum card reúne as funções endócrinas do rim")),
  au("numeros-filtracao", "The kidneys filter about {{c1::180}} L of plasma a day and excrete only 1–2 L of urine, so the <b>tubules</b> reabsorb about 99%",
-    "V-pilar", "B2", "a escala da filtração", 8, "pergunta 1b do caso e aula de veterano p. 10",
+    "A-aula", "B2", "a escala da filtração", 8, "pergunta 1b do caso e aula de veterano p. 10",
     extra="GFR about 120 mL/min; the kidneys get about <b>20%</b> of cardiac output",
     itens=["L8b", "F2p1", "F5p10"], lacuna=L("o AnKing dá a TFG normal, não o volume diário filtrado nem a fração reabsorvida")),
  au("volume-nao-mede", "A kidney can still pass 2 L of urine a day while barely filtering, because <b>urine volume</b> depends on <u>tubular reabsorption</u>, not on {{c1::clearance}} of wastes",
@@ -142,7 +142,7 @@ CARDS += [
     extra="Sensor and comparator still detect the overload; only the kidney cannot respond" + PT(("effector", "efetor")),
     itens=["L10a", "F2p15"], lacuna=L("nenhum card trata o rim como efetor do balanço")),
  au("sraa-glomerulo", "An <b>inflamed glomerulus</b> is underperfused, so its juxtaglomerular cells release {{c1::renin}} as if the body were <u>hypovolemic</u>, and angiotensin II and aldosterone add more salt and pressure",
-    "V-pilar", "B6", "por que o SRAA piora a glomerulonefrite", 11, "pergunta 10d do caso e relatório p. 17–18",
+    "A-aula", "B6", "por que o SRAA piora a glomerulonefrite", 11, "pergunta 10d do caso e relatório p. 17–18",
     extra="More volume → more hypertension, edema and heart failure" + PT(("renin", "renina")),
     itens=["L11b", "F2p17", "F2p18"], lacuna=L("o AnKing explica o SRAA em geral, não a ativação inadequada na glomerulonefrite")),
  # B7 · ácido-base (lâmina 6)
@@ -154,10 +154,6 @@ CARDS += [
     "V-prova", "B7", "ler a gasometria do caso", 6, "pergunta 7c do caso",
     extra="Low PCO₂ is the <b>compensation</b>, not a primary disorder" + PT(("acidosis", "acidose")),
     itens=["L6d"], lacuna=L("o AnKing diz que a falência causa acidose, não lê a gasometria")),
- au("potassio-renal", "In <b>renal failure</b> with acidosis, serum K+ rises for two reasons: the kidney excretes less of it, and acid entering cells drives it out by {{c1::exchange}} with H+",
-    "V-prova", "B7", "por que o potássio sobe", 6, "prova da UC21, questão 24",
-    extra="Two mechanisms: less <b>excretion</b> and a shift out of cells" + PT(("exchange", "troca")),
-    itens=["PRp13"], lacuna=L("o AnKing diz hipercalemia, não os dois mecanismos")),
  # B8 · sistema de saúde e comunicação (lâminas 5 e 12)
  au("referenciamento", "Treating new arthritis with <b>NSAIDs</b> and booking a return in 3 months delayed a lupus nephritis that needed {{c1::urgent}} referral",
     "R-detalhe", "B8", "o erro de referenciamento", 12, "pergunta 12 do caso e slides do grupo p. 54",
@@ -173,6 +169,14 @@ CARDS += [
     itens=["L5b"], lacuna=L("nenhum card lê a urina tipo I como um todo")),
 ]
 
+_RA = _json.loads((HERE / "revisor-aplicado.json").read_text())
+for c in CARDS:
+    if c["key"] in _RA["fix"]:
+        c["text"], c["extra"] = _RA["fix"][c["key"]]["text"], _RA["fix"][c["key"]]["extra"]
+for n in _RA["new"]:
+    CARDS.append(au(n["key"], n["text"], n["cod"], n["bloco"], n["alvo"], n["slide"], "falta apontada pelo revisor único: " + n["alvo"],
+                    extra=n["extra"], itens=n["itens"], lacuna=L("o revisor achou o item sem card que explique; o acervo só nomeia")))
+
 finalizar(CARDS, HERE, BUSCA)
 REESCRITA_MOTIVOS = _json.loads((HERE / "reescrita-motivos.json").read_text()) if (HERE / "reescrita-motivos.json").exists() else {}
 OV = _json.loads((HERE / "extra-override.json").read_text()) if (HERE / "extra-override.json").exists() else {}
@@ -180,7 +184,7 @@ for c in CARDS:
     if c["key"] in OV:
         c["fields_override"] = OV[c["key"]]
 VERSO = {}
-DUPLICACAO = {}
+DUPLICACAO = {"uv-imunocomplexo": "ganho: explica como o imunocomplexo se forma no LES; o card da imunofluorescência só o reconhece na biópsia", "sindrome-pela-urina": "ganho: lê a síndrome pela urina e inclui o “nenhuma” da prova; o organizador nefrítica × nefrótica define pelo mecanismo", "rim-retem": "ganho: visão geral do que o rim falido retém; o AnKing só nomeia a hipercalemia"}
 for _k, _v in DUPLICACAO.items():
     next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v
 IMAGENS_VISTAS = {

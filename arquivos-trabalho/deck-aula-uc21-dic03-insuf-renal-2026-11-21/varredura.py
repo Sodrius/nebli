@@ -25,7 +25,6 @@ AK = {
  "1475376498638": ("V-prova", "B3", 9, "humps subepiteliais na GN pós-estreptocócica", ["F5p22"]),
  "1503090778251": ("A-aula", "B4", 3, "urina cor de coca-cola e edema facial", ["F5p20", "L3c"]),
  "1475713367636": ("A-aula", "B3", 7, "proliferativo = glomérulo hipercelular", ["L7b"]),
- "1475713361972": ("R-detalhe", "B3", 7, "difuso = mais de 50% dos glomérulos", ["L9a"]),
  "1475354642973": ("V-pilar", "B4", 2, "nefrótica: proteinúria > 3,5 g/dia", ["L2a", "L6b"]),
  "1475363769043": ("V-pilar", "B4", 2, "nefrótica: hipoalbuminemia e edema com cacifo", ["L2a"]),
  "1475375262667": ("V-pilar", "B4", 2, "nefrótica: lesão do podócito rompe a barreira de carga", ["F2p9", "F3p31"]),
@@ -34,8 +33,6 @@ AK = {
  "1474763422931": ("A-aula", "B2", 8, "endotélio fenestrado na barreira", ["L8d"]),
  "1474763437090": ("A-aula", "B2", 8, "podócitos com pedicelos na barreira", ["F2p4"]),
  "1474763455361": ("V-pilar", "B2", 8, "heparan sulfato = barreira de carga negativa", ["F2p3", "F2p5"]),
- "1474763460382": ("A-aula", "B2", 8, "íons pequenos passam a barreira", ["F2p5"]),
- "1474763464102": ("A-aula", "B2", 8, "proteínas grandes carregadas são barradas", ["F2p5"]),
  "1474763473389": ("V-prova", "B2", 9, "perder a carga da barreira causa proteinúria", ["F2p9", "L9b"]),
  "1474763655156": ("A-aula", "B2", 8, "TFG normal ~100 mL/min", ["F5p10"]),
  "1474763658246": ("A-aula", "B2", 12, "creatinina estima a TFG", ["L12a"]),
@@ -56,7 +53,6 @@ AK = {
  "1487815347337": ("A-aula", "B3", 6, "anti-DNA dupla-hélice e anti-Sm são específicos", ["L6e"]),
  "1487815356381": ("A-aula", "B3", 9, "C3 e C4 baixos no LES", ["F5p23"]),
  "1581890934727": ("V-pilar", "B3", 9, "autoanticorpo + antígeno ativam o complemento clássico no LES", ["L9a", "F5p23"]),
- "1487815304836": ("R-detalhe", "B1", 3, "LES em mulheres jovens e de meia-idade", ["L3a"]),
  "1475348251414": ("V-pilar", "B5", 6, "marca da lesão renal aguda: azotemia e oligúria", ["L7c"]),
  "1475353363846": ("A-aula", "B5", 6, "azotemia = ureia e creatinina altas", ["LV2"]),
  "1574168422150": ("V-prova", "B5", 6, "LRA pré, intra ou pós-renal sobe creatinina e/ou cai a diurese", ["L2b"]),
@@ -78,12 +74,16 @@ AK = {
  "1475453406023": ("A-aula", "B5", 7, "uremia causa encefalopatia com asterixis", ["LV2"]),
  "1475196555715": ("V-pilar", "B7", 6, "H⁺ fixo sai como acidez titulável e NH₄⁺", ["F5p14", "F2p12"]),
  "1475196558711": ("A-aula", "B7", 6, "acidez titulável nas células intercaladas α do distal e coletor", ["F5p14"]),
- "1475196572668": ("A-aula", "B7", 6, "H⁺ + HPO₄²⁻ = H₂PO₄⁻ (acidez titulável)", ["F5p15"]),
  "1475196577241": ("V-prova", "B7", 6, "cada H⁺ como acidez titulável gera um HCO₃⁻ novo", ["F5p15", "F5p14"]),
 }
 SH = {}
 FORA_TXT = "fora: detalhe além da visão geral do mecanismo do caso (Davi, 21/11)"
 MOTIVOS = {
+ "1475196572668": "fora: química do fosfato urinário, detalhe; a acidez titulável entra pelo autoral (revisor)",
+ "1474763464102": "fora: pergunta sim/não da barreira, coberta pelo organizador da barreira (revisor)",
+ "1474763460382": "fora: pergunta sim/não da barreira, coberta pelo organizador da barreira (revisor)",
+ "1475713361972": "fora: definição de difuso (> 50%), detalhe de nomenclatura (revisor)",
+ "1487815304836": "fora: demografia do LES, detalhe além do mecanismo (revisor)",
  "1574107810411": "fora: lacuna longa (frase inteira); os estágios da DRC pela TFG entram pelo 1476233142595",
  "1475376412860": "fora: lacuna longa do AnKing; a GN pós-estreptocócica após impetigo ou faringite entra pelo autoral GN pós × lúpica",
  "1475353421137": "fora: resposta visível na pergunta (unilateral ou bilateral); a pós-renal entra pelo organizador pré/intra/pós",

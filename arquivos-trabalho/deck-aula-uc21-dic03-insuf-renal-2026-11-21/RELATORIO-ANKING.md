@@ -202,10 +202,6 @@ Depois:
 <b>- Malar rash</b> = erythematous rash which is found over the cheeks and nose but <u>spares</u> the <b>nasolabial folds </b> <br><br><b>- Discoid rash </b>= coin-shaped erythematous scaly plaques which can heal by scarring, classically found on the <b>face, head </b>and <b>neck<br><br>Malar</b> rash (1st image); <b>discoid </b>rash = scaling that can scar (2nd image):<br><img src="75ad0cce65dc39704d25201308962696.png" style="width:100%;max-width:760px;height:auto"><img src="d2470c311de83abe2b3487abcd70573c.png" style="width:100%;max-width:760px;height:auto">
 ```
 
-## ak-1487815304836 — fonte 1487815304836
-
-Sem alteração nos campos de conteúdo.
-
 ## ak-1475453437333 — fonte 1475453437333
 
 **Extra** — largura fixa trocada por responsiva (gate 8); crédito retirado de baixo da figura (C5)
@@ -502,19 +498,6 @@ Depois:
 HPO<sub>4</sub><sup>2-</sup>  that was filtered by the glomerulus combines with H<sup>+</sup> that was secreted by the α-intercalated cells to make a titratable acid<br><br><img src="3fd686dd98de98e4a46791c81fe6a414.png" style="width:100%;max-width:760px;height:auto">
 ```
 
-## ak-1475196572668 — fonte 1475196572668
-
-**Extra** — largura fixa trocada por responsiva (gate 8); crédito retirado de baixo da figura (C5)
-
-Antes:
-```html
-<div>After NH<sub>3</sub> (which is more important), this is the second most important urinary acid buffer</div><br><div><img src="3fd686dd98de98e4a46791c81fe6a414.png" width="607"><br></div>
-```
-Depois:
-```html
-<div>After NH<sub>3</sub> (which is more important), this is the second most important urinary acid buffer</div><br><div><img src="3fd686dd98de98e4a46791c81fe6a414.png" style="width:100%;max-width:760px;height:auto"><br></div>
-```
-
 ## ak-1475196577241 — fonte 1475196577241
 
 **Extra** — largura fixa trocada por responsiva (gate 8); crédito retirado de baixo da figura (C5)
@@ -588,10 +571,6 @@ Depois:
 ```html
 <img src="314ae1f570bcb23c4689e7ad53a818d8.jpg" style="width:100%;max-width:760px;height:auto">
 ```
-
-## ak-1475713361972 — fonte 1475713361972
-
-Sem alteração nos campos de conteúdo.
 
 ## ak-1475453432035 — fonte 1475453432035
 
@@ -781,14 +760,6 @@ Depois:
 ```html
 - Also contains type IV collagen; damage leads to loss of albumin and other plasma proteins<div><br><div>- Minimal change disease reduces heparan sulfate due to production of <b>glomerular permeability factor</b>; non-enzymatic glycation in diabetic nephropathy leads to production of <b>heparanase</b> by renal epithelial cells</div><div><br><div><div><img src="0322472908e138baafebdc628485aa8d.jpg" style="width:100%;max-width:760px;height:auto" bu89jeqbu="" style="width: 707.979px;">
 ```
-
-## ak-1474763460382 — fonte 1474763460382
-
-Sem alteração nos campos de conteúdo.
-
-## ak-1474763464102 — fonte 1474763464102
-
-Sem alteração nos campos de conteúdo.
 
 ## ak-1475376588139 — fonte 1475376588139
 
