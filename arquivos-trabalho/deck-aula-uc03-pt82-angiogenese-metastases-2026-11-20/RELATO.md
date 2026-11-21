@@ -36,6 +36,13 @@ Cinco resolvidas. Um card (`invasao-x-metastase`) foi **removido** porque as ass
 ## Correção da leitura das fontes
 A **lâmina 11** estava marcada como "só figura" e traz o tumor dormente. Item L11 acrescentado e card criado.
 
+## Suspensões liberadas (decisão de Davi, 21/11)
+As notas associadas vêm com o estado da aula de origem, e a UC02 foi instalada suspensa. Isso deixava **13 cards da
+cascata metastática invisíveis** no estudo do deck 82 — justamente os que Davi mandou puxar para cá. Perguntado, ele
+escolheu liberar só esses. Feito por `escrita()`, com sync: o deck 82 ficou com **zero suspensos**.
+
+As demais associadas (UC01 Fisiologia 24, UC02 Histologia 01 e 02, UC03 Imunologia 08 e 22, UC03 75) continuam como
+estavam, por decisão dele.
+
 ## Pendências
 - Tabs pausados (F-20261119-CLAUDE-01).
-- Sync quando Davi estiver ocioso.
