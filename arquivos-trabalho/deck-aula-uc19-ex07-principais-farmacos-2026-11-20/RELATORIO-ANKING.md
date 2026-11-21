@@ -140,7 +140,7 @@ Antes:
 ```
 Depois:
 ```html
-<div><b>Cardiac glycosides</b> (e.g., digoxin) lead to {{c1::increased}} levels of <b>intracellular Ca<sup>2+</sup></b><br></div>
+<b>Cardiac glycosides</b> (digoxin) raise intracellular Ca²⁺ because the weaker Na⁺ gradient slows the {{c1::Na⁺/Ca²⁺ exchanger}}
 ```
 
 ## ak-ssri — fonte 1485037158388
@@ -202,6 +202,19 @@ Depois:
 <div>{{c2::Barbiturates}}<b> </b>increase<b> Cl<sup>-</sup> conductance</b> by increasing the {{c1::duration::frequency or duration}} of <b>GABA<sub>A</sub></b> channel opening<br></div>
 ```
 
+## ak-antraciclina — fonte 1509235247004
+
+**Text** — formatação tirada de dentro da lacuna; resposta longa encurtada (≤ 3 palavras) ou pergunta virou frase, nos de classe e alvo; mesmo fato
+
+Antes:
+```html
+<b>Anthracyclines</b> (doxorubicin, daunorubicin, idarubicin) {{c1::<u>intercalate</u>}} into {{c2::<b>DNA</b>}}, blocking DNA and RNA synthesis
+```
+Depois:
+```html
+<b>Anthracyclines</b> (doxorubicin, daunorubicin, idarubicin) {{c1::intercalate}} into {{c2::DNA}}, blocking DNA and RNA synthesis
+```
+
 ## ak-h2 — fonte 1461615646774
 
 **Text** — formatação tirada de dentro da lacuna; resposta longa encurtada (≤ 3 palavras) ou pergunta virou frase, nos de classe e alvo; mesmo fato
@@ -257,6 +270,10 @@ Depois:
 ```html
 <div>{{c2::ACE}}<b> inhibitors</b> may cause a(n) {{c1::dry cough}} due to <i>lung irritation</i>, secondary to <u>increased</u> {{c3::bradykinin}}</div>
 ```
+
+## ak-ieca-angii — fonte 1474686246072
+
+Sem alteração nos campos de conteúdo.
 
 ## ak-paracetamol — fonte 1488855134152
 
@@ -319,6 +336,81 @@ Antes:
 Depois:
 ```html
 {{c2::Rifampin::Antibacterial}} works by binding to bacterial {{c1::DNA-dependent RNA polymerase}}, <i>inhibiting</i> <b>RNA</b> synthesis
+```
+
+## ak-aine-reversivel — fonte 1488854977018
+
+Sem alteração nos campos de conteúdo.
+
+## ak-triciclicos — fonte 1485042559919
+
+Sem alteração nos campos de conteúdo.
+
+## ak-classe4-l — fonte 1472261858159
+
+**Text** — formatação tirada de dentro da lacuna; resposta longa encurtada (≤ 3 palavras) ou pergunta virou frase, nos de classe e alvo; mesmo fato
+
+Antes:
+```html
+<div><b>Class IV antiarrhythmics</b> (non-dihydropyridine CCBs) are <u>specific</u> for the<b> L-type calcium channel receptors</b> in the {{c1::heart::<i>organ</i>}}</div>
+```
+Depois:
+```html
+Class IV antiarrhythmics (non-dihydropyridine CCBs) are specific for the <b>L-type</b> calcium channels in the {{c1::heart}}
+```
+
+## ak-dhp — fonte 1472502461817
+
+**Text** — formatação tirada de dentro da lacuna; resposta longa encurtada (≤ 3 palavras) ou pergunta virou frase, nos de classe e alvo; mesmo fato
+
+Antes:
+```html
+<div>{{c2::<b>Dihydropyridine</b>}}<b> CCBs</b> primarily block L-type calcium channels in {{c1::<b>smooth</b>}}<b> muscle</b><br></div>
+```
+Depois:
+```html
+<div>{{c2::Dihydropyridine}}<b> CCBs</b> primarily block L-type calcium channels in {{c1::smooth}}<b> muscle</b><br></div>
+```
+
+## ak-gabapentina — fonte 1485127537767
+
+Sem alteração nos campos de conteúdo.
+
+## ak-amilorida — fonte 1475803118764
+
+**Text** — formatação tirada de dentro da lacuna; resposta longa encurtada (≤ 3 palavras) ou pergunta virou frase, nos de classe e alvo; mesmo fato
+
+Antes:
+```html
+<div>{{c1::<b>Triamterene</b>}} and {{c1::<b>amiloride</b>}} are {{c3::<b>K<sup>+</sup>-sparing</b>}} <b>diuretics</b> that act by <u>blocking</u> Na<sup>+</sup> <i>reabsorption</i> through {{c2::<b>ENaCs</b>}}<br></div>
+```
+Depois:
+```html
+<div>{{c1::Triamterene}} and {{c1::amiloride}} are {{c3::K<sup>+</sup>-sparing}} <b>diuretics</b> that act by <u>blocking</u> Na<sup>+</sup> <i>reabsorption</i> through {{c2::ENaCs}}<br></div>
+```
+
+**Extra** — crédito de foto/fonte retirado do Extra (regra dos créditos); conteúdo igual
+
+Antes:
+```html
+<div><img src="2fe01147663b1f97286787c4af5e576b.jpg"><br></div><div><em style="font-size: 10pt;">Photo credit: Image licensed by <a href="https://physeo.com/">Physeo</a> and used with permission. Purchase full access <a href="https://physeo.com/#sign-up">here</a>.</em></div>
+```
+Depois:
+```html
+<div><img src="2fe01147663b1f97286787c4af5e576b.jpg"><br></div>
+```
+
+## ak-ttx — fonte 1490137861396
+
+**Text** — formatação tirada de dentro da lacuna; resposta longa encurtada (≤ 3 palavras) ou pergunta virou frase, nos de classe e alvo; mesmo fato
+
+Antes:
+```html
+<div><b>Tetrodotoxin</b> binds fast <i>voltage-gated</i> {{c1::<b>Na<sup>+</sup></b>}} <b>channels</b> in cardiac/nerve tissue, <u>preventing</u> <b>depolarization</b></div>
+```
+Depois:
+```html
+<div><b>Tetrodotoxin</b> binds fast <i>voltage-gated</i> {{c1::Na<sup>+</sup>}} <b>channels</b> in cardiac/nerve tissue, <u>preventing</u> <b>depolarization</b></div>
 ```
 
 ## sh-1791668519814 — fonte 1503603239057
@@ -668,6 +760,43 @@ Depois:
 Why should <b>tetracyclines</b> and fluoroquinolones be avoided with milk? Divalent cations {{c1::chelate}} the drug, decreasing absorption
 ```
 
+## sh-1794499364007 — fonte 1499356681502
+
+**Text** — cópia NEBLI viva de outra aula; associada sem mudar nada neste deck
+
+Antes:
+```html
+<div><b>PDE-5</b> inhibitors work by <b>preventing breakdown of </b>{{c1::<b>cGMP</b>}} to produce prolonged {{c2::<b>smooth muscle</b>}} relaxation</div>
+```
+Depois:
+```html
+<div><b>PDE-5</b> inhibitors work by <b>preventing breakdown of </b>{{c1::cGMP}} to produce prolonged {{c2::smooth muscle}} relaxation</div>
+```
+
+**Extra** — cópia NEBLI viva de outra aula; associada sem mudar nada neste deck
+
+Antes:
+```html
+
+```
+Depois:
+```html
+PDE-5 normally degrades cGMP, so blocking it prolongs the NO signal.
+```
+
+## sh-1794508494485 — fonte 1505674705547
+
+**Text** — cópia NEBLI viva de outra aula; associada sem mudar nada neste deck
+
+Antes:
+```html
+Clarithromycin and erythromycin {{c1::<u>inhibit</u>}} <b>cytochrome P-450</b>
+```
+Depois:
+```html
+Clarithromycin and erythromycin {{c1::inhibit}} <b>cytochrome P-450</b>
+```
+
 ## sh-1792170504428 — fonte 1509742000812
 
 **Extra** — cópia NEBLI viva de outra aula; associada sem mudar nada neste deck
@@ -744,6 +873,154 @@ Depois:
 <div>Acute tubular necrosis → granular, muddy brown casts</div><br>Cisplatin also gives the most intense nausea and vomiting; alopecia is typical of doxorubicin, whose main toxicity is cardiac.
 ```
 
+## sh-1795172567740 — fonte 1516324778471
+
+**Text** — cópia NEBLI viva de outra aula; associada sem mudar nada neste deck
+
+Antes:
+```html
+<b>Zanamivir</b> and <b>oseltamivir</b> are drugs that inhibit {{c1::<i>neuraminidase</i>}} of {{c2::<b>influenza A</b> <i>and</i> <b>B</b>::strain(s)}}
+```
+Depois:
+```html
+<b>Zanamivir</b> and <b>oseltamivir</b> are drugs that inhibit {{c1::neuraminidase}} of {{c2::influenza::virus}} A and B
+```
+
+**Extra** — cópia NEBLI viva de outra aula; associada sem mudar nada neste deck
+
+Antes:
+```html
+<div><div><b>-amivir</b>; <b>anamivir</b> is another neuraminidase inhibitor</div></div>
+```
+Depois:
+```html
+<div><div><b>-amivir</b>; <b>anamivir</b> is another neuraminidase inhibitor</div></div><br><br>Zanamivir was the first neuraminidase inhibitor, designed from the enzyme's 3D structure (rational drug design)
+```
+
 ## sh-1794508489011 — fonte 1503259126424
 
 Sem alteração nos campos de conteúdo.
+
+## sh-1794499373685 — fonte 1489968442057
+
+**Text** — cópia NEBLI viva de outra aula; associada sem mudar nada neste deck
+
+Antes:
+```html
+<div><b>Infliximab</b> is a <u>monoclonal antibody</u> against {{c1::<b>TNF-α</b>}}</div>
+```
+Depois:
+```html
+<div><b>Infliximab</b> is a <u>monoclonal antibody</u> against {{c1::TNF-α}}</div>
+```
+
+**Extra** — cópia NEBLI viva de outra aula; associada sem mudar nada neste deck
+
+Antes:
+```html
+
+```
+Depois:
+```html
+Binding soluble TNF-α neutralizes it before it reaches its receptor (chemical antagonism).
+```
+
+## sh-1794508493559 — fonte 1485127272816
+
+**Text** — cópia NEBLI viva de outra aula; associada sem mudar nada neste deck
+
+Antes:
+```html
+<div><b>Carbamazepine</b> is a(n) {{c2::<u>inducer</u>}} of {{c1::<b>cytochrome P450</b>}} and thus may have many drug interactions<br></div>
+```
+Depois:
+```html
+<div><b>Carbamazepine</b> is a(n) {{c2::inducer}} of {{c1::cytochrome P450}} and thus may have many drug interactions<br></div>
+```
+
+## sh-1794499374885 — fonte 1490066326802
+
+**Text** — cópia NEBLI viva de outra aula; associada sem mudar nada neste deck
+
+Antes:
+```html
+<div>Drugs with a(n) {{c1::<u>narrow</u> <b>therapeutic index</b>}} may be remembered with the mnemonic "<b>W</b>arning! <b>T</b>hese <b>D</b>rugs <b>A</b>re <b>L</b>ethal": </div><div><br><div><div class="mnemonics"><div>{{c1::<u>W</u>arfarin::<b>W</b>}}</div><div>{{c1::<u>T</u>heophylline::<b>T</b>}}</div><div>{{c1::<u>D</u>igoxin::<b>D</b>}}</div><div>{{c1::<u>A</u>ntiepileptics::<b>A</b>}}</div><div>{{c1::<u>L</u>ithium::<b>L</b>}}</div></div></div></div>
+```
+Depois:
+```html
+<div>Drugs with a(n) {{c1::narrow therapeutic index}} may be remembered with the mnemonic "<b>W</b>arning! <b>T</b>hese <b>D</b>rugs <b>A</b>re <b>L</b>ethal": </div><div><br><div><div class="mnemonics"><div>{{c1::Warfarin::<b>W</b>}}</div><div>{{c1::Theophylline::<b>T</b>}}</div><div>{{c1::Digoxin::<b>D</b>}}</div><div>{{c1::Antiepileptics::<b>A</b>}}</div><div>{{c1::Lithium::<b>L</b>}}</div></div></div></div>
+```
+
+**Extra** — cópia NEBLI viva de outra aula; associada sem mudar nada neste deck
+
+Antes:
+```html
+
+```
+Depois:
+```html
+Small changes in dose or clearance push these drugs into the toxic range, so levels are monitored.
+```
+
+## sh-1792241258898 — fonte 1477089800068
+
+**Extra** — cópia NEBLI viva de outra aula; associada sem mudar nada neste deck
+
+Antes:
+```html
+Amphetamines enter the presynaptic terminal via NET →  utilize VMAT to enter neurosecretory vesicles → displace catecholamines from the vesicles<br><br><img src="d92e3a97412dd60e960ff5e4090424a1.webp" width="900px">
+```
+Depois:
+```html
+Amphetamines enter the presynaptic terminal via NET →  utilize VMAT to enter neurosecretory vesicles → displace catecholamines from the vesicles<br><br><img src="d92e3a97412dd60e960ff5e4090424a1.webp" width="900px"><br><br>- Stimulants can push a vulnerable person into psychosis
+```
+
+## sh-1794508487582 — fonte 1504365355577
+
+**Extra** — cópia NEBLI viva de outra aula; associada sem mudar nada neste deck
+
+Antes:
+```html
+<div>Due to preventing renal tubular excretion</div>
+```
+Depois:
+```html
+<div>Due to preventing renal tubular excretion</div><br>Penicillins are secreted in the proximal tubule by a low-specificity weak-acid carrier; probenecid competes for it.
+```
+
+## sh-1791054014146 — fonte 1462849248763
+
+**Extra** — cópia NEBLI viva de outra aula; associada sem mudar nada neste deck
+
+Antes:
+```html
+<div>Causes depolarization of the membrane leading to endogenous insulin release, therefore C peptide is released as well</div><br><div><img src="c42266087b95151f8ab60a10fd25b641.jpg"><br></div><div><em><span style="font-size: 10pt;">Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Glucose_Insulin_Release_Pancreas.svg">Aydintay</a>, Public domain, via Wikimedia Commons</span></em></div>
+```
+Depois:
+```html
+<div>Causes depolarization of the membrane leading to endogenous insulin release, therefore C peptide is released as well</div><br><div><img src="c42266087b95151f8ab60a10fd25b641.jpg"><br></div><br><br>Insulin release does not depend on glucose, so hypoglycemia can occur
+```
+
+## sh-1794499375684 — fonte 1484950518844
+
+**Text** — cópia NEBLI viva de outra aula; associada sem mudar nada neste deck
+
+Antes:
+```html
+<div><b>Local anesthetics</b> exert their actions by <u>blocking</u> {{c1::<b>Na<sup>+</sup></b>}}<b> channels</b> (via binding to specific receptors on the <i>inner</i> portion of the channel)</div>
+```
+Depois:
+```html
+<div><b>Local anesthetics</b> exert their actions by <u>blocking</u> {{c1::Na<sup>+</sup>}}<b> channels</b> (via binding to specific receptors on the <i>inner</i> portion of the channel)</div>
+```
+
+**Extra** — cópia NEBLI viva de outra aula; associada sem mudar nada neste deck
+
+Antes:
+```html
+<img src="0cd9ec651c863d5e04c7a62a11026fb3.webp" width="738"><br><i><span style="font-size: 10pt;">Photo credit: <a href="https://commons.wikimedia.org/wiki/File:LA_and_NaV.svg">Takuma-sa, CC BY-SA 3.0</a>, via Wikimedia Commons</span></i>
+```
+Depois:
+```html
+<img src="0cd9ec651c863d5e04c7a62a11026fb3.webp" width="738"><br><br>Without Na⁺ influx the action potential cannot propagate, so the nerve stops conducting pain.
+```
