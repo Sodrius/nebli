@@ -883,6 +883,66 @@
    "tipo": "T2",
    "fora": "",
    "porque": "as três fases seguem as barreiras ao redor do ovócito"
+  },
+  {
+   "id": "RP1",
+   "fonte": "lamina",
+   "ref": "F16 p. 13-15; Alberts p. 1045",
+   "arquivo": "F16",
+   "bloco": "B1",
+   "tipo": "T1",
+   "saber": "Não-disjunção na meiose do ovócito aumenta com a idade materna porque a coesina, posta na vida fetal, enfraquece",
+   "porque": "a coesina que une os cromossomos desde a prófase I fetal se desgasta em décadas de parada",
+   "fora": "",
+   "paginas": [
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "id": "RP2",
+   "fonte": "apostila",
+   "ref": "F20 ponto 4; Liao p. 31",
+   "arquivo": "F20",
+   "bloco": "B1",
+   "tipo": "T1",
+   "saber": "A zona pelúcida mantém os blastômeros juntos enquanto ainda não há junções",
+   "porque": "sem junções as células da clivagem se separariam",
+   "fora": ""
+  },
+  {
+   "id": "RP3",
+   "fonte": "prova",
+   "ref": "P4 composta p. 13; Liao p. 17",
+   "arquivo": "F14",
+   "bloco": "B1",
+   "tipo": "T1",
+   "saber": "Progesterona liberada perto do ovócito atrai espermatozoides capacitados (quimiotaxia)",
+   "porque": "o espermatozoide segue o gradiente do hormônio até o ovócito",
+   "fora": ""
+  },
+  {
+   "id": "RP4",
+   "fonte": "livro",
+   "ref": "Junqueira p. 440-441",
+   "arquivo": null,
+   "bloco": "B1",
+   "tipo": "T1",
+   "saber": "A barreira hematotesticular protege as células germinativas haploides do ataque imune",
+   "porque": "elas surgem depois que o sistema imune já aprendeu o próprio",
+   "fora": ""
+  },
+  {
+   "id": "RP5",
+   "fonte": "apostila",
+   "ref": "monitoria B (mapa mental)",
+   "arquivo": "F21",
+   "bloco": "B1",
+   "tipo": "T1",
+   "saber": "Reação cortical (exocitose dos grânulos) × reação de zona (ZP3 modificada, ZP2 cortada) no bloqueio da polispermia",
+   "porque": "a exocitose dos grânulos corticais altera a zona e impede a ligação de outro espermatozoide",
+   "fora": ""
   }
  ],
  "laminas_sem_conteudo": {
@@ -905,6 +965,35 @@
   },
   "F15": {
    "7": "timo e Hassall na mesma página; a assertiva de fertilização dela está no M30"
+  },
+  "F16": {
+   "1": "capa da aula da outra turma",
+   "2": "instruções do sistema de cartões de resposta, sem conteúdo",
+   "3": "mesmo conteúdo da aula da Profa. Marilene (F2), já coberto pelos itens L2-3 e M29 (zigoto diploide)",
+   "4": "mesmo conteúdo da aula da Profa. Marilene (F2), já coberto pelos itens L18-19 (funções de ovócito e espermatozoide)",
+   "5": "mesmo conteúdo da aula da Profa. Marilene (F2), já coberto pelos itens L18-19 (mesmo quadro)",
+   "6": "mesmo conteúdo da aula da Profa. Marilene (F2), já coberto pelos itens L18-19 (mesmo quadro)",
+   "7": "mesmo conteúdo da aula da Profa. Marilene (F2), já coberto pelos itens L19, L21 e L29 (ZP e grânulos corticais)",
+   "8": "mesmo conteúdo da aula da Profa. Marilene (F2), já coberto pelos itens L3-12 (quadro processo × estrutura)",
+   "9": "mesmo conteúdo da aula da Profa. Marilene (F2), já coberto pelos itens L6 e L9 (meiose, Junqueira)",
+   "10": "mesmo conteúdo da aula da Profa. Marilene (F2), já coberto pelos itens L6 (recombinação, Junqueira)",
+   "11": "mesmo conteúdo da aula da Profa. Marilene (F2), já coberto pelos itens L3-12 (mesmo quadro)",
+   "12": "mesmo conteúdo da aula da Profa. Marilene (F2), já coberto pelos itens L12 (folículo primário e zona pelúcida)",
+   "16": "mesmo conteúdo da aula da Profa. Marilene (F2), já coberto pelos itens L18 (espermatozoide como míssil teleguiado)",
+   "17": "mesmo conteúdo da aula da Profa. Marilene (F2), já coberto pelos itens L19 e L27 (reação acrossomal, ZP3 e ZP2)",
+   "18": "mesmo conteúdo da aula da Profa. Marilene (F2), já coberto pelos itens L14-17 (espermatogênese)",
+   "19": "mesmo conteúdo da aula da Profa. Marilene (F2), já coberto pelos itens L14-15 (espermatogônias, mitose e meiose)",
+   "20": "mesmo conteúdo da aula da Profa. Marilene (F2), já coberto pelos itens L17 (espermiogênese)",
+   "21": "mesmo conteúdo da aula da Profa. Marilene (F2), já coberto pelos itens L17 (espermiogênese)",
+   "22": "mesmo conteúdo da aula da Profa. Marilene (F2), já coberto pelos itens L16 (motilidade ganha no trato)",
+   "23": "mesmo conteúdo da aula da Profa. Marilene (F2), já coberto pelos itens L19 e L25 (reconhecimento espécie-específico)",
+   "24": "mesmo conteúdo da aula da Profa. Marilene (F2), já coberto pelos itens L20 (capacitação e afinidade por ZP3)",
+   "25": "mesmo conteúdo da aula da Profa. Marilene (F2), já coberto pelos itens L24-27 (sequência da fertilização)",
+   "26": "mesmo conteúdo da aula da Profa. Marilene (F2), já coberto pelos itens L24-27 (sequência da fertilização)",
+   "27": "tabela de produção espermática em animais de criação, sem item cobrado",
+   "28": "mesmo conteúdo da aula da Profa. Marilene (F2), já coberto pelos itens L29-30 (reação da zona cortical)",
+   "29": "mesmo conteúdo da aula da Profa. Marilene (F2), já coberto pelos itens L29-30 (grânulos corticais e ZP)",
+   "30": "mesmo conteúdo da aula da Profa. Marilene (F2), já coberto pelos itens L24-27 (sequência e fertilização in vitro)"
   }
  },
  "trechos": {

@@ -26,7 +26,18 @@ Depois:
 <div>This process <u>ends</u> <b>shortly before birth</b><br></div><br><div><img style="width:100%;max-width:700px;height:auto" src="6456fe4c5091adf4a8b14fc210770b16.webp" title=""></div>
 ```
 
-## preso-profase — fonte 1462984508078
+## rp-mitose-oogonia — fonte 1462984387058
+
+**Text** — negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais
+
+Antes:
+```html
+<div>In the <i>developing</i> ovaries, primordial germ cells produce {{c1::<b>oogonia</b>}} by {{c2::<b>mitotic</b>}}<b> divisions</b> until <i>gestational</i> weeks {{c3::20}} to {{c3::24}} </div>
+```
+Depois:
+```html
+<div>In the <i>developing</i> ovaries, primordial germ cells produce {{c1::oogonia}} by {{c2::mitotic}}<b> divisions</b> until <i>gestational</i> weeks {{c3::20}} to {{c3::24}} </div>
+```
 
 **Extra** — créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original
 
@@ -36,7 +47,20 @@ Antes:
 ```
 Depois:
 ```html
+<img style="width:100%;max-width:700px;height:auto" src="6456fe4c5091adf4a8b14fc210770b16.webp">
+```
 
+## preso-profase — fonte 1462984508078
+
+**Extra** — linha NEBLI: o pico de LH retoma a meiose I (revisão profunda 21/11)
+
+Antes:
+```html
+<img src="6456fe4c5091adf4a8b14fc210770b16.webp" width="566"><br><i><span style="font-size: 10pt;">Photo credit: <a href="https://openstax.org/k12/anatomy-and-physiology">OpenStax</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></i>
+```
+Depois:
+```html
+Strictly, the LH surge, about a day before ovulation, restarts meiosis I
 ```
 
 ## ovulacao-meiose1 — fonte 1462984460832
@@ -52,7 +76,7 @@ Depois:
 <div>Beginning at <b>ovulation</b>, <b>primary oocytes</b> (diploid) begin to complete {{c1::meiosis I}} to form {{c2::secondary oocytes}} (haploid) </div>
 ```
 
-**Extra** — créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original
+**Extra** — linha NEBLI: o pico de LH retoma a meiose I (revisão profunda 21/11)
 
 Antes:
 ```html
@@ -60,7 +84,7 @@ Antes:
 ```
 Depois:
 ```html
-
+Strictly, the LH surge, about a day before ovulation, restarts meiosis I
 ```
 
 ## dominante — fonte 1462984581013
@@ -85,6 +109,43 @@ Antes:
 Depois:
 ```html
 <div>Lasts ~48 hours </div><br><div><img style="width:100%;max-width:700px;height:auto" src="7124c9abaecbca8b6deab8b5da1df88f.webp"></div><div><br><img style="width:100%;max-width:700px;height:auto" src="fd746e966548e4625787e42345e0ed69.jpg"><img style="width:100%;max-width:700px;height:auto" src="7ef8ea2253fdf176ff2a2798f9714110.webp"><em><span style="font-size: 10pt;"><br></span></em></div>
+```
+
+## rp-reduz-meiose1 — fonte 1462935652670
+
+**Text** — lacuna reduzida a Meiosis I, a etapa fica visível fora dela (revisão profunda 21/11)
+
+Antes:
+```html
+<div>After which stage of <b>spermatogenesis</b> does the <b>diploid</b> sperm become <b>haploid</b>?</div><br><div>{{c1::Meiosis I (primary spermatocyte to secondary spermatocyte)}}</div>
+```
+Depois:
+```html
+<div>After which stage of <b>spermatogenesis</b> does the diploid cell become <b>haploid</b>?</div><br><div>{{c1::Meiosis I::stage}}</div>
+```
+
+**Extra** — créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original
+
+Antes:
+```html
+<img src="ef023d8d2c6448c2fb9c2b9737b310ef.webp" width="283"><br><i><span style="font-size: 10pt;">Photo credit: <a href="https://openstax.org/k12/anatomy-and-physiology">OpenStax</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></i>
+```
+Depois:
+```html
+It is the step from primary to secondary spermatocyte.<br><br><img src="ef023d8d2c6448c2fb9c2b9737b310ef.webp" style="width:100%;max-width:700px;height:auto">
+```
+
+## rp-nao-disjuncao — fonte 1463526446923
+
+**Extra** — créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original
+
+Antes:
+```html
+Aneuploidy is an abnormal number of chromosomes<br><br><img src="73bec384db950bf47decae53e8905723.webp" width="491"><br><i><span style="font-size: 10pt;">Photo credit: <a href="https://openstax.org/k12/anatomy-and-physiology">OpenStax</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></i>
+```
+Depois:
+```html
+Aneuploidy is an abnormal number of chromosomes<br><br><img style="width:100%;max-width:700px;height:auto" src="73bec384db950bf47decae53e8905723.webp">
 ```
 
 ## graaf — fonte 1462984565173
@@ -159,6 +220,19 @@ Antes:
 Depois:
 ```html
 <div>Lasts ~13-50 years until ovulation </div><br><div><img style="width:100%;max-width:700px;height:auto" src="26539505b82806cd9eb7280986785ed5.jpg"></div><img style="width:100%;max-width:700px;height:auto" src="9981b201af440d7945861802063151af.webp"></div></div></span></i>
+```
+
+## rp-primordiais-cortex — fonte 1462984331349
+
+**Text** — negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais
+
+Antes:
+```html
+<div>The <u>outer</u>, and largest, layer of the <b>ovary</b> is the {{c1::<b>cortex</b>}}, which contains all the oocytes enclosed in a follicle</div>
+```
+Depois:
+```html
+<div>The <u>outer</u>, and largest, layer of the <b>ovary</b> is the {{c1::cortex}}, which contains all the oocytes enclosed in a follicle</div>
 ```
 
 ## esperm-1 — fonte 1462935563125
@@ -270,6 +344,104 @@ Depois:
 <img style="width:100%;max-width:700px;height:auto" src="464c0408c96487ce10cd2d93599d15bb.webp">
 ```
 
+## rp-espermatogonia — fonte 1462935407964
+
+**Text** — germ pool virou stem-cell pool, que soletrava a resposta (revisão profunda 21/11)
+
+Antes:
+```html
+<div><div>{{c1::<b>Germ</b>}}<b> cells</b> (spermatogonia) maintain the germ pool and produce <b>primary spermatocytes </b></div></div>
+```
+Depois:
+```html
+<div><div>{{c1::Spermatogonia}} keep the <b>stem-cell pool</b> and produce <b>primary spermatocytes</b></div></div>
+```
+
+**Extra** — créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original
+
+Antes:
+```html
+<img src="ef023d8d2c6448c2fb9c2b9737b310ef.webp" width="283"><br><i><span style="font-size: 10pt;">Photo credit: <a href="https://openstax.org/k12/anatomy-and-physiology">OpenStax</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></i>
+```
+Depois:
+```html
+<img style="width:100%;max-width:700px;height:auto" src="ef023d8d2c6448c2fb9c2b9737b310ef.webp">
+```
+
+## rp-barreira-autoimune — fonte 1462935441365
+
+**Text** — negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais
+
+Antes:
+```html
+<div><div>{{c1::<b>Tight junctions</b>}} between adjacent {{c3::<b>Sertoli</b>}}<b> cells</b> form the {{c2::<b>blood-testis</b>}}<b> barrier</b>, which isolates gametes from autoimmune attack</div></div>
+```
+Depois:
+```html
+<div><div>{{c1::Tight junctions}} between adjacent {{c3::Sertoli}}<b> cells</b> form the {{c2::blood-testis}}<b> barrier</b>, which isolates gametes from autoimmune attack</div></div>
+```
+
+## rp-fsh-sertoli — fonte 1462981823546
+
+**Text** — negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais
+
+Antes:
+```html
+<div>The pituitary hormone {{c1::<b>FSH</b>}} acts on the {{c2::<b>Sertoli</b>}}<b> cells</b> to maintain <b>spermatogenesis</b></div>
+```
+Depois:
+```html
+<div>The pituitary hormone {{c1::FSH}} acts on the {{c2::Sertoli}}<b> cells</b> to maintain <b>spermatogenesis</b></div>
+```
+
+**Extra** — créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original
+
+Antes:
+```html
+<img src="06c0294a446027b4eea3ef29f9583b21.png" width="830">
+```
+Depois:
+```html
+<img style="width:100%;max-width:700px;height:auto" src="06c0294a446027b4eea3ef29f9583b21.png">
+```
+
+## rp-lh-leydig — fonte 1462981835488
+
+**Text** — negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais
+
+Antes:
+```html
+<div>The pituitary hormone {{c1::<b>LH</b>}} acts on the {{c2::<b>Leydig</b>}}<b> cells</b> to promote <b>testosterone synthesis</b> </div>
+```
+Depois:
+```html
+<div>The pituitary hormone {{c1::LH}} acts on the {{c2::Leydig}}<b> cells</b> to promote <b>testosterone synthesis</b> </div>
+```
+
+**Extra** — créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original
+
+Antes:
+```html
+Via increased activity of cholesterol desmolase<br><br><img src="06c0294a446027b4eea3ef29f9583b21.png" width="830">
+```
+Depois:
+```html
+Via increased activity of cholesterol desmolase<br><br><img style="width:100%;max-width:700px;height:auto" src="06c0294a446027b4eea3ef29f9583b21.png">
+```
+
+## rp-sertoli-granulosa — fonte 1462935465969
+
+**Text** — negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais
+
+Antes:
+```html
+<div><div>{{c1::<b>Sertoli</b>}}<b> cells</b> are the homolog of female {{c2::<b>granulosa</b>}}<b> cells</b> </div></div>
+```
+Depois:
+```html
+<div><div>{{c1::Sertoli}}<b> cells</b> are the homolog of female {{c2::granulosa}}<b> cells</b> </div></div>
+```
+
 ## epididimo — fonte 1462935686800
 
 **Text** — negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais
@@ -295,6 +467,10 @@ Depois:
 ```
 
 ## ampola — fonte 1462995830556
+
+Sem alteração nos campos de conteúdo.
+
+## rp-ovocito-24h — fonte 1462995824386
 
 Sem alteração nos campos de conteúdo.
 
@@ -333,4 +509,17 @@ Antes:
 Depois:
 ```html
 - Day<b> FOUR </b>= <b>MOR</b>ula<br><br>- Day <b>0</b>: Fertilization<br>- Day <b>1</b>: Zygote<br>- Day <b>4</b>: Morula<br>- Day <b>5</b>: Blastocyst<br>- Day <b>6-10</b>: Implantation<br><br><img style="width:100%;max-width:700px;height:auto" src="5f22beea8a528ce97b114b8b042350cf.webp">
+```
+
+## rp-blastocisto-d5 — fonte 1405189436675
+
+**Extra** — créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original
+
+Antes:
+```html
+Day <b>0</b>: Fertilization<br>Day <b>1</b>: Zygote<br>Day <b>4</b>: Morula<br>Day <b>5</b>: Blastocyst<br>Day <b>6-10</b>: Implantation<br><br><img src="5f22beea8a528ce97b114b8b042350cf.webp" width="685">
+```
+Depois:
+```html
+Day <b>0</b>: Fertilization<br>Day <b>1</b>: Zygote<br>Day <b>4</b>: Morula<br>Day <b>5</b>: Blastocyst<br>Day <b>6-10</b>: Implantation<br><br><img style="width:100%;max-width:700px;height:auto" src="5f22beea8a528ce97b114b8b042350cf.webp">
 ```

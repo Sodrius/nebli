@@ -1,27 +1,27 @@
 {
  "meiose-sexos": [
-  "Female germ cells enter meiosis in <b>fetal life</b> and stop at prophase I, whereas male germ cells begin meiosis only at {{c1::puberty}} and then continue without pausing",
-  "Female germ cells replicate their DNA in weeks 12 to 20, then wait in prophase I until puberty.<br>Male meiosis never pauses once it starts, so sperm are made continuously.<br><br><img src=\"u2em01-s3b.png\" style=\"width:100%;max-width:700px;height:auto\">"
+  "Female germ cells enter meiosis in <b>fetal life</b> and <u>stay arrested</u> in {{c1::prophase I::phase}} until puberty, whereas male germ cells start meiosis only at puberty and do not pause",
+  "<b>Em português</b><br>prophase I = prófase I<br><br>Their DNA is copied in weeks 12 to 20, and the arrest is in the diplotene stage.<br>Spermatogonia keep renewing by mitosis, so sperm are made continuously from puberty on.<br><br><img src=\"u2em01-s3b.png\" style=\"width:100%;max-width:700px;height:auto\">"
  ],
  "crossing": [
-  "In prophase I, paired <b>homologous chromosomes</b> exchange segments by {{c1::crossing over}}, so each gamete carries new combinations of alleles",
-  "Meiosis I then separates the homologs, and meiosis II the sister chromatids.<br><br><img src=\"u2em01-s6b.png\" style=\"width:100%;max-width:700px;height:auto\">"
+  "In prophase I, paired <b>homologous chromosomes</b> swap segments in a recombination called {{c1::crossing over}}, so each gamete carries new combinations of alleles",
+  "<b>Em português</b><br>crossing over = permutação<br><br>Crossing over happens before the homologs separate in meiosis I.<br><br><img src=\"u2em01-s6b.png\" style=\"width:100%;max-width:700px;height:auto\">"
  ],
  "atresia": [
   "Germ cells peak at about 7 million in mid-fetal life, but atresia goes on through childhood, leaving only about {{c1::400,000}} primordial follicles at <b>puberty</b>",
-  "The slide gives about 7 million at birth, while the monitoria gives a peak of 6 to 7 million at week 20 and 1 to 2 million at birth.<br>All follicles a woman will ever have are already formed before birth."
+  "About 1 to 2 million remain at birth.<br>All follicles a woman will ever have are already formed before birth"
  ],
  "granulosa-zp": [
   "<b>Follicular (granulosa) cells</b> surround the growing oocyte and <u>feed it</u> through {{c1::gap junctions}}, while helping it build the zona pellucida",
   "Most zona glycoproteins (ZP1, ZP2, ZP3) are made by the oocyte itself, so the granulosa cells only help."
  ],
  "ovulado": [
-  "What leaves the ovary at <b>ovulation</b> is a {{c1::secondary oocyte}}, not an ovum, because meiosis II is completed only if a sperm enters",
-  "The first polar body is already formed, so meiosis I is over.<br>The second appears only at fertilization.<br>Lecture slide 13 calls it \"primary oocyte\", but after meiosis I the cell is secondary."
+  "The cell released at <b>ovulation</b> is <u>not yet an ovum</u> but a {{c1::secondary oocyte}}",
+  "<b>Em português</b><br>secondary oocyte = ovócito secundário<br><br>Meiosis I ends just before ovulation and leaves the first polar body.<br>Meiosis II ends only if a sperm enters, giving the ovum and the second polar body."
  ],
  "espermiogenese": [
-  "<div data-nebli-organizacao=\"true\"><b>Spermiogenesis</b> builds three parts:<br><br><b>Golgi</b> enzyme cap to cross the egg coats: {{c1::acrosome}}<br><b>Mitochondria</b> at the tail base, energy to swim: {{c1::midpiece}}<br>Motor grown from the <b>centriole</b>: {{c1::flagellum}}</div>",
-  "The nucleus loses water and RNA and condenses into a small, light head.<br>Most of the cytoplasm is discarded.<br><br><img src=\"u2em01-s17a.png\" style=\"width:100%;max-width:700px;height:auto\">"
+  "<div data-nebli-organizacao=\"true\"><b>Spermiogenesis</b> builds three parts:<br><br><b>Golgi</b> enzyme cap to cross the egg coats: {{c1::acrosome}}<br><b>Mitochondria</b> behind the nucleus, energy to swim: {{c1::midpiece}}<br>Motor grown from the <b>centriole</b>: {{c1::flagellum}}</div>",
+  "<b>Em português</b><br>acrosome = acrossomo<br>midpiece = peça intermediária<br>flagellum = flagelo<br><br>The nucleus loses water and RNA and condenses into a small, light head.<br>All of this happens inside the seminiferous tubules, before the epididymis adds motility<br><br><img src=\"u2em01-s17a.png\" style=\"width:100%;max-width:700px;height:auto\">"
  ],
  "cabeca": [
   "Over its nucleus, the sperm head has <b>three</b> lipid bilayers: the plasma membrane and the outer and inner membranes of the <u>enzyme-filled</u> {{c1::acrosome}}",
@@ -45,27 +45,23 @@
  ],
  "cortical": [
   "After fusion, a <b>calcium wave</b> makes the oocyte release its {{c1::cortical granules}}, whose enzymes alter the zona proteins ZP2 and ZP3 so no other sperm can bind",
-  "This cortical reaction is the main block to polyspermy in humans.<br>The slide also lists a change in membrane potential, but in humans its role is small and debated.<br><br><img src=\"u2em01-s29b.png\" style=\"width:100%;max-width:700px;height:auto\">"
- ],
- "triploide": [
-  "<b>Polyspermy</b> must be blocked: a second sperm adds a <u>third</u> chromosome set, so the zygote would carry {{c1::69}} chromosomes instead of 46 and cannot develop",
-  "A zygote with 69 chromosomes is triploid (3n).<br>It needs exactly two sets, one from each parent."
+  "<b>Em português</b><br>cortical granules = grânulos corticais<br><br>A second sperm would make the zygote triploid, with 69 chromosomes, and it could not develop.<br>In humans the fast electrical block plays only a small role"
  ],
  "pronucleos": [
   "<b>Sperm entry</b> activates the oocyte to finish meiosis II, and the egg and sperm nuclei, each with 23 chromosomes, stay apart as {{c1::pronuclei}} until the first mitosis",
-  "The oocyte releases the second polar body and its nucleus becomes the female pronucleus.<br>Each pronucleus replicates its DNA before they meet, and the first cleavage begins.<br><br><img src=\"u2em01-s34a.png\" style=\"width:100%;max-width:700px;height:auto\">"
+  "<b>Em português</b><br>pronuclei = pró-núcleos<br><br>Each pronucleus replicates its DNA before they meet.<br>Sperm entry raises calcium, which lifts the metaphase II arrest and triggers the zona reaction<br><br><img src=\"u2em01-s34a.png\" style=\"width:100%;max-width:700px;height:auto\">"
  ],
  "clivagem": [
   "Repeated mitoses that divide the zygote into ever smaller <b>blastomeres</b>, without growth inside the zona pellucida, are called {{c1::cleavage}}",
-  "Cell number rises while the embryo's total size stays about the same.<br>The lecture dates the morula at about 72 hours, while AnKing counts day 4 after fertilization.<br><br><img src=\"u2em01-s22a.png\" style=\"width:100%;max-width:700px;height:auto\">"
+  "<b>Em português</b><br>cleavage = clivagem<br><br>Its cell cycle has very short G1 and G2 phases, so cells divide without growing in between.<br>After about 72 hours the blastomeres form a solid morula.<br><br><img src=\"u2em01-s22a.png\" style=\"width:100%;max-width:700px;height:auto\">"
  ],
  "genoma": [
   "During cleavage the embryo first lives on maternal mRNA and proteins stored in the oocyte, and around the {{c1::4- to 8-cell}} stage it starts transcribing its own <b>genes</b>",
   "The stored supplies run out, so from this stage on the embryo must make its own."
  ],
  "blastocele": [
-  "Outer blastomeres pump <b>sodium</b> inward and water follows, opening a fluid cavity, the {{c1::blastocoel}}, that turns the morula into a blastocyst",
-  "Fluid enters through the zona around days 4 to 5.<br><br><img src=\"u2em01-s42a.png\" style=\"width:100%;max-width:700px;height:auto\">"
+  "<b>Outer</b> blastomeres <u>pump sodium</u> inward and water follows by osmosis, opening a fluid cavity, the {{c1::blastocoel}}, that turns the morula into a {{c1::blastocyst}}",
+  "<b>Em português</b><br>blastocoel = blastocele<br>blastocyst = blastocisto<br><br>Fluid enters through the zona around days 4 to 5.<br><br><img src=\"u2em01-s42a.png\" style=\"width:100%;max-width:700px;height:auto\">"
  ],
  "mci-trofo": [
   "In the blastocyst, the {{c1::inner cell mass}} forms the <b>embryo proper</b>, while the {{c1::trophectoderm}} forms the embryonic part of the <b>placenta</b>, though both share one genome",
@@ -88,11 +84,27 @@
   "Primordial follicles wait for years with their oocyte stopped in prophase I.<br>The antral follicle comes next, when the granulosa cells form a fluid-filled antrum under follicle-stimulating hormone (FSH)."
  ],
  "sertoli": [
-  "<b>Sertoli cells</b> nurse the developing sperm inside the seminiferous tubules, and <u>tight junctions</u> between them form the {{c1::blood-testis barrier}}",
-  "Follicle-stimulating hormone (FSH) acts on Sertoli cells to help spermatids mature.<br>Luteinizing hormone (LH) acts on Leydig cells in the interstitium, which make testosterone."
+  "Tight junctions between <b>Sertoli cells</b> leave the <u>spermatogonia</u> in the {{c1::basal}} compartment, apart from the cells in meiosis",
+  "<b>Em português</b><br>basal compartment = compartimento basal<br><br>The blood-testis barrier forms above them, because haploid germ cells appear long after the immune system matures and would be attacked"
  ],
  "morula": [
   "About 72 hours after fertilization, cleavage has made a <b>solid</b> ball of blastomeres, the {{c1::morula}}, before any fluid cavity appears",
   "The fluid cavity that comes next makes it a blastocyst."
+ ],
+ "pgc": [
+  "Gametes come from {{c1::primordial germ cells}}, which first appear outside the embryo in the <b>yolk sac</b> wall and migrate to the genital ridge",
+  "<b>Em português</b><br>primordial germ cells = células germinativas primordiais<br><br>They reach the genital ridge around weeks 5 to 6.<br>In XY embryos the sex-determining region Y (SRY) gene turns them into spermatogonia, and in XX embryos they become oogonia.<br><br><img src=\"u2em01-s2a.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "n-c": [
+  "A primary oocyte in prophase I holds 46 chromosomes and {{c1::92}} <b>chromatids</b>",
+  "Its DNA was replicated in S phase before prophase I, so each chromosome has two sister chromatids.<br>After meiosis I the secondary oocyte has 23 chromosomes and 46 chromatids."
+ ],
+ "zigoto-nc": [
+  "After the first mitotic <b>anaphase</b> of the zygote, each daughter nucleus has 46 chromosomes of {{c1::one}} chromatid each",
+  "At the first metaphase it had 46 chromosomes and 92 chromatids.<br>The sperm nucleus enters with 23 chromosomes and 23 chromatids.<br><br><img src=\"u2em01-s37b.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "um-gameta": [
+  "<b>Oogenesis</b> yields one egg instead of four because both meiotic divisions split the cytoplasm unequally, discarding the extra chromosome sets in {{c1::polar bodies}}",
+  "<b>Em português</b><br>polar bodies = corpúsculos polares<br><br>The egg keeps almost all the cytoplasm to nourish the early embryo.<br>A primary spermatocyte splits its cytoplasm equally, so it yields four sperm."
  ]
 }

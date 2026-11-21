@@ -1,27 +1,27 @@
 {
  "revisor": {
   "papel": "independente",
-  "execucao": "claude-sonnet-gate12-u2em01-20261119-1"
+  "execucao": "conferente-formatacao-em01-2026-11-21T04-06-53"
  },
  "cards": {
   "pgc": {
    "nid": 1795107416860,
-   "sha256": "bac714cdf1433b8c2a812dae73549d6de53029cc7b32f3ca23b27389b4cf9cb7",
+   "sha256": "d34d8fbf233fedd97e0614c573f56d2e3f04ff4cf997bbd3f2d904d9ec65818a",
    "cards": [
     1795107416860
    ],
    "veredito": "aprovado",
-   "analise": "Lacuna de 3 palavras, resposta unica; negrito em yolk sac fora da lacuna e discrimina o local; verso de 2 linhas sem repetir a frente. Figura s2a legivel e focal (PGC e crista genital rotulados), com URL de fonte no rodape.",
+   "analise": "Lacuna de 3 palavras com resposta única; negrito em yolk sac fora da lacuna; Em português presente; SRY por extenso. Figura s2a recortada sem título nem URL, rótulos ~11 px a 390 px, mostra PGC e crista genital.",
    "imagem_vista": true
   },
   "meiose-sexos": {
    "nid": 1795107417105,
-   "sha256": "0b2587cad4b7a27dcdc4182153f706ecb2c45b8a33637ca06f83d0bd576cf5b4",
+   "sha256": "491bf732e5bc3b3aea7e93287d845bf1e1296b407178aac9abece8dcf80b1be5",
    "cards": [
     1795107417105
    ],
    "veredito": "aprovado",
-   "analise": "Lacuna puberty de uma palavra, negrito em fetal life e o contraste que discrimina, fora da lacuna; verso de 2 linhas. Figura s3b legivel, completa (esquema de Larsen), densa mas com os rotulos lidos; fonte bibliografica no rodape.",
+   "analise": "Texto aprovado: prophase I com dica de fase, contraste fetal × puberdade, Em português e verso com o porquê. Figura s3b recortada de novo (1093×580): moldura preta removida nas quatro bordas, nenhum rótulo cortado, rótulos legíveis a 390 px.",
    "imagem_vista": true
   },
   "quatro-um": {
@@ -36,32 +36,32 @@
   },
   "n-c": {
    "nid": 1795107418028,
-   "sha256": "f571796760e2abae1f8e0de06894aafecf02d09f0d425db3511859d85e5d509c",
+   "sha256": "43de76169a3a0dd338d58590613a0bbe35f80bfe2436840f2857bb0750ac917f",
    "cards": [
     1795107418028
    ],
    "veredito": "aprovado",
-   "analise": "Lacuna 92 unica, induzida pela duplicacao do DNA; negrito em chromatids fora da lacuna; verso de 1 linha com o vizinho (oocito secundario); sem figura.",
+   "analise": "Lacuna 92 exige saber que o DNA foi copiado antes da prófase I; negrito em chromatids discrimina; verso explica o porquê e dá o estado após a meiose I.",
    "imagem_vista": false
   },
   "crossing": {
    "nid": 1795107418280,
-   "sha256": "eccffe831d406802dbe27bda8ed4523a845dc5c2d3cb684354f8f995ca9524d2",
+   "sha256": "c706f5c5f177804cfbb8a7be823da0a26413c58b343143e93d8ebbff6534dbc5",
    "cards": [
     1795107418280
    ],
    "veredito": "aprovado",
-   "analise": "Lacuna crossing over de 2 palavras, induzida pelo efeito (novas combinacoes); negrito em homologous chromosomes fora da lacuna; verso de 1 linha. Figura s6b legivel e focal (homologos pareados e fuso), logotipo discreto no canto.",
+   "analise": "Lacuna crossing over com resposta única; negrito em homologous chromosomes fora da lacuna; Em português presente. Figura s6b recortada sem logo, rótulos ~9 px a 390 px, nenhum rótulo cortado no topo.",
    "imagem_vista": true
   },
   "atresia": {
    "nid": 1795107418528,
-   "sha256": "1a3ef68df9a0d331c8cac09cfddaca47470121b90c82dc51edd11752910e4088",
+   "sha256": "46be75e388af4030e69b67853082e5894e0a99a24a2a5f083f4a6c1aab109a15",
    "cards": [
     1795107418528
    ],
    "veredito": "aprovado",
-   "analise": "Lacuna numerica unica; negrito em puberty fora da lacuna; verso de 2 linhas que registra a divergencia entre slide e monitoria e o porque; sem figura.",
+   "analise": "Número 400.000 segue a lâmina (Junqueira ~300 mil, mesma ordem); 7 milhões no meio da gestação bate com o Junqueira; negrito em puberty discrimina o momento; verso curto sem metatexto.",
    "imagem_vista": false
   },
   "imo": {
@@ -90,12 +90,12 @@
   },
   "um-gameta": {
    "nid": 1795107420203,
-   "sha256": "9c17ea55d4a2bb57f24379d736cbf330b3447695dacdc86d56922a71242dcaf8",
+   "sha256": "572f0c6063dfffa354fcb61a3cbaa0d8db7ff6e91fa57d319b6792fd0a2dc205",
    "cards": [
     1795107420203
    ],
    "veredito": "aprovado",
-   "analise": "Lacuna polar bodies de 2 palavras, induzida pela divisao desigual; negrito em oogenesis fora da lacuna; verso de 1 linha com o porque; sem figura.",
+   "analise": "Lacuna polar bodies não sai do texto; negrito em Oogenesis fora da lacuna; bloco Em português (corpúsculos polares) no início do verso; verso explica a divisão igual do espermatócito.",
    "imagem_vista": false
   },
   "corpo-luteo": {
@@ -162,27 +162,23 @@
   },
   "ovulado": {
    "nid": 1795107422778,
-   "sha256": "d51c84ca1dcb714edef890efa4035d54d8dd36cd01433008c84b2c9f7d3e0150",
+   "sha256": "b69266a0fb93d3cda95a0861b298efd29195dd63aea102fc23896a4a2fb1d599",
    "cards": [
     1795107422779
    ],
    "veredito": "aprovado",
-   "analise": "Lacuna secondary oocyte de 2 palavras, com o porque na frente; negrito em ovulation fora da lacuna; verso de 3 linhas dentro do limite, sem repetir a frente; sem figura.",
+   "analise": "Causa saiu da frente; lacuna secondary oocyte exige saber a nomenclatura; sublinhado em not yet an ovum; Em português presente; verso com as duas meioses e os corpúsculos polares.",
    "imagem_vista": false
   },
   "sertoli": {
    "nid": 1795107424753,
-   "sha256": "c093a4f2a90759a3ecabf6274ae614693ef0281bd00eba70198f76f140298dcf",
+   "sha256": "1e88804ffb2194c6a91fd8c153e303a256d77ca239c0628edc6fe8169d76af15",
    "cards": [
     1795107424753
    ],
    "veredito": "aprovado",
-   "analise": "Frente correta (lacuna blood-testis barrier de 2 palavras, negrito no universo, sublinhado em tight junctions). Verso usa FSH e LH sem nome por extenso; corrigido. | 17/11: correção do próprio conferente gravada literalmente no campo vivo e conferida.",
-   "imagem_vista": false,
-   "correcao": {
-    "frente": "<b>Sertoli cells</b> nurse the developing sperm inside the seminiferous tubules, and <u>tight junctions</u> between them form the {{c1::blood-testis barrier}}",
-    "verso": "Follicle-stimulating hormone (FSH) acts on Sertoli cells to help spermatids mature.<br>Luteinizing hormone (LH) acts on Leydig cells in the interstitium, which make testosterone."
-   }
+   "analise": "Lacuna basal com pista nas espermatogônias, fato do Liao p.11 que o AnKing da barreira não cobra; negrito em Sertoli cells, sublinhado na pista; Em português e porquê imunológico no verso.",
+   "imagem_vista": false
   },
   "onde-capacidades": {
    "nid": 1795107425280,
@@ -196,12 +192,12 @@
   },
   "espermiogenese": {
    "nid": 1795107425530,
-   "sha256": "0ed978b3222a3d73134f6110018ab5c40492893e8959b3b56f9dd5f3259944c5",
+   "sha256": "632856f683dace7d950220a7d07d7c58991a1cdb211133ccfdd6b16d2d94e77e",
    "cards": [
     1795107425530
    ],
    "veredito": "aprovado",
-   "analise": "Organizador com 3 lacunas de 1 palavra, um negrito por linha na estrutura-origem (Golgi, Mitochondria, centriole), pistas por funcao; verso de 2 linhas. Figura s17a legivel e focal (espermiogenese e espermatozoide), sem texto cortado.",
+   "analise": "Organizador com 3 lacunas, lacuna em toda linha, negrito no discriminante de cada linha, Em português completo. Figura s17a recortada sem a área vazia, rótulos ~7 px a 390 px, legíveis.",
    "imagem_vista": true
   },
   "cabeca": {
@@ -290,52 +286,52 @@
   },
   "cortical": {
    "nid": 1795107428128,
-   "sha256": "bde87ec1b825e475d3c3a5b5c471fabde2a8d4938b81fee61bd16e9d0db77f72",
+   "sha256": "f50b5aab66f469ca66e469922130f1ea2217c5f691b16728af00592a7c86dce0",
    "cards": [
     1795107428128
    ],
    "veredito": "aprovado",
-   "analise": "Lacuna cortical granules de 2 palavras, negrito em calcium wave fora da lacuna; verso de 2 linhas que explica o bloqueio principal. Figura s29b legivel e focal (membrana alterada do ovocito II), URL no rodape.",
-   "imagem_vista": true
+   "analise": "Lacuna cortical granules com resposta única; negrito em calcium wave fora da lacuna; Em português presente; verso dá o porquê (triploidia) e o papel menor do bloqueio elétrico.",
+   "imagem_vista": false
   },
   "triploide": {
    "nid": 1795107428380,
-   "sha256": "af36cad693393d90b4ce3fee565cd866daa672ef6e3af563e2dba257ede3e257",
+   "sha256": "fdb21033714700535f7e0fb3ad38afc3d3b361865201b0fca237ed836c88278a",
    "cards": [
     1795107428381
    ],
-   "veredito": "aprovado",
-   "analise": "Lacuna 69 numerica unica, com o raciocinio na frente (terceiro conjunto); negrito em Polyspermy e sublinhado em third fora da lacuna; verso de 2 linhas; sem figura.",
+   "veredito": "reprovado",
+   "analise": "Texto vivo: a third chromosome set ... {{triploid}}; a raiz tri- e a conta 2+1 conjuntos entregam a resposta. Mesmo fato já está no verso de cortical. Pendência de Davi: retirar a nota (suspender com etiqueta).",
    "imagem_vista": false
   },
   "pronucleos": {
    "nid": 1795107429009,
-   "sha256": "4fc375a9797d147ad7ab327f2b8aefa17ec72488453deda636a51fec20923fa1",
+   "sha256": "0cdc6511d02a5681e94dc40eaddeaf8b253e78b69f9a19dd57ead9a3de4ebcef",
    "cards": [
     1795107429009
    ],
    "veredito": "aprovado",
-   "analise": "Lacuna pronuclei de 1 palavra, negrito em Sperm entry fora da lacuna; verso de 2 linhas. Figura s34a legivel e focal (pronucleos com N e C), logotipo discreto no canto.",
+   "analise": "Lacuna pronuclei com resposta única; negrito em Sperm entry; Em português presente. Figura s34a recortada sem logo, caixas legíveis a 390 px (~8 px), nenhum rótulo cortado no topo (bordas das caixas inteiras).",
    "imagem_vista": true
   },
   "zigoto-nc": {
    "nid": 1795107429254,
-   "sha256": "a60c49efc7fcd1979d80522be0e923718d67247cc3c6fee5d45e84864f34a137",
+   "sha256": "0f4f80b4572af0e387bf49deb88b8cbd0b08a389fd9699f105cbea69097783bc",
    "cards": [
     1795107429254
    ],
    "veredito": "aprovado",
-   "analise": "Lacuna numerica unica, justificada na frente (cromatides separadas); negrito em sister chromatids fora da lacuna; verso de 2 linhas com o antes. Figura s37b legivel e focal (telofase com N=46 e C=46), logotipo discreto.",
+   "analise": "Lacuna one cobra a contagem N/C pedida pela aula; negrito em anaphase discrimina; verso com metáfase e núcleo do espermatozoide. Figura s37b recortada sem logo, caixa Zigoto inteira no topo, legível a 390 px.",
    "imagem_vista": true
   },
   "clivagem": {
    "nid": 1795107429503,
-   "sha256": "d1ec1b5c95344827c4d3aa14c0dc4d309d9e33e7f9cc81cde5312297f6ee5016",
+   "sha256": "0d9d218c140f18e58e86b4fb159ab17df70286afb3de016ce5e160157f437c1b",
    "cards": [
     1795107429503
    ],
    "veredito": "aprovado",
-   "analise": "Lacuna cleavage de 1 palavra descrita pelo processo; negrito em blastomeres fora da lacuna; verso de 3 linhas no limite, sem repetir a frente. Figura s22a e fotografia real de 2 blastomeros, legivel e focal, com marca de tempo 00:00:00 no canto inferior (pequena).",
+   "analise": "Lacuna cleavage; negrito em blastomeres; Em português presente; verso dá o porquê (G1 e G2 curtos) e a mórula sem a contradição de dias. Figura s22a sem carimbo de tempo, embrião de 2 células focal.",
    "imagem_vista": true
   },
   "ciclo-clivagem": {
@@ -378,12 +374,12 @@
   },
   "blastocele": {
    "nid": 1795107430878,
-   "sha256": "2c271d714f779282f4d7d8e7318a6aba9ab4d3e02494b9bef66d1236fd447b8b",
+   "sha256": "dc036a2a73b8cdc0d8e52ac52d7ecc0ff37db3b626b384debcc1ed43026f1c8c",
    "cards": [
     1795107430878
    ],
    "veredito": "aprovado",
-   "analise": "Lacuna blastocoel de 1 palavra, mecanismo (bomba de sodio e agua) na frente; negrito em sodium fora da lacuna; verso de 1 linha. Figura s42a legivel no painel direito (Na, H2O, tight junction), mas o painel esquerdo tem texto cortado (The mas..., becor...); sugerida revisao do recorte.",
+   "analise": "Duas lacunas c1+c1 (blastocoel, blastocyst) sem raiz entregue; causa sublinhada em pump sodium; negrito em Outer; Em português das duas. Figura s42a legível a 390 px, rótulos ~7 px.",
    "imagem_vista": true
   },
   "compactacao": {
@@ -415,6 +411,86 @@
    "veredito": "aprovado",
    "analise": "Lacuna zona pellucida de 2 palavras, negrito em hatch e sublinhado em anti-adhesive fora da lacuna; verso de 2 linhas. Figura s44a legivel (blastocisto com zona e endometrio), cenario amplo e com marca d agua tenue no canto inferior direito.",
    "imagem_vista": true
+  },
+  "rp-homologos": {
+   "nid": 1795244675790,
+   "sha256": "1583b0ee46a4576bb343d49c99a0d7cafbf732d8b82da0a16527e6786ebd519e",
+   "cards": [
+    1795244675790
+   ],
+   "veredito": "aprovado",
+   "analise": "Duas lacunas no mesmo índice, cada uma com resposta única; negrito em I e II; Em português; verso diz a divisão reducional; 31 palavras.",
+   "imagem_vista": false
+  },
+  "rp-coesina-idade": {
+   "nid": 1795244676389,
+   "sha256": "8172c4a26a41182ea92dd71b810a647a183ed49ad543f9160d04abee6d9c4b4c",
+   "cards": [
+    1795244676389
+   ],
+   "veredito": "aprovado",
+   "analise": "Fato do Alberts (erros da meiose I sobem com a idade materna); lacuna meiosis I não sai do texto; negrito e sublinhado fora da lacuna; Em português; 37 palavras.",
+   "imagem_vista": false
+  },
+  "rp-antro": {
+   "nid": 1795244676990,
+   "sha256": "d96f536714f238739af26362ba701ebecf224fcb6d77894a74cf8aa5f8917868",
+   "cards": [
+    1795244676991
+   ],
+   "veredito": "aprovado",
+   "analise": "FSH por extenso; lacuna antrum única; sublinhado em fluid collects; Em português; verso com a origem do líquido e o crescimento pré-ovulatório; 36 palavras.",
+   "imagem_vista": false
+  },
+  "rp-progesterona": {
+   "nid": 1795244679739,
+   "sha256": "fe7cfd217e318feda83eab6581e143714f5b96d628dc766eac0c63f3561177fb",
+   "cards": [
+    1795244679739
+   ],
+   "veredito": "aprovado",
+   "analise": "Dica hormone sem entregar; sublinhado em attracts, negrito em capacitated; Em português; verso com o porquê da capacitação (Liao p.17); 30 palavras.",
+   "imagem_vista": false
+  },
+  "rp-zona-reacao": {
+   "nid": 1795244680040,
+   "sha256": "70f5ac38e290192a113954f1e9172cb37440cfd04fd8490c05affbd7e8cd6772",
+   "cards": [
+    1795244680040
+   ],
+   "veredito": "aprovado",
+   "analise": "Organizador de 2 lacunas, pistas de 2 palavras sem sinônimo da resposta; título em negrito, pistas sublinhadas; Em português; verso com ZP3 e ZP2.",
+   "imagem_vista": false
+  },
+  "rp-centriolo": {
+   "nid": 1795244680340,
+   "sha256": "80deab50e2c036e702b627bc19c9c51b427c59a9640971464e2b6d7c388ac5aa",
+   "cards": [
+    1795244680340
+   ],
+   "veredito": "aprovado",
+   "analise": "Causa falsa removida; dica organelle; sublinhado na degradação das mitocôndrias, negrito em mother; Em português; verso com a duplicação para o fuso (Liao p.23); 37 palavras.",
+   "imagem_vista": false
+  },
+  "rp-zp-blastomeros": {
+   "nid": 1795244680640,
+   "sha256": "03faf828644e8723360ad68d0a63aceac8770493fbff9863ae82d70f565a06e2",
+   "cards": [
+    1795244680640
+   ],
+   "veredito": "aprovado",
+   "analise": "Dica que entregava saiu; lacuna zona pellucida; sublinhado em junctions, negrito em blastomeres; Em português; verso com E-caderina na compactação, sem repetir eclosao; 27 palavras.",
+   "imagem_vista": false
+  },
+  "rp-juncoes": {
+   "nid": 1795244681310,
+   "sha256": "40e1d22ffbab7c7d8d80d569c5eebb41a649c8542031047368824fe9a4551cda",
+   "cards": [
+    1795244681310
+   ],
+   "veredito": "aprovado",
+   "analise": "Pista de função exclui adherens; sublinhado em outer, negrito em inner; Em português sem cognato na frente; verso com conexinas, sem repetir compactacao; 42 palavras.",
+   "imagem_vista": false
   }
  }
 }

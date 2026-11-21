@@ -44,9 +44,11 @@ CARDS = [
  au('crossing', 'In prophase I, paired <b>homologous chromosomes</b> exchange segments by {{c1::crossing over}}, so each gamete carries new combinations of alleles',
     'A-aula', A_, 'recombinação na prófase I', 6, "lâmina 6; resumo p. 2-3",
     extra='Meiosis I then separates the homologs, and meiosis II the sister chromatids.', itens=['L6', 'L9', 'M28', 'L15'], lacuna=LAC_),
- ak('preso-profase', 1462984508078, 'V-hy', A_, 'ovócito I parado em prófase I', 7, "lâmina 7", itens=['L7']),
+ ak('preso-profase', 1462984508078, 'V-hy', A_, 'ovócito I parado em prófase I', 7, "lâmina 7", itens=['L7'],
+    fields_override={'Extra': 'Strictly, the LH surge, about a day before ovulation, restarts meiosis I'}),
  # B2 — ovogênese, folículo
- ak('ovulacao-meiose1', 1462984460832, 'A-aula', A_, 'ovulação: ovócito I completa a meiose I', 8, "lâmina 8; monitoria p. 2-3", itens=['L8', 'M3']),
+ ak('ovulacao-meiose1', 1462984460832, 'A-aula', A_, 'ovulação: ovócito I completa a meiose I', 8, "lâmina 8; monitoria p. 2-3", itens=['L8', 'M3'],
+    fields_override={'Extra': 'Strictly, the LH surge, about a day before ovulation, restarts meiosis I'}),
  au('lh', 'The mid-cycle surge of {{c1::luteinizing hormone}} acting on the <b>dominant follicle</b> makes the primary oocyte finish meiosis I and advance to metaphase II',
     'V-prova', A_, 'LH retoma a meiose', 8, "lâmina 8; P4 composta p. 5; Liao p. 7",
     extra='The same surge drives ovulation through collagenase and prostaglandins.', itens=['M13', 'L8', 'M19'], lacuna=LAC_),
@@ -152,6 +154,47 @@ CARDS = [
     'A-aula', A_, 'ciclo celular da clivagem', 39, "lâminas 39-40; P4 histologia p. 11 (falta do Revisor Mestre)", extra='A somatic cell grows in G1 and G2 before dividing; cleavage cells do not.', itens=['M12', 'M26'], lacuna=LAC_),
  au('morula', 'About 72 hours after fertilization, cleavage has made a {{c1::solid}} ball of blastomeres, the <b>morula</b>, before any fluid cavity appears',
     'R-detalhe', A_, 'mórula', 40, "lâmina 40 (falta do Revisor Mestre)", extra='The fluid cavity that comes next makes it a blastocyst.', itens=['L40'], lacuna=LAC_),
+ # 21/11 — revisão profunda (F-20261120-CLAUDE-11): faltas da auditoria, AnKing primeiro
+ ak('rp-mitose-oogonia', 1462984387058, 'R-detalhe', A_, 'oogônias por mitose até a semana 20', 4, "lâmina 4 (revisão profunda 21/11)", itens=['L4']),
+ ak('rp-reduz-meiose1', 1462935652670, 'A-aula', A_, 'haploide após a meiose I', 9, "lâmina 9; resumo p. 2-3 (revisão profunda 21/11)", itens=['L9', 'M28'],
+    fields_override={'Text': '<div>After which stage of <b>spermatogenesis</b> does the diploid cell become <b>haploid</b>?</div><br><div>{{c1::Meiosis I::stage}}</div>', 'Extra': 'It is the step from primary to secondary spermatocyte.<br><br><img src="ef023d8d2c6448c2fb9c2b9737b310ef.webp" style="width:100%;max-width:700px;height:auto">'}),
+ au('rp-homologos', 'In meiosis <b>I</b> the {{c1::homologous chromosomes}} move apart, but in meiosis <b>II</b> it is the {{c1::sister chromatids}} that move apart',
+    'A-aula', A_, 'meiose I × II', 9, "lâmina 9; resumo p. 2-3 (revisão profunda 21/11)",
+    extra='<b>Em português</b><br>homologous chromosomes = cromossomos homólogos<br>sister chromatids = cromátides-irmãs<br><br>Meiosis I is the reductional division, 46 chromosomes become 23', itens=['L9', 'M28'], lacuna=LAC_),
+ ak('rp-nao-disjuncao', 1463526446923, 'A-aula', A_, 'não-disjunção meiótica e aneuploidia', 9, "F16 p. 13 (revisão profunda 21/11)", itens=['RP1']),
+ sh(1794544527791, 'azul', A_, 'coesina une as cromátides', 9, "F16 p. 14 (NEBLI; revisão profunda 21/11)", itens=['RP1']),
+ sh(1794544521742, 'azul', A_, 'separase corta a coesina', 9, "F16 p. 14 (NEBLI; revisão profunda 21/11)", itens=['RP1']),
+ au('rp-coesina-idade', 'Because <b>human oocytes</b> stay arrested for decades, segregation errors rise greatly with <u>maternal age</u>, mostly in {{c1::meiosis I}}',
+    'A-aula', A_, 'coesina, idade materna e não-disjunção', 9, "F16 p. 14-15; Alberts p. 1045 (revisão profunda 21/11)",
+    extra='<b>Em português</b><br>meiosis I = meiose I<br><br>When homologs fail to separate, the egg gets an extra or a missing chromosome, as in most trisomy 21', itens=['RP1'], lacuna=LAC_),
+ ak('rp-primordiais-cortex', 1462984331349, 'R-detalhe', A_, 'folículos primordiais no córtex', 12, "exercícios Q3; Junqueira p. 449 (revisão profunda 21/11)", itens=['L12', 'M11']),
+ au('rp-antro', 'Under follicle-stimulating hormone (<b>FSH</b>), <u>fluid collects</u> between granulosa cells and merges into one cavity, the {{c1::antrum}}',
+    'R-detalhe', A_, 'antro folicular', 12, "lâmina 12; Liao p. 5-7 (revisão profunda 21/11)",
+    extra='<b>Em português</b><br>antrum = antro<br><br>The fluid is a filtrate of the ovarian interstitial fluid.<br>The antrum\'s growth makes the follicle swell before ovulation', itens=['L12', 'M19'], lacuna=LAC_),
+ ak('rp-espermatogonia', 1462935407964, 'A-aula', A_, 'espermatogônias mantêm o pool', 15, "lâmina 15; Junqueira p. 435-436 (revisão profunda 21/11)", itens=['L15'],
+    fields_override={'Text': '<div><div>{{c1::Spermatogonia}} keep the <b>stem-cell pool</b> and produce <b>primary spermatocytes</b></div></div>'}),
+ ak('rp-barreira-autoimune', 1462935441365, 'A-aula', A_, 'barreira hematotesticular contra o ataque imune', 15, "Junqueira p. 441 (revisão profunda 21/11)", itens=['RP4', 'M21']),
+ ak('rp-fsh-sertoli', 1462981823546, 'A-aula', A_, 'FSH age na Sertoli', 15, "Liao p. 11 (revisão profunda 21/11)", itens=['M21']),
+ ak('rp-lh-leydig', 1462981835488, 'A-aula', A_, 'LH age na Leydig', 15, "Liao p. 11 (revisão profunda 21/11)", itens=['M21']),
+ ak('rp-sertoli-granulosa', 1462935465969, 'R-detalhe', A_, 'Sertoli homóloga da granulosa', 15, "Liao p. 10-13 (revisão profunda 21/11)", itens=['M21']),
+ ak('rp-ovocito-24h', 1462995824386, 'R-detalhe', A_, 'fecundação até um dia após a ovulação', 24, "Junqueira p. 458 (revisão profunda 21/11)", itens=['M22']),
+ au('rp-progesterona', 'In the tube, {{c1::progesterone::hormone}} released near the oocyte <u>attracts</u> <b>capacitated</b> sperm',
+    'R-detalhe', A_, 'quimiotaxia por progesterona', 24, "P4 composta p. 13; Liao p. 17 (revisão profunda 21/11)",
+    extra='<b>Em português</b><br>progesterone = progesterona<br><br>Capacitation makes sperm hyperactive and able to sense the hormone, so only capacitated sperm are guided to the oocyte', itens=['RP3', 'M17'], lacuna=LAC_),
+ au('rp-zona-reacao', ORG('<b>Polyspermy block</b> after fusion:<br><br><u>Granules exocytosed</u>: {{c1::cortical}} reaction<br><u>Glycoproteins altered</u>: {{c1::zona}} reaction'),
+    'A-aula', A_, 'reação cortical × reação de zona', 29, "lâminas 29-30; F21 (revisão profunda 21/11)",
+    extra='<b>Em português</b><br>cortical reaction = reação cortical<br>zona reaction = reação de zona<br><br>ZP3 is modified and ZP2 is cut, so no other sperm can bind', itens=['L29', 'L30', 'M7', 'RP5'], organizador=True, lacuna=LAC_),
+ sh(1794544526044, 'azul', A_, 'MPF e retomada da meiose', 31, "lâmina 31 (NEBLI; revisão profunda 21/11)", itens=['L31']),
+ au('rp-centriolo', 'Of the sperm, the oocyte keeps only the nucleus and the {{c1::centriole::organelle}}, while sperm <u>mitochondria are degraded</u>, so mitochondrial DNA comes from the <b>mother</b>',
+    'R-detalhe', A_, 'centríolo do espermatozoide', 32, "Liao p. 21 (revisão profunda 21/11)",
+    extra='<b>Em português</b><br>centriole = centríolo<br><br>It is duplicated to form the spindle poles of the zygote\'s first mitosis', itens=['M24'], lacuna=LAC_),
+ ak('rp-blastocisto-d5', 1405189436675, 'R-detalhe', A_, 'blastocisto no dia 5', 41, "lâmina 41 (revisão profunda 21/11)", itens=['L41']),
+ au('rp-juncoes', 'After compaction, <u>outer</u> cells sealed by tight junctions form the placenta, while <b>inner</b> cells, which pass small signals straight to each other through {{c1::gap junctions}}, form the embryo',
+    'A-aula', A_, 'junções e destino celular', 43, "lâmina 43; P4 composta p. 12 (revisão profunda 21/11)",
+    extra='<b>Em português</b><br>gap junctions = junções comunicantes<br><br>Each gap junction is a channel of connexins joining the cytoplasm of two cells', itens=['L43', 'M16'], lacuna=LAC_),
+ au('rp-zp-blastomeros', 'Before <u>junctions</u> form, the <b>blastomeres</b> stay together because the {{c1::zona pellucida}} encloses them',
+    'R-detalhe', A_, 'zona pelúcida une os blastômeros', 40, "F20 ponto 4; Liao p. 31 (revisão profunda 21/11)",
+    extra='<b>Em português</b><br>zona pellucida = zona pelúcida<br><br>E-cadherin adhesion and tight junctions appear only at compaction, around the 8-cell stage', itens=['RP2', 'M10'], lacuna=LAC_),
 ]
 
 for _k, (_f, _v) in _json.loads((HERE / "etapas" / "correcoes-revisor.json").read_text()).items():  # correções do revisor único, texto pronto
@@ -161,6 +204,7 @@ for _k, (_f, _v) in _json.loads((HERE / "etapas" / "correcoes-revisor.json").rea
 finalizar(CARDS, HERE, BUSCA)
 
 # sem figura repetida: cada figura do acervo num card só (preenchido após o build, se houver repetição)
+REESCRITA_MOTIVOS_RP = {'rp-reduz-meiose1': {'Text': 'lacuna reduzida a Meiosis I, a etapa fica visível fora dela (revisão profunda 21/11)'}, 'rp-espermatogonia': {'Text': 'germ pool virou stem-cell pool, que soletrava a resposta (revisão profunda 21/11)'}, 'preso-profase': {'Extra': 'linha NEBLI: o pico de LH retoma a meiose I (revisão profunda 21/11)'}, 'ovulacao-meiose1': {'Extra': 'linha NEBLI: o pico de LH retoma a meiose I (revisão profunda 21/11)'}}
 STRIP_IMG = {"preso-profase": ["6456fe4c5091adf4a8b14fc210770b16.webp"], "ovulacao-meiose1": ["6456fe4c5091adf4a8b14fc210770b16.webp"], "metafase-ii": ["6456fe4c5091adf4a8b14fc210770b16.webp"], "meiose-ii-fim": ["6456fe4c5091adf4a8b14fc210770b16.webp"], "esperm-2": ["ef023d8d2c6448c2fb9c2b9737b310ef.webp"], "esperm-3": ["ef023d8d2c6448c2fb9c2b9737b310ef.webp"], "esperm-4": ["ef023d8d2c6448c2fb9c2b9737b310ef.webp"], "graaf": ["7124c9abaecbca8b6deab8b5da1df88f.webp"], "primordial-primario": ["7124c9abaecbca8b6deab8b5da1df88f.webp"]}
 for c in CARDS:
     if c["kind"] == "autoral" and not c.get("busca"):
@@ -170,8 +214,10 @@ REESCRITA_MOTIVOS = {c["key"]: {"Extra": "créditos de imagem tirados do fim, la
                      for c in CARDS if c["kind"] == "text"}
 _SH = {"Text": "nota NEBLI viva de outra aula; esta corrida não a altera", "Extra": "nota NEBLI viva de outra aula; esta corrida não a altera"}
 REESCRITA_MOTIVOS.update({c["key"]: dict(_SH) for c in CARDS if c["kind"] == "compartilhado"})
+for _k, _v in REESCRITA_MOTIVOS_RP.items():
+    REESCRITA_MOTIVOS[_k] = {**REESCRITA_MOTIVOS.get(_k, {}), **_v}
 VERSO = {}
-DUPLICACAO = {"dominante": "ganho: um só folículo domina e rompe na ovulação; preso-profase cobra a parada do ovócito por anos"}
+DUPLICACAO = {"rp-coesina-idade": "ganho: erros de segregação crescem com a idade materna, sobretudo na meiose I; rp-reduz-meiose1 cobra a etapa em que a célula vira haploide", "zigoto-nc": "ganho: uma cromátide por cromossomo depois da anáfase do zigoto; rp-ovocito-24h cobra um dia de vida do ovócito, outro fato com a mesma palavra", "rp-juncoes": "ganho: junções comunicantes nas células internas após a compactação; granulosa-zp cobra a nutrição do ovócito pela granulosa", "eclosao": "ganho: a eclosão para implantar e a superfície antiadesiva; rp-zp-blastomeros cobra a zona segurando os blastômeros", "dominante": "ganho: um só folículo domina e rompe na ovulação; preso-profase cobra a parada do ovócito por anos"}
 for _k, _v in DUPLICACAO.items():
     next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v
 IMAGENS_VISTAS = {"u2em01-s2a.png": "lâmina 3: embrião de 4 semanas com PGC no saco vitelino e crista genital", "u2em01-s22a.png": "lâmina 49: embrião humano in vitro com 2 blastômeros dentro da zona pelúcida", "u2em01-s6b.png": "lâmina 12: ovócito I em prófase I com homólogos pareados e recombinados", "u2em01-s10b.png": "lâmina 21: folículo com tecas externa e interna, antro, corona radiata, zona pelúcida e cumulus", "u2em01-s15a.png": "lâmina 32: testículo com túbulos seminíferos", "u2em01-s17a.png": "lâmina 36: etapas da espermiogênese (acrossomo, peça intermediária, flagelo)", "u2em01-s18c.png": "lâmina 39: cabeça do espermatozoide com as três membranas, marcas do slide apagadas", "u2em01-s24b.png": "lâmina 53: espermatozoide atravessando a corona radiata", "u2em01-s25b.png": "lâmina 55: primeiro contato com a zona pelúcida e receptor para ZP3", "u2em01-s27b-direita.png": "lâmina 59 (metade direita): receptor para ZP2 na membrana acrossomal interna", "u2em01-s28b.png": "lâmina 61: fusão das membranas dos dois gametas", "u2em01-s34a.png": "lâmina 72: pró-núcleos feminino e masculino com cromossomos duplicados", "u2em01-s37b.png": "lâmina 79: zigoto na telófase da 1ª clivagem", "u2em01-s42a.png": "lâmina 88: formação da blastocele com bombas de sódio", "u2em01-s44a.png": "lâmina 92: eclosão do blastocisto da zona pelúcida", "u2em01-s3b.png": "lâmina 6: meiose masculina × feminina, ovócitos parados em diplóteno até a puberdade", "u2em01-s11b.png": "lâmina 23: ovócito II com zona pelúcida, espaço perivitelino, grânulos corticais e corona radiata", "u2em01-s18b.png": "lâmina 39: cabeça do espermatozoide com membrana plasmática e membranas externa e interna do acrossomo", "u2em01-s27b.png": "lâmina 59: reação acrossômica e interação de ZP2 com o receptor", "u2em01-s29b.png": "lâmina 63: bloqueios à polispermia, membrana do ovócito alterada", "u2em01-s43b.png": "lâmina 91: compactação com junções reforçadas antes da cavitação", "u2em01-s44b.png": "lâmina 93: blastocisto com massa celular interna, blastocele, trofoectoderme e zona pelúcida"}
