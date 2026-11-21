@@ -10,6 +10,8 @@ MSP4211, 1º ano, primeiro semestre de 2026. Cinco casos (um por módulo), cada 
 
 ## 2. Forma do deck de cada caso (ordem do deck = ordem destas camadas)
 
+**Prioridade (Davi, 21/11, F-20261121-CLAUDE-01):** “o mais importante é dar uma visão geral do mecanismo, não ficar focando em detalhes, por isso cards comparativos são também essenciais. comparar ICC e IC não congestiva, por exemplo”. Cada eixo de diferenciação da §4 tem pelo menos um card comparativo (§T3, os dois lados na mesma frente); na varredura do AnKing, número, tempo de marcador ou detalhe de Step que não serve ao mecanismo do caso fica fora, mesmo HY.
+
 1. **O caso como linha do tempo** (poucos cards): o que veio primeiro, o que causou o quê, por que piorou, por que melhorou.
 2. **Fisiopatologia como cadeia**: da agressão inicial à falência do órgão e ao que ela faz nos outros sistemas; cada elo com o porquê na frente (T1/T2).
 3. **Achado → mecanismo**: cada sinal, sintoma e exame do paciente vira “por que isso aparece” (B3, asterixis, Kussmaul, edema, gasometria, creatinina, GASA, potássio…).
