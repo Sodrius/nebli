@@ -270,6 +270,14 @@ for c in CARDS:
     if c["key"] in OV:
         c["fields_override"] = OV[c["key"]]
         c.pop("extra_add", None)
+# ──────────────── parecer do revisor único (21/11): correções coladas e faltas da completude ────────────────
+_RA = _json.loads((HERE / "revisor-aplicado.json").read_text())
+for c in CARDS:
+    if c["key"] in _RA["fix"]:
+        c["text"], c["extra"] = _RA["fix"][c["key"]]["text"], _RA["fix"][c["key"]]["extra"]
+for n in _RA["new"]:
+    CARDS.append(au(n["key"], n["text"], n["cod"], n["bloco"], n["alvo"], n["slide"], "falta apontada pelo revisor único: " + n["alvo"],
+                    extra=n["extra"], itens=n["itens"], lacuna=L("o revisor achou o item sem card que explique; o acervo só nomeia o achado")))
 REESCRITA_MOTIVOS = _json.loads((HERE / "reescrita-motivos.json").read_text()) if (HERE / "reescrita-motivos.json").exists() else {}
 
 finalizar(CARDS, HERE, BUSCA)
@@ -295,6 +303,6 @@ IMAGENS_VISTAS = {
  "dic02-miocardiopatia-dilatada.png": "coração com cavidades dilatadas",
 }
 REVISAO = {}
-ESCOPO = {"objetivo": "insuficiência cardíaca como doença inteira, do infarto à congestão biventricular", "centrais": [["núcleo do caso: falha da bomba, congestão por lado, formas de apresentação e os achados do paciente", "enchimento-alto", "compensacoes", "sraa-piora", "sarcomeros", "ak-1471811875076", "dor-infarto", "caso-linha-tempo", "ruptura-trombo", "gasometrias", "estase-figura", "transudato-exsudato", "edema-sacral", "fe-40", "congestao-por-lado", "perfis", "quente-umido", "nyha", "hipertrofia-concentrica", "ak-1471289939766", "ak-1471294040253", "sal-agua", "pressao-venosa", "supra-st", "plato-starling"]],
+ESCOPO = {"objetivo": "insuficiência cardíaca como doença inteira, do infarto à congestão biventricular", "centrais": [["núcleo do caso: falha da bomba, congestão por lado, formas de apresentação e os achados do paciente", "hipertensao-endotelio", "troponina-c", "shunt-edema", "troponina-2026", "enchimento-alto", "compensacoes", "sraa-piora", "sarcomeros", "ak-1471811875076", "dor-infarto", "caso-linha-tempo", "ruptura-trombo", "gasometrias", "estase-figura", "transudato-exsudato", "edema-sacral", "fe-40", "congestao-por-lado", "perfis", "quente-umido", "nyha", "hipertrofia-concentrica", "ak-1471289939766", "ak-1471294040253", "sal-agua", "pressao-venosa", "supra-st", "plato-starling"]],
           "exemplos": ["B1"], "outras_aulas": ["UC03 23 Edema", "UC03 09 Lesão celular", "UC02 Histologia 07 Muscular"]}
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))
