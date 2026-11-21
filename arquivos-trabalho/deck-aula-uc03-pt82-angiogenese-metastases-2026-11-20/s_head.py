@@ -29,9 +29,9 @@ LESSON = "2026-uc03-patologia-82-angiogenese-metastases"
 DECK = "NEBLI::UC03::P4::Patologia::82 Angiogênese e metástases"
 CRITERIOS = "MEMORY + MODELOS-AUTORAL (Partes A-G) + GUIA-4 + pipeline v20, 20/11/2026"
 MEDIA = {n: f"img/{n}" for n in (
- "pt82-normal-x-tumor.png", "pt82-cd34.png", "pt82-equilibrio.png", "pt82-vegf-inicial.png",
- "pt82-leito-anormal.png", "pt82-normalizacao.png", "pt82-bevacizumabe.png", "pt82-necrose-pos.png",
- "pt82-cascata.png", "pt82-invasao-esquema.png", "pt82-homing.png", "pt82-angiostatina.png")}
+ "pt82-normal-x-tumor.png", "pt82-cd34.png", "pt82-balanca-inclinada.png", "pt82-vegf-ciclo.png",
+ "pt82-leito-anormal.png", "pt82-pericitos.png", "pt82-neutralizacao-vegf.png", "pt82-necrose-cavitacao.png",
+ "pt82-cascata.png", "pt82-dose-normaliza.png", "pt82-sitios.png", "pt82-angiostatina.png")}
 BUSCA = ("Três caminhos (20/11/2026): seções de recurso do AnKing (5 seções do tema, decisão card a card em busca/varredura-anking.json); "
          "palavra-chave em AnKing e Referências Externas; cruzamento com as notas NEBLI vivas, em especial a UC02 Histologia 05, "
          "cujos cards de metástase entram associados a este deck por decisão de Davi em 20/11 (F-20261120-CLAUDE-03). ")

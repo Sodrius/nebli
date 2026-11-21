@@ -23,12 +23,7 @@ for _k, _v in DUPLICACAO.items():
 IMAGENS_VISTAS = {}
 REVISAO = {}
 ESCOPO = {"objetivo": "entender como o tumor resolve nutrir-se, pela angiogênese, e sair do lugar, pela invasão e metástase",
-          "centrais": [["núcleo da aula: a angiogênese obrigatória e a cascata da invasão à metástase",
-                        "limite-2mm", "mesma-maquinaria", "arquitetura-do-vaso", "saldo-pro-anti", "inibidores-endogenos",
-                        "vegf-evento-inicial", "vaso-nasce-imaturo", "leito-defeituoso", "vaso-ruim-ajuda",
-                        "nao-destruir-o-vaso", "porque-invadir", "ressecabilidade", "invasao-x-metastase",
-                        "duas-mutacoes-invadir", "caderina-e-polaridade", "etapas-invasao", "metastase-ineficiente",
-                        "vias-de-disseminacao", "sitios-preferenciais", "homing-territorio", "assinatura-metastatica", "perfil-invasao-prova", "bevacizumabe-mecanismo", "vias-de-disseminacao"]],
+          "centrais": [["núcleo da aula: a angiogênese obrigatória e a cascata da invasão à metástase", 'limite-2mm', 'mesma-maquinaria', 'arquitetura-do-vaso', 'saldo-pro-anti', 'vegf-evento-inicial', 'vaso-nasce-imaturo', 'leito-defeituoso', 'vaso-ruim-ajuda', 'nao-destruir-o-vaso', 'porque-invadir', 'ressecabilidade', 'duas-mutacoes-invadir', 'caderina-e-polaridade', 'etapas-invasao', 'metastase-ineficiente', 'sitios-preferenciais', 'homing-territorio', 'quimiocina-cxcr4', 'assinatura-metastatica', 'perfil-invasao-prova', 'mmp2-colageno-iv']],
           "exemplos": ["L14", "F3p34"],
           "outras_aulas": ["imunologia dos tumores (81)", "terapia pelo perfil molecular (76)", "carcinogênese sequencial (79)"]}
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))
