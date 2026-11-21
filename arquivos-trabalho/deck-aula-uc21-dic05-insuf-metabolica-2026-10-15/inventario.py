@@ -27,3 +27,29 @@ CAPITULO = [("Relatório do grupo 11 (Davi)", [("r1", "Secreção de insulina", 
 EXERCICIOS = [("Perguntas oficiais do caso (12)", [("q1", "1: DM", S(1791054010222)), ("q2", "2: insulina", "c-anabolica"), ("q3", "3: tipo", "a-caso"), ("q4", "4: transportadores", "d-km"), ("q5", "5: Kussmaul", "e-gasometria"),
    ("q6", "6: água e eletrólitos", "e-k-total"), ("q7", "7: DM2", S(1791054012447)), ("q8", "8: autoimunidade e infecção", "e-desencadeantes"), ("q9", "9: complicações", "g-vias"), ("q10", "10: MCP", "g-adesao"),
    ("q11", "11: não farmacológico", "g-exercicio"), ("q12", "12: ética", "g-etica")])]
+
+
+# Análise do deck-prova 2026-11-21: itens cujo card saiu desta aula passam a exclusão com o motivo.
+_RETIRADOS = {"sh-1791054007644": "reforma-caso05-21-11"}
+def _remap(dest):
+    ds = [dest] if isinstance(dest, str) else list(dest)
+    if any(isinstance(d, str) and d.startswith('EXC') for d in ds): return dest
+    keep = [d for d in ds if d not in _RETIRADOS]
+    if keep: return keep[0] if isinstance(dest, str) else keep
+    return 'EXC: ' + 'tirado na análise do deck-prova (' + _RETIRADOS[ds[0]] + '): além do nível de ciclo básico desta aula ou repetido em outra aula'
+SLIDES = [(n, t, tit, [(i, x, _remap(d)) for i, x, d in items]) for n, t, tit, items in SLIDES]
+CAPITULO = [(t, [(i, x, _remap(d)) for i, x, d in items]) for t, items in globals().get('CAPITULO', [])]
+EXERCICIOS = [(t, [(i, x, _remap(d)) for i, x, d in items]) for t, items in globals().get('EXERCICIOS', [])]
+
+
+# Análise do deck-prova 2026-11-21: itens cujo card saiu desta aula passam a exclusão com o motivo.
+_RETIRADOS = {"sh-1791054007769": "reforma-caso05-21-11", "sh-1791054007900": "reforma-caso05-21-11", "sh-1791054008272": "reforma-caso05-21-11", "sh-1791054008544": "reforma-caso05-21-11", "sh-1791054009172": "reforma-caso05-21-11", "sh-1791054010997": "reforma-caso05-21-11", "sh-1791054012596": "reforma-caso05-21-11", "sh-1791054012847": "reforma-caso05-21-11", "sh-1791054016847": "reforma-caso05-21-11", "sh-1791054017972": "reforma-caso05-21-11", "sh-1791054018897": "reforma-caso05-21-11", "sh-1791729323438": "reforma-caso05-21-11"}
+def _remap(dest):
+    ds = [dest] if isinstance(dest, str) else list(dest)
+    if any(isinstance(d, str) and d.startswith('EXC') for d in ds): return dest
+    keep = [d for d in ds if d not in _RETIRADOS]
+    if keep: return keep[0] if isinstance(dest, str) else keep
+    return 'EXC: ' + 'tirado na análise do deck-prova (' + _RETIRADOS[ds[0]] + '): além do nível de ciclo básico desta aula ou repetido em outra aula'
+SLIDES = [(n, t, tit, [(i, x, _remap(d)) for i, x, d in items]) for n, t, tit, items in SLIDES]
+CAPITULO = [(t, [(i, x, _remap(d)) for i, x, d in items]) for t, items in globals().get('CAPITULO', [])]
+EXERCICIOS = [(t, [(i, x, _remap(d)) for i, x, d in items]) for t, items in globals().get('EXERCICIOS', [])]

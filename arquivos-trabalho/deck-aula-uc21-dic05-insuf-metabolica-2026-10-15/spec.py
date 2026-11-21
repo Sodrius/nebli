@@ -171,3 +171,28 @@ ESCOPO = {
 }
 import re as _re
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))
+
+
+# Análise do deck-prova 2026-11-21 (F-20261013-CLAUDE-03): cards tirados desta aula, com motivo.
+RETIRADOS_ANALISE = {
+ "sh-1791054007644": "reforma-caso05-21-11"
+}
+CARDS = [c for c in CARDS if c['key'] not in RETIRADOS_ANALISE]
+
+
+# Análise do deck-prova 2026-11-21 (F-20261013-CLAUDE-03): cards tirados desta aula, com motivo.
+RETIRADOS_ANALISE = {
+ "sh-1791054007769": "reforma-caso05-21-11",
+ "sh-1791054007900": "reforma-caso05-21-11",
+ "sh-1791054008272": "reforma-caso05-21-11",
+ "sh-1791054008544": "reforma-caso05-21-11",
+ "sh-1791054009172": "reforma-caso05-21-11",
+ "sh-1791054010997": "reforma-caso05-21-11",
+ "sh-1791054012596": "reforma-caso05-21-11",
+ "sh-1791054012847": "reforma-caso05-21-11",
+ "sh-1791054016847": "reforma-caso05-21-11",
+ "sh-1791054017972": "reforma-caso05-21-11",
+ "sh-1791054018897": "reforma-caso05-21-11",
+ "sh-1791729323438": "reforma-caso05-21-11"
+}
+CARDS = [c for c in CARDS if c['key'] not in RETIRADOS_ANALISE]

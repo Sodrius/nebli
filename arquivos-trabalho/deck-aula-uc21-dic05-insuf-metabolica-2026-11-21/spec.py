@@ -148,6 +148,22 @@ CARDS += [
    ["L9f", "F2p19"], "nenhum card no acervo"),
 ]
 
+CARDS.append(sh(1791054010222, "azul", "B3", "definição de diabetes (hiperglicemia por falha de secreção ou de ação)", 7, "cópia NEBLI viva da lição antiga deste caso: definição de diabetes", itens=["L7a"]))
+_RA = _json.loads((HERE / "revisor-aplicado.json").read_text())
+for c in CARDS:
+    if c["key"] in _RA["fix"]:
+        c["text"], c["extra"] = _RA["fix"][c["key"]]["text"], _RA["fix"][c["key"]]["extra"]
+for n in _RA["new"]:
+    CARDS.append(au(n["key"], n["text"], n["cod"], n["bloco"], n["alvo"], n["slide"], "falta apontada pelo revisor único: " + n["alvo"],
+                    extra=n["extra"], itens=n["itens"], lacuna=L("o revisor achou o item sem card que explique; o acervo só nomeia")))
+
+_FF = _json.loads((HERE / "formatacao-aplicada.json").read_text())
+for c in CARDS:
+    if c["key"] in _FF:
+        t, x = _FF[c["key"]]
+        if t: c["text"] = t
+        if x: c["extra"] = x
+
 finalizar(CARDS, HERE, BUSCA)
 REESCRITA_MOTIVOS = _json.loads((HERE / "reescrita-motivos.json").read_text()) if (HERE / "reescrita-motivos.json").exists() else {}
 OV = _json.loads((HERE / "extra-override.json").read_text()) if (HERE / "extra-override.json").exists() else {}

@@ -19,6 +19,17 @@ Depois:
 <b>Uncontrolled diabetes</b> (HHS, DKA) will cause a(n) {{c1::hyper}}osmotic volume {{c1::contraction::contraction/expansion}}
 ```
 
+**Extra** — siglas DKA e HHS por extenso numa linha acima da figura (revisor); largura responsiva
+
+Antes:
+```html
+<img src="2ae72a995cc6a24a59d2cddb14d2504f.webp" width="950px">
+```
+Depois:
+```html
+DKA = diabetic ketoacidosis<br>HHS = hyperosmolar hyperglycemic state<br><br><img src="2ae72a995cc6a24a59d2cddb14d2504f.webp" style="width:100%;max-width:760px;height:auto">
+```
+
 ## ak-1462128449086 — fonte 1462128449086
 
 **Text** — formatação: lacuna curta e sem negrito dentro (B4, C1); conteúdo mantido
