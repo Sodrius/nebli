@@ -1,40 +1,63 @@
 # NEBLI
 
-O NEBLI é um método para transformar aulas de medicina em decks de flashcards para o Anki. Cada deck segue o fio da aula e ajuda a lembrar seus mecanismos, comparações e fatos-chave.
+**Um método para criar flashcards de medicina no Anki a partir das suas aulas.**
+
+[Comece aqui](#como-criar-seu-primeiro-deck) · [Veja um flashcard](#exemplo-de-flashcard) · [Materiais para compartilhar](#materiais-para-compartilhar)
+
+![Da aula ao flashcard. Um esquema indica os nós de Ranvier e um exemplo mostra como ocultar o termo “condução saltatória” para praticar a lembrança.](.github/media/nebli-readme.png)
+
+## O que o NEBLI faz
+
+O NEBLI transforma os objetivos de uma aula em um deck de revisão. Os cards acompanham o raciocínio da aula, dos mecanismos centrais às comparações e aos fatos-chave. Cada card tem um objetivo de aprendizagem e deve fazer sentido mesmo quando aparece sozinho, meses depois.
 
 ## Como criar seu primeiro deck
 
-Você pode aplicar o método com os materiais de uma aula e o Anki. Comece com um único bloco da aula para testar o formato.
+Escolha um bloco de uma aula e abra o Anki. Para começar, você só precisa dos seus materiais de estudo.
 
-1. **Reúna as fontes.** Leia os slides e suas anotações ou a transcrição. Use apostilas, exercícios, questões com gabarito e a bibliografia para completar os pontos que a aula ensina.
-2. **Liste o que precisa ser lembrado.** Percorra o material em ordem. Escreva cada objetivo como algo que você precisa conseguir explicar, distinguir ou identificar. Registre a fonte de cada item.
-3. **Procure cards que já cobrem a lista.** Comece pelos seus decks. Se você tiver acesso ao AnKing, consulte as seções do tema e aproveite os cards que cobrem um objetivo da aula. Crie cards próprios para as lacunas.
-4. **Escreva perguntas curtas.** Situe o assunto e mostre a relação que leva à resposta. No Anki, escolha o tipo de nota com lacunas (Cloze) e use `{{c1::resposta}}` para ocultar o termo a lembrar. Prefira uma resposta inequívoca de uma a três palavras. No verso, acrescente uma explicação curta ou uma consequência. Use uma figura focada e legível quando o objetivo for identificar uma estrutura ou interpretar um gráfico.
-5. **Revise no Anki.** Abra as prévias e tente responder de memória. Compare o deck com a lista para encontrar lacunas e duplicatas. Se houver questões da aula, tente reconstruir as respostas com o que os cards cobram.
+1. **Leia as fontes da aula.** Comece pelos slides e pelas anotações ou transcrição. Use apostilas, exercícios, provas com gabarito e bibliografia para completar o que a aula ensina.
+2. **Faça uma lista em ordem.** Para cada bloco, anote o que você precisa conseguir explicar, comparar ou identificar. Registre a página ou o slide de cada objetivo.
+3. **Reaproveite os cards que já existem.** Procure primeiro nos seus decks e, se tiver acesso, nas seções do AnKing sobre o tema. Crie cards próprios para os objetivos que continuarem sem cobertura.
+4. **Escreva o card.** Na frente, situe o assunto e deixe visível a relação que leva à resposta. Oculte um termo curto e inequívoco. No verso, acrescente o porquê ou uma consequência em poucas linhas. Se a tarefa for identificar uma estrutura ou interpretar um gráfico, use uma figura focada e legível.
+5. **Confira o deck.** Responda às prévias antes de revelar o verso. Cheque se cada objetivo da lista tem um card, se há duplicatas e se as revisões permitem reconstruir as respostas às questões da aula.
 
 ### Exemplo de flashcard
 
-**Texto da nota**
+**Objetivo da aula.** Identificar o modo de propagação do potencial de ação em fibras mielinizadas.
 
-> Em uma fibra nervosa mielinizada, o potencial de ação é regenerado nos nós de Ranvier. Esse modo de propagação é chamado de `{{c1::condução saltatória}}`.
+No Anki, clique em **Adicionar**, escolha o tipo de nota **Cloze** (lacunas) e cole o texto abaixo no campo principal.
 
-**Verso**
+```text
+Nas fibras mielinizadas, o potencial de ação é regenerado nos nós de Ranvier.
+Esse modo de propagação é chamado de {{c1::condução saltatória}}.
+```
 
-> A mielina reduz a perda de corrente entre os nós. A despolarização chega ao nó seguinte, onde um novo potencial de ação é gerado.
+<details>
+<summary>Ver o verso para copiar no campo extra</summary>
 
-Se você usar um assistente de IA, envie os materiais da aula e este guia junto com o pedido.
+**Condução saltatória.** A mielina reduz a perda de corrente entre os nós. A despolarização chega ao nó seguinte, onde um novo potencial de ação é gerado.
 
-> Use o método NEBLI para montar um deck desta aula. Primeiro, liste o que preciso saber em ordem e indique a fonte de cada item. Depois, escreva cards curtos para os itens que ainda não estão cobertos, com a relação principal visível na frente e uma explicação breve no verso. Confira se o conjunto permite responder às questões da aula.
+</details>
+
+A lacuna pede o nome do mecanismo. O verso explica como a despolarização chega ao próximo nó. [Manual do Anki sobre lacunas](https://docs.ankiweb.net/manual/editing#cloze-deletion).
+
+<details>
+<summary>Usar o método com um assistente de IA</summary>
+
+Envie os materiais da aula e este guia com o pedido abaixo. Se tiver cards sobre o tema, envie também uma lista deles.
+
+> Use o método NEBLI para montar um deck desta aula. Primeiro, liste em ordem o que preciso explicar, comparar ou identificar e indique a fonte de cada item. Depois, aponte quais objetivos os cards que enviei já cobrem e escreva cards para as lacunas. Deixe a relação principal visível na frente e acrescente uma explicação breve no verso. Confira se o conjunto permite responder às questões da aula.
+
+</details>
 
 ## Materiais para compartilhar
 
-Os add-ons, o arquivo de referência e o deck NEBLI completo estão previstos para uma publicação futura.
+O [guia acima](#como-criar-seu-primeiro-deck) já pode ser usado para montar seu próprio deck. Os **add-ons do NEBLI**, o **arquivo de referência** e o **deck NEBLI completo** ficam para uma publicação futura.
 
 ## Documentação do projeto
 
-- [Como escrever um bom flashcard](flashcards/projeto/MODELOS-AUTORAL.md)
-- [Como estruturar um deck por aula](flashcards/projeto/GUIA-4-AULA.md)
-- [Pipeline de produção e revisão dos decks](flashcards/projeto/EXECUCAO-DECK-AULA.md)
+- [Modelos de flashcards](flashcards/projeto/MODELOS-AUTORAL.md) com exemplos de mecanismo, comparação e identificação visual.
+- [Guia de decks por aula](flashcards/projeto/GUIA-4-AULA.md) com critérios de cobertura e organização.
+- [Pipeline de produção e revisão](flashcards/projeto/EXECUCAO-DECK-AULA.md) com as etapas e checagens usadas no projeto.
 
 <details>
 <summary>Índice de trabalho do NEBLI</summary>
