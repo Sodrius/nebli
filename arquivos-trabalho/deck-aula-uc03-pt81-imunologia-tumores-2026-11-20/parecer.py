@@ -82,6 +82,10 @@ ALT = {
  "kinase": ("transcription factor", "fator de transcrição age no núcleo; o ABL fosforila substratos no citoplasma"),
 }
 ALT.update({
+ "recognition": ("elimination", "eliminar é o que o sistema tenta; o que o tumor evita antes disso é o reconhecimento"),
+ "expansion": ("activation", "a ativação é o passo anterior, no linfonodo; o que o CD83 solúvel bloqueia é a expansão clonal"),
+ "response": ("tolerance", "tolerância é para onde ele desvia; o que ele desvia é a resposta"),
+ "control": ("effectors", "os efetores ele bloqueia; os mecanismos de controle ele explora a favor"),
  "memory": ("tolerance", "tolerância é uma das duas saídas; o que as duas deixam, e que o card cobra, é memória"),
  "tissue": ("antigen", "o antígeno não decide: o que decide é o estado do tecido onde ele aparece"),
  "tone": ("threshold", "limiar é consequência; o termo da aula para a tendência própria de cada tecido é tônus"),

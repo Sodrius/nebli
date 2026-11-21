@@ -228,7 +228,7 @@ CARDS = [
     '<u>M2 macrophage</u>: {{c2::cytokines}}<br>'
     '<u>Mast cell</u>: {{c2::PD-1}}'),
     'V-pilar', B5, 'o infiltrado que bloqueia a resposta efetora', 22, 'lâmina 22 e prova P4 2025 Q2.4, que pede três elementos com o papel de cada',
-    extra='<b>Em português</b><br>cytokines = citocinas<br><br>M2 release IL-10, TGF-β and VEGF; the mast cell PD-1 comes from the IDO slide, not this figure' + IMG('pt81-infiltrado.png'),
+    extra='<b>Em português</b><br>cytokines = citocinas<br><br>M2 release IL-10, TGF-β and VEGF; mast cell PD-1 is from the IDO slide, not this figure' + IMG('pt81-infiltrado.png'),
     itens=['L22', 'P60q24'],
     lacuna=L('o acervo tem Treg, MDSC e M2 em seções separadas; a prova cobra os três como um ambiente só')),
  au('treg-ganha-apc', "The <b>regulatory T cell</b>'s CTLA-4 binds B7 with <u>higher affinity</u> than CD28, so it {{c1::outcompetes}} the cytotoxic cell for the same dendritic cell",
