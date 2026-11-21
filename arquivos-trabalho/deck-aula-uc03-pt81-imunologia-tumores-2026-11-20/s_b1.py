@@ -1,7 +1,7 @@
  # ──────────────── B1 · recapitulação: resposta ou tolerância (lâminas 2-4; transcrição p. 4-8) ────────────────
  au('resposta-ou-tolerancia', 'Specific recognition ends in one of two ways, <b>elimination</b> or <b>acceptance</b>, and both leave memory: the acceptance branch is {{c1::tolerance}}',
     'V-pilar', B1, 'as duas saídas do reconhecimento', 2, 'lâmina 2 e transcrição p. 4: a base da aula inteira',
-    extra='In a patient with cancer the tumor has <b>already</b> met the immune system<br>Whatever was decided then is <b>remembered</b> now',
+    extra='<b>Em português</b><br>tolerance = tolerância<br><br>In a patient with cancer the tumor has <b>already</b> met the immune system<br>Whatever was decided then is <b>remembered</b> now',
     itens=['L2'],
     lacuna=L('o acervo trata tolerância central e periférica; nenhum card põe resposta e tolerância como as duas saídas do mesmo reconhecimento')),
  au('estado-do-tecido', 'What decides between response and tolerance is <u>not the antigen</u> but the <b>state of the tissue</b>: a tissue in homeostasis tends to {{c1::tolerate}}',
@@ -14,18 +14,18 @@
     extra='Selection favored <b>restraint</b> where inflammation would be ruinous<br>A tumor in those sites starts with the odds in its favor',
     itens=['F2p4b'],
     lacuna=L('o acervo tem tolerância oral e privilégio imune do olho como fatos isolados, sem o princípio comum')),
- au('drenagem-linfonodo', 'Lymphatic drainage carries the <u>molecular landscape</u> of the tissue to the lymph node, so the decision between response and tolerance is taken in the {{c1::node}}, not in the tissue',
+ au('drenagem-linfonodo', '<b>Lymphatic drainage</b> carries the <u>molecular landscape</u> of the tissue, so the decision between response and tolerance is taken in the {{c1::lymph node}}, not in the tissue',
     'A-aula', B1, 'onde a decisão é tomada', 3, 'transcrição p. 6: o percurso da informação',
-    extra='The clone meets the antigen <b>together with</b> the news of how the tissue is<br>That pairing is what sets the outcome' + IMG('pt81-resposta-esquema.png'),
+    extra='<b>Em português</b><br>lymph node = linfonodo<br><br>The clone meets the antigen <b>together with</b> the news of how the tissue is' + IMG('pt81-resposta-esquema.png'),
     itens=['L3', 'F2p6'],
     lacuna=L('o acervo tem a anatomia do linfonodo; falta o papel da drenagem como transporte da informação do tecido')),
- au('ferramentas-efetoras', ORG('How the response reaches the sick cell:<br><br>'
-    '<u>Coordinate</u>: {{c1::cytokines}} and chemokines<br>'
-    '<u>Recruit</u> at the endothelium: {{c1::adhesion}}<br>'
-    '<u>Neutralize and opsonize</u>: {{c2::antibodies}}<br>'
-    '<u>Kill</u> the cell: {{c2::cytotoxicity}}'),
+ au('ferramentas-efetoras', ORG('How the response <b>reaches</b> the sick cell:<br><br>'
+    '<u>Coordinate</u>: {{c1::cytokines}}<br>'
+    '<u>Recruit</u>: {{c1::adhesion}}<br>'
+    '<u>Opsonize</u>: {{c2::antibodies}}<br>'
+    '<u>Kill</u>: {{c2::cytotoxicity}}'),
     'V-pilar', B1, 'as ferramentas efetoras que o tumor terá de driblar', 4, 'lâmina 4: o inventário que a aula usa depois',
-    extra='Every escape mechanism in this class <b>disables one of these four</b><br>Cytotoxicity covers antibody-dependent cellular cytotoxicity, natural killer cells and cytotoxic T lymphocytes',
+    extra='<b>Em português</b><br>cytotoxicity = citotoxicidade<br><br>Every escape mechanism in this class <b>disables one of these four</b>',
     itens=['L4'],
     lacuna=L('o acervo tem cada ferramenta por si; falta o quadro que a aula usa como mapa do que o tumor precisa escapar')),
  au('cd8-nao-e-citotoxico', 'A <b>CD8 lymphocyte</b> only becomes cytotoxic after specific {{c1::activation}}: the marker names the lineage, not the function',

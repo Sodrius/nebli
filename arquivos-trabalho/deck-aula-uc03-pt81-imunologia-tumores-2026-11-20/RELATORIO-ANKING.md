@@ -4,7 +4,16 @@ Comparação com a fonte capturada no build. IDs de origem preservados.
 
 ## ak-treg-foxp3 — fonte 1487116967325
 
-Sem alteração nos campos de conteúdo.
+**Text** — negrito do AnKing retirado de dentro das lacunas (MODELOS-AUTORAL C1 e gate de forma); fora da lacuna o destaque original fica como está
+
+Antes:
+```html
+<div><div>{{c3::<b>Regulatory T</b>}}<b> cells</b> are identified by expression of CD3, CD4, {{c1::<b>CD25</b>}}, and {{c2::<b>FOXP3</b>}} </div></div>
+```
+Depois:
+```html
+<div><div>{{c3::Regulatory T}}<b> cells</b> are identified by expression of CD3, CD4, {{c1::CD25}}, and {{c2::FOXP3}} </div></div>
+```
 
 ## sh-1791625422291 — fonte 1479267468509
 
@@ -12,7 +21,7 @@ Sem alteração nos campos de conteúdo.
 
 ## sh-1793053714521 — fonte 1487117308213
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — diferença herdada da cópia NEBLI já instalada na aula de origem (UC02 Histologia 05, UC03 Imunologia 08 e 22); esta corrida não altera campo nenhum dela, só associa a nota a esta aula por tags, preservando ID, histórico e marcas
 
 Antes:
 ```html
@@ -25,7 +34,7 @@ Perforin helps deliver granzymes to the target cell. Granzymes trigger caspase p
 
 ## sh-1792242116095 — fonte 1487117321802
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — diferença herdada da cópia NEBLI já instalada na aula de origem (UC02 Histologia 05, UC03 Imunologia 08 e 22); esta corrida não altera campo nenhum dela, só associa a nota a esta aula por tags, preservando ID, histórico e marcas
 
 Antes:
 ```html
@@ -38,7 +47,7 @@ Depois:
 
 ## sh-1792242116770 — fonte 1489971106127
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — diferença herdada da cópia NEBLI já instalada na aula de origem (UC02 Histologia 05, UC03 Imunologia 08 e 22); esta corrida não altera campo nenhum dela, só associa a nota a esta aula por tags, preservando ID, histórico e marcas
 
 Antes:
 ```html
@@ -51,7 +60,7 @@ NK cells<br><br>- CD16 is the Fc receptor used in ADCC
 
 ## sh-1792241988721 — fonte 1496163155030
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — diferença herdada da cópia NEBLI já instalada na aula de origem (UC02 Histologia 05, UC03 Imunologia 08 e 22); esta corrida não altera campo nenhum dela, só associa a nota a esta aula por tags, preservando ID, histórico e marcas
 
 Antes:
 ```html
@@ -64,7 +73,7 @@ Depois:
 
 ## sh-1794420130280 — fonte 1496163225363
 
-**Text** — PENDENTE: justificar alteração
+**Text** — diferença herdada da cópia NEBLI já instalada na aula de origem (UC02 Histologia 05, UC03 Imunologia 08 e 22); esta corrida não altera campo nenhum dela, só associa a nota a esta aula por tags, preservando ID, histórico e marcas
 
 Antes:
 ```html
@@ -77,7 +86,7 @@ Tumor cells can <u>evade apoptosis / immune surveillance</u> by <i>downregulatin
 
 ## sh-1792242117388 — fonte 1518053116398
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — diferença herdada da cópia NEBLI já instalada na aula de origem (UC02 Histologia 05, UC03 Imunologia 08 e 22); esta corrida não altera campo nenhum dela, só associa a nota a esta aula por tags, preservando ID, histórico e marcas
 
 Antes:
 ```html
@@ -90,7 +99,7 @@ Depois:
 
 ## sh-1793054287147 — fonte 1487117314403
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — diferença herdada da cópia NEBLI já instalada na aula de origem (UC02 Histologia 05, UC03 Imunologia 08 e 22); esta corrida não altera campo nenhum dela, só associa a nota a esta aula por tags, preservando ID, histórico e marcas
 
 Antes:
 ```html
@@ -103,7 +112,7 @@ Depois:
 
 ## sh-1794420130030 — fonte 1518214216086
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — diferença herdada da cópia NEBLI já instalada na aula de origem (UC02 Histologia 05, UC03 Imunologia 08 e 22); esta corrida não altera campo nenhum dela, só associa a nota a esta aula por tags, preservando ID, histórico e marcas
 
 Antes:
 ```html
@@ -116,7 +125,7 @@ Depois:
 
 ## sh-1792166971792 — fonte 1489970994844
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — diferença herdada da cópia NEBLI já instalada na aula de origem (UC02 Histologia 05, UC03 Imunologia 08 e 22); esta corrida não altera campo nenhum dela, só associa a nota a esta aula por tags, preservando ID, histórico e marcas
 
 Antes:
 ```html
@@ -137,7 +146,7 @@ Sem alteração nos campos de conteúdo.
 
 ## sh-1791625435233 — fonte 1487116971703
 
-**Text** — PENDENTE: justificar alteração
+**Text** — diferença herdada da cópia NEBLI já instalada na aula de origem (UC02 Histologia 05, UC03 Imunologia 08 e 22); esta corrida não altera campo nenhum dela, só associa a nota a esta aula por tags, preservando ID, histórico e marcas
 
 Antes:
 ```html

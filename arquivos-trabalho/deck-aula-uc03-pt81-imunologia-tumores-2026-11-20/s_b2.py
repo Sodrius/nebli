@@ -1,42 +1,47 @@
  # ──────────────── B2 · a vigilância imunológica (lâminas 6-13; transcrição p. 18-26) ────────────────
  au('burnet-vigilancia', "Burnet's <b>immune surveillance</b> proposed that recognition keeps the body's <u>chemical orthodoxy</u>, so eliminating a mutant cell would be part of {{c1::homeostasis}}",
     'V-pilar', B2, 'a hipótese que abre o tema', 6, 'lâmina 6: a formulação original',
-    extra='If recognition guards what the body is made of, the <b>mutant</b> is a target like any foreign thing<br>That made surveillance a survival advantage',
+    extra='<b>Em português</b><br>surveillance = vigilância<br><br>If recognition guards what the body is made of, the <b>mutant</b> is a target like anything foreign',
     itens=['L6'],
     lacuna=L('o acervo cita vigilância como termo; nenhum card dá o raciocínio que a sustenta')),
- au('prehn-duvida', 'Prehn put surveillance in doubt: <u>most tumors do raise a response</u>, and that response seldom {{c1::limits}} their growth',
+ au('prehn-duvida', 'Prehn put <b>surveillance</b> in doubt: <u>most tumors do raise a response</u>, and that response seldom {{c1::limits}} their growth',
     'A-aula', B2, 'por que a hipótese caiu', 7, 'lâmina 7: a objeção que derrubou a ideia original',
     extra='The existence of a response <b>does not prove</b> an effective one<br>Surveillance was nearly abandoned for decades',
     itens=['L7'],
     lacuna=L('nenhum card do acervo registra a crítica; sem ela a volta da ideia nos hallmarks não faz sentido')),
  au('hallmarks-retorno', 'Surveillance came back only when Hanahan and Weinberg listed <b>immune evasion</b> among the {{c1::hallmarks}} of cancer',
     'A-aula', B2, 'quando e por que a ideia voltou', 9, 'lâmina 9: o marco de 2000 e 2011',
-    extra='Escaping the immune system was recognized as something the tumor <b>must achieve</b><br>Not an accident, but a step of the disease',
+    extra='<b>Em português</b><br>hallmarks = marcas do câncer<br><br>Escaping the immune system was recognized as something the tumor <b>must achieve</b><br>Not an accident, but a step of the disease',
     itens=['L9'],
     lacuna=L('o AnKing tem a lista dos hallmarks; falta a história que explica por que a evasão entrou nela')),
  au('shankaran-ifn', 'In Shankaran and Schreiber, mice lacking <b>interferon gamma</b> or T lymphocytes grew more tumors, and the tumors that did grow were {{c1::more immunogenic}}',
     'V-pilar', B2, 'o experimento que provou as duas funções', 10, 'lâmina 10 e transcrição p. 22: o achado central',
-    extra='Two findings at once: the system <b>prevents</b> some tumors and <b>shapes</b> the rest<br>The tumor from an immunocompetent mouse had already been filtered' + IMG('pt81-shankaran.png', 500),
+    extra='<b>Em português</b><br>immunogenic = imunogênico<br><br>Two findings at once: the system <b>prevents</b> some tumors and <b>shapes</b> the rest<br>The tumor from an immunocompetent mouse had already been filtered' + IMG('pt81-shankaran.png', 500),
     itens=['L10'],
     lacuna=L('nenhum card do acervo traz o experimento; é a base da imunoedição que a prova cobra')),
- au('imunoedicao-fases', ORG('<b>Immunoediting</b>, three phases:<br><br>'
-    'The clone is <u>destroyed</u>: {{c1::elimination}}<br>'
-    'It is <u>held in check</u> for years: {{c1::equilibrium}}<br>'
-    'The filtered clone <u>grows</u>: {{c2::escape}}'),
+ au('imunoedicao-fases', ORG('<b>Immunoediting</b>, phase by phase:<br><br>'
+    '<u>Destroyed</u>: {{c1::elimination}}<br>'
+    '<u>Held in check</u>: {{c1::equilibrium}}<br>'
+    '<u>Grows free</u>: {{c2::escape}}'),
     'V-pilar', B2, 'o conceito que organiza o resto da aula', 10, 'Abbas, imunidade tumoral; transcrição p. 22-24',
-    extra='Equilibrium explains why a tumor can stay <b>silent for years</b><br>What grows in the end is the clone the response itself selected',
+    extra='<b>Em português</b><br>elimination = eliminação<br>equilibrium = equilíbrio<br>escape = escape<br><br>Equilibrium explains why a tumor can stay <b>silent for years</b><br>What grows in the end is the clone the response itself selected',
     itens=['F71b', 'F2p22'],
     lacuna=L('o acervo tem o termo imunoedição; nenhum card separa as três fases, e é o equilíbrio que explica a latência')),
+ au('tumor-editado', 'A tumor grown in an <b>immunocompetent</b> mouse is already edited and keeps growing when transplanted, while one grown in an immunodeficient mouse is <u>unedited</u> and {{c1::regresses}}',
+    'A-aula', B2, 'a leitura do experimento que a prova cobra', 10, 'prova P4 2018 p. 11: o desenho com progressor editado e não editado',
+    extra='The difference is not growing or not: the tumor under immune pressure <b>already lost</b> its most immunogenic clones<br>That is immunoediting in one experiment',
+    itens=['P57q11'],
+    lacuna=L('nenhum card do acervo traz o experimento do transplante, que é como a prova apresenta a imunoedição')),
  au('galon-infiltrado', 'In 406 colorectal carcinomas, Galon showed that the <u>type, density and location</u> of the immune infiltrate predicted outcome <b>better than</b> {{c1::staging}}',
-    'V-prova', B2, 'a prova humana de que a resposta muda o desfecho', 11, 'lâmina 11: o estudo de 2006',
-    extra='It is not <b>how many</b> leukocytes, but <b>which ones and where</b><br>The same argument returns in the suppressive infiltrate' + IMG('pt81-galon.png', 620),
+    'A-aula', B2, 'a prova humana de que a resposta muda o desfecho', 11, 'lâmina 11: o estudo de 2006',
+    extra='<b>Em português</b><br>staging = estadiamento<br>infiltrate = infiltrado<br><br>It is not <b>how many</b> leukocytes, but <b>which ones and where</b><br>The same argument returns in the suppressive infiltrate' + IMG('pt81-galon.png', 620),
     itens=['L11'],
     lacuna=L('o acervo não tem o estudo; é o que liga a imunologia ao prognóstico que a prova cobra')),
- au('tres-conclusoes', ORG('What the lecture concludes:<br><br>'
-    'The system <u>recognizes</u> tumors and affects {{c1::progression}}<br>'
-    'It <u>shapes</u> the neoplastic {{c1::phenotype}}<br>'
-    'In a patient with cancer it has {{c2::failed}}'),
+ au('tres-conclusoes', ORG('What the <b>immune system</b> does to a tumor:<br><br>'
+    '<u>Affects</u> its: {{c1::progression}}<br>'
+    '<u>Shapes</u> its: {{c1::phenotype}}<br>'
+    '<u>In the end</u>: {{c2::failed}}'),
     'V-pilar', B2, 'o fecho que abre a pergunta da aula', 13, 'lâmina 13 e transcrição p. 26: as três afirmações juntas',
-    extra='The three together make the next question <b>unavoidable</b>: why did it fail<br>Everything after this answers that',
+    extra='<b>Em português</b><br>progression = progressão<br>phenotype = fenótipo<br>failed = falhou<br><br>The three together make the next question <b>unavoidable</b>: why did it fail<br>Everything after this answers that',
     itens=['L13', 'F2p26'],
     lacuna=L('nenhum card do acervo reúne as três; é o eixo da aula')),
