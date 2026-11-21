@@ -17,7 +17,7 @@ SHORT = "u19fc06"
 LESSON = "2026-uc19-farmacologia-06-farmacocinetica-iv"
 DECK = "NEBLI::UC19::P1::Farmacologia::06 Farmacocinética IV: farmacoeconomia, anticorpos monoclonais e tirosina quinase"
 CRITERIOS = "MEMORY + MODELOS-AUTORAL (Partes F e G) + GUIA-4 + pipeline v20 + PLANO-FARMACO, 20/11/2026"
-_IMGS = {k: f"u19fc06-{k}.png" for k in ("custo-svr", "checkpoint", "resposta-citogenetica", "bcr-abl", "origem", "rtk", "rtk-onco", "tki-zoom", "tki-tipos", "rtk-dimerizacao", "insulina-dimero", "conjugado", "faricimab", "biespecifico", "sufixos-2023", "ctla4-painel-b")}
+_IMGS = {k: f"u19fc06-{k}.png" for k in ("custo-svr", "checkpoint", "resposta-citogenetica", "bcr-abl", "origem", "rtk", "rtk-onco", "tki-zoom", "tki-tipos", "rtk-dimerizacao", "insulina-dimero", "conjugado", "faricimab", "biespecifico-etapas", "sufixos-2023", "ctla4-painel-b")}
 MEDIA = {v: f"img/{v}" for v in _IMGS.values()}
 IMG = lambda k: f'<img src="{_IMGS[k]}" style="width:100%;max-width:850px;height:auto">'
 PT = lambda s: f"<br><br><b>Em português</b>: {s}"
@@ -237,7 +237,7 @@ for _c in CARDS:
     if _c["key"] in _R["fix"]:
         _t, _x = _R["fix"][_c["key"]]
         _c["text"] = _org(_t); _c["extra"] = _x + "<br><br>"
-    if _c["key"] == "c-insulina-dimero":
+    if _c["key"] == "c-insulina-dimero" and "c-insulina-dimero" not in _R["fix"]:
         _c["extra"] = "Insulin then rearranges the dimer and raises autophosphorylation, so both active forms are dimers<br><br>" + IMG("insulina-dimero") + PT("pontes dissulfeto")
 _NEW = {"L38": ("c-biossimilar", "R-detalhe", "B3", "Biossimilares não intercambiáveis", 39, "lâmina 39"),
         "L41": ("c-ansuvimab", "R-detalhe", "B4", "Ansuvimab anti-Ebola", 42, "lâminas 41-42"),
