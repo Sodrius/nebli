@@ -1,0 +1,116 @@
+{
+  "cornu-laterale-medullae-spinalis": {
+    "sha256": "f68778d096d0ff1cdaef4fa7d6a5e2142546d79f93b9511ce11069dda554b4fb",
+    "ponta": [
+      535,
+      412
+    ],
+    "cauda": [
+      740,
+      510
+    ],
+    "alvo_bbox": [
+      525,
+      398,
+      545,
+      432
+    ],
+    "fonte": "inspeção ampliada 09–10/11; Machado 3ª ed. caps4,5,10,12",
+    "justificativa": "Corno lateral, dentro da substância cinzenta; rejeitar área extracordal."
+  },
+  "lateral-recess": {
+    "sha256": "aa0a25504834e284501c76ee051447888885cdb7f42a7ece6987b3346cdf2c3a",
+    "ponta": [
+      265,
+      720
+    ],
+    "cauda": [
+      85,
+      510
+    ],
+    "alvo_bbox": [
+      230,
+      680,
+      290,
+      755
+    ],
+    "fonte": "inspeção ampliada 09–10/11; Machado 3ª ed. caps4,5,10,12",
+    "justificativa": "Recesso lateral do IV ventrículo no detalhe ampliado, não III ventrículo."
+  },
+  "hepatic-plexus": {
+    "sha256": "6dac344ef8b5a766a50f1fdac91643bae64c5c1da1c2487f8a0a513465e6f564",
+    "ponta": [
+      869,
+      429
+    ],
+    "cauda": [
+      900,
+      650
+    ],
+    "alvo_bbox": [
+      835,
+      400,
+      900,
+      465
+    ],
+    "fonte": "inspeção ampliada 09–10/11; Machado 3ª ed. caps4,5,10,12",
+    "justificativa": "Plexo hepático acompanhando vasos do hilo; vesícula biliar é distrator verde."
+  },
+  "intermesenteric-plexus": {
+    "sha256": "8da7092fb669f7476ab7be081374ea4d79340334af16be911fd02f2167c6b39d",
+    "ponta": [
+      810,
+      420
+    ],
+    "cauda": [
+      970,
+      620
+    ],
+    "alvo_bbox": [
+      780,
+      380,
+      840,
+      455
+    ],
+    "fonte": "inspeção ampliada 09–10/11; Machado 3ª ed. caps4,5,10,12",
+    "justificativa": "Rede intermesentérica ao longo da aorta no detalhe, não tronco vagal cervical."
+  },
+  "plexus-splenicus": {
+    "sha256": "d266209a65183d100aaa8b9573279df24404a95e557ce4b58c6736283fbeee6d",
+    "ponta": [
+      824,
+      445
+    ],
+    "cauda": [
+      930,
+      640
+    ],
+    "alvo_bbox": [
+      795,
+      420,
+      860,
+      470
+    ],
+    "fonte": "inspeção ampliada 09–10/11; Machado 3ª ed. caps4,5,10,12",
+    "justificativa": "Plexo esplênico ao longo da artéria esplênica no detalhe, não vago cervical."
+  },
+  "lumbar-nerves-l1-l5": {
+    "sha256": "c8294c49301250d64211fb246b09849efbde5a86a5df90b72610be83af6144e1",
+    "ponta": [
+      180,
+      540
+    ],
+    "cauda": [
+      120,
+      710
+    ],
+    "alvo_bbox": [
+      140,
+      510,
+      210,
+      570
+    ],
+    "fonte": "inspeção ampliada 09–10/11; Machado 3ª ed. caps4,5,10,12",
+    "justificativa": "Nervos lombares na saída dos forames, não segmentos lombares da medula."
+  }
+}

@@ -169,6 +169,8 @@ def main():
         if problems or rec["cards_new_lesson"] != plan["totais"]["cards"]: raise SystemExit("Readback divergente — ver receipt.json (sem sync)")
         (HERE / "plan-aplicado.json").write_text(json.dumps(plan, ensure_ascii=False, indent=1))  # base da delta: plano instalado (12/10)
     log(op="sync-solicitado-pelo-escrita")
+    from nebli.cores_drive import depois_de_instalar
+    depois_de_instalar(A, HERE)
 
 
 if __name__ == "__main__":

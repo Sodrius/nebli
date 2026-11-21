@@ -17,6 +17,27 @@ Davi: “garante que isso vai acontecer sempre com gates + revisão e planejamen
 | 5 Revisão | revisor único **confere** completude e profundidade (`explica|descreve`), tudo resolvido | gate 11 | `apply.py` (não instala) |
 | 6 Instalar e entregar | instalado = plano, conferência final, relato (Tabs pausados desde 19/11) | gate 12 | — |
 
+### O que Davi quer, em que etapa acontece, o que trava (consolidado em 20/11, F-20261120-CLAUDE-01)
+
+Davi (20/11): “quero que vc consolide bem essas coisas como etapas funcionais do pipeline”. Cada linha é uma regra viva do MEMORY/MODELOS-AUTORAL/GUIA-4; a coluna da direita diz se é **trava** (gate que reprova, com teste) ou **julgamento** (revisor, conferência; gate não prova).
+
+| Etapa | O que Davi quer (fala) | Como se cumpre | Trava |
+|---|---|---|---|
+| 2 Fontes | “as fontes decidem o que entra”; Drive pessoal primeiro; slide só do Drive | `nebli.fontes`; todo arquivo lido/descartado; **todas** as provas da UC buscadas pelos termos | gate 2 |
+| 3 Planejamento | “tudo da aula tem que estar e não pode estar o que não foi dado”; prova, apostila, lâmina, fala: tudo com card | lista v2 página a página; `porque` em todo item de mecanismo; exemplo ≠ princípio | gate 3 (congelada antes da busca) |
+| 4 Montagem · AnKing | “puxar mais anking hy”; AnKing a serviço da aula; autoral só para lacuna provada | varredura HY das seções do tema, decisão card a card | gate 5 |
+| 4 Montagem · card | “explica algo e ajuda a decorar”; porquê na frente; lacuna 1–3 palavras, uma resposta; negrito que dirige o olhar; sem hífen no verso | autoral filho de Modelo; checklist do MODELOS-AUTORAL | gates 6, 7 (forma) · profundidade e indução: revisor (gate 11) |
+| 4 Montagem · tamanho | “média grande de cards grandes”; “profundos, mas pequenos” | frente curta, verso 1–3 linhas, medir o deck inteiro | **gate 7: média ≤ 45 palavras por autoral (frente + verso)** |
+| 4 Montagem · imagem | imagem real, focal, legível; “não ficar repetindo entre cards” | figura olhada uma a uma **antes de entrar no card**; a lâmina de origem declarada em `imagens-vistas.json`; recorte diferente por card | gate 8 (legível, item visual com figura) **+ figura repetida reprova + lâmina declarada tem de bater com o slide do card** |
+| 4 Montagem · foco | “processos de verdade, clínica bem menos”; princípio pesa mais que exemplo | ≤ 5% clínica fora de aula clínica; mais cards nos blocos de princípio | gate 10 |
+| 4 Montagem · repetição | “diminui a quantidade de cards sem diminuir a informação” | associada (`sh()`) em vez de repetir; fundir c1+c1 (C4b) | gate 9 (mesma resposta) · fusão: revisor |
+| 5 Revisão | “como se eu tivesse analisando os cards”: indução, negrito, imagem | revisor único + Revisor Mestre F01; falta achada volta à lista | gate 11 (explica/descreve, lacuna e negrito analisados por ocorrência) |
+| 6 Entregar | “garante que o deck cabe na aula”; completude no fim de cada deck, a cada 3 e no fim da UC | apply; conferência final no deck vivo com associadas; relato em português | gate 12: instalado = plano **+ `conferencia-final.json` com veredito e nada sem card** |
+| 6 Entregar | visualizar as aulas com deck pelas cores no Drive | `nebli.cores_drive` depois da instalação ou revisão | cor confirmada pela API ou pendência no relato |
+| sempre | Davi está no Anki; Anki livre; Tabs pausados | `escrita()` em janela curta; sync ocioso; nada de `explicacoes gerar` | lock da escrita · `config/tabs-pausados.json` |
+
+As três travas em negrito valem para corrida com lista congelada desde 20/11 (`gates_v20.CORTE_20_11`); entregues antes não reabrem. Medida que motivou a do tamanho: os últimos decks da UC03 (75, 77, 78) têm média de 50–55 palavras por autoral; a Histologia da UC02 (sem queixa) fica em ~38.
+
 Lista sem `versao: 2` só vale em corrida cuja lista já estava congelada antes de 16/11; em qualquer outra, o gate 3 reprova.
 
 Comandos com `/usr/bin/python3` (tem PyMuPDF e fastembed). Corrida: `arquivos-trabalho/deck-aula-<uc>-<curto>-<slug>-<data>`.
@@ -47,11 +68,19 @@ Comandos com `/usr/bin/python3` (tem PyMuPDF e fastembed). Corrida: `arquivos-tr
 
 ## 5. Revisar uma vez, instalar, relatar
 
+**Revisor Mestre F01 (piloto consultivo):** rodar antes da instalação e fechar conforme [config/revisor-mestre.md](../../config/revisor-mestre.md) em toda corrida nova. O preparo de revisor_entrada monta a entrada. Registrar o resultado no relatório e preservar o gate 11 vigente.
+
 1. **Um revisor** (agente Sonnet, `config/revisor-unico.md`), uma passada, com lista + fontes + plano + MODELOS-AUTORAL: **confere** a completude que o planejamento já garantiu (falta achada sai com a página que o planejamento pulou e volta à lista como item), a varredura HY, a **profundidade** de cada autoral (`explica|descreve`) e a qualidade de cada autoral, devolvendo o texto corrigido pronto. O executor corrige e grava em `revisao.json` o parecer, a `resolucao` de cada apontamento e `plan_hash_final` (= `selection_hash` do plano depois das correções).
 2. `python3 -m nebli.gates <corrida> --sem-anki`: os 11 gates de antes da instalação verdes → `python3 apply.py` (uma janela de escrita, sem tocar a nota em tela; aula antiga entra suspensa: `python3 -m nebli.artefatos suspender <corrida>`).
-3. **Tabs pausados desde 19/11 (F-20261119-CLAUDE-01): não gerar.** O gate do Tab fica pendente enquanto existir `config/tabs-pausados.json`. Quando Davi liberar (apagar o arquivo), volta o passo: **Tabs da aula, no nível de 15/11 (F-20261113-CLAUDE-02 e F-20261115-CLAUDE-03):** `python3 -m nebli.explicacoes gerar '"tag:NEBLI::<aula>"' --pendentes --backend claude` (Opus, lotes de 10); padrão em `config/explicacao-tab.md` (fundamento dois níveis abaixo, nenhum elo implícito, duas previsões opostas, experimento clássico quando o livro conta, matéria vizinha). Ler a sequência card+Tab da aula; Tab raso ou paráfrase → `--refazer` daquele card. `python3 -m nebli.explicacoes resumo '"tag:NEBLI::<aula>"'` sem falta. Depois `python3 -m nebli.gates <corrida>` (com o Anki: gate 12, instalado = plano, e Tab em 100%).
+3. **Tabs pausados desde 19/11 (F-20261119-CLAUDE-01).** O gate do Tab fica pendente enquanto existir `config/tabs-pausados.json`. Quando Davi liberar, gerar os Tabs da aula com `python3 -m nebli.explicacoes gerar '"tag:NEBLI::<aula>"' --pendentes --backend claude`. **Padrão de 20/11 (F-20261120-CODEX-01):** ler cada par card+Tab e conferir se o primeiro parágrafo abre no cloze específico e se o desenvolvimento explica os elos do mecanismo ou dá o contexto concreto que o alvo pede. Usar tópicos quando ajudarem a acompanhar etapas, percursos e comparações. Conferir se o aprofundamento explica bem um detalhe lateral diretamente ligado ao alvo e se as relações causais são sustentadas. Se estiver genérico ou raso, selecionar o card e usar `--refazer`. Conferir cobertura com `python3 -m nebli.explicacoes resumo '"tag:NEBLI::<aula>"'` e rodar `python3 -m nebli.gates <corrida>` com o Anki.
 4. **Conferência final (F-20261112-CLAUDE-12):** ler o deck vivo, notas da aula e associadas (`tag:NEBLI::<aula>`), contra lâminas e lista: cada card ajuda a lembrar a aula e vale guardar por anos; nada da aula sem card. Falha → retirar (suspender com `NEBLI::retirado::<motivo>`) ou corrigir pela `nebli.delta`; falta → card novo. Registrar em `conferencia-final.json`.
-5. Relato curto (MEMORY §8), ESTADO-ATUAL, commit do que é seu, sync se Davi estiver ocioso.
+5. Conferir `cores-drive.json` no fim da instalação ou revisão (F-20261120-CODEX-13). A rotina reavalia todas as pastas de aula do primeiro ano pelo Anki vivo, fora do lock de escrita. Vermelho para aula sem deck próprio com cards, inclusive se falta slide. Azul para deck com menos de sete dias e branco a partir de sete dias da primeira instalação, mesmo após uma revisão. O branco usa o tom mais próximo na paleta do Drive. Entregar no chat o relatório final completo e sucinto, com métricas, situação das cores e link do registro (MEMORY §8). Atualizar ESTADO-ATUAL, commit do que é seu, sync se Davi estiver ocioso.
+
+### Cores no Drive
+
+O molde de `apply.py`, a delta, a revisão profunda e as rotas de aula da UC07 chamam a rotina automaticamente. Em corrida antiga cujo `apply.py` foi copiado antes dessa integração, rodar `python3 -m nebli.cores_drive --aplicar --relatorio <corrida>/cores-drive.json` depois de conferir a instalação. O comando sem `--aplicar` simula o resultado. O relatório registra cada pasta e o primeiro dia detectado no Anki. `config/cores-drive-aulas.json` resolve os vínculos legados cuja numeração ou nomes diferem entre o Drive e o Anki.
+
+A escrita usa a conta pessoal que contém `A - Primeiro ano (2026)`. A credencial OAuth de usuário com renovação e escopo `https://www.googleapis.com/auth/drive` deve estar no caminho de Application Default Credentials do Google Cloud ou no arquivo local apontado por `GOOGLE_APPLICATION_CREDENTIALS`. A rotina renova o acesso, confere a conta e altera somente as pastas inventariadas. Falhas do Drive entram no relato para retentar a atualização sem reinstalar o deck.
 
 ## Os 12 gates (`nebli/gates_v20.py`, com testes)
 
@@ -66,7 +95,9 @@ Comandos com `/usr/bin/python3` (tem PyMuPDF e fastembed). Corrida: `arquivos-tr
 9. Sem card repetido.
 10. Foco: princípio pesa mais que exemplo; clínica ≤ 5% fora de aula clínica (medida automática na frente).
 11. Revisor único, apontamentos resolvidos, ligado ao plano final; todo autoral com `profundidade`, descritivo corrigido (versão 2). Listas criadas desde 17/11 levam `revisao_feedback: 1`: cada ocorrência de lacuna tem pista visível, alternativa plausível e motivo para excluí-la; cada negrito de frente/verso tem função explicada; julgamento da clareza e hash dos campos finais (`nebli.revisao_feedback.conferir`). Não basta declarar “sem ambiguidade” ou contar destaques.
-12. Instalado = plano (ordem, texto vivo, árvore).
+12. Instalado = plano (ordem, texto vivo, árvore); desde 20/11, conferência final registrada sem item sem card.
+
+Desde 20/11 o gate 7 mede também a média do deck (≤ 45 palavras por autoral) e o gate 8 reprova figura repetida entre autorais (`figura_repetida_ok` só com ganho declarado). Na noite de 20/11 o gate 8 passou a exigir também que **cada figura declare a lâmina de onde saiu** e que ela bata com a evidência do card (`figura_sem_lamina`, F-20261120-CLAUDE-14): na UC03 82 oito de onze cards com figura tinham imagem de outra lâmina, porque as imagens foram renderizadas por número sem ninguém abrir o arquivo, e os gates de pixel não enxergam assunto.
 
 Também valem, em qualquer versão: relatório AnKing (antes/depois/porquê de toda cópia alterada), UC07, UC19, correções vigentes, sem fonte Only_Step_2. Métricas de cada deck no relato: % de lâminas, de páginas da fala e de questões com card, faltas achadas pelo revisor (meta zero), autorais descritivos corrigidos, HY do tema entra/fora, % AnKing/autoral, % clínica, figuras em itens visuais.
 

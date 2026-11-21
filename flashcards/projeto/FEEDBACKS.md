@@ -2203,6 +2203,22 @@ Davi, literal (20/11):
 
 Aplicação: rodada `arquivos-trabalho/comentarios-2026-11-20` (98 pendências: 63 da rodada de 19/11 + 35 novas), varredura dos mesmos defeitos além dos nids comentados, padrões novos no MODELOS-AUTORAL e lições do revisor no APRENDIZADO-REVISOR (agente revisor-mestre).
 
+## F-20261120-CODEX-05 — imagem no Tab quando ela ajudar a explicação
+
+Davi, após a rodada de cinco:
+
+> queria que desse para colocar imagem também, tiop para a do forame intervertebral
+> ajusta para ser possível no tab
+> gostei de como ficou a explicação agora
+
+O Tab aceita imagens conferidas da mídia do Anki, com texto alternativo e legenda opcional depois da abertura. O vínculo é por card e hash dos campos. O exemplo é o card 1792697136054, com o próprio destaque do Kenhub da nota. Operação no GUIA-EXPLICACOES-TAB.
+
+## F-20261120-CODEX-06 — modelo aprovado e geração dos Tabs faltantes
+
+Davi: “deixa isso padronizado como modelo para todos os tabs / se precisar melhorar algo aviso / já gera todos os que faltam”.
+
+O Tab do forame intervertebral fica como modelo no prompt, no MEMORY e no guia. Imagens entram quando ajudam diretamente a explicação. Geração pontual dos pendentes do NEBLI, incluindo associados, com os válidos preservados.
+
 ## F-20261120-CLAUDE-13 — remover o painel de projeção; skill de comentários com varredura lateral e feedback ao revisor
 
 Davi (20/11): “não é para ter limite, porque vou colocar mais cards com o tempo / ficou ruim, só apaga o addon de stats como um todo do anki / depois, corrige todos os comentários com a skill de corrigir comentários e adiciona para ela sempre dar feedback ao revisor consultivo do pipeline de criação de deck e que ela sempre verifique cards próximos que podem ter o mesmo erro (verificação de uma ampla gama de cards. um card pode passar até 3 vezes por uma verificação dessa, depois pode dá-lo como pronto. pode rodar para todos os cards não prontos a cada vez que rodar a skill e quiser ver os erros laterais. caso sejam muitos, prioriza os mais próximos e deixa organizado para as próximas sessões conseguirem ir passando por todos de uma vez / continua”.
@@ -2232,3 +2248,21 @@ Padrão atualizado no prompt, no MEMORY §5 e no guia. A skill `gerar-tabs` orie
 Davi aprovou condroblasto, circulação esplênica aberta, regeneração dos três tipos de músculo e eficácia/Emax. Pediu “mais negrito também nos parágrafos” e que, quando houver tokens, a regeneração dos Tabs avance “aos poucos, para eu poder ir dando feedback progressivo”.
 
 Os quatro textos entram no prompt com destaques adicionais nos termos, elos e achados importantes. O padrão e a skill passam a orientar a escrita e a retomada em lotes, com pausa para feedback entre as rodadas. O início da campanha fica para quando Davi liberar.
+
+## F-20261120-CODEX-11 — aplicar o padrão aos Tabs faltantes sob pedido
+
+Davi aprovou a continuidade e pediu “aplica isso para todos os tabs que faltam e consolida a skill para eu poder sempre pedir quando quiser”. A invocação direta de preenchimento está na skill `gerar-tabs` e no guia. Ela usa um inventário vivo, distingue os irmãos vazios e preserva explicações existentes. A regeneração integral mantém sua campanha progressiva.
+
+## F-20261120-CODEX-12 — Shift marca negrito e sublinhado ruins
+
+Davi pediu que Shift sinalize “negrito e sublinhado nesse card está ruim, corrige esse e avalia todos os outros do deck para verificar a qualidade”. Os cards marcados com X/gostei são a referência. A marca identifica o card e o deck de origem, e a rodada registra a revisão integral do deck e corrige os demais defeitos confirmados.
+
+## F-20261120-CLAUDE-14 — figura entra no card só depois de aberta (lição do executor, não fala de Davi)
+
+**O que aconteceu.** Na UC03 82 Angiogênese e metástases, as 12 figuras foram renderizadas do PDF das lâminas por número, a partir de um mapa que escrevi antes de ver as imagens. O revisor único descobriu que **8 dos 11 cards com figura estavam com imagem de outra lâmina**: a que eu chamei de "normal × tumor" era a imuno-histoquímica de CD34, a do "equilíbrio" era a balança equilibrada em vez da inclinada, a do "bevacizumabe" era a tabela de drogas, e assim por diante.
+
+**Por que os gates não pegaram.** O gate 8 mede largura, altura e render a 390 px — pixels, não assunto. Uma figura da lâmina errada passa por todos eles desde que seja grande e legível. O nome do arquivo, que eu mesmo escolhi, dava a falsa impressão de conferência.
+
+**A trava.** `gates_v20.figura_sem_lamina` (gate 8, corridas congeladas a partir de 20/11 à noite): cada figura declara em `imagens-vistas.json` a **lâmina de onde saiu**, e essa lâmina tem de bater com a evidência (`Slide N`) do card que a usa. Declarar é o ato de ter olhado. Três testes em `nebli/tests/test_gates_v20.py` (figura de outra lâmina reprova, figura sem declaração reprova, figura certa passa); 22/22 passam.
+
+**A regra, em uma linha:** figura extraída por número de lâmina tem de ser aberta antes de entrar no card, e a lâmina de origem fica declarada.

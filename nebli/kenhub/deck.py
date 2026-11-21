@@ -1015,6 +1015,8 @@ def main():
         print(" -", f)
     if falhas or falhas_render:
         raise SystemExit("GATES REPROVADOS — o deck NÃO está entregue (ver receipt.json)")
+    from nebli.cores_drive import depois_de_instalar
+    depois_de_instalar(A, corrida)
     print("GATES OK — olhe as folhas de contato antes de entregar")
 
 

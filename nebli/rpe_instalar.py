@@ -175,6 +175,8 @@ def main(argv=None):
     print(json.dumps({"novas": len(novas), "retiradas": len(saidas), "problems": problems}, ensure_ascii=False))
     if problems:
         sys.exit(1)
+    from nebli.cores_drive import depois_de_instalar
+    depois_de_instalar(A, run)
 
 
 if __name__ == "__main__":

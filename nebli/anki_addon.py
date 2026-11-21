@@ -264,6 +264,86 @@ def restore_study_suspensions(mw, log):
     return len(returned)
 
 
+def build_selected_study(mw, name, groups, suspended, replace=None):
+    """Cria ou recompõe um filtrado independente de IDs exatos, sem abrir o deck."""
+    col = mw.col
+    ids = [int(cid) for group in groups for cid in group]
+    suspended = {int(cid) for cid in suspended}
+    if not LOCK.exists() or not name or "::" in name or not 1 <= len(groups) <= 2:
+        raise ValueError("É necessária uma janela de escrita, um nome no topo e até dois termos.")
+    if not ids or len(ids) != len(set(ids)) or not all(groups) or not suspended <= set(ids):
+        raise ValueError("Seleção vazia, repetida ou suspensão fora da seleção.")
+    existing = next((d.id for d in col.decks.all_names_and_ids()
+                     if d.name.casefold() == name.casefold()), None)
+    if existing is not None and (not replace or _filtered_id(col, name) != existing):
+        raise ValueError(f"Já existe um deck com o nome {name}.")
+    members = set(col.decks.cids(existing)) if existing else set()
+    if replace and (existing != replace["id"] or members != set(replace["members"])):
+        raise ValueError("O filtrado mudou desde a seleção.")
+    old_deck = col.sched.get_or_create_filtered_deck(deck_id=existing) if existing else None
+
+    def query(group):
+        return "cid:" + ",".join(str(int(cid)) for cid in group)
+
+    for group in groups:
+        if set(col.find_cards(query(group))) != set(map(int, group)):
+            raise ValueError("A busca nativa não recuperou todos os IDs pedidos.")
+    path = _study_suspension_path(mw)
+    records = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    prior_suspended = {int(cid) for cid, fid in records.items() if existing and fid == existing}
+    if not prior_suspended <= members or suspended & members != prior_suspended & set(ids):
+        raise ValueError("O registro de suspensões do filtrado mudou.")
+    outside_records = {cid: fid for cid, fid in records.items() if int(cid) not in prior_suspended}
+    if set(map(str, ids)) & outside_records.keys():
+        raise ValueError("Há cards desta seleção com restauração de suspensão pendente.")
+    for cid in set(ids) | members:
+        card = col.get_card(cid)
+        in_deck = cid in members
+        expected_queue = -1 if cid in suspended and not in_deck else 0
+        if bool(card.odid) != in_deck or card.type != 0 or card.reps or card.queue != expected_queue:
+            raise ValueError(f"O estado de estudo do card {cid} mudou desde a seleção.")
+
+    deck = col.sched.get_or_create_filtered_deck(deck_id=existing or 0)
+    deck.name = name
+    del deck.config.search_terms[:]
+    for group in groups:
+        deck.config.search_terms.add(search=query(group), limit=len(group), order=ORDER_ADDED)
+    deck.config.reschedule = True
+    dropped_suspensions = prior_suspended - suspended
+    added_suspensions = suspended - prior_suspended
+    try:
+        if suspended or prior_suspended:
+            pending = dict.fromkeys(map(str, suspended | prior_suspended), existing or 0)
+            _save_study_suspensions(path, {**outside_records, **pending})
+        if existing:
+            col.sched.empty_filtered_deck(existing)
+        if dropped_suspensions:
+            col.sched.suspend_cards(sorted(dropped_suspensions))
+        if added_suspensions:
+            col.sched.unsuspend_cards(sorted(added_suspensions))
+        fid = col.sched.add_or_update_filtered_deck(deck).id
+        if set(col.decks.cids(fid)) != set(ids):
+            raise RuntimeError("Os cards no filtrado diferem dos IDs pedidos.")
+        if suspended or prior_suspended:
+            _save_study_suspensions(path, {**outside_records, **dict.fromkeys(map(str, suspended), fid)})
+    except Exception:
+        fid = _filtered_id(col, name)
+        if fid is not None:
+            col.sched.empty_filtered_deck(fid)
+            if old_deck is None:
+                col.decks.remove([fid])
+        if added_suspensions:
+            col.sched.suspend_cards(sorted(added_suspensions))
+        if old_deck is not None:
+            if dropped_suspensions:
+                col.sched.unsuspend_cards(sorted(dropped_suspensions))
+            col.sched.add_or_update_filtered_deck(old_deck)
+        if suspended or prior_suspended:
+            _save_study_suspensions(path, records)
+        raise
+    return {"nome": name, "id": fid, "cards": len(ids), "suspensos_temporarios": len(suspended)}
+
+
 def study_deck(col, mw, deck_id, log):
     """Cria ou reconstrói o filtrado de estudo do ramo clicado e abre a visão geral. Devolve (nome, cards)."""
     deck = col.decks.get(deck_id)
@@ -348,6 +428,111 @@ def _memory_for(col, cids, log):
             log(f"memória FSRS automática: {type(exc).__name__}: {exc}")
             break
     return done
+
+
+def _selected_study_registry(mw):
+    return Path(mw.pm.profileFolder()) / "nebli-estudo-fsrs.json"
+
+
+def arm_selected_study(mw, deck_id, name, groups, suspended):
+    """Guarda o escopo mesmo depois que o Anki apagar o deck filtrado."""
+    col = mw.col
+    ids = {int(cid) for group in groups for cid in group}
+    homes = dict(col.db.all("select id, odid from cards where did=?", deck_id))
+    if homes.keys() != ids or not all(homes.values()):
+        raise RuntimeError("Não foi possível registrar os decks de origem do filtrado.")
+    path = _selected_study_registry(mw)
+    registry = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    registry[str(deck_id)] = {
+        "nome": name, "origens": homes, "suspensos": sorted(map(int, suspended)),
+        "revlog_inicial": col.db.scalar("select max(id) from revlog") or 0,
+    }
+    _save_study_suspensions(path, registry)
+
+
+def finalize_deleted_selected_studies(mw, log):
+    """Após a exclusão nativa, recalcula somente cards respondidos neste estudo."""
+    if mw.state == "review" or LOCK.exists():
+        return 0
+    path = _selected_study_registry(mw)
+    if not path.exists():
+        return 0
+    registry = json.loads(path.read_text(encoding="utf-8"))
+    col = mw.col
+    finished = {}
+    for key, study in registry.items():
+        fid = int(key)
+        if col.db.scalar("select 1 from decks where id=?", fid):
+            continue
+        homes = {int(cid): home for cid, home in study["origens"].items()}
+        ids = ",".join(map(str, homes))
+        returned = dict(col.db.all(f"select id, did from cards where id in ({ids}) and odid=0"))
+        if returned != homes:
+            log(f"estudo para prova: retorno ao deck de origem pendente ({study['nome']})")
+            continue
+        suspended = set(study["suspensos"])
+        needs_suspension = sorted(suspended - set(col.db.list(
+            f"select id from cards where id in ({ids}) and queue=-1")))
+        if needs_suspension:
+            col.sched.suspend_cards(needs_suspension)
+        reviewed = col.db.list(
+            f"select distinct cid from revlog where cid in ({ids}) and id>? and ease>0",
+            study["revlog_inicial"],
+        )
+        done = _memory_for(col, reviewed, log) if reviewed else 0
+        if done != len(reviewed):
+            continue
+        finished[key] = {"nome": study["nome"], "cards": len(homes),
+                         "fsrs_recalculados": done, "suspensoes": len(suspended)}
+    if finished:
+        _save_study_suspensions(path.with_name("nebli-estudo-fsrs-ultimo.json"), finished)
+        _save_study_suspensions(path, {key: study for key, study in registry.items() if key not in finished})
+        for result in finished.values():
+            log(f"estudo encerrado pelo Anki: {result['nome']}; {result['fsrs_recalculados']} memórias FSRS")
+    return len(finished)
+
+
+def close_selected_study(mw, name, deck_id, homes, suspended, log):
+    """Devolve os cards de um filtrado por IDs e encerra a sessão de estudo."""
+    col = mw.col
+    homes = {int(cid): int(home) for cid, home in homes.items()}
+    suspended = set(map(int, suspended))
+    if not LOCK.exists() or _filtered_id(col, name) != deck_id or not homes or not suspended <= homes.keys():
+        raise ValueError("O filtrado ou o manifesto de retorno não confere.")
+    members = set(col.decks.cids(deck_id))
+    if not members <= homes.keys():
+        raise ValueError("O filtrado contém cards fora do manifesto.")
+    path = _study_suspension_path(mw)
+    records = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    tracked = {int(cid) for cid, fid in records.items() if fid == deck_id}
+    if not tracked <= suspended:
+        raise ValueError("Há suspensões registradas fora do manifesto.")
+    for cid, home in homes.items():
+        card = col.get_card(cid)
+        if (card.odid if cid in members else card.did) != home or (cid not in members and card.odid):
+            raise ValueError(f"O deck de origem do card {cid} mudou.")
+    reviewed = sorted(cid for cid in homes if col.db.scalar(
+        "select 1 from revlog where cid=? and ease>0 limit 1", cid))
+    newly_suspended = {cid for cid in members if col.get_card(cid).queue == -1}
+    col.sched.empty_filtered_deck(deck_id)
+    if col.decks.cids(deck_id):
+        raise RuntimeError("O filtrado não esvaziou.")
+    to_suspend = tracked | newly_suspended
+    if to_suspend:
+        col.sched.suspend_cards(sorted(to_suspend))
+    for cid, home in homes.items():
+        card = col.get_card(cid)
+        if card.did != home or card.odid or (cid in to_suspend and card.queue != -1):
+            raise RuntimeError(f"O retorno do card {cid} não confere.")
+    done = _memory_for(col, reviewed, log) if reviewed else 0
+    if done != len(reviewed):
+        raise RuntimeError(f"FSRS recalculado em {done} de {len(reviewed)} cards respondidos.")
+    col.decks.remove([deck_id])
+    if tracked:
+        _save_study_suspensions(path, {cid: fid for cid, fid in records.items() if fid != deck_id})
+    log(f"filtrado encerrado: {name}; {len(homes)} cards conferidos, {done} memórias FSRS")
+    return {"id": deck_id, "nome": name, "cards": len(homes), "respondidos": len(reviewed),
+            "fsrs_recalculados": done, "suspensoes_restauradas": len(tracked)}
 
 
 def auto_memory(mw, store, log):
@@ -470,6 +655,23 @@ def action_request(mw, log):
         capture_interface(mw, data, log)
         return
     col = mw.col
+    if data.get("acao") in {"estudar_selecao", "encerrar_selecao"}:
+        try:
+            if data["acao"] == "encerrar_selecao":
+                result = close_selected_study(mw, data["deck"], data["deck_id"], data["origens"],
+                                              data["suspensos"], log)
+            else:
+                result = build_selected_study(mw, data["deck"], data["grupos"], data["suspensos"],
+                                              replace=data.get("substituir"))
+                if data.get("fsrs_ao_excluir"):
+                    arm_selected_study(mw, result["id"], data["deck"], data["grupos"], data["suspensos"])
+                    result["fsrs_ao_excluir"] = True
+        except Exception as exc:
+            result = {"erro": str(exc)}
+        result["pedido_id"] = data["pedido_id"]
+        (REPO / "arquivos-trabalho" / "anki-acao-resposta.json").write_text(
+            json.dumps(result, ensure_ascii=False), encoding="utf-8")
+        return
     if data.get('acao') == 'auditar_fila':
         queued = col.sched.get_queued_cards(fetch_limit=10000, intraday_learning_only=False)
         cards = [dict(id=q.card.id, did=q.card.deck_id, tipo=q.card.ctype) for q in queued.cards]
@@ -562,6 +764,7 @@ def tick(mw, store, log):
     restore_study_suspensions(mw, log)
     action_request(mw, log)
     restore_study_suspensions(mw, log)
+    finalize_deleted_selected_studies(mw, log)
     auto_memory(mw, store, log)
     locked = LOCK.exists()
     # 12/11 (Anki lento): relabel varre a tabela de cards; só roda quando a coleção mudou ou a cada 2 min.

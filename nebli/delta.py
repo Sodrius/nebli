@@ -245,6 +245,8 @@ def main(argv=None):
     # F-20261110-CLAUDE-03: associado suspenso por Davi em outro deck vem para esta aula, dessuspenso (fora do lock acima)
     from nebli import puxar_suspensos
     puxar_suspensos.main(["aplicar", str(run)])
+    from nebli.cores_drive import depois_de_instalar
+    depois_de_instalar(A, run)
 
 
 if __name__ == "__main__":

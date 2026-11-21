@@ -24,7 +24,75 @@ class ExplicacoesTests(unittest.TestCase):
     TEXT = "{{c1::Tetracyclines}} bind the {{c2::30S}} subunit, blocking {{c3::aminoacyl-tRNA::what?}}"
     TAB_TEXT = ("O complemento é um conjunto de proteínas de defesa do plasma que, ativadas, marcam e destroem micróbios.\n\n"
                 "C3b se liga ao micróbio e facilita sua ingestão por fagócitos, que têm receptores para ele.\n\n"
-                "A opsonização liga a cascata do complemento à eliminação do micróbio; C3a, ao contrário, promove inflamação.")
+                "A opsonização liga a cascata do complemento à eliminação do micróbio; C3a, ao contrário, promove inflamação.\n\n"
+                "C3b pode se ligar covalentemente à superfície microbiana graças ao tioéster que a clivagem de C3 expõe.")
+
+    TAB_FONTES = [{"titulo": "Referência de teste", "url": "https://example.org/complemento"}]
+
+    def test_list_missing_preserves_existing_and_reports_empty_sibling(self):
+        cards = [
+            dict(card("{{c1::alvo}}", 0), cardId=1),
+            dict(card("{{c1::alvo}}", 1), cardId=2),
+            dict(card("{{c1::outro}}", 0), cardId=3),
+            dict(card("{{c1::revisar}}", 0), cardId=4),
+        ]
+        by_id = {c["cardId"]: c for c in cards}
+
+        def call(action, **params):
+            if action == "findCards":
+                return [4, 3, 2, 1, 1, 5]
+            return [by_id.get(cid, {}) for cid in params["cards"]]
+
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "cache.sqlite"
+            db = explicacoes.open_store(path)
+            db.executemany("insert into explicacoes(card_id,status,texto) values (?,?,?)",
+                           [(1, "ok", "Texto antigo"), (4, "revisar", None)])
+            db.commit()
+            db.close()
+            found = explicacoes.listar_faltantes(call, "escopo", path)
+
+        self.assertEqual(found, {"consulta": "escopo", "total": 5, "faltantes": [3, 4],
+                                 "irmaos_sem_cloze": [2], "indisponiveis": [5]})
+
+    def test_publish_staged_tab_checks_note_and_preserves_valid_text(self):
+        current = card("{{c1::C3b}} opsonizes microbes", 0)
+        active = True
+
+        def call(action, **params):
+            if action == "guiCurrentCard":
+                return {"cardId": 1} if active else None
+            if action == "cardsToNotes":
+                return [9]
+            if action == "cardsInfo":
+                return [current]
+            return fake_anki(action, **params)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            stage, live = Path(tmp) / "stage.sqlite", Path(tmp) / "live.sqlite"
+            model_sources = [{"titulo": "Título do modelo", "url": self.TAB_FONTES[0]["url"]},
+                             {"titulo": "Outra fonte", "url": "https://example.net/nao-conferida"}]
+            with patch.object(explicacoes, "collect", return_value=[current]), \
+                    patch.object(explicacoes, "codex_cli", return_value=(
+                        {"1": {"status": "ok", "texto": self.TAB_TEXT, "fontes": model_sources}}, 0)):
+                db = explicacoes.open_store(stage)
+                try:
+                    explicacoes.generate(call, "test", db=db, backend="codex", workers=1,
+                                         fontes_lote=self.TAB_FONTES)
+                finally:
+                    db.close()
+            self.assertEqual(explicacoes.publicar_base(call, stage, [1], destino=live)["pendentes"],
+                             {1: "nota em tela"})
+            active = False
+            self.assertEqual(explicacoes.publicar_base(call, stage, [1], destino=live)["publicados"], [1])
+            db = explicacoes.open_store(live)
+            try:
+                self.assertEqual(db.execute("select titulo,url from explicacao_fontes").fetchall(),
+                                 [("Referência de teste", "https://example.org/complemento")])
+            finally:
+                db.close()
+            self.assertEqual(explicacoes.publicar_base(call, stage, [1], destino=live)["pendentes"],
+                             {1: "Tab válido preservado"})
 
     def test_coverage_rejects_pending_empty_stale_and_missing(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -98,7 +166,7 @@ class ExplicacoesTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             db = explicacoes.open_store(Path(tmp) / "cache.sqlite")
             current = card("{{c1::C3b}} opsonizes microbes", 0)
-            answer = ({"1": {"status": "ok", "texto": self.TAB_TEXT}}, 0)
+            answer = ({"1": {"status": "ok", "texto": self.TAB_TEXT, "fontes": self.TAB_FONTES}}, 0)
             with patch.object(explicacoes, "collect", return_value=[current]), \
                     patch.object(explicacoes, "studied_related", return_value=[]), \
                     patch.object(explicacoes, "claude", return_value=answer) as generate:
@@ -188,7 +256,7 @@ class ExplicacoesTests(unittest.TestCase):
             db = explicacoes.open_store(Path(tmp) / "cache.sqlite")
             with patch.object(explicacoes, "collect", return_value=[card("{{c1::C3b}} opsonizes microbes", 0)]), \
                     patch.object(explicacoes, "studied_related", return_value=[]), \
-                    patch.object(explicacoes, "codex_cli", return_value=({"1": {"status": "ok", "texto": self.TAB_TEXT}}, 0)):
+                    patch.object(explicacoes, "codex_cli", return_value=({"1": {"status": "ok", "texto": self.TAB_TEXT, "fontes": self.TAB_FONTES}}, 0)):
                 explicacoes.generate(fake_anki, "test", db=db, backend="codex")
             self.assertEqual(db.execute("select modelo from explicacoes where card_id=1").fetchone()[0], "codex-cli")
             db.close()
@@ -197,7 +265,7 @@ class ExplicacoesTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             db = explicacoes.open_store(Path(tmp) / "cache.sqlite")
             current = card("{{c1::C3b}} opsonizes microbes", 0)
-            answer = {"1": {"status": "ok", "texto": self.TAB_TEXT}}
+            answer = {"1": {"status": "ok", "texto": self.TAB_TEXT, "fontes": self.TAB_FONTES}}
             with patch.object(explicacoes, "collect", return_value=[current]), \
                     patch.object(explicacoes, "studied_related", return_value=[]), \
                     patch.object(explicacoes, "claude", side_effect=RuntimeError("quota")), \
@@ -206,12 +274,17 @@ class ExplicacoesTests(unittest.TestCase):
             self.assertEqual(db.execute("select modelo from explicacoes where card_id=1").fetchone()[0], "codex-cli")
             db.close()
 
-    def test_tab_is_running_prose_from_principle(self):
+    def test_tab_opens_in_prose_and_accepts_topics_in_later_blocks(self):
         self.assertIsNone(explicacoes.problema_estilo(self.TAB_TEXT))
         self.assertIn("rótulos", explicacoes.problema_estilo(
             "Básico: Base.\n\nExplicação: Causa.\n\nNa aula: Contexto.\n\nNão confundir: Contraste."))
-        self.assertIn("exatamente três", explicacoes.problema_estilo("O complemento opsoniza micróbios."))
-        self.assertIn("lista", explicacoes.problema_estilo(self.TAB_TEXT + "\n\n- item solto"))
+        abertura, mecanismo, _, profundidade = self.TAB_TEXT.split("\n\n")
+        self.assertIn("pelo menos três", explicacoes.problema_estilo("\n\n".join((abertura, mecanismo))))
+        self.assertIsNone(explicacoes.problema_estilo("\n\n".join((abertura, mecanismo, profundidade))))
+        for topicos in ("- Primeira etapa\n- Segunda etapa", "1. Primeira etapa\n2. Segunda etapa"):
+            self.assertIsNone(explicacoes.problema_estilo("\n\n".join((abertura, topicos, profundidade))))
+            self.assertIsNone(explicacoes.problema_estilo("\n\n".join((abertura, mecanismo, topicos))))
+        self.assertIn("abertura", explicacoes.problema_estilo("- item inicial\n\n" + self.TAB_TEXT))
 
     def test_bad_tab_stays_pending_until_explanation_changes(self):
         with tempfile.TemporaryDirectory() as tmp:

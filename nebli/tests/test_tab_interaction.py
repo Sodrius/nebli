@@ -28,7 +28,8 @@ class TabInteractionTests(unittest.TestCase):
         self.patcher.start()
         self.addCleanup(self.patcher.stop)
         exec(compile(source.read_text(), str(source), 'exec'), self.ns)
-        self.ns['_lookup'] = lambda card: None
+        self.lookup = self.ns['_lookup']
+        self.ns['_lookup'] = lambda card: (None, (), ())
         self.ns['_toggle']()
 
     def press(self, key, repeat=False, modifiers=0):
@@ -72,6 +73,43 @@ class TabInteractionTests(unittest.TestCase):
         self.addCleanup(db.close)
         self.assertEqual(len(explicacoes.bad_tabs(log, db)), 1)
 
+    def test_tab_image_survives_text_changes_but_not_card_field_changes(self):
+        current = self.mw.reviewer.card
+        path = self.ns['STORE']
+        db = explicacoes.open_store(path)
+        self.addCleanup(db.close)
+        digest = self.ns['_card_hash'](current)
+        db.execute("insert into explicacoes(card_id,hash,status,texto) values (?,?,?,?)",
+                   (1, digest, 'ok', 'Forame intervertebral.\n\nVeja seus limites.'))
+        db.commit()
+        row, imagens, _ = self.lookup(current)
+        self.assertEqual(imagens, ())
+
+        def call(action, **params):
+            if action == 'cardsInfo':
+                return [{'fields': {'Text': {'value': 'front', 'order': 0},
+                                    'Extra': {'value': 'back', 'order': 1}}, 'ord': 0}]
+            return 'mídia' if params['filename'] == 'forame lombar.png' else False
+
+        with self.assertRaisesRegex(ValueError, 'nome de um arquivo'):
+            explicacoes.anexar_imagem(call, 1, '../forame.png', 'Forame', db=db)
+        with self.assertRaisesRegex(ValueError, 'Imagem ausente'):
+            explicacoes.anexar_imagem(call, 1, 'ausente.png', 'Forame', db=db)
+        explicacoes.anexar_imagem(call, 1, 'forame lombar.png', 'Forame "em destaque"', '<origem>', db=db)
+        db.execute("update explicacoes set texto=replace(texto, 'Veja', 'Observe') where card_id=1")
+        db.commit()
+        row, imagens, _ = self.lookup(current)
+        body, found = self.ns['_render'](row, current, imagens)
+        self.assertTrue(found)
+        self.assertIn('Forame intervertebral.<figure', body)
+        self.assertIn('src="/forame%20lombar.png"', body)
+        self.assertIn('alt="Forame &quot;em destaque&quot;"', body)
+        self.assertIn('<figcaption>&lt;origem&gt;</figcaption></figure>Observe seus limites.', body)
+        current.note().fields[0] = 'changed'
+        stale, _ = self.ns['_render'](row, current, imagens)
+        self.assertNotIn('<figure', stale)
+        self.assertIn('O card mudou', stale)
+
     def test_organizer_exception_is_explicit(self):
         text = ('A tríade característica da <b>inflamação crônica</b> é constituída por:<br>'
                 'C {{c2::cicatriz}}<br>I {{c1::infiltrado mononuclear}}<br>D {{c2::destruição tissular}}')
@@ -79,6 +117,30 @@ class TabInteractionTests(unittest.TestCase):
         self.assertFalse([p for p in lint_cards.check('cid', marked) if p[0] == 'dura'])
         self.assertTrue([p for p in lint_cards.check('cid', text) if p[0] == 'dura'])
         self.assertEqual(explicacoes.hidden_target({'Text': {'value': marked}}, 1), 'cicatriz; destruição tissular')
+
+    def test_references_follow_body_and_belong_to_the_exact_text(self):
+        current = self.mw.reviewer.card
+        db = explicacoes.open_store(self.ns['STORE'])
+        self.addCleanup(db.close)
+        text = "**Forame** <intervertebral>.\n\nÚltimo parágrafo."
+        db.execute("insert into explicacoes(card_id,hash,status,texto) values (?,?,?,?)",
+                   (1, self.ns['_card_hash'](current), 'ok', text))
+        explicacoes.gravar_fontes(db, 1, text, [
+            ('Atlas <USP>', 'https://example.org/?a=1&b=2'),
+            ('Inválida', 'javascript:alert(1)'),
+        ])
+        db.commit()
+        row, images, sources = self.lookup(current)
+        body, _ = self.ns['_render'](row, current, images, sources)
+        self.assertIn('<strong>Forame</strong> &lt;intervertebral&gt;', body)
+        self.assertIn('Último parágrafo.<div class="nebli-tab-fontes"', body)
+        self.assertIn('font-size:.58em', body)
+        self.assertIn('href="https://example.org/?a=1&amp;b=2"', body)
+        self.assertIn('Atlas &lt;USP&gt;', body)
+        self.assertNotIn('javascript:', body)
+        db.execute("update explicacoes set texto=? where card_id=1", ('Nova versão',))
+        db.commit()
+        self.assertFalse(self.lookup(current)[2])
 
 
 if __name__ == '__main__':

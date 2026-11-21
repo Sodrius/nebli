@@ -40,6 +40,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 GUIAS = {g: RAIZ / "flashcards" / "projeto" / f"{g}.md" for g in ("GUIA-1-REGRAS", "GUIA-2-EXEMPLARES", "GUIA-3-ANTI")}
 COMANDO = "NEBLI::comando::"
+DESTAQUES = COMANDO + "destaques::"
 _CORR = re.compile(r"\b(?:CORRIGIDO|VISTO)[ \t]*,?[ \t]*\d{1,2}[ \t]*[,/][ \t]*\d{1,2}[ \t]*[,/][ \t]*\d{2,4}[ \t]*\.?(?:[ \t]*\((?:Claude|Codex)\)[^\n.]*(?:\.|(?=\n)|$))?", re.I)
 
 
@@ -68,9 +69,23 @@ def pendencias(A):
                 itens[n["noteId"]] = {"nid": n["noteId"], "tipos": ["comentario"], "fala": f}
     cmd = A("findNotes", query=f'"deck:NEBLI*" "tag:{COMANDO}*"')
     for n in A("notesInfo", notes=cmd) if cmd else []:
-        tags = [t.split("::")[-1] for t in n["tags"] if t.startswith(COMANDO)]
+        tags = [t[len(COMANDO):] for t in n["tags"] if t.startswith(COMANDO) and "::" not in t[len(COMANDO):]]
+        if not tags:
+            continue
         it = itens.setdefault(n["noteId"], {"nid": n["noteId"], "tipos": [], "fala": ""})
         it["tipos"].append("comando:" + ",".join(tags))
+    marcados = A("findNotes", query=f'"tag:{DESTAQUES}*"')
+    for n in A("notesInfo", notes=marcados) if marcados else []:
+        marks = []
+        for tag in n["tags"]:
+            match = re.fullmatch(rf"{re.escape(DESTAQUES)}(\d+)::(\d+)", tag, re.I)
+            if match:
+                cid, did = map(int, match.groups())
+                marks.append({"cid": cid, "did": did, "tag": tag})
+        if marks:
+            it = itens.setdefault(n["noteId"], {"nid": n["noteId"], "tipos": [], "fala": ""})
+            it["tipos"].append("comando:destaques")
+            it["destaques"] = marks
     red = A("findCards", query='"deck:NEBLI*" flag:1')
     for c in A("cardsInfo", cards=red) if red else []:
         it = itens.setdefault(c["note"], {"nid": c["note"], "tipos": [], "fala": ""})
@@ -81,6 +96,45 @@ def pendencias(A):
         if "tab-ruim" not in it["tipos"]:
             it["tipos"].append("tab-ruim")
     return itens
+
+
+def decks_destaques(A, itens):
+    """Inventário exato do deck de origem, inclusive suspensos e cards em filtrado."""
+    dids = {mark["did"] for it in itens for mark in it.get("destaques", ())}
+    if not dids:
+        return {}
+    nomes = {did: nome for nome, did in A("deckNamesAndIds").items()}
+    return {str(did): {"nome": nomes.get(did), "cards": sorted(set(A("findCards", query=f"did:{did}")))
+                      if did in nomes else [], "exemplares": [], "avaliados": {}}
+            for did in sorted(dids)}
+
+
+def problemas_destaques(A, itens, registro):
+    """Uma revisão comum ou uma amostra não encerram a marcação Shift."""
+    encerrados = [it for it in itens if it.get("corrigido") is True and it.get("destaques")]
+    if not encerrados:
+        return []
+    erros = []
+    from nebli.explicacoes import liked_cards
+    gostados = {int(evento["card"]) for evento in liked_cards(verbose=False)}
+    for did, deck in decks_destaques(A, encerrados).items():
+        feito = registro.get(did, {})
+        if deck["nome"] is None:
+            erros.append(f"{did}: deck de origem indisponível")
+            continue
+        if not gostados.intersection(feito.get("exemplares", ())):
+            erros.append(f"{did}: falta exemplar real marcado com X/gostei")
+        avaliados = feito.get("avaliados", {})
+        esperados = set(deck["cards"]) | {m["cid"] for it in encerrados for m in it["destaques"]
+                                        if str(m["did"]) == did}
+        faltam = []
+        for cid in sorted(esperados):
+            p = avaliados.get(str(cid), {})
+            if p.get("veredito") not in ("bom", "corrigido") or len(p.get("evidencia", "").strip()) < 15:
+                faltam.append(cid)
+        if faltam:
+            erros.append(f"{did}: {len(faltam)} card(s) sem revisão de destaques, incluindo {faltam[:5]}")
+    return erros
 
 
 def _tabs_ruins(A):
@@ -121,6 +175,9 @@ def abrir(pasta, A):
     r = {"aberta_em": datetime.now(timezone.utc).isoformat(), "revisao_feedback": 1, "modelos_sha256": _sha(MODELOS),
          "itens": [itens[k] for k in sorted(itens)], "sync": False,
          "varredura_lateral": 1, "varredura_pendentes": {}}
+    decks = decks_destaques(A, itens.values())
+    if decks:
+        r["decks_destaques"] = decks
     (pasta / "RODADA.json").write_text(json.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8")
     return len(itens)
 
@@ -221,7 +278,11 @@ def verificar(pasta, A):
             problemas += comandos_cumpridos(it.get('antes_campos') or {}, depois, comandos, evidencia)
             if problemas:
                 erros.append(f"{it['nid']}: {problemas[0]}")
-        out.append(('[duro] escrita/negrito/unicidade e cumprimento de QWER conferidos na versão final' + (f': {erros[:6]}' if erros else ''), not erros))
+        out.append(('[duro] escrita/negrito/unicidade e cumprimento dos comandos conferidos na versão final' + (f': {erros[:6]}' if erros else ''), not erros))
+    if any(it.get("destaques") and it.get("corrigido") is True for it in itens.values()):
+        erros = problemas_destaques(A, itens.values(), r.get("decks_destaques", {}))
+        out.append(("[duro] Shift: revisão de destaques do deck inteiro, com exemplares gostei"
+                    + (f": {erros[:5]}" if erros else ""), not erros))
     if r.get("varredura_lateral") == 1 and itens:
         # Davi, 20/11: cards próximos com o mesmo erro, até 3 verificações por nota, fila guardada entre sessões.
         from nebli.varredura_lateral import problemas as _varredura

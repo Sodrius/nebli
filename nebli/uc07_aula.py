@@ -384,6 +384,8 @@ def aplicar(caminho, chave, aplicar_de_fato=False):
     saida = Path(caminho).parent / f"aplicacao-{chave}.json"
     saida.write_text(json.dumps(rel, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(json.dumps({k: len(v) if isinstance(v, list) else v for k, v in rel.items()}, ensure_ascii=False))
+    from nebli.cores_drive import depois_de_instalar
+    depois_de_instalar(A, saida.parent, nome=f"cores-drive-{chave}.json")
     return rel
 
 

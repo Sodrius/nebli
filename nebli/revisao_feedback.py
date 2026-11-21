@@ -17,6 +17,27 @@ def hash_campos(campos):
     return hashlib.sha256(json.dumps(campos, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
 
 
+def destaques_html(campos):
+    """Registra trechos destacados, inclusive a formatação por estilo do editor."""
+    marcas = {}
+    for campo, valor in campos.items():
+        if campo == "NEBLI_Comentario":
+            continue
+        trechos = []
+        for tag, attrs, conteudo in re.findall(
+                r'(?=<(b|strong|u|span)\b([^>]*)>(.*?)</\1\s*>)', valor, re.I | re.S):
+            tag = tag.lower()
+            estilo = re.search(r"""\bstyle\s*=\s*(["'])(.*?)\1""", attrs, re.I | re.S)
+            css = estilo.group(2).lower() if estilo else ''
+            negrito = tag in ('b', 'strong') or bool(re.search(r'font-weight\s*:\s*(?:bold\b|[6-9]00\b)', css))
+            sublinhado = tag == 'u' or bool(re.search(r'text-decoration(?:-line)?\s*:[^;]*\bunderline\b', css))
+            if negrito or sublinhado:
+                trechos.append((negrito, sublinhado, texto(conteudo)))
+        if trechos:
+            marcas[campo] = trechos
+    return marcas
+
+
 def conferir(campos, parecer):
     """Lista de falhas, incluindo parecer vazio ou referente a outro texto."""
     erros = []
@@ -62,6 +83,8 @@ def comandos_cumpridos(antes, depois, comandos, evidencias):
         if cmd == 'comentario' and antes.get('Extra') == depois.get('Extra'):
             if not e.get('ja_atendido_conferido'):
                 erros.append('comentario: verso não mudou')
+        if cmd == 'destaques' and destaques_html(antes) == destaques_html(depois):
+            erros.append('destaques: negrito e sublinhado iguais aos da abertura')
         if cmd == 'imagem':
             imgs = lambda d: re.findall(r'<img[^>]+src=[\"\x27]([^\"\x27]+)', ' '.join(d.values()), re.I)
             # 20/11b: tabela pedida por Davi (“colocar tabela de nomes”; C5 “BELO USO DA TABELA”) é recurso visual: vale

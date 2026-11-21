@@ -70,6 +70,11 @@ def main(argv):
         out.append({"key": e["key"], "origem": e.get("origin"), "frente_html": f["Text"], "verso_html": verso,
                     "lint": lint(f["Text"], verso), "figuras": figs, "vizinhos": viz})
     (run / "revisor-entrada.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    from nebli.revisor_mestre import preparar
+    try:
+        preparar(run)
+    except (OSError, ValueError, KeyError) as error:
+        print(f"Revisor Mestre indisponível no preparo: {error}", file=sys.stderr)
     rep = [s for s, n in uso.items() if n >= 4]
     print(f"{len(out)} cards; com alerta de lint: {sum(1 for o in out if o['lint'])}; figuras em 4+ notas do plano: {len(rep)}")
 

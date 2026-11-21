@@ -25,12 +25,39 @@ CLOZE = re.compile(r"\{\{c\d+::(.*?)\}\}", re.S)
 # 20/11 (consolidação pedida por Davi: “consolide bem essas coisas como etapas funcionais do pipeline”): três regras que só
 # existiam no texto viram trava, para corrida cuja lista foi congelada a partir deste instante (as entregues não reabrem).
 CORTE_20_11 = 1795167815
+CORTE_FIGURA_LAMINA = 1795280000  # 20/11 noite: figura declara a lâmina de origem (erro da UC03 82)
 MEDIA_MAX = 45  # palavras por autoral, frente + verso, média do deck (F-20261115-CLAUDE-01: “média grande de cards grandes”)
 
 
-def _nova(run):
+def _nova(run, corte=CORTE_20_11):
     meta = _json(Path(run) / "etapas" / "lista-congelada.meta.json") or {}
-    return meta.get("em", 0) >= CORTE_20_11
+    return meta.get("em", 0) >= corte
+
+
+def figura_sem_lamina(run, plan):
+    """F-20261120-CLAUDE-14: na UC03 82 oito de onze cards ficaram com figura de outra lâmina, porque as
+    imagens foram renderizadas por número sem ninguém abrir o arquivo. O gate de largura mede pixels, não
+    assunto. Aqui cada figura declara em `imagens-vistas.json` a lâmina de onde saiu, e a lâmina declarada
+    tem de bater com a evidência (Slide N) do card que a usa — declarar é o ato de ter olhado."""
+    vistas = _json(Path(run) / "imagens-vistas.json") or {}
+    pend = []
+    for e in plan.get("entries", []):
+        if e.get("origin") != "Autoral":
+            continue
+        campos = " ".join(str(v) for v in (e.get("fields") or {}).values())
+        usadas = re.findall(r'<img[^>]*src="([^"]+)"', campos)
+        if not usadas:
+            continue
+        slide = re.search(r"\d+", str(e.get("evid") or ""))
+        slide = int(slide.group()) if slide else None
+        for src in usadas:
+            nome = src.rsplit("/", 1)[-1]
+            lam = (vistas.get(nome) or {}).get("lamina")
+            if lam is None:
+                pend.append(f"{e['key']}: {nome[:34]} sem lâmina declarada em imagens-vistas.json")
+            elif slide is not None and int(lam) != slide:
+                pend.append(f"{e['key']}: figura da lâmina {lam}, card do slide {slide}")
+    return pend
 
 
 def _palavras(h):
@@ -308,6 +335,8 @@ def g8_imagem(run, plan):
             pend.append(f"{e['key']}: item visual (T6) sem figura real")
     if _nova(run):
         pend += [f"figura repetida {s.rsplit('/', 1)[-1][:40]} em {ks[:3]}" for s, ks in figuras_repetidas(plan).items()]
+    if _nova(run, CORTE_FIGURA_LAMINA):
+        pend += figura_sem_lamina(run, plan)
     return ("[8] imagem real, focal, legível a 390 px, sem fonte embaixo; conceito visual com figura" + (f": {pend[:5]}" if pend else ""), not pend)
 
 

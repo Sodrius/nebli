@@ -309,3 +309,33 @@ class Consolidacao20_11Tests(unittest.TestCase):
             self.assertTrue(g.conferencia_final(run))
             (run / "conferencia-final.json").write_text(json.dumps({"veredito": "cabe na aula", "itens_sem_card": []}))
             self.assertEqual(g.conferencia_final(run), [])
+
+
+class FiguraLaminaTests(unittest.TestCase):
+    """F-20261120-CLAUDE-14: a figura declara a lâmina de onde saiu, e ela bate com o slide do card."""
+
+    def _run(self, vistas):
+        d = Path(tempfile.mkdtemp())
+        (d / "etapas").mkdir()
+        (d / "etapas" / "lista-congelada.meta.json").write_text(
+            json.dumps({"em": g.CORTE_FIGURA_LAMINA + 10}))
+        (d / "imagens-vistas.json").write_text(json.dumps(vistas, ensure_ascii=False))
+        return d
+
+    def _plan(self, src, evid):
+        return {"entries": [{"key": "k", "origin": "Autoral", "evid": evid,
+                             "fields": {"Extra": f'<img src="{src}">'}}]}
+
+    def test_figura_de_outra_lamina_reprova(self):
+        d = self._run({"pt-x.png": {"lamina": 5}})
+        pend = g.figura_sem_lamina(d, self._plan("pt-x.png", "Slide 4"))
+        self.assertTrue(any("lâmina 5" in p and "slide 4" in p for p in pend), pend)
+
+    def test_figura_sem_declaracao_reprova(self):
+        d = self._run({})
+        pend = g.figura_sem_lamina(d, self._plan("pt-x.png", "Slide 4"))
+        self.assertTrue(any("sem lâmina declarada" in p for p in pend), pend)
+
+    def test_figura_da_lamina_certa_passa(self):
+        d = self._run({"pt-x.png": {"lamina": 4}})
+        self.assertEqual(g.figura_sem_lamina(d, self._plan("pt-x.png", "Slide 4")), [])
