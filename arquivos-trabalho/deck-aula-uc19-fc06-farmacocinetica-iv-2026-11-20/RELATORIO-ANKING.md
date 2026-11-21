@@ -152,6 +152,10 @@ Depois:
 
 Sem alteração nos campos de conteúdo.
 
+## ak-anti-pdl1 — fonte 1582764939400
+
+Sem alteração nos campos de conteúdo.
+
 ## ak-her2 — fonte 1509302652566
 
 **Text** — formatação tirada de dentro da lacuna (gate de forma); lacuna longa encurtada no ranibizumab, ustekinumab e soro; mesmo fato
@@ -296,10 +300,6 @@ Depois:
 ```
 
 ## ak-imatinib-lmc — fonte 1509296694186
-
-Sem alteração nos campos de conteúdo.
-
-## ak-imatinib-edema — fonte 1509297634546
 
 Sem alteração nos campos de conteúdo.
 

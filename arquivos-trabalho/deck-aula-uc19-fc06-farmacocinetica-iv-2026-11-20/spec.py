@@ -17,7 +17,7 @@ SHORT = "u19fc06"
 LESSON = "2026-uc19-farmacologia-06-farmacocinetica-iv"
 DECK = "NEBLI::UC19::P1::Farmacologia::06 Farmacocinética IV: farmacoeconomia, anticorpos monoclonais e tirosina quinase"
 CRITERIOS = "MEMORY + MODELOS-AUTORAL (Partes F e G) + GUIA-4 + pipeline v20 + PLANO-FARMACO, 20/11/2026"
-_IMGS = {k: f"u19fc06-{k}.png" for k in ("custo-svr", "checkpoint", "resposta-citogenetica", "bcr-abl", "origem", "rtk", "rtk-onco", "tki-tipos")}
+_IMGS = {k: f"u19fc06-{k}.png" for k in ("custo-svr", "checkpoint", "resposta-citogenetica", "bcr-abl", "origem", "rtk", "rtk-onco", "tki-zoom", "tki-tipos", "rtk-dimerizacao", "insulina-dimero", "conjugado", "faricimab", "biespecifico", "sufixos-2023", "ctla4-painel-b")}
 MEDIA = {v: f"img/{v}" for v in _IMGS.values()}
 IMG = lambda k: f'<img src="{_IMGS[k]}" style="width:100%;max-width:850px;height:auto">'
 PT = lambda s: f"<br><br><b>Em português</b>: {s}"
@@ -194,6 +194,7 @@ CARDS = [
  ak("ak-etanercept", 1489968446315, "A-step", B["B4"], "Etanercept receptor solúvel isca", 50, "lâmina 50", itens=["L50"]),
  ak("ak-pembro", 1495599072939, "A-step", B["B6"], "Pembrolizumab anti-PD-1", 67, "lâmina 67", itens=["L67"]),
  ak("ak-pdl1", 1495599620681, "A-step", B["B6"], "Tumor aumenta PD-L1", 67, "lâminas 67-69", itens=["L67"]),
+ ak("ak-anti-pdl1", 1582764939400, "A-step", B["B6"], "Anti-PD-L1 ligam PD-L1 no tumor", 68, "lâminas 67-69", itens=["L67"]),
  ak("ak-nivolumab", 1582764819566, "A-step", B["B6"], "Nivolumab anti-PD-1", 67, "lâmina 68", itens=["L67"]),
  ak("ak-rtk", 1461866207939, "A-step", B["B7"], "RTK tem atividade quinase intrínseca", 76, "lâminas 76, 82-83", itens=["L76", "L82"]),
  ak("ak-rtk-monomero", 1461866925105, "A-step", B["B7"], "RTK monômero dimeriza e se autofosforila", 84, "lâmina 84", itens=["L84"]),
@@ -205,7 +206,6 @@ CARDS = [
  ak("ak-tinib", 1509296561348, "A-step", B["B8"], "Sufixo -tinib", 87, "lâmina 87 (nome)", itens=["L87"]),
  ak("ak-imatinib-comp", 1495818787111, "V-prova", B["B8"], "Imatinib compete na BCR-ABL", 94, "lâmina 93-94; orientadora 9", itens=["L94", "Q-o9"]),
  ak("ak-imatinib-lmc", 1509296694186, "A-step", B["B8"], "Imatinib trata LMC t(9;22)", 94, "lâmina 94", itens=["L94"]),
- ak("ak-imatinib-edema", 1509297634546, "R-detalhe", B["B8"], "Imatinib: retenção de líquido", 94, "Rang: efeitos adversos", itens=["R4"]),
  # ── Associados (cópias vivas)
  sh(1794499373685, "azul", B["B4"], "Infliximab anti-TNF-α (UC07)", 50, "lâmina 50", itens=["L50"]),
  sh(1792240189993, "rosa", B["B4"], "Tocilizumab anti-receptor de IL-6 (UC03)", 51, "lâmina 51", itens=["L51"]),
@@ -229,6 +229,24 @@ for _c in CARDS:
         _m = "cópia NEBLI viva de outra aula; associada sem mudar nada nesta aula"
         REESCRITA_MOTIVOS.setdefault(_c["key"], {}).update({"Text": _m, "Extra": _m})
 import json as _json
+_R = _json.loads((HERE / "revisao-fix.json").read_text(encoding="utf-8"))
+def _org(t):
+    p = '<div data-nebli-organizacao="true">'
+    return ORG(t[len(p):-len("</div>")]) if t.startswith(p) else t
+for _c in CARDS:
+    if _c["key"] in _R["fix"]:
+        _t, _x = _R["fix"][_c["key"]]
+        _c["text"] = _org(_t); _c["extra"] = _x + "<br><br>"
+    if _c["key"] == "c-insulina-dimero":
+        _c["extra"] = "Insulin then rearranges the dimer and raises autophosphorylation, so both active forms are dimers<br><br>" + IMG("insulina-dimero") + PT("pontes dissulfeto")
+_NEW = {"L38": ("c-biossimilar", "R-detalhe", "B3", "Biossimilares não intercambiáveis", 39, "lâmina 39"),
+        "L41": ("c-ansuvimab", "R-detalhe", "B4", "Ansuvimab anti-Ebola", 42, "lâminas 41-42"),
+        "L55": ("c-ta", "R-detalhe", "B5", "Infixo -ta- desde 2017", 56, "lâmina 56"),
+        "L76": ("c-rtk-estrutura", "A-aula", "B7", "Arquitetura do RTK", 77, "lâminas 76-77")}
+for _it, (_k, _cod, _b, _alvo, _sl, _mot) in _NEW.items():
+    _t, _x = _R["new"][_it]
+    CARDS.append(au(_k, _org(_t), _cod, B[_b], _alvo, _sl, _mot, extra=_x + "<br><br>", itens=[_it],
+                    lacuna=LAC + "item apontado pelo revisor; nenhum AnKing cobre"))
 _AKT = _json.loads((HERE / "ak-texto.json").read_text(encoding="utf-8"))
 for _c in CARDS:
     if _c["key"] in _AKT:
