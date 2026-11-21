@@ -1,27 +1,22 @@
 {
- "feedbacks_lidos_ate": "F-20261119-CODEX-02",
+ "feedbacks_lidos_ate": "F-20261120-CLAUDE-13",
  "leitura_aprendizados": {
   "MEMORY.md": [
-   "§2 sem clínica: as glicogenoses (Von Gierke, Cori, McArdle, Hers) entram só como mecanismo porque a lâmina 41, a monitoria e o exercício 9 as ensinam: enzima que falta → o que acumula e por que o fígado e o músculo sofrem diferente.",
-   "§2 tudo da aula: estrutura (α-1,4, α-1,6, pontas não redutoras, glicogenina), síntese com UDP-glicose e 2 ATP, degradação por fosforólise e desramificadora, e a regulação recíproca por PKA, PP1 e GSK3 viram itens separados.",
-   "§4: a UC01 Glicólise/Gliconeogênese e a UC03 Integração já têm cópias vivas de glicogênio fosforilase, glicose-6-fosfatase e GLUT; entram associadas por sh em vez de cópia nova.",
-   "§2 cards avulsos por tema (F-20261119-CODEX-01) e §1 Anki livre: escrita pequena e espaçada, ≥10 min sem escrever depois de cada janela; agrupar a instalação e os gates com Anki do glicogênio numa janela só."
+   "Revisão profunda (§8) da aula de metabolismo do glicogênio: deck vivo como base, toda página das fontes auditada, cada questão respondida só com os cards; síntese (UDP-glicose, glicogênio sintase, ramificadora), degradação (fosforilase, desramificadora), fígado × músculo e regulação hormonal e alostérica com o porquê.",
+   "§2 bioquímica sem clínica: doenças de depósito de glicogênio como quadro e tratamento ficam fora; entra o mecanismo que a aula usa (por que o fígado libera glicose e o músculo não).",
+   "Comando Shift (20/11b): negrito e sublinhado devem levantar o critério que distingue a resposta; é a régua que a revisão aplica aos destaques."
   ],
   "flashcards/projeto/MODELOS-AUTORAL.md": [
-   "A1b: 'glycogen phosphorylase breaks glycogen' descreve; o card explica que a fosforólise já entrega glicose-1-fosfato, que não sai da célula e economiza o ATP da hexoquinase.",
-   "B3: no card da fosforilase ativa quando fosforilada, a lacuna não pode ser 'phosphorylated' se a sintase 'dephosphorylated' está na frente (oposição); pôr o estado de uma só enzima por card ou usar o organizador com índice único.",
-   "C4: a cascata glucagon → AMPc → PKA → fosforilase quinase → fosforilase tem mais de 3 passos, então vai em duas notas ou mantém passos visíveis e lacuna em até 3 elos.",
-   "B3 17/11: em cada lacuna o revisor registra a resposta, a pista visível, uma alternativa plausível e por que ela não serve; 'glycogen phosphorylase is {{c1::active}}' admite 'phosphorylated', então a lacuna vai na enzima ou no efeito nomeado.",
-   "C1 17/11: o negrito dirige o olhar para o que ajuda a acertar; no organizador fígado × músculo a palavra em negrito é o tecido ou o sinal (glucagon, AMP), não o nome da enzima repetido em todas as linhas."
+   "Padrões consolidados: proposta do próprio revisor que não passa no teste da derivação (química geral, raiz, conta) é o defeito mais repetido em 4 decks; aqui cada proposta é relida tapando a lacuna e perguntando se um aluno de bioquímica sem a aula acertaria.",
+   "Parte F e G: organizador com critério visível em todas as linhas e lacuna em todas; zero destaque fora da lacuna é defeito; figura medida a 390 px e não só aberta."
   ],
   "flashcards/projeto/GUIA-4-AULA.md": [
-   "Pergunta 1: a aula ensina como o glicogênio é feito e quebrado e por que fígado e músculo usam o mesmo estoque para fins diferentes (glicemia × ATP próprio); as glicogenoses são o exemplo que prova isso.",
-   "Pergunta 3: o que lembrar daqui a um ano é a regulação recíproca (o mesmo sinal liga a degradação e desliga a síntese) e a ausência de glicose-6-fosfatase no músculo; cada uma vira card verde."
+   "§3b.1 toda prova da UC e todo livro citado: em Lipídios e Aminoácidos o Marzzoco e o Lehninger estavam extraídos na cache da UC01 e foram descartados sem leitura; aqui o auditor abre a cache de todas as UCs antes de aceitar descarte de livro.",
+   "§2 fio da aula: glicose → G6P → G1P → UDP-glicose → glicogênio e volta; o que muda entre fígado e músculo e por que; cada etapa com card de mecanismo."
   ],
   "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
-   "Passo 3: a lista sai do slide (41 lâminas), da monitoria A, do gabarito de 12 exercícios e da P3 composta (glicogenina, fosforilase quinase, glicose-6-fosfatase no músculo, GSK3) antes de buscar no AnKing.",
-   "Passo 4: varrer as seções AnKing de glycogen metabolism e glycogen storage diseases; HY 1-3 entram por padrão, clínica fora com motivo, e lacuna longa vira autoral curta em vez de ficar fora.",
-   "Gate 11 desde 17/11: lista nova leva revisao_feedback 1, e o revisor do glicogênio tem de analisar cada ocorrência de lacuna (pista, alternativa, exclusão) e a função de cada negrito, ligado por hash aos campos finais."
+   "Ciclo da revisão com pré-conferência (20/11): build --delta → mesclar → gates → conferente lê as propostas no plano → instalar → formatação final nos campos vivos → fecho do revisor → verificar.",
+   "Figura recortada com o mesmo nome não é regravada pelo instalador; regravar com storeMediaFile dentro de escrita() e conferir o hash na mídia."
   ]
  },
  "guias_aprendizados": {
@@ -49,14 +44,14 @@
   ]
  },
  "leitura_sha256": {
-  "MEMORY.md": "b0872d90079ac6050f99732789dd0e8d724f757bd92677fc4c72a24055a7ae34",
-  "flashcards/projeto/MODELOS-AUTORAL.md": "18f2711be69fcac50cf1d873ee2aef41df479aba552a8e6dfbfd79f7d79daccd",
+  "MEMORY.md": "6a8462a6fc4f96fe412731adde27540a11a40ecf416cce862e805e568d3df587",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "5ae6cb7e8a8977a13268ca0e8f55884ec1470f1587439d09e384529db5103034",
   "flashcards/projeto/GUIA-4-AULA.md": "43a6ff8069edb00fec9186b039d07740d9bd6c200c7d1e51ba757a3f11feaf4e",
-  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "8e433382e789114c722a48453a1421f9dd8c7361f01003e07c79dccbec2a9c5a"
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "004b6b221776d20cdec5947538dc3a452e1de05a211703fd2ff3d88c13578290"
  },
  "guias_sha256": {
-  "GUIA-1-REGRAS.md": "70c0bd385bba02d515e0ef399036ef0145f36e036812958315a0a88cf8b2cfc1",
-  "MODELOS-AUTORAL.md": "18f2711be69fcac50cf1d873ee2aef41df479aba552a8e6dfbfd79f7d79daccd"
+  "GUIA-1-REGRAS.md": "d22750ff5aa3468d2c276f30afb037c0f76e9949ba290e137311cbb941167e0d",
+  "MODELOS-AUTORAL.md": "5ae6cb7e8a8977a13268ca0e8f55884ec1470f1587439d09e384529db5103034"
  },
  "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007"
 }

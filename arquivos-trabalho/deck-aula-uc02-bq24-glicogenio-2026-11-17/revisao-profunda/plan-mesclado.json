@@ -1,0 +1,3908 @@
+{
+ "pipeline": "anking-primeiro",
+ "pipeline_versao": 20,
+ "modo": "aula",
+ "escopo": {
+  "objetivo": "como o glicogênio é feito, quebrado e regulado de forma recíproca no fígado e no músculo",
+  "centrais": [
+   [
+    "núcleo: estrutura, degradação, síntese, regulação recíproca",
+    "figado-musculo",
+    "fosforolise",
+    "udp-glicose",
+    "glicogenina",
+    "efeito-oposto",
+    "alosteria-tecido",
+    "cascata",
+    "hexoquinase-ii",
+    "von-gierke",
+    "cori",
+    "hers-mcardle",
+    "rp-desramificadora-cori"
+   ]
+  ],
+  "exemplos": [
+   "glicogenoses (Von Gierke, Cori, McArdle, Hers)"
+  ],
+  "outras_aulas": [
+   "glicólise e gliconeogênese (UC01)",
+   "ação hormonal e integração (UC03)",
+   "carboidratos (UC01)"
+  ]
+ },
+ "autoral_excecao": "",
+ "secoes_da_aula": [],
+ "secoes_motivo": "",
+ "run_id": "uc02-bq05-20261119a",
+ "short": "u2bq05",
+ "lesson_id": "2026-uc02-bioquimica-05-metabolismo-glicogenio",
+ "deck": "NEBLI::Primeiro ano::Primeiro semestre::UC02::P3::Bioquímica::29 Metabolismo do glicogênio",
+ "criterios": "MEMORY + MODELOS-AUTORAL + GUIA-4 + pipeline v20, 19/11/2026",
+ "E1": "não solicitada nesta corrida",
+ "entries": [
+  {
+   "key": "figado-musculo",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq05",
+   "alvo": "glicogênio do fígado × do músculo",
+   "evid": "Slide 5",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções do recurso do tema lidas inteiras (First Aid 35 Glycogen regulation, 36 Glycogen, 37 Glycogen storage diseases; B&B Glycogen; Bootcamp Glycogen 01-03; busca/secoes); palavra no NEBLI vivo (glycogen, phosphorylase, glycogenin, GSK3, PP1, GLUT4, hexokinase II); significado. busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâminas 5, 8 e 29; Lehninger 15.5; gabarito ex. 8",
+   "duplicacao_ok": "",
+   "itens": [
+    "L5",
+    "L8",
+    "M19",
+    "M33"
+   ],
+   "lacuna": "busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item",
+   "order": 7,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-figado-musculo",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-07",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "<b>Liver</b> glycogen, up to {{c1::10}}% of its mass, keeps blood glucose up for the whole body, whereas <b>muscle</b> glycogen, 1 to 2% of its mass, feeds only its own fibers",
+    "Extra": "Muscle holds more glycogen in total because the tissue is far larger",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "64d31e2f693deb30",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "pontas",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq05",
+   "alvo": "onde se faz e se quebra glicogênio",
+   "evid": "Slide 7",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções do recurso do tema lidas inteiras (First Aid 35 Glycogen regulation, 36 Glycogen, 37 Glycogen storage diseases; B&B Glycogen; Bootcamp Glycogen 01-03; busca/secoes); palavra no NEBLI vivo (glycogen, phosphorylase, glycogenin, GSK3, PP1, GLUT4, hexokinase II); significado. busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâmina 7; gabarito ex. 1; Liao p. 42",
+   "duplicacao_ok": "",
+   "itens": [
+    "L7",
+    "M14"
+   ],
+   "lacuna": "busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item",
+   "order": 13,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-pontas",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-13",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "<b>Synthase</b> and <b>phosphorylase</b> work only at glycogen's many free <u>chain tips</u>, the {{c1::non-reducing}} ends, since its one other end is anchored to glycogenin",
+    "Extra": "<b>Em português</b><br>non-reducing = não redutora<br><br>Each branch adds one more non-reducing end, so many enzyme molecules work on one particle at once<br><br><img src=\"u2bq05-s7.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "62ed80fcc5c3bf2b",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "limitante-degradacao",
+   "kind": "text",
+   "src": 1474253651773,
+   "manter": true,
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq05",
+   "alvo": "fosforilase limita a degradação",
+   "evid": "Slide 11",
+   "motivo": "A-aula: lâminas 11 e 22",
+   "itens": [
+    "L11",
+    "L22"
+   ],
+   "order": 16,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::hTacqP",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::04_Glycogen",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::01_Glycogenesis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::02_Glycogenolysis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::03_Regulation_of_Glycogen_Metabolism",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::36_Glycogen",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::14_Glycogenolysis",
+    "#AK_Step1_v12::#OME::04_Organ_Systems::06_Endocrine::05_Pancreas::01_The_Endocrine_Pancreas",
+    "#AK_Step1_v12::#OME::PreClinical::04_Organ_Systems::06_Endocrine::05_Pancreas::01_The_Endocrine_Pancreas",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::07_Glycogen",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::24_Glycogenolysis",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::08_Glycogen_Synthesis_&_Glycogenolysis",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::09_Hormonal_Regulation_of_Glycogen",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-16",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq05-20261119a",
+    "NEBLI::source::nid-1474253651773"
+   ],
+   "fields": {
+    "Text": "<div>What is the <u>rate-limiting enzyme</u> for <b>glycogenolysis</b>? </div><br><div>{{c1::Glycogen phosphorylase}}</div>",
+    "Extra": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"efa5f694282cbb6c7645043c363f2f6a.webp\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "c0618b31420f74c5",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": "7fd0bba0306cb853",
+   "credito_removido": [
+    "Image licensed by Physeo and used with permission. Purchase full access here."
+   ],
+   "hy": "3"
+  },
+  {
+   "key": "fosforolise",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq05",
+   "alvo": "fosforólise",
+   "evid": "Slide 12",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções do recurso do tema lidas inteiras (First Aid 35 Glycogen regulation, 36 Glycogen, 37 Glycogen storage diseases; B&B Glycogen; Bootcamp Glycogen 01-03; busca/secoes); palavra no NEBLI vivo (glycogen, phosphorylase, glycogenin, GSK3, PP1, GLUT4, hexokinase II); significado. busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâmina 12; monitoria A p. 3; Liao p. 47; gabarito ex. 3",
+   "duplicacao_ok": "",
+   "itens": [
+    "L12",
+    "M5",
+    "M30",
+    "M15"
+   ],
+   "lacuna": "busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item",
+   "order": 20,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-fosforolise",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-20",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "<b>Glycogen phosphorylase</b> cleaves the α-1,4 bond with inorganic phosphate instead of water, so glucose leaves already phosphorylated as {{c1::glucose-1-phosphate}} and cannot escape the cell",
+    "Extra": "This saves the ATP that hexokinase would spend on free glucose.<br>The enzyme uses pyridoxal phosphate (vitamin B6) as coenzyme.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "c396ddbba46f46d4",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "fosfoglicomutase",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq05",
+   "alvo": "fosfoglicomutase",
+   "evid": "Slide 13",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções do recurso do tema lidas inteiras (First Aid 35 Glycogen regulation, 36 Glycogen, 37 Glycogen storage diseases; B&B Glycogen; Bootcamp Glycogen 01-03; busca/secoes); palavra no NEBLI vivo (glycogen, phosphorylase, glycogenin, GSK3, PP1, GLUT4, hexokinase II); significado. busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâminas 10, 11 e 13; monitoria A p. 1 e 3; gabarito ex. 5",
+   "duplicacao_ok": "",
+   "itens": [
+    "L13",
+    "L10",
+    "L11",
+    "M2",
+    "M28"
+   ],
+   "lacuna": "busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item",
+   "order": 21,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-fosfoglicomutase",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-21",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "<b>Glucose-1-phosphate</b> cut from glycogen is not a <u>glycolytic intermediate</u>, so it must first pass through {{c1::phosphoglucomutase}}",
+    "Extra": "<b>Em português</b><br>phosphoglucomutase = fosfoglicomutase<br><br>It shifts the phosphate from carbon 1 to carbon 6, and runs backward for glycogen synthesis<br>Phosphoglucose isomerase is the next step, to fructose-6-phosphate",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "6b1e49df2c314669",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "para-4",
+   "kind": "text",
+   "src": 1474253713155,
+   "manter": true,
+   "flags": {
+    "1": 4,
+    "2": 4
+   },
+   "bloco": "A-u2bq05",
+   "alvo": "fosforilase para a 4 resíduos",
+   "evid": "Slide 14",
+   "motivo": "A-aula: lâmina 14; monitoria A p. 3",
+   "itens": [
+    "L14",
+    "M5",
+    "M30"
+   ],
+   "order": 22,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::hTacqP",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::04_Glycogen",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::01_Glycogenesis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::02_Glycogenolysis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::03_Regulation_of_Glycogen_Metabolism",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::36_Glycogen",
+    "#AK_Step1_v12::#Low/HighYield::4-LowerYield",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::14_Glycogenolysis",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::07_Glycogen",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::23_Glycogenesis",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::24_Glycogenolysis",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::08_Glycogen_Synthesis_&_Glycogenolysis",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-22",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq05-20261119a",
+    "NEBLI::source::nid-1474253713155"
+   ],
+   "fields": {
+    "Text": "<div>{{c1::Glycogen phosphorylase}} liberates {{c2::glucose-1-phosphate}} residues off <u>branched glycogen</u> until 4 glucose units remain on a branch</div>",
+    "Extra": "The <b>rate-determining</b> <u>enzyme</u> in glycogenolysis is <b>glycogen phosphorylase<br></b><br>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "a6b2e65157304aa9",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    },
+    {
+     "n": 2,
+     "ord": 1,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": "4b578c5dc01a4e80",
+   "credito_removido": [
+    "Image licensed by Physeo and used with permission. Purchase full access here."
+   ],
+   "hy": "4"
+  },
+  {
+   "key": "transfere-3",
+   "kind": "text",
+   "src": 1474253718794,
+   "manter": true,
+   "flags": {
+    "1": 4,
+    "2": 4
+   },
+   "bloco": "A-u2bq05",
+   "alvo": "desramificadora transfere 3",
+   "evid": "Slide 14",
+   "motivo": "A-aula: lâmina 14; monitoria A p. 4",
+   "itens": [
+    "L14",
+    "M6"
+   ],
+   "order": 23,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::04_Glycogen::Extra",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::01_Glycogenesis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::02_Glycogenolysis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::03_Regulation_of_Glycogen_Metabolism",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::36_Glycogen",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::14_Glycogenolysis",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::07_Glycogen",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::24_Glycogenolysis",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::08_Glycogen_Synthesis_&_Glycogenolysis",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-23",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq05-20261119a",
+    "NEBLI::source::nid-1474253718794"
+   ],
+   "fields": {
+    "Text": "<div>When {{c2::four}} glucose units remain on a branch of glycogen, {{c1::debranching enzyme (4-α-D-glucanotransferase)}} moves 3 glucose residues from the <u>branch</u> to the <u>linkage</u></div>",
+    "Extra": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"efa5f694282cbb6c7645043c363f2f6a.webp\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "44e8c1efd21f10ed",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    },
+    {
+     "n": 2,
+     "ord": 1,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": "08832460e2150808",
+   "credito_removido": [
+    "Image licensed by Physeo and used with permission. Purchase full access here."
+   ],
+   "hy": "3"
+  },
+  {
+   "key": "glicose-livre",
+   "kind": "text",
+   "src": 1474253724106,
+   "manter": true,
+   "flags": {
+    "1": 4,
+    "2": 4
+   },
+   "bloco": "A-u2bq05",
+   "alvo": "α-1,6 glicosidase libera glicose livre",
+   "evid": "Slide 14",
+   "motivo": "A-aula: lâmina 14; monitoria A p. 4; Lehninger 15.4",
+   "itens": [
+    "L14",
+    "M6",
+    "M32"
+   ],
+   "order": 24,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::04_Glycogen",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::01_Glycogenesis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::02_Glycogenolysis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::03_Regulation_of_Glycogen_Metabolism",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::36_Glycogen",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::13_Glycogenesis",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::14_Glycogenolysis",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::07_Glycogen",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::24_Glycogenolysis",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::08_Glycogen_Synthesis_&_Glycogenolysis",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::17_Glycogen_Storage_Diseases",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-24",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq05-20261119a",
+    "NEBLI::source::nid-1474253724106"
+   ],
+   "fields": {
+    "Text": "<div>When {{c2::one}} glucose unit(s) remains on a branch of glycogen, {{c1::debranching enzyme (α-1,6-glucosidase)}} cleaves off the last residue, liberating glucose</div>",
+    "Extra": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"efa5f694282cbb6c7645043c363f2f6a.webp\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "222862d76fcc19ea",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    },
+    {
+     "n": 2,
+     "ord": 1,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": "56ebb4c434c0b128",
+   "credito_removido": [
+    "Image licensed by Physeo and used with permission. Purchase full access here."
+   ],
+   "hy": "3"
+  },
+  {
+   "key": "dextrina-limite",
+   "kind": "text",
+   "src": 1474253740038,
+   "manter": true,
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq05",
+   "alvo": "dextrina-limite",
+   "evid": "Slide 14",
+   "motivo": "A-aula: lâmina 14",
+   "itens": [
+    "L14"
+   ],
+   "order": 25,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::04_Glycogen",
+    "#AK_Step1_v12::#B&B::10_GI::02_GI_Physiology::05_Exocrine_Pancreas::Extra",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::01_Glycogenesis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::02_Glycogenolysis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::03_Regulation_of_Glycogen_Metabolism",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::36_Glycogen",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::14_Glycogenolysis",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::07_Glycogen",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::24_Glycogenolysis",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::08_Glycogen_Synthesis_&_Glycogenolysis",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::17_Glycogen_Storage_Diseases",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "#AK_Step2_v12::#SketchyPeds::15_Genetics_&_Metabolism::02_Inborn_Errors_of_Metabolism::07_Glycogen_Storage_Diseases",
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-25",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq05-20261119a",
+    "NEBLI::source::nid-1474253740038"
+   ],
+   "fields": {
+    "Text": "<div>The <u>one</u> to <u>four</u> glucose residues remaining on a branch after <b>glycogen phosphorylase</b> has shortened it are referred to as \"{{c1::limit dextrins}}\" </div>",
+    "Extra": "",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "ba3dec347694bbc5",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": "5d2e76270a975c92",
+   "credito_removido": [
+    "Image licensed by Physeo and used with permission. Purchase full access here."
+   ],
+   "hy": "3"
+  },
+  {
+   "key": "rp-desramificadora-cori",
+   "kind": "text",
+   "src": 1474253835007,
+   "manter": true,
+   "flags": {
+    "1": 3,
+    "2": 3
+   },
+   "bloco": "A-u2bq05",
+   "alvo": "desramificadora: uma enzima, duas atividades",
+   "evid": "Slide 14",
+   "motivo": "V-hy: lâmina 14; monitoria p. 4 (revisão profunda 20/11)",
+   "itens": [
+    "L14"
+   ],
+   "order": 26,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::AnKing_Image::!Subjects::Biochemistry::GSD_Table",
+    "#AK_Other::AnKing_Image::Ian::GSD_Table",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::Xca9aj",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::04_Glycogen::Extra",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::14_Inborn_Errors_of_Metabolism",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::07_Cori_Disease",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::37_Glycogen_storage_diseases::*Type_3_Cori_Disease",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::15_Regulation_of_Glycogen_Metabolism",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry::Biochemistry_2:_Metabolism::Glycogen_Storage_Diseases",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::07_Glycogen",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::08_Glycogen_-_Von_Gierke_&_Cori_Disease",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::24_Glycogenolysis",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::07_Glycogen_Storage_Diseases::03_Cori_Disease_(Type_III)",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::17_Glycogen_Storage_Diseases",
+    "#AK_Step1_v12::#UWorld::COMLEX::24141",
+    "#AK_Step1_v12::#UWorld::Step::1030",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "#AK_Step2_v12::#SketchyPeds::15_Genetics_&_Metabolism::02_Inborn_Errors_of_Metabolism::07_Glycogen_Storage_Diseases",
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-26",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq05-20261119a",
+    "NEBLI::source::nid-1474253835007"
+   ],
+   "fields": {
+    "Text": "<div>{{c2::Cori}}<b> disease</b> is caused by a <u>deficiency</u> of the {{c1::glycogen debranching enzyme::enzyme}} (α-1,6-glucosidase and 4-α-D-glucanotransferase)</div>",
+    "Extra": "<br><br><img style=\"width:100%;max-width:700px;height:auto\" src=\"efa5f694282cbb6c7645043c363f2f6a.webp\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "2f22e54c6e0205fe",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    },
+    {
+     "n": 2,
+     "ord": 1,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": "a08aaefe14558d63",
+   "credito_removido": [
+    "Image licensed by Physeo and used with permission. Purchase full access here."
+   ],
+   "hy": "1"
+  },
+  {
+   "key": "udp-glicose",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq05",
+   "alvo": "UDP-glicose",
+   "evid": "Slide 18",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções do recurso do tema lidas inteiras (First Aid 35 Glycogen regulation, 36 Glycogen, 37 Glycogen storage diseases; B&B Glycogen; Bootcamp Glycogen 01-03; busca/secoes); palavra no NEBLI vivo (glycogen, phosphorylase, glycogenin, GSK3, PP1, GLUT4, hexokinase II); significado. busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâminas 16 e 18; monitoria A p. 1; Liao p. 43-44",
+   "duplicacao_ok": "",
+   "itens": [
+    "L18",
+    "L16",
+    "M2",
+    "M28"
+   ],
+   "lacuna": "busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item",
+   "order": 27,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-udp-glicose",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-27",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "Glucose-1-phosphate cannot form the <b>glycosidic bond</b> by itself, so it is activated with UTP into {{c1::UDP-glucose}}, and hydrolysis of the released pyrophosphate makes this step irreversible",
+    "Extra": "The released pyrophosphate is split into 2 Pi, which pulls the reaction forward.<br>The enzyme is UDP-glucose pyrophosphorylase.<br><br>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "b87e6f749212d3b4",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "limitante-sintese",
+   "kind": "text",
+   "src": 1474253648328,
+   "manter": true,
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq05",
+   "alvo": "sintase limita a síntese",
+   "evid": "Slide 19",
+   "motivo": "A-aula: lâminas 19 e 22; monitoria A p. 2",
+   "itens": [
+    "L19",
+    "L22",
+    "M3"
+   ],
+   "order": 28,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::01_Glycogenesis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::02_Glycogenolysis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::03_Regulation_of_Glycogen_Metabolism",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::36_Glycogen",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::13_Glycogenesis",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::15_Regulation_of_Glycogen_Metabolism",
+    "#AK_Step1_v12::#OME::04_Organ_Systems::06_Endocrine::05_Pancreas::01_The_Endocrine_Pancreas",
+    "#AK_Step1_v12::#OME::PreClinical::04_Organ_Systems::06_Endocrine::05_Pancreas::01_The_Endocrine_Pancreas",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::07_Glycogen",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::23_Glycogenesis",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::08_Glycogen_Synthesis_&_Glycogenolysis",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::09_Hormonal_Regulation_of_Glycogen",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-28",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq05-20261119a",
+    "NEBLI::source::nid-1474253648328"
+   ],
+   "fields": {
+    "Text": "<div>What is the <u>rate-limiting enzyme</u> for <b>glycogenesis</b>? </div><br><div>{{c1::Glycogen synthase}}</div>",
+    "Extra": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"efa5f694282cbb6c7645043c363f2f6a.webp\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "c9edf7cb627b9907",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": "c574ba16dc206742",
+   "credito_removido": [
+    "Image licensed by Physeo and used with permission. Purchase full access here."
+   ],
+   "hy": "3"
+  },
+  {
+   "key": "sintase-14",
+   "kind": "text",
+   "src": 1474253687945,
+   "manter": true,
+   "flags": {
+    "1": 4,
+    "2": 4
+   },
+   "bloco": "A-u2bq05",
+   "alvo": "sintase forma α-1,4",
+   "evid": "Slide 19",
+   "motivo": "A-aula: lâmina 19; Liao p. 45",
+   "itens": [
+    "L19",
+    "M28"
+   ],
+   "order": 29,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::04_Glycogen",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::01_Glycogenesis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::02_Glycogenolysis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::03_Regulation_of_Glycogen_Metabolism",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::36_Glycogen",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::13_Glycogenesis",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::15_Regulation_of_Glycogen_Metabolism",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::07_Glycogen",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::23_Glycogenesis",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::08_Glycogen_Synthesis_&_Glycogenolysis",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-29",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq05-20261119a",
+    "NEBLI::source::nid-1474253687945"
+   ],
+   "fields": {
+    "Text": "<div>The enzyme {{c1::glycogen synthase}} catalyzes the formation of {{c2::α-(1,4)}}<b> bonds</b> between glucose molecules</div>",
+    "Extra": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"efa5f694282cbb6c7645043c363f2f6a.webp\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "378b19aa926208be",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    },
+    {
+     "n": 2,
+     "ord": 1,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": "7b9b9122eb218eb0",
+   "credito_removido": [
+    "Image licensed by Physeo and used with permission. Purchase full access here."
+   ],
+   "hy": "3"
+  },
+  {
+   "key": "ramificadora",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq05",
+   "alvo": "enzima ramificadora",
+   "evid": "Slide 20",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções do recurso do tema lidas inteiras (First Aid 35 Glycogen regulation, 36 Glycogen, 37 Glycogen storage diseases; B&B Glycogen; Bootcamp Glycogen 01-03; busca/secoes); palavra no NEBLI vivo (glycogen, phosphorylase, glycogenin, GSK3, PP1, GLUT4, hexokinase II); significado. busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâmina 20; monitoria A p. 2; Liao p. 46",
+   "duplicacao_ok": "",
+   "itens": [
+    "L20",
+    "M4",
+    "M29"
+   ],
+   "lacuna": "busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item",
+   "order": 30,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-ramificadora",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-30",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "When a <b>linear chain</b> reaches 12 to 14 residues, the {{c1::branching enzyme}} moves a block inward with an α-1,6 bond, creating a new non-reducing end",
+    "Extra": "More branches make glycogen more soluble and give more ends for synthesis and breakdown at once.<br><br><img src=\"u2bq05-s20.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "3277acd4f51bc318",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "rp-ramificadora",
+   "kind": "text",
+   "src": 1474253697219,
+   "manter": true,
+   "flags": {
+    "1": 4,
+    "2": 4
+   },
+   "bloco": "A-u2bq05",
+   "alvo": "ramificadora faz α-1,6",
+   "evid": "Slide 20",
+   "motivo": "A-aula: lâminas 19-20; q-0290 (revisão profunda 20/11)",
+   "itens": [
+    "L20",
+    "L19"
+   ],
+   "order": 31,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::04_Glycogen",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::01_Glycogenesis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::02_Glycogenolysis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::03_Regulation_of_Glycogen_Metabolism",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::36_Glycogen",
+    "#AK_Step1_v12::#Low/HighYield::4-LowerYield",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::13_Glycogenesis",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::14_Glycogenolysis",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::07_Glycogen",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::23_Glycogenesis",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::08_Glycogen_Synthesis_&_Glycogenolysis",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-31",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq05-20261119a",
+    "NEBLI::source::nid-1474253697219"
+   ],
+   "fields": {
+    "Text": "<div>{{c1::Branching enzyme}} catalyzes the formation of {{c2::α-(1,6)}}<b> bonds </b>between glucose molecules</div>",
+    "Extra": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"efa5f694282cbb6c7645043c363f2f6a.webp\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "85953cd42af096be",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    },
+    {
+     "n": 2,
+     "ord": 1,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": "d1cd8eaaecbc3b80",
+   "credito_removido": [
+    "Image licensed by Physeo and used with permission. Purchase full access here."
+   ],
+   "hy": "4"
+  },
+  {
+   "key": "glicogenina",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq05",
+   "alvo": "glicogenina inicia",
+   "evid": "Slide 21",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções do recurso do tema lidas inteiras (First Aid 35 Glycogen regulation, 36 Glycogen, 37 Glycogen storage diseases; B&B Glycogen; Bootcamp Glycogen 01-03; busca/secoes); palavra no NEBLI vivo (glycogen, phosphorylase, glycogenin, GSK3, PP1, GLUT4, hexokinase II); significado. busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-prova: lâminas 19 e 21; monitoria A p. 2; Lehninger 15.4; prova P3 composta p. 11",
+   "duplicacao_ok": "",
+   "itens": [
+    "L21",
+    "L19",
+    "M3",
+    "M23",
+    "M32"
+   ],
+   "lacuna": "busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item",
+   "order": 32,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-glicogenina",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-32",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "<b>Glycogen synthase</b> can only lengthen an existing chain, so each new particle starts on {{c1::glycogenin}}, which attaches the first glucoses to one of its own tyrosines",
+    "Extra": "After about 6 to 8 residues the synthase takes over.<br>Without glycogenin-1, muscle and heart cells are left with almost no glycogen.<br><br><img src=\"u2bq05-s21.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "0e89c87a1528737c",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "custo-sintese",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq05",
+   "alvo": "custo da síntese",
+   "evid": "Slide 23",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções do recurso do tema lidas inteiras (First Aid 35 Glycogen regulation, 36 Glycogen, 37 Glycogen storage diseases; B&B Glycogen; Bootcamp Glycogen 01-03; busca/secoes); palavra no NEBLI vivo (glycogen, phosphorylase, glycogenin, GSK3, PP1, GLUT4, hexokinase II); significado. busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâminas 16 e 23; gabarito ex. 6",
+   "duplicacao_ok": "",
+   "itens": [
+    "L23",
+    "L16",
+    "M17"
+   ],
+   "lacuna": "busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item",
+   "order": 35,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-custo-sintese",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-35",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "Storing one <b>glucose</b> as glycogen costs {{c1::2}} ATP, paid before the glucose joins the chain",
+    "Extra": "One ATP phosphorylates the glucose (hexokinase) and one remakes the uridine triphosphate (UTP) used to form uridine diphosphate glucose<br>Breakdown by phosphorylase spends no ATP",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "3a7ca05e74ca4ad1",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "alosteria-tecido",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq05",
+   "alvo": "alosteria por tecido",
+   "evid": "Slide 30",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções do recurso do tema lidas inteiras (First Aid 35 Glycogen regulation, 36 Glycogen, 37 Glycogen storage diseases; B&B Glycogen; Bootcamp Glycogen 01-03; busca/secoes); palavra no NEBLI vivo (glycogen, phosphorylase, glycogenin, GSK3, PP1, GLUT4, hexokinase II); significado. busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-prova: lâminas 28 e 30; gabarito ex. 12",
+   "duplicacao_ok": "",
+   "itens": [
+    "L30",
+    "L28",
+    "M22"
+   ],
+   "lacuna": "busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item",
+   "order": 48,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-alosteria-tecido",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-48",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "<b>Liver</b> phosphorylase <u>a</u> is turned off by binding {{c1::glucose}}, whereas <b>muscle</b> phosphorylase <u>b</u> is turned on by binding {{c1::AMP}}",
+    "Extra": "<b>Em português</b><br>glucose = glicose · AMP = monofosfato de adenosina<br><br>Liver glycogen supplies the blood, so glucose is its signal<br>Muscle glycogen feeds contraction, and AMP rises as ATP is spent",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "47e9aa55b35ee220",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "cascata",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq05",
+   "alvo": "cascata do AMPc",
+   "evid": "Slide 32",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções do recurso do tema lidas inteiras (First Aid 35 Glycogen regulation, 36 Glycogen, 37 Glycogen storage diseases; B&B Glycogen; Bootcamp Glycogen 01-03; busca/secoes); palavra no NEBLI vivo (glycogen, phosphorylase, glycogenin, GSK3, PP1, GLUT4, hexokinase II); significado. busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâmina 32; gabarito ex. 2, 3 e 11; Lehninger 15.5; Liao p. 49",
+   "duplicacao_ok": "",
+   "itens": [
+    "L32",
+    "M15",
+    "M21",
+    "M31",
+    "M33",
+    "M34"
+   ],
+   "organizador": true,
+   "lacuna": "busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item",
+   "order": 52,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-cascata",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-52",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Glucagon</b> signal to liver glycogen breakdown, in order:<br><br><u>Second messenger</u>: {{c1::cyclic AMP}}<br><u>Kinase</u> it switches on: {{c1::protein kinase A}}<br><u>Next kinase</u> in the chain: {{c1::phosphorylase kinase}}</div>",
+    "Extra": "<b>Em português</b><br>cyclic AMP = AMP cíclico<br>protein kinase A = proteína quinase A<br>phosphorylase kinase = fosforilase quinase<br><br>Each step is an enzyme, so the signal is amplified at every level<br><br><img src=\"u2bq05-s32.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "6189be3b28e4af2c",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "rp-adrenalina-alfa",
+   "kind": "text",
+   "src": 1474253749691,
+   "manter": true,
+   "flags": {
+    "1": 4,
+    "2": 4
+   },
+   "bloco": "A-u2bq05",
+   "alvo": "adrenalina pelo receptor α no fígado",
+   "evid": "Slide 32",
+   "motivo": "A-aula: Marzzoco 20.1.3 (revisão profunda 20/11)",
+   "itens": [
+    "L32"
+   ],
+   "order": 55,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::04_Glycogen::Extra",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::04_Energy_Production::04_Regulation_of_Phosphofructokinase",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::03_Regulation_of_Glycogen_Metabolism",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::35_Glycogen_regulation_by_insulin_and_glucagon/epinephrine::*Regulation",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::36_Glycogen",
+    "#AK_Step1_v12::#Low/HighYield::4-LowerYield",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::15_Regulation_of_Glycogen_Metabolism",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::21_Mobilization_of_Triglycerides",
+    "#AK_Step1_v12::#NinjaNerd::07_Endocrinology::01_Physiology::15_Adrenal_Medulla:_(Catecholamines)",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::07_Glycogen",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::09_Hormonal_Regulation_of_Glycogen",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-55",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq05-20261119a",
+    "NEBLI::source::nid-1474253749691"
+   ],
+   "fields": {
+    "Text": "<div><div><b><i>Glycogen phosphorylase</i></b> is regulated by <u>positive feedback</u> by {{c1::epinephrine}} via the {{c2::α}}<b> receptor</b> (liver <i>only</i>)</div></div>",
+    "Extra": "",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "45d2d0f7910e6cd9",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    },
+    {
+     "n": 2,
+     "ord": 1,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": "b687656968466873",
+   "credito_removido": [
+    "Image licensed by Physeo and used with permission. Purchase full access here."
+   ],
+   "hy": "4"
+  },
+  {
+   "key": "inibidor-1",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq05",
+   "alvo": "PKA bloqueia a PP1",
+   "evid": "Slide 34",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções do recurso do tema lidas inteiras (First Aid 35 Glycogen regulation, 36 Glycogen, 37 Glycogen storage diseases; B&B Glycogen; Bootcamp Glycogen 01-03; busca/secoes); palavra no NEBLI vivo (glycogen, phosphorylase, glycogenin, GSK3, PP1, GLUT4, hexokinase II); significado. busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâmina 34; monitoria A p. 5-6",
+   "duplicacao_ok": "",
+   "itens": [
+    "L34",
+    "M8"
+   ],
+   "lacuna": "busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item",
+   "order": 56,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-inibidor-1",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-56",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "During fasting or exercise, protein kinase A phosphorylates <b>inhibitor-1</b>, which then blocks {{c1::protein phosphatase 1}} and keeps the breakdown enzymes phosphorylated",
+    "Extra": "PKA also pulls PP1 away from the glycogen particle, so synthase and phosphorylase stay in the state PKA set.<br>Insulin does the reverse and activates PP1.<br><br>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "d28f225ac3fe86c8",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "pde",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq05",
+   "alvo": "fosfodiesterase desliga",
+   "evid": "Slide 35",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções do recurso do tema lidas inteiras (First Aid 35 Glycogen regulation, 36 Glycogen, 37 Glycogen storage diseases; B&B Glycogen; Bootcamp Glycogen 01-03; busca/secoes); palavra no NEBLI vivo (glycogen, phosphorylase, glycogenin, GSK3, PP1, GLUT4, hexokinase II); significado. busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâminas 35, 36 e 40; gabarito ex. 4 e 10",
+   "duplicacao_ok": "",
+   "itens": [
+    "L35",
+    "L36",
+    "L40",
+    "M16",
+    "M21"
+   ],
+   "lacuna": "busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item",
+   "order": 58,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-pde",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-58",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "<b>Insulin</b> ends the glucagon signal on glycogen partly by activating {{c1::phosphodiesterase}}, so <u>cyclic AMP falls</u> and protein kinase A shuts off",
+    "Extra": "<b>Em português</b><br>phosphodiesterase = fosfodiesterase<br><br>It hydrolyzes cyclic AMP into plain AMP, which cannot activate protein kinase A",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "3e0327c4773015fc",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "sensor-glicose",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq05",
+   "alvo": "fosforilase como sensor de glicose",
+   "evid": "Slide 37",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções do recurso do tema lidas inteiras (First Aid 35 Glycogen regulation, 36 Glycogen, 37 Glycogen storage diseases; B&B Glycogen; Bootcamp Glycogen 01-03; busca/secoes); palavra no NEBLI vivo (glycogen, phosphorylase, glycogenin, GSK3, PP1, GLUT4, hexokinase II); significado. busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâmina 37; Lehninger 15.5",
+   "duplicacao_ok": "ganho: a glicose hepática libera a PP1 para a sintase (mecanismo do sensor); limitante-sintese só diz qual enzima limita",
+   "itens": [
+    "L37"
+   ],
+   "lacuna": "busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item",
+   "order": 60,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-sensor-glicose",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-60",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "In the liver, glucose bound to phosphorylase a exposes its phosphate to <b>protein phosphatase 1</b>, so the phosphatase is freed to activate {{c1::glycogen synthase}}",
+    "Extra": "High glucose therefore switches the liver from breakdown to storage without any hormone.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "b27cb5c9842fbb12",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "sintase-freada",
+   "kind": "text",
+   "src": 1474253702427,
+   "manter": true,
+   "flags": {
+    "1": 4,
+    "2": 4
+   },
+   "bloco": "A-u2bq05",
+   "alvo": "sintase freada por glucagon e adrenalina",
+   "evid": "Slide 38",
+   "motivo": "A-aula: lâmina 38",
+   "itens": [
+    "L38"
+   ],
+   "order": 63,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::04_Glycogen",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::04_Energy_Production::04_Regulation_of_Phosphofructokinase",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::05_Carbohydrates::01_Gluconeogenesis:_Pathway",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::03_Regulation_of_Glycogen_Metabolism",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::35_Glycogen_regulation_by_insulin_and_glucagon/epinephrine::*Regulation",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::36_Glycogen",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NBME::32",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::15_Regulation_of_Glycogen_Metabolism",
+    "#AK_Step1_v12::#NinjaNerd::07_Endocrinology::01_Physiology::17_Pancreas:_Glucagon_Function",
+    "#AK_Step1_v12::#OME::04_Organ_Systems::06_Endocrine::05_Pancreas::01_The_Endocrine_Pancreas",
+    "#AK_Step1_v12::#OME::PreClinical::04_Organ_Systems::06_Endocrine::05_Pancreas::01_The_Endocrine_Pancreas",
+    "#AK_Step1_v12::#Physeo::03_Physiology::06_Endocrinology::06_Diabetes",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::02_Glycolysis",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::06_Gluconeogenesis",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::07_Glycogen",
+    "#AK_Step1_v12::#Physeo::09_Pharm::16_Autonomic_Pharm::02_Epinephrine_Norepinephrine",
+    "#AK_Step1_v12::#Physeo::^physeo_image_update",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::23_Glycogenesis",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::09_Hormonal_Regulation_of_Glycogen",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-63",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq05-20261119a",
+    "NEBLI::source::nid-1474253702427"
+   ],
+   "fields": {
+    "Text": "<div><b><i>Glycogen synthase</i></b> is regulated via <u>negative feedback</u> by <b>AMP</b>, {{c1::epinephrine}}, and {{c2::glucagon}}</div>",
+    "Extra": "",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "dd0f66767090b648",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    },
+    {
+     "n": 2,
+     "ord": 1,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": "b7f5c89e83a0dd68",
+   "credito_removido": [
+    "Image licensed by Physeo and used with permission. Purchase full access here."
+   ],
+   "hy": "3"
+  },
+  {
+   "key": "g6p-pp1",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq05",
+   "alvo": "G6P ativa a PP1",
+   "evid": "Slide 38",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções do recurso do tema lidas inteiras (First Aid 35 Glycogen regulation, 36 Glycogen, 37 Glycogen storage diseases; B&B Glycogen; Bootcamp Glycogen 01-03; busca/secoes); palavra no NEBLI vivo (glycogen, phosphorylase, glycogenin, GSK3, PP1, GLUT4, hexokinase II); significado. busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâmina 38; monitoria A p. 5",
+   "duplicacao_ok": "ganho: a G6P torna a sintase b substrato melhor para a PP1 após a refeição (alosteria); inibidor-1 cobra a PP1 bloqueada no jejum",
+   "itens": [
+    "L38",
+    "M8"
+   ],
+   "lacuna": "busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item",
+   "order": 64,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-g6p-pp1",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-64",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "After a <u>meal</u>, <b>glucose-6-phosphate</b> binds glycogen synthase b and makes it a better substrate for {{c1::protein phosphatase 1}}, which switches it on",
+    "Extra": "<b>Em português</b><br>protein phosphatase 1 = proteína fosfatase 1 (PP1)<br><br>This allosteric signal adds to insulin, so a glucose load alone favors storage<br><br><img src=\"u2bq05-s38.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "61f26d61dc64e7c4",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "efeito-oposto",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq05",
+   "alvo": "regulação recíproca",
+   "evid": "Slide 39",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções do recurso do tema lidas inteiras (First Aid 35 Glycogen regulation, 36 Glycogen, 37 Glycogen storage diseases; B&B Glycogen; Bootcamp Glycogen 01-03; busca/secoes); palavra no NEBLI vivo (glycogen, phosphorylase, glycogenin, GSK3, PP1, GLUT4, hexokinase II); significado. busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâminas 24, 25 e 39; monitoria A p. 6",
+   "duplicacao_ok": "",
+   "itens": [
+    "L39",
+    "L24",
+    "L25",
+    "M9"
+   ],
+   "lacuna": "busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item",
+   "order": 69,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-efeito-oposto",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-69",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "When the glucagon signal phosphorylates both enzymes, <b>phosphorylase</b> turns on and <b>synthase</b> turns off, so breakdown and synthesis do not run together in a {{c1::futile cycle}}",
+    "Extra": "<b>Em português</b><br>futile cycle = ciclo fútil<br><br>Running both at once would just burn ATP with no net change<br>Insulin reverses both by dephosphorylation",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "6b30eec5134f5c1d",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "hexoquinase-ii",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq05",
+   "alvo": "insulina induz hexoquinase II",
+   "evid": "Slide 40",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções do recurso do tema lidas inteiras (First Aid 35 Glycogen regulation, 36 Glycogen, 37 Glycogen storage diseases; B&B Glycogen; Bootcamp Glycogen 01-03; busca/secoes); palavra no NEBLI vivo (glycogen, phosphorylase, glycogenin, GSK3, PP1, GLUT4, hexokinase II); significado. busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-prova: Lehninger 15.5; P3 composta p. 14; Exercícios II Q3",
+   "duplicacao_ok": "",
+   "itens": [
+    "M25",
+    "M26",
+    "M33",
+    "L40"
+   ],
+   "lacuna": "busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item",
+   "order": 70,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-hexoquinase-ii",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-70",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "<b>Insulin</b> raises glucose storage in muscle partly by inducing synthesis of {{c1::hexokinase II}}, which traps the incoming glucose as glucose-6-phosphate",
+    "Extra": "<b>Em português</b><br>hexokinase II = hexoquinase II<br><br>Glucose transporter 4 (GLUT4) brings glucose in, hexokinase II traps it and glycogen synthase stores it<br>The liver relies on hexokinase IV (glucokinase) instead",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "054f78279453d28c",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "von-gierke",
+   "kind": "text",
+   "src": 1474253784387,
+   "manter": true,
+   "flags": {
+    "1": 3,
+    "2": 3
+   },
+   "bloco": "A-u2bq05",
+   "alvo": "Von Gierke: glicose-6-fosfatase",
+   "evid": "Slide 41",
+   "motivo": "V-hy: lâmina 41; monitoria A p. 8",
+   "itens": [
+    "L41",
+    "M11"
+   ],
+   "order": 71,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::AnKing_Image::!Subjects::Biochemistry::GSD_Table",
+    "#AK_Other::AnKing_Image::Ian::GSD_Table",
+    "#AK_Other::Only_Step_1&2_Overlap",
+    "#AK_Other::^EXPN::BGedit",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::04_Glycogen",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::14_Inborn_Errors_of_Metabolism::Extra",
+    "#AK_Step1_v12::#B&B::13_Immunology::05_Inflammatory_Disorders::01_Gout::Extra",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::05_Carbohydrates::01_Gluconeogenesis:_Pathway",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::05_Von_Gierke_Disease",
+    "#AK_Step1_v12::#COMBANK::Assessment_2",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::37_Glycogen_storage_diseases::*Type_1_Von_Gierke_Disease",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::15_Regulation_of_Glycogen_Metabolism",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry::Biochemistry_2:_Metabolism::Glycogen_Storage_Diseases",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::07_Glycogen",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::08_Glycogen_-_Von_Gierke_&_Cori_Disease",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::07_Glycogen_Storage_Diseases::02_Von_Gierke_(Type_I)",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::17_Glycogen_Storage_Diseases",
+    "#AK_Step1_v12::#UWorld::#UWSA2",
+    "#AK_Step1_v12::#UWorld::Step::6760",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "#AK_Step2_v12::!Shelf::Peds::no_dupes",
+    "#AK_Step2_v12::#AMBOSS::So0yYS",
+    "#AK_Step2_v12::#B&B::09_MSK::01_General::03_Gout::Extra",
+    "#AK_Step2_v12::#Resources_by_rotation::Peds::uworld::endocrine_diabetes_metabolism::endo_dorian",
+    "#AK_Step2_v12::#Resources_by_rotation::Peds::uworld::endocrine_diabetes_metabolism::endo_zanki",
+    "#AK_Step2_v12::#SketchyPeds::15_Genetics_&_Metabolism::02_Inborn_Errors_of_Metabolism::07_Glycogen_Storage_Diseases",
+    "#AK_Step2_v12::#UWorld::COMLEX::28999",
+    "#AK_Step2_v12::#UWorld::Step::3192",
+    "#AK_Step2_v12::Original_decks::Dorian::peds::uw::endo",
+    "#AK_Step2_v12::Original_decks::Zanki_Step_2::Peds::Endocrine,_Diabetes,_&_Metabolism",
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-71",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq05-20261119a",
+    "NEBLI::source::nid-1474253784387"
+   ],
+   "fields": {
+    "Text": "{{c2::Von Gierke}}<b> disease</b> is caused by a <u>deficiency</u> of the enzyme {{c1::glucose-6-phosphatase}}",
+    "Extra": "- Glucose-6-phosphatase is important for <u>liver regulation</u> of <b>blood glucose</b><br><br>\n\n- Thus, G6P will <u>build up</u> in the <b>liver</b>, and be <u>shunted</u> into <b>all available pathways</b><br><br>\n\n- Pathways dependent on G6Pase outside of gluconeogenesis will also be affected<br><br>\n\n<br><br>\n\n<img style=\"width:100%;max-width:700px;height:auto\" src=\"efa5f694282cbb6c7645043c363f2f6a.webp\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "e46e3dcfe603f366",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    },
+    {
+     "n": 2,
+     "ord": 1,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": "eafe89ff175f7b68",
+   "credito_removido": [
+    "Image licensed by Physeo and used with permission. Purchase full access here."
+   ],
+   "hy": "1"
+  },
+  {
+   "key": "cori",
+   "kind": "text",
+   "src": 1474253837734,
+   "manter": true,
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq05",
+   "alvo": "Cori: dextrina-limite",
+   "evid": "Slide 41",
+   "motivo": "V-hy: lâmina 41; monitoria A p. 8-9",
+   "itens": [
+    "L41",
+    "M12"
+   ],
+   "order": 72,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::AnKing_Image::!Subjects::Biochemistry::GSD_Table",
+    "#AK_Other::AnKing_Image::Ian::GSD_Table",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::04_Glycogen::Extra",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::14_Inborn_Errors_of_Metabolism::Extra",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::07_Cori_Disease",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::37_Glycogen_storage_diseases::*Type_3_Cori_Disease",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry::Biochemistry_2:_Metabolism::Glycogen_Storage_Diseases",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::07_Glycogen",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::08_Glycogen_-_Von_Gierke_&_Cori_Disease",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::24_Glycogenolysis",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::07_Glycogen_Storage_Diseases::03_Cori_Disease_(Type_III)",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::17_Glycogen_Storage_Diseases",
+    "#AK_Step1_v12::#UWorld::COMLEX::24141",
+    "#AK_Step1_v12::#UWorld::Step::1030",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "#AK_Step2_v12::#SketchyPeds::15_Genetics_&_Metabolism::02_Inborn_Errors_of_Metabolism::07_Glycogen_Storage_Diseases",
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-72",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq05-20261119a",
+    "NEBLI::source::nid-1474253837734"
+   ],
+   "fields": {
+    "Text": "<div><b>Cori disease</b> is associated with <u>accumulation</u> of {{c1::limit dextrin}}<b>-like</b> structures in the cytosol</div>",
+    "Extra": "<br><br><img style=\"width:100%;max-width:700px;height:auto\" src=\"efa5f694282cbb6c7645043c363f2f6a.webp\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "19752cbe4d152172",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": "dcf05cc2562c11cd",
+   "credito_removido": [
+    "Image licensed by Physeo and used with permission. Purchase full access here."
+   ],
+   "hy": "1"
+  },
+  {
+   "key": "andersen",
+   "kind": "text",
+   "src": 1474253851366,
+   "manter": true,
+   "flags": {
+    "1": 5,
+    "2": 5
+   },
+   "bloco": "A-u2bq05",
+   "alvo": "Andersen: ramificadora",
+   "evid": "Slide 41",
+   "motivo": "R-detalhe: lâmina 41",
+   "itens": [
+    "L41"
+   ],
+   "order": 73,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::AnKing_Image::!Subjects::Biochemistry::GSD_Table",
+    "#AK_Other::AnKing_Image::Ian::GSD_Table",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::08_Andersen_Disease",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::37_Glycogen_storage_diseases::*Type_4_Andersen_Disease",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::15_Regulation_of_Glycogen_Metabolism",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry::Biochemistry_2:_Metabolism::Glycogen_Storage_Diseases",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-73",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq05-20261119a",
+    "NEBLI::source::nid-1474253851366"
+   ],
+   "fields": {
+    "Text": "<div>{{c2::Andersen}}<b> disease</b> is caused by a <u>deficiency</u> of the enzyme {{c1::branching enzyme}}</div>",
+    "Extra": "Glycogen storage disease type 4 <br><br><b>ABCD<br>A</b>ndersen → <b>B</b>ranching <br><b>C</b>ori → <b>D</b>ebranching <br><br>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "8a6b9afb27b2df19",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    },
+    {
+     "n": 2,
+     "ord": 1,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": "da6b7161dd354927",
+   "credito_removido": [],
+   "hy": "3"
+  },
+  {
+   "key": "glicogenoses",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq05",
+   "alvo": "glicogenoses pela enzima",
+   "evid": "Slide 41",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções do recurso do tema lidas inteiras (First Aid 35 Glycogen regulation, 36 Glycogen, 37 Glycogen storage diseases; B&B Glycogen; Bootcamp Glycogen 01-03; busca/secoes); palavra no NEBLI vivo (glycogen, phosphorylase, glycogenin, GSK3, PP1, GLUT4, hexokinase II); significado. busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâmina 41 (tabela 21.2); monitoria A p. 9",
+   "duplicacao_ok": "",
+   "itens": [
+    "L41",
+    "M13"
+   ],
+   "organizador": true,
+   "lacuna": "busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item",
+   "order": 74,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-glicogenoses",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-74",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Glycogen storage diseases</b> by missing enzyme:<br><br><u>Lysosomal</u> α-glucosidase: {{c1::Pompe}}<br><u>Muscle</u> phosphorylase: {{c1::McArdle}}<br><u>Branching</u> enzyme: {{c1::Andersen}}</div>",
+    "Extra": "Pompe fills lysosomes, McArdle cramps muscle in intense exercise, Andersen leaves long unbranched chains<br>Von Gierke, Cori and Hers lack glucose-6-phosphatase, the debranching enzyme and liver phosphorylase",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "4af383b3bc5e5ab4",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "hers",
+   "kind": "text",
+   "src": 1474253879101,
+   "manter": true,
+   "flags": {
+    "1": 4,
+    "2": 4
+   },
+   "bloco": "A-u2bq05",
+   "alvo": "Hers: fosforilase hepática",
+   "evid": "Slide 41",
+   "motivo": "A-aula: lâmina 41; gabarito ex. 9",
+   "itens": [
+    "L41",
+    "M20"
+   ],
+   "order": 75,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::AnKing_Image::!Subjects::Biochemistry::GSD_Table",
+    "#AK_Other::AnKing_Image::Ian::GSD_Table",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::10_Hers_Disease",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::37_Glycogen_storage_diseases::*Type_6_Hers_Disease",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::15_Regulation_of_Glycogen_Metabolism",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry::Biochemistry_2:_Metabolism::Glycogen_Storage_Diseases",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-75",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq05-20261119a",
+    "NEBLI::source::nid-1474253879101"
+   ],
+   "fields": {
+    "Text": "<div>{{c2::Hers}}<b> disease</b> is caused by a <u>deficiency</u> of the enzyme {{c1::hepatic glycogen phosphorylase}}</div>",
+    "Extra": "<b>H</b>ers = <b>H</b>epatic<br><b>M</b>cArdle's = <b>M</b>uscle<br><br>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "06381de961f7198e",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    },
+    {
+     "n": 2,
+     "ord": 1,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": "158a34f5ecdba780",
+   "credito_removido": [],
+   "hy": "3"
+  },
+  {
+   "key": "hers-mcardle",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq05",
+   "alvo": "Hers × McArdle",
+   "evid": "Slide 41",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções do recurso do tema lidas inteiras (First Aid 35 Glycogen regulation, 36 Glycogen, 37 Glycogen storage diseases; B&B Glycogen; Bootcamp Glycogen 01-03; busca/secoes); palavra no NEBLI vivo (glycogen, phosphorylase, glycogenin, GSK3, PP1, GLUT4, hexokinase II); significado. busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-prova: gabarito ex. 9; monitoria A p. 9",
+   "duplicacao_ok": "ganho: contraste Hers × McArdle pela gravidade; o organizador e o AnKing pedem a enzima de cada doença",
+   "itens": [
+    "M20",
+    "M13"
+   ],
+   "lacuna": "busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item",
+   "order": 76,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-hers-mcardle",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-76",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "<b>Muscle</b> phosphorylase deficiency, which only limits exercise, is {{c1::McArdle}} disease, whereas <b>liver</b> phosphorylase deficiency, which threatens fasting glucose, is {{c1::Hers}} disease",
+    "Extra": "Muscle and liver phosphorylase are isoenzymes from different genes.<br>In McArdle the normal liver enzyme keeps blood glucose up.<br><br>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "0bb810d67d37c90c",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "glicogenoses-raras",
+   "kind": "autoral",
+   "flags": {
+    "1": 5
+   },
+   "bloco": "A-u2bq05",
+   "alvo": "glicogenoses VII e VIII",
+   "evid": "Slide 41",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções do recurso do tema lidas inteiras (First Aid 35 Glycogen regulation, 36 Glycogen, 37 Glycogen storage diseases; B&B Glycogen; Bootcamp Glycogen 01-03; busca/secoes); palavra no NEBLI vivo (glycogen, phosphorylase, glycogenin, GSK3, PP1, GLUT4, hexokinase II); significado. busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "R-detalhe: lâmina 41 (falta do revisor)",
+   "duplicacao_ok": "",
+   "itens": [
+    "L41"
+   ],
+   "organizador": true,
+   "lacuna": "busquei nas seções de glicogênio do AnKing (First Aid, B&B, Bootcamp, Physeo, Pixorize, Sketchy, NinjaNerd), em Referências Externas e no NEBLI vivo (UC01 BQ16/21/25/27/28, UC03 Ação hormonal e Integração); nenhum card cobra esta relação do item",
+   "order": 77,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-glicogenoses-raras",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-77",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Glycogen storage diseases</b>, rarer types:<br><br>Type VII, <u>muscle and red cells</u>: {{c1::phosphofructokinase}}<br>Type VIII, <u>liver</u>: {{c1::phosphorylase kinase}}</div>",
+    "Extra": "<b>Em português</b><br>phosphofructokinase = fosfofrutoquinase<br>phosphorylase kinase = fosforilase quinase<br><br>Muscle glycolysis stops at fructose-6-phosphate, so exercise fails as in McArdle<br>Liver phosphorylase stays in the inactive b form",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "4400804c95bdeba6",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  }
+ ],
+ "compartilhados": {
+  "1794895116214": {
+   "source_nid": "",
+   "motivo": "lâmina 2; monitoria A p. 4-5 (NEBLI UC02 Pentoses)",
+   "cor": "azul",
+   "order": 1,
+   "ordem_tag": "NEBLI::ordem::u2bq05-01",
+   "bloco": "A-u2bq05",
+   "alvo": "três destinos da G6P",
+   "evid": "Slide 2",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L2",
+    "M7"
+   ]
+  },
+  "1794592657805": {
+   "source_nid": "",
+   "motivo": "lâminas 3 e 4 (NEBLI UC01 BQ25 Carboidratos)",
+   "cor": "azul",
+   "order": 2,
+   "ordem_tag": "NEBLI::ordem::u2bq05-02",
+   "bloco": "A-u2bq05",
+   "alvo": "polímeros de glicose por ligação",
+   "evid": "Slide 3",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L3",
+    "L4"
+   ]
+  },
+  "1794590089816": {
+   "source_nid": "",
+   "motivo": "P3 composta p. 12-13 (NEBLI UC01 BQ25)",
+   "cor": "rosa",
+   "order": 3,
+   "ordem_tag": "NEBLI::ordem::u2bq05-03",
+   "bloco": "A-u2bq05",
+   "alvo": "glicogênio pesa mais água que gordura",
+   "evid": "Slide 3",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "M24"
+   ]
+  },
+  "1794592255958": {
+   "source_nid": "",
+   "motivo": "lâminas 3 e 9; Marzzoco p. 179; q-0290 (NEBLI UC01 Carboidratos; revisão profunda 20/11)",
+   "cor": "azul",
+   "order": 4,
+   "ordem_tag": "NEBLI::ordem::u2bq05-04",
+   "bloco": "A-u2bq05",
+   "alvo": "glicogênio mantém a osmolaridade baixa",
+   "evid": "Slide 3",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L3"
+   ]
+  },
+  "1794592658403": {
+   "source_nid": "",
+   "motivo": "Liao p. 46; Lehninger fig. 15-35 (NEBLI UC01; revisão profunda 20/11)",
+   "cor": "rosa",
+   "order": 5,
+   "ordem_tag": "NEBLI::ordem::u2bq05-05",
+   "bloco": "A-u2bq05",
+   "alvo": "partícula em camadas concêntricas",
+   "evid": "Slide 3",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "M29",
+    "M32"
+   ]
+  },
+  "1794592251009": {
+   "source_nid": "",
+   "motivo": "lâmina 4 (NEBLI UC01 BQ25)",
+   "cor": "rosa",
+   "order": 6,
+   "ordem_tag": "NEBLI::ordem::u2bq05-06",
+   "bloco": "A-u2bq05",
+   "alvo": "a ligação decide a forma: celulose",
+   "evid": "Slide 4",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L4"
+   ]
+  },
+  "1791647345743": {
+   "source_nid": "",
+   "motivo": "lâminas 5 e 8 (NEBLI UC01 BQ16)",
+   "cor": "verde",
+   "order": 8,
+   "ordem_tag": "NEBLI::ordem::u2bq05-08",
+   "bloco": "A-u2bq05",
+   "alvo": "glicogênio hepático mantém a glicemia",
+   "evid": "Slide 5",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L5",
+    "L8"
+   ]
+  },
+  "1794626738471": {
+   "source_nid": "",
+   "motivo": "lâmina 5 (NEBLI UC01 BQ16)",
+   "cor": "rosa",
+   "order": 9,
+   "ordem_tag": "NEBLI::ordem::u2bq05-09",
+   "bloco": "A-u2bq05",
+   "alvo": "glicogênio hepático dura ~8 h de jejum",
+   "evid": "Slide 5",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L5"
+   ]
+  },
+  "1794592256206": {
+   "source_nid": "",
+   "motivo": "lâmina 6; Liao p. 42 (NEBLI UC01 BQ25)",
+   "cor": "verde",
+   "order": 10,
+   "ordem_tag": "NEBLI::ordem::u2bq05-10",
+   "bloco": "A-u2bq05",
+   "alvo": "α-1,4 e α-1,6",
+   "evid": "Slide 6",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L6",
+    "M27"
+   ]
+  },
+  "1794592658048": {
+   "source_nid": "",
+   "motivo": "lâmina 7; gabarito ex. 1; Liao p. 42 (NEBLI UC01 BQ25)",
+   "cor": "azul",
+   "order": 11,
+   "ordem_tag": "NEBLI::ordem::u2bq05-11",
+   "bloco": "A-u2bq05",
+   "alvo": "uma ponta redutora presa à glicogenina",
+   "evid": "Slide 7",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "L7",
+    "M14",
+    "M27"
+   ]
+  },
+  "1794592658905": {
+   "source_nid": "",
+   "motivo": "lâmina 7; monitoria A p. 1; P3 (NEBLI UC01 BQ25)",
+   "cor": "verde",
+   "order": 12,
+   "ordem_tag": "NEBLI::ordem::u2bq05-12",
+   "bloco": "A-u2bq05",
+   "alvo": "muitas pontas não redutoras, liberação rápida",
+   "evid": "Slide 7",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L7",
+    "M1",
+    "M24"
+   ]
+  },
+  "1791054011372": {
+   "source_nid": "1462128186045",
+   "motivo": "gabarito ex. 7-8 (NEBLI UC01 BQ28)",
+   "cor": "azul",
+   "order": 14,
+   "ordem_tag": "NEBLI::ordem::u2bq05-14",
+   "bloco": "A-u2bq05",
+   "alvo": "GLUT4 levado à membrana pela insulina",
+   "evid": "Slide 8",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "M18",
+    "M19"
+   ]
+  },
+  "1794624626453": {
+   "source_nid": "",
+   "motivo": "gabarito ex. 7 (NEBLI UC01 BQ28)",
+   "cor": "azul",
+   "order": 15,
+   "ordem_tag": "NEBLI::ordem::u2bq05-15",
+   "bloco": "A-u2bq05",
+   "alvo": "transportadores de glicose por tecido",
+   "evid": "Slide 8",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "M18"
+   ]
+  },
+  "1794626744972": {
+   "source_nid": "",
+   "motivo": "lâmina 11; monitoria A p. 4-5 (NEBLI UC01 BQ16)",
+   "cor": "verde",
+   "order": 17,
+   "ordem_tag": "NEBLI::ordem::u2bq05-17",
+   "bloco": "A-u2bq05",
+   "alvo": "glicose-6-fosfatase libera glicose",
+   "evid": "Slide 11",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L11",
+    "M7"
+   ]
+  },
+  "1791647348371": {
+   "source_nid": "1474253994282",
+   "motivo": "lâmina 11; Lehninger 15.4 (NEBLI UC01 BQ16)",
+   "cor": "rosa",
+   "order": 18,
+   "ordem_tag": "NEBLI::ordem::u2bq05-18",
+   "bloco": "A-u2bq05",
+   "alvo": "glicose-6-fosfatase no retículo",
+   "evid": "Slide 11",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L11",
+    "M32"
+   ]
+  },
+  "1791647351870": {
+   "source_nid": "1474253771539",
+   "motivo": "lâmina 11 (NEBLI UC03 Integração I)",
+   "cor": "azul",
+   "order": 19,
+   "ordem_tag": "NEBLI::ordem::u2bq05-19",
+   "bloco": "A-u2bq05",
+   "alvo": "glicogenólise muscular dá G6P",
+   "evid": "Slide 11",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L11",
+    "L5"
+   ]
+  },
+  "1794624646803": {
+   "source_nid": "",
+   "motivo": "gabarito ex. 6 e 8; Lehninger 15.5 (NEBLI UC01 Glicólise; revisão profunda 20/11)",
+   "cor": "azul",
+   "order": 33,
+   "ordem_tag": "NEBLI::ordem::u2bq05-33",
+   "bloco": "A-u2bq05",
+   "alvo": "hexoquinase × glicoquinase por tecido",
+   "evid": "Slide 22",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "M19",
+    "L22"
+   ]
+  },
+  "1791647349695": {
+   "source_nid": "1474164712553",
+   "motivo": "gabarito ex. 8; Marzzoco p. 181 (NEBLI UC03; revisão profunda 20/11)",
+   "cor": "azul",
+   "order": 34,
+   "ordem_tag": "NEBLI::ordem::u2bq05-34",
+   "bloco": "A-u2bq05",
+   "alvo": "glicoquinase induzida pela insulina",
+   "evid": "Slide 22",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "M19"
+   ]
+  },
+  "1791647349446": {
+   "source_nid": "",
+   "motivo": "lâmina 25; gabarito ex. 8; monitoria A p. 6 (NEBLI UC03)",
+   "cor": "verde",
+   "order": 36,
+   "ordem_tag": "NEBLI::ordem::u2bq05-36",
+   "bloco": "A-u2bq05",
+   "alvo": "glucagon no fígado, adrenalina no músculo",
+   "evid": "Slide 25",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L25",
+    "M19",
+    "M9"
+   ]
+  },
+  "1794626750298": {
+   "source_nid": "",
+   "motivo": "monitoria A p. 7 (NEBLI UC01 BQ16)",
+   "cor": "azul",
+   "order": 37,
+   "ordem_tag": "NEBLI::ordem::u2bq05-37",
+   "bloco": "A-u2bq05",
+   "alvo": "glucagon: G6P hepática não vai à glicólise",
+   "evid": "Slide 26",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "M10",
+    "L26"
+   ]
+  },
+  "1791054011246": {
+   "source_nid": "1462131802276",
+   "motivo": "lâmina 26 (NEBLI UC03 Ação hormonal)",
+   "cor": "azul",
+   "order": 38,
+   "ordem_tag": "NEBLI::ordem::u2bq05-38",
+   "bloco": "A-u2bq05",
+   "alvo": "glucagon: glicogenólise e gliconeogênese",
+   "evid": "Slide 26",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L26",
+    "L25"
+   ]
+  },
+  "1791729316389": {
+   "source_nid": "1462128205014",
+   "motivo": "lâminas 26 e 40 (NEBLI UC03 Ação hormonal)",
+   "cor": "azul",
+   "order": 39,
+   "ordem_tag": "NEBLI::ordem::u2bq05-39",
+   "bloco": "A-u2bq05",
+   "alvo": "insulina guarda glicogênio",
+   "evid": "Slide 26",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "L26",
+    "L40"
+   ]
+  },
+  "1791647344895": {
+   "source_nid": "1472435673376",
+   "motivo": "lâminas 27 e 39 (NEBLI UC01 BQ21)",
+   "cor": "verde",
+   "order": 40,
+   "ordem_tag": "NEBLI::ordem::u2bq05-40",
+   "bloco": "A-u2bq05",
+   "alvo": "fosforilase fosforilada = ativa",
+   "evid": "Slide 27",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L27",
+    "L39",
+    "M31"
+   ]
+  },
+  "1792240370195": {
+   "source_nid": "1472435688940",
+   "motivo": "lâmina 27 (NEBLI UC01 BQ21)",
+   "cor": "azul",
+   "order": 41,
+   "ordem_tag": "NEBLI::ordem::u2bq05-41",
+   "bloco": "A-u2bq05",
+   "alvo": "fosforilase desfosforilada = inativa",
+   "evid": "Slide 27",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L27"
+   ]
+  },
+  "1794659934150": {
+   "source_nid": "",
+   "motivo": "lâmina 27; gabarito ex. 2 (NEBLI UC01 BQ21)",
+   "cor": "azul",
+   "order": 42,
+   "ordem_tag": "NEBLI::ordem::u2bq05-42",
+   "bloco": "A-u2bq05",
+   "alvo": "fosforilase quinase: b → a",
+   "evid": "Slide 27",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L27",
+    "M15"
+   ]
+  },
+  "1794626745222": {
+   "source_nid": "",
+   "motivo": "Lehninger p. 650; Marzzoco p. 180; q-0324 (NEBLI UC01; revisão profunda 20/11)",
+   "cor": "azul",
+   "order": 43,
+   "ordem_tag": "NEBLI::ordem::u2bq05-43",
+   "bloco": "A-u2bq05",
+   "alvo": "G6Pase no lúmen do RE",
+   "evid": "Slide 27",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L27"
+   ]
+  },
+  "1791647351996": {
+   "source_nid": "1474253761770",
+   "motivo": "lâmina 28 (NEBLI UC03)",
+   "cor": "azul",
+   "order": 44,
+   "ordem_tag": "NEBLI::ordem::u2bq05-44",
+   "bloco": "A-u2bq05",
+   "alvo": "AMP ativa a fosforilase muscular",
+   "evid": "Slide 28",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L28"
+   ]
+  },
+  "1792240369945": {
+   "source_nid": "1474253765696",
+   "motivo": "lâmina 28; gabarito ex. 4 (NEBLI UC03)",
+   "cor": "azul",
+   "order": 45,
+   "ordem_tag": "NEBLI::ordem::u2bq05-45",
+   "bloco": "A-u2bq05",
+   "alvo": "ATP e G6P freiam a fosforilase",
+   "evid": "Slide 28",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L28",
+    "M16"
+   ]
+  },
+  "1794623083532": {
+   "source_nid": "",
+   "motivo": "lâmina 28; monitoria A p. 6 (NEBLI UC01 BQ27)",
+   "cor": "azul",
+   "order": 46,
+   "ordem_tag": "NEBLI::ordem::u2bq05-46",
+   "bloco": "A-u2bq05",
+   "alvo": "Ca2+ e adrenalina no músculo",
+   "evid": "Slide 28",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "L28",
+    "M9"
+   ]
+  },
+  "1791647348245": {
+   "source_nid": "1474253912958",
+   "motivo": "lâmina 29; P3 p. 14 (NEBLI UC01 BQ16)",
+   "cor": "verde",
+   "order": 47,
+   "ordem_tag": "NEBLI::ordem::u2bq05-47",
+   "bloco": "A-u2bq05",
+   "alvo": "músculo sem glicose-6-fosfatase",
+   "evid": "Slide 29",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L29",
+    "M7",
+    "M25"
+   ]
+  },
+  "1791647348495": {
+   "source_nid": "",
+   "motivo": "lâmina 30 (NEBLI UC03)",
+   "cor": "azul",
+   "order": 49,
+   "ordem_tag": "NEBLI::ordem::u2bq05-49",
+   "bloco": "A-u2bq05",
+   "alvo": "fosforilase hepática insensível ao AMP",
+   "evid": "Slide 30",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L30"
+   ]
+  },
+  "1791647345020": {
+   "source_nid": "",
+   "motivo": "lâminas 30 e 37 (NEBLI UC03)",
+   "cor": "azul",
+   "order": 50,
+   "ordem_tag": "NEBLI::ordem::u2bq05-50",
+   "bloco": "A-u2bq05",
+   "alvo": "glicose leva a fosforilase a ao estado T",
+   "evid": "Slide 30",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L30",
+    "L37"
+   ]
+  },
+  "1791647350546": {
+   "source_nid": "1474253744082",
+   "motivo": "lâmina 32 (NEBLI UC03)",
+   "cor": "rosa",
+   "order": 51,
+   "ordem_tag": "NEBLI::ordem::u2bq05-51",
+   "bloco": "A-u2bq05",
+   "alvo": "adrenalina via receptor β",
+   "evid": "Slide 32",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "L32"
+   ]
+  },
+  "1791731887453": {
+   "source_nid": "",
+   "motivo": "lâmina 32; monitoria A p. 6-7 (NEBLI UC03)",
+   "cor": "azul",
+   "order": 53,
+   "ordem_tag": "NEBLI::ordem::u2bq05-53",
+   "bloco": "A-u2bq05",
+   "alvo": "PKA ativa fosforilase quinase e inativa sintase",
+   "evid": "Slide 32",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L32",
+    "M10",
+    "M21"
+   ]
+  },
+  "1792240363843": {
+   "source_nid": "1461857237570",
+   "motivo": "lâmina 32; gabarito ex. 11 (falta do revisor; NEBLI UC01 Sinalização)",
+   "cor": "azul",
+   "order": 54,
+   "ordem_tag": "NEBLI::ordem::u2bq05-54",
+   "bloco": "A-u2bq05",
+   "alvo": "Gs ativa a adenilato ciclase",
+   "evid": "Slide 32",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "L32",
+    "M21"
+   ]
+  },
+  "1794624649002": {
+   "source_nid": "",
+   "motivo": "Lehninger 15.5 (NEBLI UC01 Glicólise; revisão profunda 20/11)",
+   "cor": "azul",
+   "order": 57,
+   "ordem_tag": "NEBLI::ordem::u2bq05-57",
+   "bloco": "A-u2bq05",
+   "alvo": "glucagon → PKA → PFK-2",
+   "evid": "Slide 34",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L34"
+   ]
+  },
+  "1791647349819": {
+   "source_nid": "",
+   "motivo": "lâminas 36 e 40 (NEBLI UC03)",
+   "cor": "verde",
+   "order": 59,
+   "ordem_tag": "NEBLI::ordem::u2bq05-59",
+   "bloco": "A-u2bq05",
+   "alvo": "insulina ativa a PP1",
+   "evid": "Slide 36",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L36",
+    "L40",
+    "M8",
+    "M16"
+   ]
+  },
+  "1791729317761": {
+   "source_nid": "",
+   "motivo": "lâminas 38 e 40; monitoria A p. 5; P3 p. 14 (NEBLI UC03)",
+   "cor": "verde",
+   "order": 61,
+   "ordem_tag": "NEBLI::ordem::u2bq05-61",
+   "bloco": "A-u2bq05",
+   "alvo": "insulina inativa a GSK3",
+   "evid": "Slide 38",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L38",
+    "L40",
+    "M8",
+    "M25",
+    "M26"
+   ]
+  },
+  "1791647352121": {
+   "source_nid": "1474253707546",
+   "motivo": "lâmina 38; monitoria A p. 5 (NEBLI UC03)",
+   "cor": "azul",
+   "order": 62,
+   "ordem_tag": "NEBLI::ordem::u2bq05-62",
+   "bloco": "A-u2bq05",
+   "alvo": "sintase ativada por insulina e G6P",
+   "evid": "Slide 38",
+   "n_cards": 3,
+   "deck_proprio": false,
+   "itens": [
+    "L38",
+    "M8"
+   ]
+  },
+  "1794626738724": {
+   "source_nid": "",
+   "motivo": "P3 p. 12-14; Exercícios II Q6 (NEBLI UC01; revisão profunda 20/11)",
+   "cor": "azul",
+   "order": 65,
+   "ordem_tag": "NEBLI::ordem::u2bq05-65",
+   "bloco": "A-u2bq05",
+   "alvo": "alimentado → glicogênio → gliconeogênese",
+   "evid": "Slide 38",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "M24",
+    "L38"
+   ]
+  },
+  "1794624627553": {
+   "source_nid": "",
+   "motivo": "gabarito ex. 7 (NEBLI UC01 Glicólise; revisão profunda 20/11)",
+   "cor": "rosa",
+   "order": 66,
+   "ordem_tag": "NEBLI::ordem::u2bq05-66",
+   "bloco": "A-u2bq05",
+   "alvo": "SGLT e GLUT2 no rim",
+   "evid": "Slide 38",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "M18"
+   ]
+  },
+  "1791647345145": {
+   "source_nid": "1472435681635",
+   "motivo": "lâmina 39 (NEBLI UC01 BQ21)",
+   "cor": "verde",
+   "order": 67,
+   "ordem_tag": "NEBLI::ordem::u2bq05-67",
+   "bloco": "A-u2bq05",
+   "alvo": "sintase fosforilada = inativa",
+   "evid": "Slide 39",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L39",
+    "M31"
+   ]
+  },
+  "1792240369692": {
+   "source_nid": "1472435698856",
+   "motivo": "lâmina 39 (NEBLI UC03)",
+   "cor": "azul",
+   "order": 68,
+   "ordem_tag": "NEBLI::ordem::u2bq05-68",
+   "bloco": "A-u2bq05",
+   "alvo": "sintase desfosforilada = ativa",
+   "evid": "Slide 39",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L39"
+   ]
+  },
+  "1794626745475": {
+   "source_nid": "",
+   "motivo": "q-0324; Marzzoco p. 180 (NEBLI UC01; revisão profunda 20/11)",
+   "cor": "azul",
+   "order": 78,
+   "ordem_tag": "NEBLI::ordem::u2bq05-78",
+   "bloco": "A-u2bq05",
+   "alvo": "G6P presa vira lactato e pentoses",
+   "evid": "Slide 41",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "L41"
+   ]
+  }
+ },
+ "excluidos": [],
+ "fora_do_recorte": [],
+ "media": {
+  "u2bq05-s7.png": "img/u2bq05-s7.png",
+  "u2bq05-s20.png": "img/u2bq05-s20.png",
+  "u2bq05-s21.png": "img/u2bq05-s21.png",
+  "u2bq05-s32.png": "img/u2bq05-s32.png",
+  "u2bq05-s38.png": "img/u2bq05-s38.png"
+ },
+ "clones": {
+  "NEBLI Anatomy independente - v2": "NEBLI Anatomy independente - v1",
+  "NEBLI Image Occlusion Enhanced+ independente - v2": "NEBLI Image Occlusion Enhanced+ independente - v1",
+  "NEBLI AnatoKing independente - v2": "NEBLI UC08 AnatoKing V2 v1"
+ },
+ "busca_externos": "busca/ext.txt",
+ "totais": {
+  "notas": 34,
+  "cards": 45,
+  "verdes": 14,
+  "azuis": 28,
+  "rosas": 3,
+  "origens_notas": {
+   "AnKing": 15,
+   "Autoral": 19
+  },
+  "origens_cards": {
+   "AnKing": 26,
+   "Autoral": 19
+  },
+  "compartilhados_associados": 44,
+  "creditos_removidos": 13
+ },
+ "selection_hash": "4368b6da61662b19",
+ "anking_compartilhados": [
+  {
+   "key": "sh-1791054011372",
+   "src": 1462128186045,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>Insulin <b>increases glucose transport</b> to <b>{{c1::muscle}}</b> and <b>{{c1::adipose}} tissue</b> by directing the insertion of the {{c2::<b>GLUT-4</b>}} transporter into the cell membranes</div>",
+    "Extra": "<b>Exercise</b> can also <u>increase</u> <b>GLUT-4</b> expression (muscle tissue only); end result is <u>decreased</u> <b>blood glucose </b>concentration<br><br>Brain, liver and β cells take up glucose without insulin",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1791647348371",
+   "src": 1474253994282,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><div><div>Where in the <u>cell</u> does conversion of <b>glucose-6-phosphate → glucose</b> take place?</div><br><div>{{c1::Endoplasmic reticulum}}</div></div></div>",
+    "Extra": "- Active in glycogenolysis and gluconeogenesis, when glycolysis is inhibited",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1791647351870",
+   "src": 1474253771539,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>In <u>skeletal muscle</u>, <b>glycogenolysis</b> ultimately produces {{c1::<b>glucose-6-phosphate</b>}}, which is rapidly metabolized during exercise</div>",
+    "Extra": "<b>Muscle</b> <u>lacks</u> glucose-6-phosphatase",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1791647349695",
+   "src": 1474164712553,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><div>Is <b>glucokinase</b> activity <u>induced</u> by <b>insulin</b>? </div><br><div>{{c1::Yes}}</div></div>",
+    "Extra": "<img src=\"b8b5066021c0523b1b5b412377292ef5.jpg\" width=\"800\"><br><br>- Insulin does not regulate GLUT2, but glucokinase traps glucose in the liver as glucose 6-phosphate",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1791054011246",
+   "src": 1462131802276,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><b>Glucagon</b> <i>increases</i> <u>blood glucose concentration</u> by increasing {{c1::<b>glycogenolysis</b>}}<b> </b>and gluconeogenesis,  while simultaneously inhibiting {{c1::<b>glycogen</b>}} formation from glucose</div>",
+    "Extra": "In diabetes, unopposed glucagon keeps the liver releasing glucose despite hyperglycemia",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1791729316389",
+   "src": 1462128205014,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><b>Insulin</b> decreases <u>blood glucose concentration</u> by promoting synthesis and storage of {{c1::<b>glycogen</b>}} in the {{c2::<b>muscle</b>}} and {{c2::<b>liver</b>}}, while simultaneously inhibiting {{c1::<b>glycogenolysis</b>}} </div>",
+    "Extra": "- Insulin is the hormone of storage<br>- It also stimulates fat and protein synthesis",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1791647344895",
+   "src": 1472435673376,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><div>Phosphorylation of<i> <b>glycogen phosphorylase</b></i> causes enzyme {{c1::activation::activation/inactivation}} </div></div>",
+    "Extra": "<div>e.g., due to <u>glucagon</u>; this favors <b>glycogenolysis</b></div><br><div><img src=\"8fd327716f84d568f7181ae0c50d4a9a.jpg\" width=\"715\"></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1792240370195",
+   "src": 1472435688940,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><div>Dephosphorylation of<i> <b>glycogen phosphorylase</b></i> causes enzyme {{c1::inactivation::activation/inactivation}}</div></div>",
+    "Extra": "<div>e.g., due to <u>insulin</u>; this inhibits <b>glycogenolysis</b></div><br><div><img src=\"8fd327716f84d568f7181ae0c50d4a9a.jpg\" width=\"831\"></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1791647351996",
+   "src": 1474253761770,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><div><i><b>Glycogen </b><b>phosphorylase</b></i> is regulated via <u>positive feedback</u> by {{c1::AMP}} (muscle)</div></div>",
+    "Extra": "<img src=\"efa5f694282cbb6c7645043c363f2f6a.webp\" width=\"581\"><br><br>- AMP signals low energy during contraction",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1792240369945",
+   "src": 1474253765696,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><b><i>Glycogen phosphorylase</i></b> is regulated via <u>negative feedback</u> by <b>ATP</b>, <b>insulin</b>, and {{c3::<b>glucose-6-phosphate</b>}}</div>",
+    "Extra": "<img src=\"efa5f694282cbb6c7645043c363f2f6a.webp\" width=\"581\"><br><br>- High energy and high glucose mean no need to break glycogen",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1791647348245",
+   "src": 1474253912958,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><b>Muscle</b> cannot release <u>glucose</u> into the blood because it lacks {{c1::glucose-6-phosphatase}}</div>",
+    "Extra": "<img src=\"d49bfd1081ec2cb613076a8ee75648dc.jpg\" width=\"800\"><img src=\"efa5f694282cbb6c7645043c363f2f6a.webp\" width=\"581\"><br><br>- Muscle glucose 6-phosphate stays in the muscle for glycolysis",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1791647350546",
+   "src": 1474253744082,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><div><b><i>Glycogen phosphorylase</i></b> is regulated by <u>positive feedback</u> by {{c1::<b>epinephrine</b>}} via the {{c2::<b>β</b>}}<b> receptor</b> (liver <i>and</i> muscle)</div></div>",
+    "Extra": "<img src=\"efa5f694282cbb6c7645043c363f2f6a.webp\" width=\"581\"><br><br>- Through cAMP and PKA, as in the liver",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1792240363843",
+   "src": 1461857237570,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>In the <u>adenylyl cyclase</u> mechanism of cellular signaling, the {{c2::<b>α<sub>s</sub>-GTP</b>}}<b> complex</b> <i>activates</i> <b>adenylyl cyclase</b>, which catalyzes the conversion of {{c1::<b>ATP</b>}} to {{c1::<b>cAMP</b>}} </div>",
+    "Extra": "Intrinsic GTPase activity of the G protein α<sub>s</sub> subunit hydrolyzes GTP to GDP and the α<sub>s</sub> subunit returns to its inactive state<br><br><img src=\"b40c086a57d7a3a3fec6855882a4707d.JPG\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1791647352121",
+   "src": 1474253707546,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><b><i>Glycogen synthase</i></b> is up-regulated by {{c1::<b>insulin</b>}}, {{c2::<b>cortisol</b>}}, and {{c3::<b>glucose-6-phosphate</b>}}</div>",
+    "Extra": "<img src=\"efa5f694282cbb6c7645043c363f2f6a.webp\" width=\"581\"><br><br>- G6P rises when PFK-1 is inhibited, pushing glucose into glycogen",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1791647345145",
+   "src": 1472435681635,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><div>Phosphorylation of<i> <b>glycogen synthase</b></i> causes enzyme {{c1::inactivation::activation/inactivation}}</div></div>",
+    "Extra": "<div><div>e.g., due to <u>glucagon</u>; this inhibits <b>glycogenesis</b></div></div><br><div><img src=\"8fd327716f84d568f7181ae0c50d4a9a.jpg\" style=\"display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto\"></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1792240369692",
+   "src": 1472435698856,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><div>Dephosphorylation of<i> <b>glycogen synthase</b></i> causes enzyme {{c1::activation::activation/inactivation}} </div></div>",
+    "Extra": "<div><div>e.g., due to <u>insulin</u>; this favors <b>glycogenesis</b></div></div><br><div><img src=\"8fd327716f84d568f7181ae0c50d4a9a.jpg\" style=\"display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto\"></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  }
+ ]
+}

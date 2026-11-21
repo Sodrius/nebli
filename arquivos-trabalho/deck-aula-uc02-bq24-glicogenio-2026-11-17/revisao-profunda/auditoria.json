@@ -1,0 +1,3159 @@
+{
+ "revisor": {
+  "identidade": "revisor-mestre/sonnet",
+  "execucao": "rm-p1-bq24-2026-11-20T2213"
+ },
+ "aprendizado_lido_sha": "c05f52c5a79c13d1d6276a9871bbeaa9de99783621c2ffcffbd8d27083beb214",
+ "unidades": [
+  {
+   "id": "F2 p.1",
+   "estado": "sem_conteudo",
+   "motivo": "capa com a figura da partícula de glicogênio, sem texto"
+  },
+  {
+   "id": "F2 p.2",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "A glicose-6-fosfato tem três destinos: glicogênio, glicólise (ATP) e via das pentoses (NADPH e ribose-5-fosfato)",
+     "porque": "o mesmo intermediário reparte a glicose conforme a necessidade da célula",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1794895116214"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.3",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Reserva de carboidrato = polímero de D-glicose (amido nas plantas, glicogênio nos animais)",
+     "porque": "polímero guarda muita glicose em pouco espaço",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1794592657805"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Por que a reserva é um polímero e não glicose solta: osmolaridade",
+     "porque": "o mesmo número de glicoses livres no citosol faria a célula inchar por osmose; como uma molécula só, quase não pesa (Marzzoco 13.1, Lehninger 15.4: 0,4 M × 0,01 mM, F1 1.3, q-0290)",
+     "estado": "ausente",
+     "cards": [],
+     "proposta": "AnKing/cópia viva: associar sh-1794592255958 (UC01 BQ25 Carboidratos: 'Storing glucose as glycogen keeps the cell's {{c1::osmotic}} pressure low, because thousands of residues count as a single particle'; Extra: 0,4 M de glicose livre no hepatócito contra 0,01 mM em glicogênio). Nenhuma frente do deck diz POR QUE o corpo guarda a glicose como polímero. Cuidado: a lacuna 'osmotic' sai de 'single particle' por química geral; é card de outro deck e não é nosso para reescrever.",
+     "decisao": "aceito",
+     "motivo_decisao": "associada da osmolaridade"
+    }
+   ]
+  },
+  {
+   "id": "F2 p.4",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Amilose linear α-1,4; amilopectina ramificada α-1,4 e α-1,6; celulose β-1,4",
+     "porque": "o tipo de ligação decide a forma e se a enzima humana corta",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1794592657805",
+      "sh-1794592251009"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.5",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Fígado guarda 50-100 g (~10% da massa) para manter a glicemia; músculo ~2% da massa como reserva energética própria, que cai após o exercício",
+     "porque": "o tecido decide para quem vai a glicose do estoque",
+     "estado": "recuperavel",
+     "cards": [
+      "figado-musculo",
+      "sh-1791647345743"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.6",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Cadeia de glicoses em α-1,4 com ramificações em α-1,6",
+     "porque": "a ramificação multiplica as pontas onde as enzimas agem",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1794592256206"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.7",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Uma só extremidade redutora (C1, presa à glicogenina) e muitas não redutoras, onde ocorrem síntese e degradação",
+     "porque": "com a ponta redutora presa, a cadeia só cresce e encolhe nas pontas não redutoras",
+     "estado": "recuperavel",
+     "cards": [
+      "pontas",
+      "sh-1794592658048",
+      "sh-1794592658905"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.8",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Uso da glicose: células usam para energia; músculo guarda como glicogênio para uso próprio; fígado guarda para manter a glicemia",
+     "porque": "cada tecido tem um destino para a mesma glicose",
+     "estado": "recuperavel",
+     "cards": [
+      "figado-musculo",
+      "sh-1791647351870",
+      "sh-1794626744972"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.9",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Pergunta 'Por que estocar o glicogênio?', que dá título ao bloco de degradação e síntese: polímero osmoticamente inerte, mobilização rápida pelas muitas pontas, glicose para o sangue (fígado) ou para a contração (músculo)",
+     "porque": "a lâmina é a pergunta central da aula; a lista a deu como sem conteúdo (L9)",
+     "estado": "parcial",
+     "cards": [
+      "figado-musculo",
+      "sh-1794592658905",
+      "sh-1794590089816"
+     ],
+     "proposta": "AnKing/cópia viva: associar sh-1794592255958 (UC01 BQ25 Carboidratos: 'Storing glucose as glycogen keeps the cell's {{c1::osmotic}} pressure low, because thousands of residues count as a single particle'; Extra: 0,4 M de glicose livre no hepatócito contra 0,01 mM em glicogênio). Nenhuma frente do deck diz POR QUE o corpo guarda a glicose como polímero. Cuidado: a lacuna 'osmotic' sai de 'single particle' por química geral; é card de outro deck e não é nosso para reescrever. As outras duas respostas (pontas = mobilização rápida; hidratação = menos energia por grama que a gordura) já têm card.",
+     "decisao": "aceito",
+     "motivo_decisao": "associada da osmolaridade"
+    }
+   ]
+  },
+  {
+   "id": "F2 p.10",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Glicogênio ⇄ glicose-1-fosfato ⇄ glicose-6-fosfato pela fosfoglicomutase: a mesma ponte nas duas vias, reversível",
+     "porque": "a fosfoglicomutase é reversível e serve à síntese e à degradação",
+     "estado": "recuperavel",
+     "cards": [
+      "fosfoglicomutase"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.11",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Glicogenólise: fosforilase → G1P → G6P; no fígado a glicose-6-fosfatase libera glicose ao sangue; no músculo a G6P vai à glicólise",
+     "porque": "só o fígado tem a enzima que tira o fosfato",
+     "estado": "recuperavel",
+     "cards": [
+      "fosfoglicomutase",
+      "sh-1794626744972",
+      "sh-1791647348245",
+      "sh-1791647351870"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Destino da G6P no músculo: piruvato → lactato (anaeróbio, fibras rápidas) ou CO2 + H2O (aeróbio)",
+     "porque": "depende do O2 disponível e do tipo de fibra (Marzzoco p.179-180)",
+     "estado": "parcial",
+     "cards": [
+      "sh-1794623083532"
+     ],
+     "proposta": "Aceitar: o Extra de sh-1794623083532 diz que a degradação começa anaeróbia. Opcional: associar sh-1791647351021 (UC03 Integração: fibras rápidas com menos fosforilação oxidativa e mais glicogênio).",
+     "decisao": "rejeitado",
+     "motivo_decisao": "detalhe já no verso ou adiado (CKII); sem card próprio: Aceitar: o Extra de sh-1794623083532 diz que a degradação começa anaeróbia. Opcional: associar sh-1791647351021 (UC03 In"
+    }
+   ]
+  },
+  {
+   "id": "F2 p.12",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "A fosforilase quebra a α-1,4 com fosfato (fosforólise), PLP como coenzima, e libera G1P; a glicose já sai fosforilada, não gasta ATP e não escapa da célula",
+     "porque": "ligação energeticamente vantajosa e glicose presa dentro da célula",
+     "estado": "recuperavel",
+     "cards": [
+      "fosforolise"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.13",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "A fosfoglicomutase converte glicose-1-fosfato em glicose-6-fosfato",
+     "porque": "a G6P é a forma que entra na glicólise, nas pentoses e na glicose-6-fosfatase",
+     "estado": "recuperavel",
+     "cards": [
+      "fosfoglicomutase"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.14",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "A fosforilase para a 4 resíduos da ramificação; a desramificadora transfere 3 e hidrolisa o α-1,6 restante, liberando glicose livre",
+     "porque": "a fosforilase não alcança perto do α-1,6",
+     "estado": "recuperavel",
+     "cards": [
+      "para-4",
+      "transfere-3",
+      "glicose-livre",
+      "dextrina-limite"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "A desramificadora é UMA enzima com duas atividades (transferase e α-1,6-glicosidase)",
+     "porque": "a lâmina diz 'Atividade de uma única enzima'; a quebra do ramo é hidrólise, não fosforólise",
+     "estado": "parcial",
+     "cards": [
+      "transfere-3",
+      "glicose-livre"
+     ],
+     "proposta": "AnKing: entra 1474253835007 ('Cori disease is caused by a deficiency of the glycogen debranching enzyme (α-1,6-glucosidase and 4-α-D-glucanotransferase)'), descartado como 'lacuna original longa'. Original AnKing não se reescreve por lacuna longa, e é o único card que diz que as duas atividades são UMA enzima (lâmina 14: 'Atividade de uma única enzima'; monitoria p.4: 'apresenta duas atividades'); os dois cards atuais (transfere-3, glicose-livre) repetem a mesma lacuna 'debranching enzyme' sem dizer isso.",
+     "decisao": "aceito",
+     "motivo_decisao": "AnKing rp-desramificadora-cori (uma enzima, duas atividades), com a lacuna reduzida ao nome"
+    }
+   ]
+  },
+  {
+   "id": "F2 p.15",
+   "estado": "sem_conteudo",
+   "motivo": "repete a figura da lâmina 10 com as setas de síntese e degradação trocadas, sem texto novo"
+  },
+  {
+   "id": "F2 p.16",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "A síntese adiciona glicose às pontas não redutoras usando UDP-glicose e gasta 2 ATP por glicose incorporada",
+     "porque": "a G1P sozinha não tem energia para formar a ligação",
+     "estado": "recuperavel",
+     "cards": [
+      "udp-glicose",
+      "custo-sintese"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.17",
+   "estado": "sem_conteudo",
+   "motivo": "repete a fosfoglicomutase da lâmina 13"
+  },
+  {
+   "id": "F2 p.18",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "G1P + UTP → UDP-glicose + PPi (UDP-glicose pirofosforilase), PPi hidrolisado em 2 Pi; Leloir",
+     "porque": "a hidrólise do pirofosfato torna a reação irreversível",
+     "estado": "recuperavel",
+     "cards": [
+      "udp-glicose"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.19",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "A glicogênio sintase passa a glicose da UDP-glicose ao C4 da ponta não redutora e só age com um iniciador (4 glicoses na lâmina)",
+     "porque": "ela alonga, não começa cadeia do zero",
+     "estado": "recuperavel",
+     "cards": [
+      "sintase-14",
+      "limitante-sintese",
+      "glicogenina"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.20",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "A enzima ramificadora (1,4→1,6 transglicosilase) transfere um bloco da cadeia e cria α-1,6",
+     "porque": "mais pontas e mais solubilidade",
+     "estado": "recuperavel",
+     "cards": [
+      "ramificadora"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Sintase faz α-1,4 e ramificadora faz α-1,6: cada enzima, a sua ligação",
+     "porque": "a lâmina 19 e a 20 são o par; q-0290 pede as duas",
+     "estado": "parcial",
+     "cards": [
+      "sintase-14",
+      "ramificadora"
+     ],
+     "proposta": "AnKing: entra 1474253697219 ('Branching enzyme catalyzes the formation of α-(1,6) bonds between glucose molecules'), par exato do sintase-14 (glicogênio sintase → α-1,4) que já está no deck; separa as duas enzimas pela ligação que cada uma faz (lâminas 19-20, q-0290).",
+     "decisao": "aceito",
+     "motivo_decisao": "AnKing rp-ramificadora (α-1,6), par do sintase-14"
+    }
+   ]
+  },
+  {
+   "id": "F2 p.21",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "A glicogenina tem atividade de glicosiltransferase, liga as primeiras glicoses a uma tirosina própria e fica presa à extremidade redutora",
+     "porque": "sem iniciador a sintase não começa",
+     "estado": "recuperavel",
+     "cards": [
+      "glicogenina",
+      "sh-1794592658048"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.22",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Síntese e degradação são vias distintas, com enzimas diferentes nos passos irreversíveis (sintase × fosforilase; glicoquinase × glicose-6-fosfatase) e G1P/G6P em comum",
+     "porque": "vias separadas permitem regular uma sem a outra (Marzzoco 13.1)",
+     "estado": "recuperavel",
+     "cards": [
+      "limitante-degradacao",
+      "limitante-sintese",
+      "fosfoglicomutase",
+      "efeito-oposto"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.23",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Balanço: glicose + 2 ATP + glicogênio(n) → glicogênio(n+1) + 2 ADP + 2 Pi",
+     "porque": "um ATP fosforila a glicose e outro refaz o UTP",
+     "estado": "recuperavel",
+     "cards": [
+      "custo-sintese"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.24",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Regulação por hormônios, por alosteria e por fosforilação, coordenada entre síntese e degradação",
+     "porque": "os mesmos sinais que ligam uma via desligam a outra",
+     "estado": "recuperavel",
+     "cards": [
+      "efeito-oposto",
+      "alosteria-tecido",
+      "sh-1791731887453"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.25",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "A resposta hormonal difere por tecido; efetores alostéricos sinalizam o estado de energia; fosforilação reversível responde a insulina, adrenalina e glucagon",
+     "porque": "o mesmo hormônio tem efeito diferente conforme os receptores do tecido",
+     "estado": "recuperavel",
+     "cards": [
+      "alosteria-tecido",
+      "sh-1791647349446",
+      "sh-1794623083532"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.26",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "No fígado, glucagon estimula a degradação do glicogênio e a gliconeogênese; insulina estimula a síntese",
+     "porque": "o fígado ajusta a glicemia aos dois estados",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1791054011246",
+      "sh-1791729316389"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.27",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Fosforilase b→a por fosforilação (fosforilase quinase com ATP; PP1 desfaz); T/R por alosteria: ATP e G6P estabilizam T, AMP ativa b no músculo, glicose inativa a no fígado",
+     "porque": "fosforilação e alosteria somam sinais diferentes",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1794659934150",
+      "sh-1792240369945",
+      "sh-1791647351996",
+      "sh-1791647345020",
+      "sh-1792240370195"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "a/b (covalente) e T/R (alostérico) são dois eixos independentes, que o aluno confunde",
+     "porque": "a apostila F1 p.14 traz o erro típico; a lâmina 27 desenha os quatro estados",
+     "estado": "parcial",
+     "cards": [
+      "sh-1791647345020",
+      "sh-1791647351996"
+     ],
+     "proposta": "Opcional (leve): organizador autoral T3 'Phosphorylase has two independent switches' com a/b e R/T. Risco: dois pares de uma letra que se trocam (leech). Só se Davi pedir; hoje cada eixo tem card.",
+     "decisao": "rejeitado",
+     "motivo_decisao": "opcional de baixo rendimento recusado para não inflar o deck (MEMORY §2, poucos e fortes): Opcional (leve): organizador autoral T3 'Phosphorylase has two independent switches' com a/b e R/T. Risco: dois pares de"
+    }
+   ]
+  },
+  {
+   "id": "F2 p.28",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Fosforilase muscular: G6P e ATP favorecem T, AMP favorece R; adrenalina e exercício ([AMP]) ativam a degradação",
+     "porque": "o AMP sobe quando o ATP é gasto na contração",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1792240369945",
+      "sh-1791647351996",
+      "sh-1791647350546",
+      "sh-1794623083532"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.29",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "O músculo não tem glicose-6-fosfatase, então a G6P do glicogênio fica na célula para gerar energia",
+     "porque": "sem tirar o fosfato a glicose não sai pelo transportador",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1791647348245"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.30",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Fosforilase hepática: a forma a é mais suscetível à transição T/R, não sente o AMP, glicose alta a leva a T, glucagon a fosforila",
+     "porque": "no fígado o sinal é a glicemia, não a energia da célula",
+     "estado": "recuperavel",
+     "cards": [
+      "alosteria-tecido",
+      "sensor-glicose",
+      "sh-1791647348495",
+      "sh-1791647345020"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.31",
+   "estado": "sem_conteudo",
+   "motivo": "pergunta 'como o glucagon induz a fosforilação da fosforilase a?', que abre a lâmina 32"
+  },
+  {
+   "id": "F2 p.32",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Cascata: glucagon (fígado) ou adrenalina (fígado e músculo) → Gs → adenilato ciclase → AMPc → PKA → fosforilase quinase → fosforilase a; a PKA também fosforila e inativa a sintase",
+     "porque": "cada passo amplifica o sinal e a mesma quinase liga uma via e desliga a outra",
+     "estado": "recuperavel",
+     "cards": [
+      "cascata",
+      "sh-1792240363843",
+      "sh-1791731887453",
+      "sh-1791647350546"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "A cascata amplifica o sinal: cada enzima ativa muitas da seguinte",
+     "porque": "Liao p.49, Lehninger fig. 15-37, Marzzoco 20.1.1",
+     "estado": "so_verso",
+     "cards": [
+      "cascata"
+     ],
+     "proposta": "Aceitar: o Extra de cascata diz 'the signal is amplified at every level'. Uma lacuna em 'amplification' ou em número sai por conceito ou por chute; não propor card.",
+     "decisao": "rejeitado",
+     "motivo_decisao": "detalhe já no verso ou adiado (CKII); sem card próprio: Aceitar: o Extra de cascata diz 'the signal is amplified at every level'. Uma lacuna em 'amplification' ou em número sai"
+    }
+   ]
+  },
+  {
+   "id": "F2 p.33",
+   "estado": "sem_conteudo",
+   "motivo": "link de vídeo da cascata da PKA, sem conteúdo próprio"
+  },
+  {
+   "id": "F2 p.34",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "No exercício ou jejum a PKA fosforila o inibidor-1, que bloqueia a PP1, e as enzimas ficam fosforiladas",
+     "porque": "sem fosfatase o estado ativado da degradação dura",
+     "estado": "recuperavel",
+     "cards": [
+      "inibidor-1"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "A PP1 fica ancorada ao grânulo pela subunidade GM; a PKA fosforila a GM e a PP1 se solta do glicogênio",
+     "porque": "a figura da lâmina e Lehninger 15-42 mostram a PP1 fora da partícula e longe dos alvos",
+     "estado": "so_verso",
+     "cards": [
+      "inibidor-1"
+     ],
+     "proposta": "Aceitar: o Extra de inibidor-1 já diz 'PKA also pulls PP1 away from the glycogen particle'. Sem proposta de card: o nome GM é arbitrário e a resposta 'G_M' não tem derivação.",
+     "decisao": "rejeitado",
+     "motivo_decisao": "detalhe já no verso ou adiado (CKII); sem card próprio: Aceitar: o Extra de inibidor-1 já diz 'PKA also pulls PP1 away from the glycogen particle'. Sem proposta de card: o nome"
+    }
+   ]
+  },
+  {
+   "id": "F2 p.35",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Para parar a quebra, a fosfodiesterase transforma AMPc em AMP",
+     "porque": "sem AMPc a PKA volta ao estado inativo",
+     "estado": "recuperavel",
+     "cards": [
+      "pde"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.36",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Ativação da PP1 inativa a fosforilase e ativa a sintase; no gráfico a sintase só liga depois que a fosforilase a cai",
+     "porque": "a fosforilase a segura a PP1; quando a glicose a desliga, a PP1 fica livre",
+     "estado": "recuperavel",
+     "cards": [
+      "pde",
+      "sensor-glicose",
+      "sh-1791647349819"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.37",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Glicose ligada à fosforilase a a leva a T, expõe seu fosfato à PP1, que fica livre para ativar a sintase",
+     "porque": "a fosforilase funciona como sensor de glicose",
+     "estado": "recuperavel",
+     "cards": [
+      "sensor-glicose"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.38",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "A sintase é inativada por fosforilação (GSK3, PKA) e ativada pela PP1; insulina inibe GSK3 e ativa PP1; glucagon e adrenalina inibem a PP1; glicose e G6P a ativam",
+     "porque": "vários sinais convergem na mesma enzima",
+     "estado": "recuperavel",
+     "cards": [
+      "sintase-freada",
+      "g6p-pp1",
+      "sh-1791729317761",
+      "sh-1791647349819",
+      "sh-1791647352121"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "A GSK3 só fosforila a sintase depois que a caseína quinase II a preparou (a lâmina desenha CKII)",
+     "porque": "a fosforilação é hierárquica (Lehninger 15.5, termo-chave \"preparação\")",
+     "estado": "ausente",
+     "cards": [],
+     "proposta": "Opcional, baixo rendimento: autoral T5 'GSK3 can phosphorylate glycogen synthase only after a priming kinase, {{c1::casein kinase II}}, has added the first phosphate' · verso 'Without the priming phosphate GSK3 cannot bind its substrate, so blocking GSK3 is enough for insulin to switch the synthase on' (24 + 20 = 44 palavras; resposta não derivável). Sugiro adiar: nenhuma questão de prova cobra CKII.",
+     "decisao": "rejeitado",
+     "motivo_decisao": "opcional de baixo rendimento recusado para não inflar o deck (MEMORY §2, poucos e fortes): Opcional, baixo rendimento: autoral T5 'GSK3 can phosphorylate glycogen synthase only after a priming kinase, {{c1::case"
+    }
+   ]
+  },
+  {
+   "id": "F2 p.39",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Sintase ativa (a) é desfosforilada, inativa (b) é fosforilada; a fosforilação tem efeitos opostos na síntese e na degradação",
+     "porque": "um só estímulo liga uma via e desliga a outra, evitando ciclo fútil",
+     "estado": "recuperavel",
+     "cards": [
+      "efeito-oposto",
+      "sh-1791647345145",
+      "sh-1792240369692",
+      "sh-1791731887453"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.40",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Insulina: GSK3 inativa, PKA inativa, fosfodiesterase ativa, PP1 ativa → fosforilase e fosforilase quinase inativas, sintase ativa",
+     "porque": "todos os ramos convergem na síntese",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1791647349819",
+      "sh-1791729317761",
+      "sh-1792240370195",
+      "pde"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.41",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Glicogenoses: a enzima que falta (Von Gierke G6Pase, Pompe α-1,4-glicosidase lisossomal, Cori desramificadora, Andersen ramificadora, McArdle fosforilase muscular, Hers hepática, VII PFK muscular, VIII fosforilase quinase) decide o órgão afetado",
+     "porque": "a tabela da lâmina pede reconhecer o defeito pela enzima",
+     "estado": "recuperavel",
+     "cards": [
+      "von-gierke",
+      "gierke-mecanismo",
+      "cori",
+      "andersen",
+      "glicogenoses",
+      "hers",
+      "hers-mcardle",
+      "glicogenoses-raras"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F3 p.9",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Ex. 1: as duas extremidades são diferentes; nem toda ligação é α-1,4 ou α-1,6 (a Tyr–C1 da glicogenina não é)",
+     "porque": "a glicogenina ancora a ponta redutora por uma ligação de outro tipo",
+     "estado": "parcial",
+     "cards": [
+      "pontas",
+      "glicogenina",
+      "sh-1794592658048"
+     ],
+     "proposta": "Trocar o Extra de pontas (17 palavras, total 43) por: 'The glucose–tyrosine link at the reducing end is neither α-1,4 nor α-1,6.' (12 palavras, total 38); a frase que sai ('many enzyme molecules work on one particle at once') já está em sh-1794592658905. Responde a primeira pergunta do gabarito ex. 1: 'todas as ligações são α-1,4 ou α-1,6? Tecnicamente não'.",
+     "decisao": "aceito",
+     "motivo_decisao": "verso de pontas: a ligação glicose-tirosina não é α-1,4 nem α-1,6 (sem travessão)"
+    },
+    {
+     "relacao": "Ex. 2-3: substratos e produtos de PKA, fosforilase quinase e fosforilase; ordem da degradação com ATP e Pi",
+     "porque": "duas quinases gastam ATP e a fosforilase usa fosfato inorgânico",
+     "estado": "recuperavel",
+     "cards": [
+      "cascata",
+      "fosforolise",
+      "sh-1791731887453",
+      "sh-1794659934150"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Ex. 4-5: como parar a degradação; como a G1P chega à glicólise (músculo) ou ao sangue (fígado)",
+     "porque": "ATP e G6P estabilizam b, PP1 e PDE desligam o sinal; G6P → glicose só no fígado",
+     "estado": "recuperavel",
+     "cards": [
+      "pde",
+      "fosfoglicomutase",
+      "sh-1792240369945",
+      "sh-1791647349819",
+      "sh-1794626744972",
+      "sh-1791647348245"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F3 p.10",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Ex. 6: gasto de 2 ATP na síntese de glicogênio",
+     "porque": "fosforilação da glicose e refosforilação do UDP a UTP",
+     "estado": "recuperavel",
+     "cards": [
+      "custo-sintese"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Ex. 7: transportadores GLUT e dependência de insulina em cérebro, hemácia, rim, fígado e ilhotas",
+     "porque": "só o GLUT4 depende de insulina",
+     "estado": "parcial",
+     "cards": [
+      "sh-1794624626453",
+      "sh-1791054011372"
+     ],
+     "proposta": "Cópia viva: associar sh-1794624627553 (UC01 Glicólise: SGLT no intestino e no túbulo proximal, glicose sai pelo GLUT2). O organizador sh-1794624626453 não tem rim nem SGLT, e o gabarito lista GLUT1/GLUT2 no rim, SGLT1/SGLT2 e conclui que só o GLUT4 depende de insulina.",
+     "decisao": "aceito",
+     "motivo_decisao": "associada do SGLT/GLUT2 no rim"
+    },
+    {
+     "relacao": "Ex. 8: glicogênio hepático e muscular no jejum noturno e depois de refeição de carboidrato (GLUT4 + hexoquinase no músculo, GLUT2 + glicoquinase no fígado)",
+     "porque": "só o fígado responde ao glucagon e exporta glicose pelo GLUT2",
+     "estado": "parcial",
+     "cards": [
+      "sh-1794626744972",
+      "sh-1791647349446",
+      "sh-1791647349819",
+      "sh-1791054011372",
+      "sh-1794624626453",
+      "hexoquinase-ii"
+     ],
+     "proposta": "Cópia viva: associar sh-1794624646803 (organizador 'Glucose phosphorylation by tissue': hexokinase em quase todos os tecidos, glucokinase no fígado e nas células β) e sh-1791647349695 ('Is glucokinase activity induced by insulin? Yes'; Extra: a insulina não regula o GLUT2, a glicoquinase prende a glicose no fígado). Os originais AnKing 1474164741147 e 1474164751245 foram descartados como 'outra aula', mas o gabarito ex. 8 (F23) e o Lehninger 15.5 pedem glicoquinase no fígado e hexoquinase no músculo depois da refeição.",
+     "decisao": "aceito",
+     "motivo_decisao": "associadas da glicoquinase × hexoquinase e da indução pela insulina"
+    },
+    {
+     "relacao": "Ex. 9-12: Hers × McArdle; vias da insulina e da adrenalina; alosteria por tecido e por quê",
+     "porque": "a função do glicogênio no tecido decide o regulador",
+     "estado": "recuperavel",
+     "cards": [
+      "hers-mcardle",
+      "alosteria-tecido",
+      "cascata",
+      "pde",
+      "sh-1791647349819",
+      "sh-1792240363843",
+      "sh-1791647348495",
+      "sh-1791647351996"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F13 p.11",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Deficiência de glicogenina-1: sem iniciador (priming), músculo e coração sem reserva de glicogênio, com intolerância ao exercício e arritmia; a glicogenina não é isoforma da sintase nem faz α-1,6",
+     "porque": "a sintase não começa cadeia sem a glicogenina",
+     "estado": "recuperavel",
+     "cards": [
+      "glicogenina",
+      "ramificadora",
+      "sintase-14",
+      "limitante-sintese"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F13 p.12",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Pós-refeição: degradação do glicogênio hepático maior em B (pós-absortivo) que em A (alimentado); curva do glucagon; gliconeogênese só em C",
+     "porque": "insulina alta no alimentado, glucagon sobe depois; o glicogênio hepático cobre ~8 h",
+     "estado": "parcial",
+     "cards": [
+      "sh-1794626738471",
+      "sh-1791054011246",
+      "sh-1791647349446"
+     ],
+     "proposta": "Cópia viva: associar sh-1794626738724 (UC01 Gliconeogênese: 'After a meal, blood glucose comes first from the gut, then from liver glycogen, and from about 16 hours of fasting mainly from {{c1::gluconeogenesis}}'). Dá a linha do tempo alimentado, pós-absortivo, jejum que a P3 usa nas afirmativas A/B/C. Anotar no relatório que 8 h (Marzzoco), 12-18 h (sh-1791647354545) e 16 h são contas diferentes da mesma reserva, não contradição.",
+     "decisao": "aceito",
+     "motivo_decisao": "associada da linha do tempo alimentado → glicogênio → gliconeogênese"
+    }
+   ]
+  },
+  {
+   "id": "F13 p.13",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "V/F: o glicogênio é mais eficiente que o lipídio como reserva porque é degradado depressa (Falso no gabarito: guarda menos energia por grama, hidratado)",
+     "porque": "o polímero é hidrofílico e muitas pontas liberam rápido, mas pesa ~10× mais que a gordura",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1794590089816",
+      "sh-1794592658905"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F13 p.14",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "V/F: fosforilase quinase mais ativa em A (alimentado) que em B (Falso); glicose-6-fosfatase no músculo exporta glicose pelo GLUT2 (Falso); em A insulina aumenta hexoquinase II e PFK e diminui a GSK3 (Verdadeiro)",
+     "porque": "o estado hormonal decide a forma de cada enzima",
+     "estado": "parcial",
+     "cards": [
+      "hexoquinase-ii",
+      "sh-1791647348245",
+      "sh-1791729317761",
+      "sh-1791647349819"
+     ],
+     "proposta": "Reescrever o Extra de hexoquinase-ii (autoral; hoje 14 palavras, total 34): 'GLUT4 brings glucose in, hexokinase II traps it and glycogen synthase stores it.<br>Insulin also induces phosphofructokinase-1 and pyruvate kinase, two glycolytic enzymes.' (frente 20 + verso 21 = 41 palavras) + bloco '<b>Em português</b>' hexoquinase II. Fonte: Lehninger 15.5 resumo ('A insulina estimula a síntese das hexocinases II e IV, PFK-1, piruvato-cinase'), P3 p.14 e monitoria p.8 ('ativa enzimas glicolíticas'). Nenhum card diz PFK. Cópia viva: associar sh-1794626738724 (UC01 Gliconeogênese: 'After a meal, blood glucose comes first from the gut, then from liver glycogen, and from about 16 hours of fasting mainly from {{c1::gluconeogenesis}}'). Dá a linha do tempo alimentado, pós-absortivo, jejum que a P3 usa nas afirmativas A/B/C. Anotar no relatório que 8 h (Marzzoco), 12-18 h (sh-1791647354545) e 16 h são contas diferentes da mesma reserva, não contradição.",
+     "decisao": "aceito",
+     "motivo_decisao": "associada da linha do tempo alimentado → glicogênio → gliconeogênese"
+    }
+   ]
+  },
+  {
+   "id": "F19 p.1",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Q3: insulina induz hexoquinase II e inibe a GSK3; Q5: glicogênio × lipídio como reserva",
+     "porque": "mais hexoquinase e sintase ativa favorecem guardar glicose; mobilização rápida × energia por grama",
+     "estado": "recuperavel",
+     "cards": [
+      "hexoquinase-ii",
+      "sh-1791729317761",
+      "sh-1794590089816",
+      "sh-1794592658905"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Q6: três estados (pós-prandial, pós-absortivo, jejum) quanto a insulina, glucagon e processos favorecidos",
+     "porque": "o glicogênio hepático é a reserva do pós-absortivo",
+     "estado": "parcial",
+     "cards": [
+      "sh-1794626738471",
+      "sh-1791054011246",
+      "sh-1791729316389"
+     ],
+     "proposta": "Cópia viva: associar sh-1794626738724 (UC01 Gliconeogênese: 'After a meal, blood glucose comes first from the gut, then from liver glycogen, and from about 16 hours of fasting mainly from {{c1::gluconeogenesis}}'). Dá a linha do tempo alimentado, pós-absortivo, jejum que a P3 usa nas afirmativas A/B/C. Anotar no relatório que 8 h (Marzzoco), 12-18 h (sh-1791647354545) e 16 h são contas diferentes da mesma reserva, não contradição.",
+     "decisao": "aceito",
+     "motivo_decisao": "associada da linha do tempo alimentado → glicogênio → gliconeogênese"
+    }
+   ]
+  },
+  {
+   "id": "F20 p.41",
+   "estado": "sem_conteudo",
+   "motivo": "capa da seção de glicogênio"
+  },
+  {
+   "id": "F20 p.42",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Principal reserva de polissacarídeo animal, α-1,4 e α-1,6, muitas pontas não redutoras e uma redutora não livre",
+     "porque": "uma só ponta redutora presa e muitas livres para as enzimas",
+     "estado": "recuperavel",
+     "cards": [
+      "pontas",
+      "sh-1794592256206",
+      "sh-1794592658048"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F20 p.43",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "G6P → G1P pela fosfoglicomutase porque as ligações do glicogênio partem do C1 e a glicose chega como G6P",
+     "porque": "o C1 forma a ligação; o fosfato do C6 atrapalha",
+     "estado": "parcial",
+     "cards": [
+      "fosfoglicomutase"
+     ],
+     "proposta": "Reescrever o Extra de fosfoglicomutase (autoral; 18 + 15 = 33 hoje): 'Glycogen bonds start at carbon 1, so for synthesis the same enzyme moves the phosphate back from C6 to C1 (reversible reaction).' (frente 18 + verso 22 = 40) + bloco '<b>Em português</b>' fosfoglicomutase. Hoje o porquê do C1 (Liao p.43, monitoria p.1, lista M2/M28) não está em nenhuma frente nem verso.",
+     "decisao": "aceito",
+     "motivo_decisao": "verso de fosfoglicomutase com o porquê do C1 e bloco Em português"
+    }
+   ]
+  },
+  {
+   "id": "F20 p.44",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Formação da UDP-glicose e iniciação pela glicogenina",
+     "porque": "a forma ativada é o substrato da glicogenina e da sintase",
+     "estado": "recuperavel",
+     "cards": [
+      "udp-glicose",
+      "glicogenina"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F20 p.45",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Polimerização pela glicogênio sintase",
+     "porque": "a sintase alonga a cadeia iniciada pela glicogenina",
+     "estado": "recuperavel",
+     "cards": [
+      "sintase-14",
+      "limitante-sintese"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F20 p.46",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "A ramificadora age quando a cadeia atinge 12-14 resíduos; a partícula tem camadas (glicogenina no centro)",
+     "porque": "o limite da cadeia linear dispara a ramificação",
+     "estado": "recuperavel",
+     "cards": [
+      "ramificadora"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Arquitetura em camadas da partícula (12 camadas, ~55.000 resíduos, cadeia externa sem ramo)",
+     "porque": "explica por que há tantas pontas na superfície",
+     "estado": "parcial",
+     "cards": [
+      "sh-1794592658048"
+     ],
+     "proposta": "Cópia viva: associar sh-1794592658403 (UC01 Carboidratos: 'Glycogen is a branched sphere of up to 12 {{c1::concentric}} layers…'). A arquitetura em camadas (Liao p.46, Lehninger fig. 15-35, lista M29/M32) só existe hoje no Extra de sh-1794592658048.",
+     "decisao": "aceito",
+     "motivo_decisao": "associada da partícula em camadas"
+    }
+   ]
+  },
+  {
+   "id": "F20 p.47",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Fosforólise nas pontas não redutoras até ~4 resíduos; depois as desramificadoras; G1P → G6P pela fosfoglicomutase",
+     "porque": "a fosforilase deixa de reconhecer a cadeia curta",
+     "estado": "recuperavel",
+     "cards": [
+      "fosforolise",
+      "para-4",
+      "transfere-3",
+      "glicose-livre",
+      "fosfoglicomutase"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F20 p.48",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Síntese regulada na sintase (GSK3 inativa, PP1 ativa); degradação regulada na fosforilase (fosforilase quinase ativa, PP1 inativa)",
+     "porque": "a fosforilação liga a degradação e desliga a síntese",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1794659934150",
+      "sh-1792240370195",
+      "sh-1791729317761",
+      "sh-1791647349819",
+      "sh-1791647345145",
+      "sh-1792240369692"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F20 p.49",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Regulação em cascata: glucagon/adrenalina → AMPc → PKA → fosforilase quinase; cada nível amplifica o sinal",
+     "porque": "um hormônio move milhares de fosforilases",
+     "estado": "recuperavel",
+     "cards": [
+      "cascata",
+      "sh-1791731887453"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F23 p.1",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Ex. 1-3 e começo do 4: extremidades diferentes, ligação Tyr–glicose de outro tipo; PKA e fosforilase quinase gastam ATP; fosforilase usa HPO4 2-; ATP e G6P estabilizam a b. Obs.: o gabarito do ex. 2c descreve a fosforilase (glicogênio + Pi → G1P) no lugar da PP1",
+     "porque": "duas quinases gastam ATP, a fosforilase usa fosfato; a PP1 remove fosfato de fosfo-enzimas",
+     "estado": "parcial",
+     "cards": [
+      "pontas",
+      "cascata",
+      "fosforolise",
+      "glicogenina",
+      "sh-1791731887453",
+      "sh-1794659934150",
+      "sh-1792240369945"
+     ],
+     "proposta": "Trocar o Extra de pontas (17 palavras, total 43) por: 'The glucose–tyrosine link at the reducing end is neither α-1,4 nor α-1,6.' (12 palavras, total 38); a frase que sai ('many enzyme molecules work on one particle at once') já está em sh-1794592658905. Responde a primeira pergunta do gabarito ex. 1: 'todas as ligações são α-1,4 ou α-1,6? Tecnicamente não'. Nenhum card deve copiar o erro do gabarito 2c.",
+     "decisao": "aceito",
+     "motivo_decisao": "verso de pontas: a ligação glicose-tirosina não é α-1,4 nem α-1,6 (sem travessão)"
+    }
+   ]
+  },
+  {
+   "id": "F23 p.2",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Ex. 4-7: insulina → PP1 e PDE; G1P → G6P → glicose só no fígado; 2 ATP; GLUT1-4 e SGLT",
+     "porque": "falta de sinal e fosfatase devolvem as enzimas ao estado inativo",
+     "estado": "parcial",
+     "cards": [
+      "pde",
+      "custo-sintese",
+      "fosfoglicomutase",
+      "sh-1791647349819",
+      "sh-1794626744972",
+      "sh-1794624626453"
+     ],
+     "proposta": "GLUT1/GLUT2 no rim e SGLT1/SGLT2: associar sh-1794624627553 (ver F3 p.10).",
+     "decisao": "aceito",
+     "motivo_decisao": "associada do SGLT/GLUT2 no rim"
+    }
+   ]
+  },
+  {
+   "id": "F23 p.3",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Ex. 8-10: jejum e refeição no fígado e no músculo (glucagon só no fígado; GLUT4/hexoquinase; GLUT2/glicoquinase); Hers × McArdle; via da insulina",
+     "porque": "o músculo não tem receptor de glucagon",
+     "estado": "parcial",
+     "cards": [
+      "hers-mcardle",
+      "pde",
+      "sh-1791647349446",
+      "sh-1791647349819",
+      "sh-1791054011372"
+     ],
+     "proposta": "Cópia viva: associar sh-1794624646803 (organizador 'Glucose phosphorylation by tissue': hexokinase em quase todos os tecidos, glucokinase no fígado e nas células β) e sh-1791647349695 ('Is glucokinase activity induced by insulin? Yes'; Extra: a insulina não regula o GLUT2, a glicoquinase prende a glicose no fígado). Os originais AnKing 1474164741147 e 1474164751245 foram descartados como 'outra aula', mas o gabarito ex. 8 (F23) e o Lehninger 15.5 pedem glicoquinase no fígado e hexoquinase no músculo depois da refeição.",
+     "decisao": "aceito",
+     "motivo_decisao": "associadas da glicoquinase × hexoquinase e da indução pela insulina"
+    }
+   ]
+  },
+  {
+   "id": "F23 p.4",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Ex. 10-12: via da adrenalina (Gs → AC → AMPc → PKA → quinase → fosforilase; PKA inativa a sintase); alosteria hepática × muscular e por que faz sentido",
+     "porque": "o regulador alostérico é o sinal da função do tecido",
+     "estado": "recuperavel",
+     "cards": [
+      "cascata",
+      "alosteria-tecido",
+      "efeito-oposto",
+      "sh-1792240363843",
+      "sh-1791647350546",
+      "sh-1791647348495",
+      "sh-1791647351996"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F27 p.1",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Ramificações geram muitas pontas não redutoras, frentes simultâneas, mobilização rápida",
+     "porque": "mais pontas, mais enzimas ao mesmo tempo",
+     "estado": "recuperavel",
+     "cards": [
+      "pontas",
+      "sh-1794592658905"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Para entrar no glicogênio a glicose precisa do fosfato no C1 (fosfoglicomutase C6 → C1); G1P + UTP → UDP-glicose, irreversível pela hidrólise do PPi",
+     "porque": "a ligação glicosídica parte do C1",
+     "estado": "parcial",
+     "cards": [
+      "fosfoglicomutase",
+      "udp-glicose"
+     ],
+     "proposta": "Reescrever o Extra de fosfoglicomutase (autoral; 18 + 15 = 33 hoje): 'Glycogen bonds start at carbon 1, so for synthesis the same enzyme moves the phosphate back from C6 to C1 (reversible reaction).' (frente 18 + verso 22 = 40) + bloco '<b>Em português</b>' fosfoglicomutase. Hoje o porquê do C1 (Liao p.43, monitoria p.1, lista M2/M28) não está em nenhuma frente nem verso.",
+     "decisao": "aceito",
+     "motivo_decisao": "verso de fosfoglicomutase com o porquê do C1 e bloco Em português"
+    }
+   ]
+  },
+  {
+   "id": "F27 p.2",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Glicogenina liga a primeira glicose pelo C1 e catalisa ~6 resíduos; depois a sintase alonga em α-1,4 e é o ponto principal de regulação; a ramificadora recorta e põe α-1,6; ramificar aumenta solubilidade",
+     "porque": "a glicogenina não alcança os sítios depois de alguns resíduos",
+     "estado": "recuperavel",
+     "cards": [
+      "glicogenina",
+      "sintase-14",
+      "limitante-sintese",
+      "ramificadora"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F27 p.3",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Resumo da síntese; degradação: fosforilase só α-1,4, fosforólise com Pi, G1P presa na célula sem gastar ATP, para a 4 resíduos; G1P → G6P pela fosfoglicomutase",
+     "porque": "a ligação ao fosfato substitui a fosforilação pela hexoquinase",
+     "estado": "recuperavel",
+     "cards": [
+      "fosforolise",
+      "para-4",
+      "fosfoglicomutase",
+      "limitante-degradacao"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F27 p.4",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Desramificadora: transfere 3 glicoses (α-1,4) e hidrolisa o α-1,6, único momento de glicose livre; destinos da G6P: fígado exporta, músculo e cérebro glicólise, outros tecidos pentoses",
+     "porque": "a presença da fosfatase define quem exporta",
+     "estado": "recuperavel",
+     "cards": [
+      "transfere-3",
+      "glicose-livre",
+      "sh-1794626744972",
+      "sh-1791647348245",
+      "sh-1794895116214"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "As duas atividades são uma enzima só (desramificadora)",
+     "porque": "monitoria: \"apresenta duas atividades\"",
+     "estado": "parcial",
+     "cards": [
+      "transfere-3",
+      "glicose-livre"
+     ],
+     "proposta": "AnKing: entra 1474253835007 ('Cori disease is caused by a deficiency of the glycogen debranching enzyme (α-1,6-glucosidase and 4-α-D-glucanotransferase)'), descartado como 'lacuna original longa'. Original AnKing não se reescreve por lacuna longa, e é o único card que diz que as duas atividades são UMA enzima (lâmina 14: 'Atividade de uma única enzima'; monitoria p.4: 'apresenta duas atividades'); os dois cards atuais (transfere-3, glicose-livre) repetem a mesma lacuna 'debranching enzyme' sem dizer isso.",
+     "decisao": "aceito",
+     "motivo_decisao": "AnKing rp-desramificadora-cori (uma enzima, duas atividades), com a lacuna reduzida ao nome"
+    }
+   ]
+  },
+  {
+   "id": "F27 p.5",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Regulação da sintase por fosforilação: GSK3 fosforila (inativa), PP1 desfosforila (ativa); insulina inibe GSK3 e ativa PP1; glucagon e adrenalina inibem a PP1; glicose e G6P ativam a PP1 depois da refeição",
+     "porque": "a G6P acumulada liga a síntese sem hormônio",
+     "estado": "recuperavel",
+     "cards": [
+      "g6p-pp1",
+      "sintase-freada",
+      "efeito-oposto",
+      "sh-1791729317761",
+      "sh-1791647349819"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Após a refeição o fígado capta glicose, a glicoquinase gera G6P em quantidade e isso ativa a PP1",
+     "porque": "o elo captação → glicoquinase → G6P → PP1 depende da glicoquinase",
+     "estado": "parcial",
+     "cards": [
+      "g6p-pp1"
+     ],
+     "proposta": "Cópia viva: associar sh-1794624646803 (organizador 'Glucose phosphorylation by tissue': hexokinase em quase todos os tecidos, glucokinase no fígado e nas células β) e sh-1791647349695 ('Is glucokinase activity induced by insulin? Yes'; Extra: a insulina não regula o GLUT2, a glicoquinase prende a glicose no fígado). Os originais AnKing 1474164741147 e 1474164751245 foram descartados como 'outra aula', mas o gabarito ex. 8 (F23) e o Lehninger 15.5 pedem glicoquinase no fígado e hexoquinase no músculo depois da refeição.",
+     "decisao": "aceito",
+     "motivo_decisao": "associadas da glicoquinase × hexoquinase e da indução pela insulina"
+    }
+   ]
+  },
+  {
+   "id": "F27 p.6",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Fosforilase: fosforilada é ativa, desfosforilada (PP1) é menos ativa; a fosforilase quinase é acionada por glucagon (fígado) e adrenalina (fígado e músculo) e, no músculo, por Ca2+ e AMP; os mesmos sinais inibem a síntese e evitam ciclo fútil; PKA ativa a quinase e inativa a sintase",
+     "porque": "a contração libera Ca2+ e gasta ATP",
+     "estado": "recuperavel",
+     "cards": [
+      "efeito-oposto",
+      "alosteria-tecido",
+      "sh-1794623083532",
+      "sh-1791731887453",
+      "sh-1791647349446",
+      "sh-1791647351996"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F27 p.7",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Jejum: glucagon → PKA → fosforilase quinase → fosforilase; sintase inibida; PFK-2 menor e frutose-2,6-bisfosfatase maior → F2,6BP cai → PFK-1 perde ativador → fígado exporta glicose",
+     "porque": "o fígado deixa de gastar a glicose para exportá-la",
+     "estado": "parcial",
+     "cards": [
+      "sh-1794626750298",
+      "sh-1791731887453",
+      "sh-1791054011246"
+     ],
+     "proposta": "Cópia viva: associar sh-1794624649002 (UC01 Glicólise: 'In the liver, glucagon raises cAMP and PKA phosphorylates the bifunctional enzyme, switching it to its {{c1::phosphatase}} activity, so fructose 2,6-bisphosphate falls and glycolysis slows'). sh-1794626750298 começa em F2,6BP baixa e não tem o passo PKA → PFK-2/FBPase-2.",
+     "decisao": "aceito",
+     "motivo_decisao": "associada glucagon → PKA → PFK-2"
+    }
+   ]
+  },
+  {
+   "id": "F27 p.8",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Pós-refeição: insulina inibe GSK3, ativa PP1 (fosforilase e quinase inativas) e ativa enzimas glicolíticas; Von Gierke: sem G6Pase, hipoglicemia em jejum, G6P ativa PP1 e a sintase, hepatomegalia; Cori: sem desramificadora, ramos curtos",
+     "porque": "a insulina também aumenta a captação e o uso de glicose",
+     "estado": "parcial",
+     "cards": [
+      "hexoquinase-ii",
+      "gierke-mecanismo",
+      "von-gierke",
+      "cori",
+      "sh-1791647349819",
+      "sh-1791729317761"
+     ],
+     "proposta": "Reescrever o Extra de hexoquinase-ii (autoral; hoje 14 palavras, total 34): 'GLUT4 brings glucose in, hexokinase II traps it and glycogen synthase stores it.<br>Insulin also induces phosphofructokinase-1 and pyruvate kinase, two glycolytic enzymes.' (frente 20 + verso 21 = 41 palavras) + bloco '<b>Em português</b>' hexoquinase II. Fonte: Lehninger 15.5 resumo ('A insulina estimula a síntese das hexocinases II e IV, PFK-1, piruvato-cinase'), P3 p.14 e monitoria p.8 ('ativa enzimas glicolíticas'). Nenhum card diz PFK.",
+     "decisao": "aceito",
+     "motivo_decisao": "verso de hexoquinase-ii com a indução de PFK-1 e piruvato quinase pela insulina e bloco Em português"
+    }
+   ]
+  },
+  {
+   "id": "F27 p.9",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "McArdle: sem fosforilase muscular, cãibras no início do esforço intenso e sem hipoglicemia em jejum porque a isoforma hepática é normal",
+     "porque": "o músculo não usa o glicogênio, mas o fígado mantém a glicemia",
+     "estado": "recuperavel",
+     "cards": [
+      "hers-mcardle",
+      "glicogenoses"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F33 p.649",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Figuras 15-33 e 15-34: enzima de ramificação cria α-1,6 entre pontas não redutoras; estrutura da glicogenina (Tyr194, UDP-glicose, Mn2+)",
+     "porque": "a glicogenina é substrato e catalisador da própria glicosilação",
+     "estado": "recuperavel",
+     "cards": [
+      "ramificadora",
+      "glicogenina"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F33 p.650",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Resumo 15.4: fosforilase (fosforólise), desramificadora, fosfoglicomutase, glicose-6-fosfatase do RE, UDP-glicose e sintase, ramificadora, glicogenina autocatalítica",
+     "porque": "resumo das duas vias",
+     "estado": "recuperavel",
+     "cards": [
+      "fosforolise",
+      "glicose-livre",
+      "fosfoglicomutase",
+      "udp-glicose",
+      "sintase-14",
+      "ramificadora",
+      "glicogenina",
+      "sh-1794626744972",
+      "sh-1791647348371"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Glicose-6-fosfatase no retículo, com translocador de G6P",
+     "porque": "a enzima é separada da glicólise citosólica",
+     "estado": "parcial",
+     "cards": [
+      "sh-1791647348371"
+     ],
+     "proposta": "Cópia viva: associar sh-1794626745222 (UC01 Gliconeogênese: 'Glucose 6-phosphatase has its active site inside the {{c1::lumen}} of the endoplasmic reticulum, so glucose 6-phosphate must first enter through a translocase'). Hoje só existe sh-1791647348371 ('Endoplasmic reticulum' como local); o porquê do translocador e a ligação com o 'GSD Ib' (Marzzoco p.180) e q-0324 ('lúmen do RE') não têm frente.",
+     "decisao": "aceito",
+     "motivo_decisao": "associadas da G6Pase no lúmen do RE e do destino da G6P presa"
+    }
+   ]
+  },
+  {
+   "id": "F33 p.656",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Resumo 15.5: cascata glucagon/adrenalina → cAMP → PKA → fosforilase quinase; PP1; glicose na isoenzima hepática; GSK3 e insulina; GLUT4",
+     "porque": "um sistema coordenado",
+     "estado": "recuperavel",
+     "cards": [
+      "cascata",
+      "sensor-glicose",
+      "efeito-oposto",
+      "pde",
+      "sh-1791729317761",
+      "sh-1791647349819"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "A insulina estimula a síntese das hexoquinases II e IV, PFK-1 e piruvato quinase",
+     "porque": "mais enzima glicolítica = mais glicose usada ou guardada",
+     "estado": "parcial",
+     "cards": [
+      "hexoquinase-ii"
+     ],
+     "proposta": "Reescrever o Extra de hexoquinase-ii (autoral; hoje 14 palavras, total 34): 'GLUT4 brings glucose in, hexokinase II traps it and glycogen synthase stores it.<br>Insulin also induces phosphofructokinase-1 and pyruvate kinase, two glycolytic enzymes.' (frente 20 + verso 21 = 41 palavras) + bloco '<b>Em português</b>' hexoquinase II. Fonte: Lehninger 15.5 resumo ('A insulina estimula a síntese das hexocinases II e IV, PFK-1, piruvato-cinase'), P3 p.14 e monitoria p.8 ('ativa enzimas glicolíticas'). Nenhum card diz PFK. Glicoquinase (IV): Cópia viva: associar sh-1794624646803 (organizador 'Glucose phosphorylation by tissue': hexokinase em quase todos os tecidos, glucokinase no fígado e nas células β) e sh-1791647349695 ('Is glucokinase activity induced by insulin? Yes'; Extra: a insulina não regula o GLUT2, a glicoquinase prende a glicose no fígado). Os originais AnKing 1474164741147 e 1474164751245 foram descartados como 'outra aula', mas o gabarito ex. 8 (F23) e o Lehninger 15.5 pedem glicoquinase no fígado e hexoquinase no músculo depois da refeição.",
+     "decisao": "aceito",
+     "motivo_decisao": "associadas da glicoquinase × hexoquinase e da indução pela insulina"
+    }
+   ]
+  },
+  {
+   "id": "F33 p.657",
+   "estado": "com_conteudo",
+   "motivo": "",
+   "relacoes": [
+    {
+     "relacao": "Termos-chave do capítulo: enzima de desramificação, UDP-glicose pirofosforilase, glicogenina, PP1, GSK3",
+     "porque": "lista de conferência",
+     "estado": "recuperavel",
+     "cards": [
+      "glicose-livre",
+      "udp-glicose",
+      "glicogenina",
+      "inibidor-1",
+      "sintase-freada"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Termos-chave sem card: caseína-cinase II / preparação; proteínas de associação ao glicogênio (GM)",
+     "porque": "a PP1 só chega aos alvos ancorada ao grânulo",
+     "estado": "so_verso",
+     "cards": [
+      "inibidor-1"
+     ],
+     "proposta": "Ver F2 p.34 e F2 p.38: GM fica no Extra; CKII só como proposta opcional adiada.",
+     "decisao": "rejeitado",
+     "motivo_decisao": "detalhe já no verso ou adiado (CKII); sem card próprio: Ver F2 p.34 e F2 p.38: GM fica no Extra; CKII só como proposta opcional adiada."
+    }
+   ]
+  },
+  {
+   "id": "MZ p.179",
+   "estado": "com_conteudo",
+   "motivo": "página extra (descarte F34/F33 reconferido)",
+   "relacoes": [
+    {
+     "relacao": "Armazenar como polímero reduz a osmolaridade; fígado ~100 g e músculo ~300 g; o fígado não usa o próprio glicogênio e o músculo não exporta; fibras rápidas têm mais glicogênio e são glicogenolíticas (lactato); enzimas e reguladoras ficam associadas ao grânulo citosólico",
+     "porque": "reserva rápida e osmoticamente neutra",
+     "estado": "parcial",
+     "cards": [
+      "figado-musculo",
+      "sh-1791647345743",
+      "sh-1794623083532"
+     ],
+     "proposta": "AnKing/cópia viva: associar sh-1794592255958 (UC01 BQ25 Carboidratos: 'Storing glucose as glycogen keeps the cell's {{c1::osmotic}} pressure low, because thousands of residues count as a single particle'; Extra: 0,4 M de glicose livre no hepatócito contra 0,01 mM em glicogênio). Nenhuma frente do deck diz POR QUE o corpo guarda a glicose como polímero. Cuidado: a lacuna 'osmotic' sai de 'single particle' por química geral; é card de outro deck e não é nosso para reescrever. Fibras rápidas: opcional, sh-1791647351021.",
+     "decisao": "aceito",
+     "motivo_decisao": "associada da osmolaridade"
+    }
+   ]
+  },
+  {
+   "id": "MZ p.180",
+   "estado": "com_conteudo",
+   "motivo": "página extra (descarte F34/F33 reconferido)",
+   "relacoes": [
+    {
+     "relacao": "Fosforilase com PLP; para a 4 resíduos; desramificadora: 3 de 4 resíduos a outra ponta (α-1,4) e α-1,6 glicosidase por hidrólise; ~10% dos resíduos saem como glicose livre; degradação rápida (50% das ramificações em segundos); sobra um núcleo para ressíntese",
+     "porque": "muitas pontas atacadas ao mesmo tempo",
+     "estado": "recuperavel",
+     "cards": [
+      "fosforolise",
+      "para-4",
+      "transfere-3",
+      "glicose-livre",
+      "sh-1794592658905"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Glicose-6-fosfatase na membrana do RE (sítio voltado ao lúmen) com transportadores; falta do transportador de G6P = GSD Ib; também no rim",
+     "porque": "a enzima fica separada da glicólise citosólica",
+     "estado": "parcial",
+     "cards": [
+      "sh-1791647348371",
+      "sh-1794626744972"
+     ],
+     "proposta": "Cópia viva: associar sh-1794626745222 (UC01 Gliconeogênese: 'Glucose 6-phosphatase has its active site inside the {{c1::lumen}} of the endoplasmic reticulum, so glucose 6-phosphate must first enter through a translocase'). Hoje só existe sh-1791647348371 ('Endoplasmic reticulum' como local); o porquê do translocador e a ligação com o 'GSD Ib' (Marzzoco p.180) e q-0324 ('lúmen do RE') não têm frente.",
+     "decisao": "aceito",
+     "motivo_decisao": "associadas da G6Pase no lúmen do RE e do destino da G6P presa"
+    }
+   ]
+  },
+  {
+   "id": "MZ p.181",
+   "estado": "com_conteudo",
+   "motivo": "página extra (descarte F34/F33 reconferido)",
+   "relacoes": [
+    {
+     "relacao": "Tabela 13.1 das glicogenoses (von Gierke, Pompe, Cori, Andersen, McArdle, Hers, Tarui)",
+     "porque": "enzima que falta decide o quadro",
+     "estado": "recuperavel",
+     "cards": [
+      "von-gierke",
+      "glicogenoses",
+      "cori",
+      "andersen",
+      "hers",
+      "glicogenoses-raras"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Síntese: glicoquinase (fígado) ou hexoquinase (músculo) fosforila a glicose; fosfoglicomutase; UDP-glicose pirofosforilase; pirofosfatase torna irreversível",
+     "porque": "2 ATP por glicose",
+     "estado": "parcial",
+     "cards": [
+      "custo-sintese",
+      "udp-glicose",
+      "fosfoglicomutase"
+     ],
+     "proposta": "Cópia viva: associar sh-1794624646803 (organizador 'Glucose phosphorylation by tissue': hexokinase em quase todos os tecidos, glucokinase no fígado e nas células β) e sh-1791647349695 ('Is glucokinase activity induced by insulin? Yes'; Extra: a insulina não regula o GLUT2, a glicoquinase prende a glicose no fígado). Os originais AnKing 1474164741147 e 1474164751245 foram descartados como 'outra aula', mas o gabarito ex. 8 (F23) e o Lehninger 15.5 pedem glicoquinase no fígado e hexoquinase no músculo depois da refeição.",
+     "decisao": "aceito",
+     "motivo_decisao": "associadas da glicoquinase × hexoquinase e da indução pela insulina"
+    }
+   ]
+  },
+  {
+   "id": "MZ p.182",
+   "estado": "com_conteudo",
+   "motivo": "página extra (descarte F34/F33 reconferido)",
+   "relacoes": [
+    {
+     "relacao": "Nucleosídio difosfato quinase refaz o UTP; soma das reações: 2 ATP; ramificadora transfere 6-7 resíduos; glicogenina autoglicosila uma Tyr e cresce 10-20 resíduos (substrato, catalisador e produto)",
+     "porque": "o custo e o iniciador da síntese",
+     "estado": "recuperavel",
+     "cards": [
+      "custo-sintese",
+      "ramificadora",
+      "glicogenina"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "MZ p.183",
+   "estado": "com_conteudo",
+   "motivo": "página extra (descarte F34/F33 reconferido)",
+   "relacoes": [
+    {
+     "relacao": "No músculo as reações são as do fígado, mas sem G6Pase e com hexoquinase; doença nova por mutação da glicogenina muscular",
+     "porque": "o músculo guarda para si",
+     "estado": "recuperavel",
+     "cards": [
+      "glicogenina",
+      "sh-1791647348245"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "MZ p.303",
+   "estado": "com_conteudo",
+   "motivo": "página extra (descarte F34/F33 reconferido)",
+   "relacoes": [
+    {
+     "relacao": "Fosforilase dímero a/b (Ser fosforilada); fosforilase quinase (αβγδ)4 ativada por PKA (αβ) ou por Ca2+ na subunidade δ (calmodulina); síntese e degradação por vias distintas e coordenadas",
+     "porque": "dois sinais para a mesma quinase",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1794659934150",
+      "sh-1794623083532",
+      "sh-1791731887453",
+      "efeito-oposto"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "MZ p.304",
+   "estado": "com_conteudo",
+   "motivo": "página extra (descarte F34/F33 reconferido)",
+   "relacoes": [
+    {
+     "relacao": "Cascata em oito passos (adrenalina → receptor β → Gs → AC → AMPc → PKA → quinase → fosforilase) com amplificação; estímulo nervoso e adrenalina convergem",
+     "porque": "sinal pequeno vira resposta grande",
+     "estado": "recuperavel",
+     "cards": [
+      "cascata",
+      "sh-1792240363843",
+      "sh-1791647350546",
+      "sh-1794623083532"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "MZ p.305",
+   "estado": "com_conteudo",
+   "motivo": "página extra (descarte F34/F33 reconferido)",
+   "relacoes": [
+    {
+     "relacao": "AMP ativa a fosforilase b (adenilato quinase: 2 ADP ⇌ ATP + AMP); cAMP e Ca2+ inibem a síntese; sintase a (I) × b (D, dependente de G6P); nove serinas, onze quinases",
+     "porque": "a contração gasta ATP e sobe o AMP",
+     "estado": "recuperavel",
+     "cards": [
+      "alosteria-tecido",
+      "efeito-oposto",
+      "g6p-pp1",
+      "sh-1791647351996",
+      "sh-1792240369945"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "MZ p.306",
+   "estado": "com_conteudo",
+   "motivo": "página extra (descarte F34/F33 reconferido)",
+   "relacoes": [
+    {
+     "relacao": "Quinases da sintase: PKA, quinase, GSK-3, CaM quinase, AMPK; reversão: GTPase da subunidade α, fosfodiesterase, PKA reassocia, PP1 (PKA bloqueia PP1 por GM e inibidor 1); insulina → PKB → bloqueia GSK-3 e AMPK, ativa PDE e PP1",
+     "porque": "desligar o sinal em cada elo",
+     "estado": "recuperavel",
+     "cards": [
+      "pde",
+      "inibidor-1",
+      "sintase-freada",
+      "sh-1791729317761",
+      "sh-1791647349819"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "A subunidade α da proteína G hidrolisa o GTP e desliga a adenilato ciclase",
+     "porque": "primeiro elo do desligamento",
+     "estado": "parcial",
+     "cards": [
+      "sh-1792240363843"
+     ],
+     "proposta": "Opcional (leve): associar sh-1791647352346 (UC01 Sinalização: 'Epinephrine signaling stops when Gα hydrolyzes its GTP and phosphodiesterase degrades cAMP'). A lâmina 35 só dá a fosfodiesterase.",
+     "decisao": "rejeitado",
+     "motivo_decisao": "opcional de baixo rendimento recusado para não inflar o deck (MEMORY §2, poucos e fortes): Opcional (leve): associar sh-1791647352346 (UC01 Sinalização: 'Epinephrine signaling stops when Gα hydrolyzes its GTP an"
+    }
+   ]
+  },
+  {
+   "id": "MZ p.307",
+   "estado": "com_conteudo",
+   "motivo": "página extra (descarte F34/F33 reconferido)",
+   "relacoes": [
+    {
+     "relacao": "Insulina induz a síntese da glicogênio sintase; fibras musculares dependem de insulina (GLUT4); fígado: glucagon é o principal, adrenalina secundária via β e via α1 (fosfolipase C, Ca2+, DAG, PKC)",
+     "porque": "a lógica da diferença é o destino da glicose",
+     "estado": "parcial",
+     "cards": [
+      "sh-1791647349446",
+      "sh-1791647350546",
+      "sh-1791054011372"
+     ],
+     "proposta": "AnKing: entra 1474253749691 ('Glycogen phosphorylase is regulated by positive feedback by {{c1:: epinephrine }} via the {{c2:: α }} receptor (liver only)'), par do sh-1791647350546 que já está associado (receptor β, fígado e músculo). Fonte: Marzzoco 20.1.3 (receptor α1, fosfolipase C, Ca2+ e DAG ativam fosforilase quinase e PKC no fígado).",
+     "decisao": "aceito",
+     "motivo_decisao": "AnKing rp-adrenalina-alfa (receptor α no fígado)"
+    }
+   ]
+  },
+  {
+   "id": "MZ p.308",
+   "estado": "com_conteudo",
+   "motivo": "página extra (descarte F34/F33 reconferido)",
+   "relacoes": [
+    {
+     "relacao": "Fígado: PP1 ligada por GL (síntese induzida pela insulina) e regulada por alosteria; G6P e glicose ativam; a insulina induz a glicoquinase; a G6P vira glicose porque a glicólise está inibida",
+     "porque": "o fígado capta pelo GLUT2 e prende com glicoquinase",
+     "estado": "parcial",
+     "cards": [
+      "sensor-glicose",
+      "g6p-pp1",
+      "sh-1794626750298"
+     ],
+     "proposta": "Cópia viva: associar sh-1794624646803 (organizador 'Glucose phosphorylation by tissue': hexokinase em quase todos os tecidos, glucokinase no fígado e nas células β) e sh-1791647349695 ('Is glucokinase activity induced by insulin? Yes'; Extra: a insulina não regula o GLUT2, a glicoquinase prende a glicose no fígado). Os originais AnKing 1474164741147 e 1474164751245 foram descartados como 'outra aula', mas o gabarito ex. 8 (F23) e o Lehninger 15.5 pedem glicoquinase no fígado e hexoquinase no músculo depois da refeição.",
+     "decisao": "aceito",
+     "motivo_decisao": "associadas da glicoquinase × hexoquinase e da indução pela insulina"
+    }
+   ]
+  },
+  {
+   "id": "LEH p.643",
+   "estado": "com_conteudo",
+   "motivo": "página extra (descarte F34/F33 reconferido)",
+   "relacoes": [
+    {
+     "relacao": "Glicose livre seria 0,4 M no hepatócito e como glicogênio 0,01 mM; partícula β de 55.000 resíduos e ~2.000 pontas, rosetas α; músculo gasta o glicogênio em < 1 h de esforço, fígado em 12-24 h; gordura não vira glicose e não é queimada sem O2",
+     "porque": "por que o glicogênio é a reserva rápida e do cérebro",
+     "estado": "parcial",
+     "cards": [
+      "sh-1794590089816",
+      "sh-1794592658905",
+      "sh-1794626738471"
+     ],
+     "proposta": "AnKing/cópia viva: associar sh-1794592255958 (UC01 BQ25 Carboidratos: 'Storing glucose as glycogen keeps the cell's {{c1::osmotic}} pressure low, because thousands of residues count as a single particle'; Extra: 0,4 M de glicose livre no hepatócito contra 0,01 mM em glicogênio). Nenhuma frente do deck diz POR QUE o corpo guarda a glicose como polímero. Cuidado: a lacuna 'osmotic' sai de 'single particle' por química geral; é card de outro deck e não é nosso para reescrever. Cópia viva: associar sh-1794626738724 (UC01 Gliconeogênese: 'After a meal, blood glucose comes first from the gut, then from liver glycogen, and from about 16 hours of fasting mainly from {{c1::gluconeogenesis}}'). Dá a linha do tempo alimentado, pós-absortivo, jejum que a P3 usa nas afirmativas A/B/C. Anotar no relatório que 8 h (Marzzoco), 12-18 h (sh-1791647354545) e 16 h são contas diferentes da mesma reserva, não contradição.",
+     "decisao": "aceito",
+     "motivo_decisao": "associada da osmolaridade"
+    }
+   ]
+  },
+  {
+   "id": "LEH p.644",
+   "estado": "com_conteudo",
+   "motivo": "página extra (descarte F34/F33 reconferido)",
+   "relacoes": [
+    {
+     "relacao": "PLP como catalisador ácido geral; fosforilase para a 4 resíduos; desramificadora bifuncional em duas reações; PGM reversível",
+     "porque": "cofator incomum do PLP",
+     "estado": "parcial",
+     "cards": [
+      "fosforolise",
+      "para-4",
+      "fosfoglicomutase"
+     ],
+     "proposta": "AnKing: entra 1474253835007 ('Cori disease is caused by a deficiency of the glycogen debranching enzyme (α-1,6-glucosidase and 4-α-D-glucanotransferase)'), descartado como 'lacuna original longa'. Original AnKing não se reescreve por lacuna longa, e é o único card que diz que as duas atividades são UMA enzima (lâmina 14: 'Atividade de uma única enzima'; monitoria p.4: 'apresenta duas atividades'); os dois cards atuais (transfere-3, glicose-livre) repetem a mesma lacuna 'debranching enzyme' sem dizer isso.",
+     "decisao": "aceito",
+     "motivo_decisao": "AnKing rp-desramificadora-cori (uma enzima, duas atividades), com a lacuna reduzida ao nome"
+    }
+   ]
+  },
+  {
+   "id": "LEH p.645",
+   "estado": "com_conteudo",
+   "motivo": "página extra (descarte F34/F33 reconferido)",
+   "relacoes": [
+    {
+     "relacao": "Glicose-6-fosfatase no RE (nove hélices, sítio no lúmen), T1/T2/T3 e GLUT2; músculo e adiposo não têm; nucleotídeo de açúcar: formação irreversível pela hidrólise do PPi",
+     "porque": "separa a hidrólise da glicólise",
+     "estado": "parcial",
+     "cards": [
+      "udp-glicose",
+      "sh-1791647348371",
+      "sh-1794626744972",
+      "sh-1791647348245"
+     ],
+     "proposta": "Cópia viva: associar sh-1794626745222 (UC01 Gliconeogênese: 'Glucose 6-phosphatase has its active site inside the {{c1::lumen}} of the endoplasmic reticulum, so glucose 6-phosphate must first enter through a translocase'). Hoje só existe sh-1791647348371 ('Endoplasmic reticulum' como local); o porquê do translocador e a ligação com o 'GSD Ib' (Marzzoco p.180) e q-0324 ('lúmen do RE') não têm frente.",
+     "decisao": "aceito",
+     "motivo_decisao": "associadas da G6Pase no lúmen do RE e do destino da G6P presa"
+    }
+   ]
+  },
+  {
+   "id": "LEH p.647",
+   "estado": "com_conteudo",
+   "motivo": "página extra (descarte F34/F33 reconferido)",
+   "relacoes": [
+    {
+     "relacao": "Hexoquinase I/II no músculo e IV (glicoquinase) no fígado; parte da glicose vem por lactato e gliconeogênese; tabela Q-1 das doenças",
+     "porque": "glicose-6-fosfato é o início da síntese",
+     "estado": "parcial",
+     "cards": [
+      "von-gierke",
+      "glicogenoses",
+      "hers",
+      "andersen",
+      "cori"
+     ],
+     "proposta": "Cópia viva: associar sh-1794624646803 (organizador 'Glucose phosphorylation by tissue': hexokinase em quase todos os tecidos, glucokinase no fígado e nas células β) e sh-1791647349695 ('Is glucokinase activity induced by insulin? Yes'; Extra: a insulina não regula o GLUT2, a glicoquinase prende a glicose no fígado). Os originais AnKing 1474164741147 e 1474164751245 foram descartados como 'outra aula', mas o gabarito ex. 8 (F23) e o Lehninger 15.5 pedem glicoquinase no fígado e hexoquinase no músculo depois da refeição.",
+     "decisao": "aceito",
+     "motivo_decisao": "associadas da glicoquinase × hexoquinase e da indução pela insulina"
+    }
+   ]
+  },
+  {
+   "id": "LEH p.648",
+   "estado": "com_conteudo",
+   "motivo": "página extra (descarte F34/F33 reconferido)",
+   "relacoes": [
+    {
+     "relacao": "UDP-glicose pirofosforilase (nome pela reação inversa), PPi hidrolisado; sintase passa a glicose da UDP-glicose à ponta não redutora",
+     "porque": "o equilíbrio favorece a síntese",
+     "estado": "recuperavel",
+     "cards": [
+      "udp-glicose",
+      "sintase-14"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "LEH p.649",
+   "estado": "com_conteudo",
+   "motivo": "página extra (descarte F34/F33 reconferido)",
+   "relacoes": [
+    {
+     "relacao": "Ramificadora: bloco de 6-7 resíduos de uma cadeia de ≥ 11 para um C6 interno; glicogenina: Tyr194 + 7 resíduos; mutação = fadiga muscular e arritmia",
+     "porque": "solubilidade e número de pontas",
+     "estado": "recuperavel",
+     "cards": [
+      "ramificadora",
+      "glicogenina"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "LEH p.650",
+   "estado": "com_conteudo",
+   "motivo": "página extra (descarte F34/F33 reconferido)",
+   "relacoes": [
+    {
+     "relacao": "Fig. 15-35: partícula em camadas de cadeias de 12-14 resíduos, 12 camadas, cadeia externa sem ramo",
+     "porque": "arquitetura da partícula",
+     "estado": "parcial",
+     "cards": [
+      "ramificadora",
+      "sh-1794592658048"
+     ],
+     "proposta": "Cópia viva: associar sh-1794592658403 (UC01 Carboidratos: 'Glycogen is a branched sphere of up to 12 {{c1::concentric}} layers…'). A arquitetura em camadas (Liao p.46, Lehninger fig. 15-35, lista M29/M32) só existe hoje no Extra de sh-1794592658048.",
+     "decisao": "aceito",
+     "motivo_decisao": "associada da partícula em camadas"
+    }
+   ]
+  },
+  {
+   "id": "LEH p.651",
+   "estado": "com_conteudo",
+   "motivo": "página extra (descarte F34/F33 reconferido)",
+   "relacoes": [
+    {
+     "relacao": "Fosforilase a/b (Ser14), cascata, Ca2+ na subunidade δ, AMP ativa e ATP bloqueia o sítio, PP1 desfaz; fígado: glicose liga a a e é o sensor",
+     "porque": "fígado e músculo têm isoenzimas com reguladores diferentes",
+     "estado": "recuperavel",
+     "cards": [
+      "alosteria-tecido",
+      "sensor-glicose",
+      "cascata",
+      "sh-1794659934150",
+      "sh-1791647351996",
+      "sh-1792240369945",
+      "sh-1791647348495"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "LEH p.652",
+   "estado": "com_conteudo",
+   "motivo": "página extra (descarte F34/F33 reconferido)",
+   "relacoes": [
+    {
+     "relacao": "Cascata com amplificação (figura 15-37) e sensor de glicose (figura 15-38)",
+     "porque": "sinal pequeno vira resposta grande",
+     "estado": "recuperavel",
+     "cards": [
+      "cascata",
+      "sensor-glicose"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "LEH p.653",
+   "estado": "com_conteudo",
+   "motivo": "página extra (descarte F34/F33 reconferido)",
+   "relacoes": [
+    {
+     "relacao": "Sintase a/b: 11 quinases, GSK3 hierárquica após CKII (preparação); PP1 ligada ao grânulo; G6P torna a sintase melhor substrato para a PP1; a fosforilase a inibe a PP1",
+     "porque": "convergência na PP1",
+     "estado": "parcial",
+     "cards": [
+      "g6p-pp1",
+      "sintase-freada",
+      "sensor-glicose"
+     ],
+     "proposta": "CKII: ver F2 p.38 (proposta opcional adiada).",
+     "decisao": "rejeitado",
+     "motivo_decisao": "detalhe já no verso ou adiado (CKII); sem card próprio: CKII: ver F2 p.38 (proposta opcional adiada)."
+    }
+   ]
+  },
+  {
+   "id": "LEH p.654",
+   "estado": "com_conteudo",
+   "motivo": "página extra (descarte F34/F33 reconferido)",
+   "relacoes": [
+    {
+     "relacao": "GSK3 e pseudossubstrato (PKB/PKA); PP1 central: desfosforila quinase, fosforilase e sintase, ancorada por proteínas de associação; PKA a inativa; alimentado: GLUT2 sempre presente, glicoquinase solta da proteína reguladora",
+     "porque": "um só interruptor",
+     "estado": "parcial",
+     "cards": [
+      "inibidor-1",
+      "pde",
+      "sintase-freada",
+      "sh-1791729317761",
+      "sh-1791647349819"
+     ],
+     "proposta": "Cópia viva: associar sh-1794624646803 (organizador 'Glucose phosphorylation by tissue': hexokinase em quase todos os tecidos, glucokinase no fígado e nas células β) e sh-1791647349695 ('Is glucokinase activity induced by insulin? Yes'; Extra: a insulina não regula o GLUT2, a glicoquinase prende a glicose no fígado). Os originais AnKing 1474164741147 e 1474164751245 foram descartados como 'outra aula', mas o gabarito ex. 8 (F23) e o Lehninger 15.5 pedem glicoquinase no fígado e hexoquinase no músculo depois da refeição.",
+     "decisao": "aceito",
+     "motivo_decisao": "associadas da glicoquinase × hexoquinase e da indução pela insulina"
+    }
+   ]
+  },
+  {
+   "id": "LEH p.655",
+   "estado": "com_conteudo",
+   "motivo": "página extra (descarte F34/F33 reconferido)",
+   "relacoes": [
+    {
+     "relacao": "Jejum: PKA → PFK-2/FBPase-2, piruvato quinase; músculo sem receptor de glucagon, piruvato quinase muscular não fosforilada, Ca2+ via calmodulina, insulina move GLUT4",
+     "porque": "fígado exporta, músculo usa",
+     "estado": "recuperavel",
+     "cards": [
+      "efeito-oposto",
+      "alosteria-tecido",
+      "sh-1794626750298",
+      "sh-1791647349446",
+      "sh-1794623083532",
+      "sh-1791054011372"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  }
+ ],
+ "provas": [
+  {
+   "id": "M14",
+   "pergunta": "As duas extremidades do glicogênio são idênticas? Todas as ligações são α-1,4 ou α-1,6?",
+   "gabarito": "As duas extremidades são diferentes: a redutora está ligada à glicogenina, as não redutoras participam da síntese e degradação; a ligação tirosina-glicose não é α-1,4 nem α-1,6",
+   "resposta_pelos_cards": "Não: sh-1794592658048 e pontas dizem que há uma só extremidade redutora (C1), presa à glicogenina, e muitas não redutoras livres (C4) onde agem sintase e fosforilase; sh-1794592256206 dá α-1,4 na cadeia e α-1,6 nas ramificações. O ponto final (a ligação Tyr–glicose não é nenhuma das duas) só se infere de glicogenina (\"attaches the first glucoses to one of its own tyrosines\"); nenhuma frente o afirma.",
+   "cards": [
+    "pontas",
+    "glicogenina",
+    "sh-1794592658048",
+    "sh-1794592256206"
+   ],
+   "estado": "parcial",
+   "falta": "ligação glicose–tirosina da glicogenina não é α-1,4 nem α-1,6: Trocar o Extra de pontas (17 palavras, total 43) por: 'The glucose–tyrosine link at the reducing end is neither α-1,4 nor α-1,6.' (12 palavras, total 38); a frase que sai ('many enzyme molecules work on one particle at once') já está em sh-1794592658905. Responde a primeira pergunta do gabarito ex. 1: 'todas as ligações são α-1,4 ou α-1,6? Tecnicamente não'.",
+   "decisao": "aceito",
+   "motivo_decisao": "verso de pontas: a ligação glicose-tirosina não é α-1,4 nem α-1,6 (sem travessão)"
+  },
+  {
+   "id": "M15",
+   "pergunta": "Ordem da degradação: quais enzimas usam ATP e quais usam HPO4 2-?",
+   "gabarito": "Ordem da degradação: PKA (ATP) fosforila a fosforilase quinase, que (ATP) fosforila a fosforilase, que usa HPO4 2- para tirar G1P do glicogênio",
+   "resposta_pelos_cards": "cascata dá AMPc → PKA → fosforilase quinase; sh-1791731887453 diz que a PKA ativa a fosforilase quinase; sh-1794659934150 diz que a quinase usa ATP e fosforila uma serina da fosforilase b; fosforolise diz que a fosforilase quebra a α-1,4 com fosfato inorgânico e libera G1P. As duas quinases gastam ATP (cada frente fala em fosforilar) e a fosforilase usa Pi. Reconstruível na ordem do gabarito.",
+   "cards": [
+    "cascata",
+    "sh-1791731887453",
+    "sh-1794659934150",
+    "fosforolise"
+   ],
+   "estado": "reconstruivel",
+   "falta": "",
+   "decisao": ""
+  },
+  {
+   "id": "M16",
+   "pergunta": "Que mecanismos interrompem a degradação do glicogênio?",
+   "gabarito": "Para interromper a degradação: ATP e G6P estabilizam a fosforilase b; insulina ativa a PP1, que desfosforila fosforilase e fosforilase quinase, e a fosfodiesterase remove o AMPc",
+   "resposta_pelos_cards": "sh-1792240369945: ATP, insulina e G6P inibem a fosforilase; sh-1792240370195: desfosforilação inativa a fosforilase; sh-1791647349819: a insulina ativa a PP1, que desfosforila (Extra: também a fosforilase); pde: a fosfodiesterase converte AMPc em AMP e a PKA volta ao estado inativo (Extra: a insulina a ativa). Os quatro mecanismos do gabarito têm card.",
+   "cards": [
+    "sh-1792240369945",
+    "sh-1792240370195",
+    "sh-1791647349819",
+    "pde"
+   ],
+   "estado": "reconstruivel",
+   "falta": "",
+   "decisao": ""
+  },
+  {
+   "id": "M17",
+   "pergunta": "Há gasto de ATP para sintetizar glicogênio a partir de glicose?",
+   "gabarito": "Síntese gasta 2 ATP por glicose: hexoquinase/glicoquinase fosforila a glicose e o UDP é refosforilado a UTP com ATP",
+   "resposta_pelos_cards": "custo-sintese: 2 ATP por glicose, um da hexoquinase e um que refaz o UTP gasto na UDP-glicose (UDP + ATP → UTP + ADP). Responde. O Extra só diz \"hexokinase\"; a glicoquinase do fígado (que o gabarito cita) não tem frente.",
+   "cards": [
+    "custo-sintese",
+    "udp-glicose"
+   ],
+   "estado": "reconstruivel",
+   "falta": "glicoquinase no fígado: Cópia viva: associar sh-1794624646803 (organizador 'Glucose phosphorylation by tissue': hexokinase em quase todos os tecidos, glucokinase no fígado e nas células β) e sh-1791647349695 ('Is glucokinase activity induced by insulin? Yes'; Extra: a insulina não regula o GLUT2, a glicoquinase prende a glicose no fígado). Os originais AnKing 1474164741147 e 1474164751245 foram descartados como 'outra aula', mas o gabarito ex. 8 (F23) e o Lehninger 15.5 pedem glicoquinase no fígado e hexoquinase no músculo depois da refeição.",
+   "decisao": ""
+  },
+  {
+   "id": "M18",
+   "pergunta": "GLUT1 a GLUT4, SGLT1/2: quais dependem de insulina? Cérebro, hemácia, rim, fígado e ilhotas captam sem insulina?",
+   "gabarito": "GLUT4 (músculo, coração, adiposo) depende de insulina; GLUT1 (barreira hematoencefálica, hemácia), GLUT2 (fígado, pâncreas) e GLUT3 (neurônio) não dependem",
+   "resposta_pelos_cards": "sh-1794624626453: GLUT1 em hemácia e barreira hematoencefálica, GLUT2 em fígado e células β, GLUT3 em neurônios, GLUT4 em músculo e gordura, dependente de insulina; sh-1791054011372 Extra: cérebro, fígado e células β captam sem insulina. Falta o rim (GLUT1/GLUT2) e os SGLT, que o gabarito lista; a conclusão \"só o GLUT4 depende\" sai.",
+   "cards": [
+    "sh-1794624626453",
+    "sh-1791054011372"
+   ],
+   "estado": "parcial",
+   "falta": "rim, SGLT1 e SGLT2: associar sh-1794624627553 (cópia viva UC01 Glicólise).",
+   "decisao": "aceito",
+   "motivo_decisao": "associada do SGLT/GLUT2 no rim"
+  },
+  {
+   "id": "M19",
+   "pergunta": "Metabolismo do glicogênio hepático e muscular no jejum noturno e depois de uma refeição de carboidrato",
+   "gabarito": "Após refeição de carboidrato: GLUT4 leva glicose ao músculo (hexoquinase) e GLUT2 ao fígado (glicoquinase); no jejum só o fígado responde ao glucagon e exporta glicose pelo GLUT2",
+   "resposta_pelos_cards": "Jejum: sh-1791647349446 (glucagon só no fígado, músculo responde à epinefrina) + cascata + sh-1791731887453 + fosfoglicomutase + sh-1794626744972 (G6Pase libera glicose, sai pelo GLUT2) + sh-1794626750298 (PFK-1 desligada, o fígado exporta). Refeição: sh-1791647349819 (insulina → PP1 → sintase), pde, sh-1791054011372 (GLUT4 no músculo), hexoquinase-ii (HK II no músculo). Não dá para escrever \"glicoquinase no fígado\" nem \"GLUT2 já presente no hepatócito\": nenhuma frente os diz.",
+   "cards": [
+    "sh-1791647349446",
+    "cascata",
+    "sh-1794626744972",
+    "sh-1794626750298",
+    "sh-1791647349819",
+    "sh-1791054011372",
+    "hexoquinase-ii"
+   ],
+   "estado": "parcial",
+   "falta": "Cópia viva: associar sh-1794624646803 (organizador 'Glucose phosphorylation by tissue': hexokinase em quase todos os tecidos, glucokinase no fígado e nas células β) e sh-1791647349695 ('Is glucokinase activity induced by insulin? Yes'; Extra: a insulina não regula o GLUT2, a glicoquinase prende a glicose no fígado). Os originais AnKing 1474164741147 e 1474164751245 foram descartados como 'outra aula', mas o gabarito ex. 8 (F23) e o Lehninger 15.5 pedem glicoquinase no fígado e hexoquinase no músculo depois da refeição.",
+   "decisao": "aceito",
+   "motivo_decisao": "associadas da glicoquinase × hexoquinase e da indução pela insulina"
+  },
+  {
+   "id": "M20",
+   "pergunta": "Por que Hers é grave e McArdle não? O que as duas doenças indicam sobre a fosforilase?",
+   "gabarito": "Hers (fosforilase hepática) ameaça a vida por hipoglicemia de jejum; McArdle (muscular) só limita o exercício; duas doenças mostram duas isoenzimas codificadas por genes diferentes",
+   "resposta_pelos_cards": "hers-mcardle: McArdle (fosforilase muscular) só limita o exercício, Hers (hepática) ameaça a glicose de jejum; Extra: isoenzimas de genes diferentes e, no McArdle, o fígado normal mantém a glicemia. glicogenoses e sh-1791647349446 completam. Responde.",
+   "cards": [
+    "hers-mcardle",
+    "glicogenoses"
+   ],
+   "estado": "reconstruivel",
+   "falta": "",
+   "decisao": ""
+  },
+  {
+   "id": "M21",
+   "pergunta": "Vias da adrenalina (Gs → AC → AMPc → PKA → quinase → fosforilase; PKA inativa a sintase) e da insulina (PP1 e fosfodiesterase)",
+   "gabarito": "Adrenalina: proteína Gs → adenilato ciclase → AMPc → PKA → fosforilase quinase → fosforilase; PKA também inativa a sintase. Insulina: PP1 e fosfodiesterase",
+   "resposta_pelos_cards": "sh-1792240363843 (αs-GTP ativa a adenilato ciclase: ATP → AMPc), cascata, sh-1791731887453 (PKA ativa a quinase e inativa a sintase), sh-1791647350546 (adrenalina via receptor β), efeito-oposto; insulina: sh-1791647349819 (PP1), pde. Completo.",
+   "cards": [
+    "sh-1792240363843",
+    "cascata",
+    "sh-1791731887453",
+    "sh-1791647350546",
+    "efeito-oposto",
+    "sh-1791647349819",
+    "pde"
+   ],
+   "estado": "reconstruivel",
+   "falta": "",
+   "decisao": ""
+  },
+  {
+   "id": "M22",
+   "pergunta": "Alosteria da fosforilase hepática × muscular e por que faz sentido",
+   "gabarito": "Faz sentido a fosforilase hepática ser inibida pela glicose e a muscular ativada pelo AMP: no fígado o glicogênio mantém a glicemia, no músculo dá energia rápida à contração",
+   "resposta_pelos_cards": "alosteria-tecido: fígado desligado pela glicose, músculo ligado pelo AMP, com o porquê no Extra (fígado supre o sangue, AMP quase não oscila; músculo alimenta a contração e o AMP sobe quando gasta ATP); sh-1791647348495 (fígado insensível ao AMP), sh-1791647351996 (AMP no músculo), sh-1792240369945 (ATP e G6P inibem). Completo.",
+   "cards": [
+    "alosteria-tecido",
+    "sh-1791647348495",
+    "sh-1791647351996",
+    "sh-1792240369945"
+   ],
+   "estado": "reconstruivel",
+   "falta": "",
+   "decisao": ""
+  },
+  {
+   "id": "M23",
+   "pergunta": "P3: deficiência de glicogenina-1 (alternativas a a e)",
+   "gabarito": "Deficiência de glicogenina-1: sem iniciador (priming), músculo e coração ficam sem reserva de glicogênio, com intolerância ao exercício e arritmia",
+   "resposta_pelos_cards": "glicogenina: a sintase só alonga cadeia existente, então cada partícula começa na glicogenina (iniciador/priming); Extra: sem glicogenina-1, músculo e coração ficam quase sem glicogênio. Isso fixa (a). Elimina (c) (a glicogenina não é a sintase: card separado), (d) (α-1,6 é da ramificadora: ramificadora) e (b) (sem sintase não há acúmulo de glicogênio). Reconstruível.",
+   "cards": [
+    "glicogenina",
+    "ramificadora",
+    "sintase-14"
+   ],
+   "estado": "reconstruivel",
+   "falta": "",
+   "decisao": ""
+  },
+  {
+   "id": "M24",
+   "pergunta": "P3 V/F: o glicogênio é mais eficiente que lipídios porque é degradado rapidamente (Falso); degradação do glicogênio hepático maior em B que em A (Verdadeiro)",
+   "gabarito": "V/F: o glicogênio é mais eficiente que o lipídio como reserva rápida porque é degradado depressa; degradação hepática maior no jejum",
+   "resposta_pelos_cards": "sh-1794590089816: glicogênio guarda 3-4 g de água por g e a mesma energia pesa ~10 vezes mais que como gordura, então não é mais eficiente (Falso); sh-1794592658905: as pontas liberam glicose rápido. A segunda afirmativa (B = pós-absortivo, A = alimentado) só se resolve com sh-1794626738471 (cobre ~8 h) e o glucagon; nenhum card ordena alimentado, pós-absortivo e jejum.",
+   "cards": [
+    "sh-1794590089816",
+    "sh-1794592658905",
+    "sh-1794626738471"
+   ],
+   "estado": "parcial",
+   "falta": "Cópia viva: associar sh-1794626738724 (UC01 Gliconeogênese: 'After a meal, blood glucose comes first from the gut, then from liver glycogen, and from about 16 hours of fasting mainly from {{c1::gluconeogenesis}}'). Dá a linha do tempo alimentado, pós-absortivo, jejum que a P3 usa nas afirmativas A/B/C. Anotar no relatório que 8 h (Marzzoco), 12-18 h (sh-1791647354545) e 16 h são contas diferentes da mesma reserva, não contradição.",
+   "decisao": "aceito",
+   "motivo_decisao": "associada da linha do tempo alimentado → glicogênio → gliconeogênese"
+  },
+  {
+   "id": "M25",
+   "pergunta": "P3 V/F: fosforilase quinase mais ativa em A que em B; G6Pase no músculo exporta glicose por GLUT2; insulina aumenta HK II e PFK e diminui a GSK3",
+   "gabarito": "V/F: fosforilase quinase mais ativa no jejum; músculo não expressa glicose-6-fosfatase (não exporta glicose); insulina aumenta hexoquinase II e PFK e diminui a GSK3",
+   "resposta_pelos_cards": "G6Pase muscular: sh-1791647348245 (o músculo não tem) → Falso; GSK3: sh-1791729317761 (insulina → PKB → inativa a GSK-3) e HK II: hexoquinase-ii → Verdadeiro nessas duas; PFK induzida pela insulina não aparece em card algum; \"fosforilase quinase maior em A que em B\" exige mapear A = alimentado → insulina → PP1 (sh-1791647349819) e não há card que dê A/B/C.",
+   "cards": [
+    "sh-1791647348245",
+    "sh-1791729317761",
+    "hexoquinase-ii",
+    "sh-1791647349819"
+   ],
+   "estado": "parcial",
+   "falta": "Reescrever o Extra de hexoquinase-ii (autoral; hoje 14 palavras, total 34): 'GLUT4 brings glucose in, hexokinase II traps it and glycogen synthase stores it.<br>Insulin also induces phosphofructokinase-1 and pyruvate kinase, two glycolytic enzymes.' (frente 20 + verso 21 = 41 palavras) + bloco '<b>Em português</b>' hexoquinase II. Fonte: Lehninger 15.5 resumo ('A insulina estimula a síntese das hexocinases II e IV, PFK-1, piruvato-cinase'), P3 p.14 e monitoria p.8 ('ativa enzimas glicolíticas'). Nenhum card diz PFK. Cópia viva: associar sh-1794626738724 (UC01 Gliconeogênese: 'After a meal, blood glucose comes first from the gut, then from liver glycogen, and from about 16 hours of fasting mainly from {{c1::gluconeogenesis}}'). Dá a linha do tempo alimentado, pós-absortivo, jejum que a P3 usa nas afirmativas A/B/C. Anotar no relatório que 8 h (Marzzoco), 12-18 h (sh-1791647354545) e 16 h são contas diferentes da mesma reserva, não contradição.",
+   "decisao": "aceito",
+   "motivo_decisao": "associada da linha do tempo alimentado → glicogênio → gliconeogênese"
+  },
+  {
+   "id": "M26",
+   "pergunta": "Exercícios II Q3 e Q5: insulina e HK II/GSK3; glicogênio × lipídio",
+   "gabarito": "Insulina induz a síntese de hexoquinase II e inibe a GSK3; glicogênio é reserva mais rápida que lipídio",
+   "resposta_pelos_cards": "Q3: hexoquinase-ii (insulina induz HK II) + sh-1791729317761 (insulina inativa a GSK-3). Q5: sh-1794590089816 (hidratado, pesa mais) e sh-1794592658905 (mobilização rápida pelas pontas) cobrem os dois lados. Reconstruível.",
+   "cards": [
+    "hexoquinase-ii",
+    "sh-1791729317761",
+    "sh-1794590089816",
+    "sh-1794592658905"
+   ],
+   "estado": "reconstruivel",
+   "falta": "",
+   "decisao": ""
+  },
+  {
+   "id": "q-0290",
+   "pergunta": "Banco (bioq-13 Carboidratos): estrutura do glicogênio e vantagens × amilose; quebra só no fígado, só no músculo e nos dois; por que o músculo não exporta; fígado em jejum e PFK-1",
+   "gabarito": "banco/questoes/q-0290.md",
+   "resposta_pelos_cards": "a) sh-1794592256206 (α-1,4 e α-1,6), sh-1794592658905 (muitas pontas = libera rápido, amilose uma ponta só), ramificadora (solubilidade); falta a vantagem osmótica. b) só fígado: sh-1791647349446 + cascata; só músculo: sh-1794623083532 (Ca2+) e sh-1791647351996 (AMP); os dois: sh-1791647350546 (adrenalina β). c) sh-1791647348245. d) sh-1794626750298. Só a vantagem osmótica fica sem card.",
+   "cards": [
+    "sh-1794592256206",
+    "sh-1794592658905",
+    "ramificadora",
+    "sh-1791647349446",
+    "cascata",
+    "sh-1794623083532",
+    "sh-1791647351996",
+    "sh-1791647350546",
+    "sh-1791647348245",
+    "sh-1794626750298"
+   ],
+   "estado": "parcial",
+   "falta": "AnKing/cópia viva: associar sh-1794592255958 (UC01 BQ25 Carboidratos: 'Storing glucose as glycogen keeps the cell's {{c1::osmotic}} pressure low, because thousands of residues count as a single particle'; Extra: 0,4 M de glicose livre no hepatócito contra 0,01 mM em glicogênio). Nenhuma frente do deck diz POR QUE o corpo guarda a glicose como polímero. Cuidado: a lacuna 'osmotic' sai de 'single particle' por química geral; é card de outro deck e não é nosso para reescrever.",
+   "decisao": "aceito",
+   "motivo_decisao": "associada da osmolaridade"
+  },
+  {
+   "id": "q-0324",
+   "pergunta": "Banco (bioq-13): em qual tecido a ausência de glicose-6-fosfatase tem consequência fisiológica?",
+   "gabarito": "banco/questoes/q-0324.md",
+   "resposta_pelos_cards": "sh-1794626744972 (só fígado, rim e epitélio do intestino), sh-1791647348245 (músculo não tem), gierke-mecanismo (sem G6Pase o fígado degrada e não libera: hipoglicemia). Responde (C). Acidose láctica e hiperuricemia (G6P desviada) ficam só no Extra do AnKing von-gierke.",
+   "cards": [
+    "sh-1794626744972",
+    "sh-1791647348245",
+    "gierke-mecanismo"
+   ],
+   "estado": "reconstruivel",
+   "falta": "mecanismo da acidose: Cópia viva: associar sh-1794626745475 (UC01 Gliconeogênese: 'Glucose 6-phosphate that is not dephosphorylated cannot leave the hepatocyte, so it goes into glycolysis, ending as {{c1::lactate}}, and into the {{c2::pentose phosphate}} pathway'). Mecanismo do Von Gierke (q-0324: acidose láctica, hiperuricemia) sem virar quadro clínico; o AnKing 1474253793186 ficou fora com razão (lista de achados).",
+   "decisao": ""
+  },
+  {
+   "id": "q-0155/0286",
+   "pergunta": "Banco (bioq-11): outro mecanismo além da alosteria, com exemplo (fosforilação de glicogênio sintase e fosforilase)",
+   "gabarito": "banco/questoes/q-0286.md",
+   "resposta_pelos_cards": "sh-1791647344895 e sh-1791647345145 (fosforilar ativa a fosforilase e inativa a sintase), sh-1792240369692 e sh-1792240370195 (desfosforilar inverte), efeito-oposto (o porquê). Responde a parte c.",
+   "cards": [
+    "sh-1791647344895",
+    "sh-1791647345145",
+    "efeito-oposto"
+   ],
+   "estado": "reconstruivel",
+   "falta": "",
+   "decisao": ""
+  },
+  {
+   "id": "q-0234",
+   "pergunta": "Banco (fisio-07): PKA fosforila proteínas-alvo (glicogênio fosforilase)",
+   "gabarito": "banco/questoes/q-0234.md",
+   "resposta_pelos_cards": "sh-1791731887453 (PKA ativa a fosforilase quinase e inativa a sintase) e cascata. Responde.",
+   "cards": [
+    "sh-1791731887453",
+    "cascata"
+   ],
+   "estado": "reconstruivel",
+   "falta": "",
+   "decisao": ""
+  }
+ ],
+ "descartes": [
+  {
+   "arquivo": "F1",
+   "confere": true,
+   "motivo": "lido: apostila NEBLI de 34 páginas (texto didático, 30 objetivas, 5 discursivas) feita dos slides e do Lehninger; só confirma. Trouxe o erro típico a/b × T/R (p.14) e o \"por que polímero\" (p.6) que a lista já tinha; sem relação nova."
+  },
+  {
+   "arquivo": "F4",
+   "confere": true,
+   "motivo": "relido por glicog, fosforilase, glucagon, insulina, G6P, UDP, jejum, GLUT: os acertos são aglutinogênio (p.5), fosfatases dos grânulos de neutrófilo (p.6) e insulina recombinante (p.21); histologia e DNA recombinante, sem glicogênio"
+  },
+  {
+   "arquivo": "F5",
+   "confere": true,
+   "motivo": "relido: 3 páginas, a insulina aparece só como exemplo de DNA recombinante"
+  },
+  {
+   "arquivo": "F6",
+   "confere": true,
+   "motivo": "relido por termos amplos: p.23 só cita glicogênio como reserva do tecido adiposo; p.9-13 e 22 têm AMPc em junções, reserva de secreção e ramificações de glândula; sem glicogênio da aula"
+  },
+  {
+   "arquivo": "F7",
+   "confere": true,
+   "motivo": "relido: 4 páginas de anatomia sem termo de glicogênio"
+  },
+  {
+   "arquivo": "F8",
+   "confere": true,
+   "motivo": "relido: P2 de bioquímica de 5 páginas sem nenhum termo de glicogênio, fosforilase ou insulina"
+  },
+  {
+   "arquivo": "F9",
+   "confere": true,
+   "motivo": "relido: p.6-7 trazem a questão do NADPH que inibe a G6PD (pentoses) e uma afirmativa com \"glicose-6-fosfatase\" no contexto das pentoses; não é a aula"
+  },
+  {
+   "arquivo": "F10",
+   "confere": true,
+   "motivo": "relido: histologia sem termo de glicogênio"
+  },
+  {
+   "arquivo": "F11",
+   "confere": true,
+   "motivo": "relido: anatomia sem termo"
+  },
+  {
+   "arquivo": "F12",
+   "confere": true,
+   "motivo": "relido: anatomia sem termo"
+  },
+  {
+   "arquivo": "F14",
+   "confere": true,
+   "motivo": "relido: anatomia sem termo"
+  },
+  {
+   "arquivo": "F15",
+   "confere": true,
+   "motivo": "relido: P4 composta de 15 páginas sem nenhum termo de glicogênio ou da regulação"
+  },
+  {
+   "arquivo": "F16",
+   "confere": true,
+   "motivo": "relido: histologia sem termo"
+  },
+  {
+   "arquivo": "F17",
+   "confere": true,
+   "motivo": "duplicata confirmada: as 41 lâminas têm o mesmo texto do F2 (diferenças só de OCR nas lâminas 4, 6, 32 e 34)"
+  },
+  {
+   "arquivo": "F18",
+   "confere": true,
+   "motivo": "duplicata confirmada: mesmo texto da apostila F3 (os 12 exercícios de glicogênio nas p.8-10)"
+  },
+  {
+   "arquivo": "F21",
+   "confere": true,
+   "motivo": "lido por termos: monitoria de aminoácidos, glicogênio só na frase \"glicose armazenada como glicogênio\"; outra aula"
+  },
+  {
+   "arquivo": "F22",
+   "confere": true,
+   "motivo": "lido por termos: gabarito de lipídios; jejum, glucagon e reserva só em lipólise e cetogênese; outra aula"
+  },
+  {
+   "arquivo": "F24",
+   "confere": true,
+   "motivo": "lido: gabarito das pentoses, G6P e G6PD; outra aula (G6P destino já na lâmina 2)"
+  },
+  {
+   "arquivo": "F25",
+   "confere": true,
+   "motivo": "lido: monitoria A de aminoácidos, glicogênio só como contraste com a ausência de estoque de proteína; outra aula"
+  },
+  {
+   "arquivo": "F26",
+   "confere": true,
+   "motivo": "lido: monitoria B de aminoácidos, jejum e glucagon aplicados à proteólise; outra aula"
+  },
+  {
+   "arquivo": "F28",
+   "confere": true,
+   "motivo": "lido: monitoria A de lipídios, glicogênio só na gliconeogênese e cetogênese; outra aula"
+  },
+  {
+   "arquivo": "F29",
+   "confere": true,
+   "motivo": "lido: monitoria B de lipídios, idêntica em texto ao gabarito F22; outra aula"
+  },
+  {
+   "arquivo": "F30",
+   "confere": true,
+   "motivo": "lido: monitoria A de pentoses; só G6P"
+  },
+  {
+   "arquivo": "F31",
+   "confere": true,
+   "motivo": "lido: monitoria B de pentoses; só G6P"
+  },
+  {
+   "arquivo": "F32",
+   "confere": true,
+   "motivo": "lido: monitoria C de pentoses; sem glicogênio"
+  },
+  {
+   "arquivo": "F34",
+   "confere": false,
+   "motivo": "descarte errado, terceira vez (Lipídios F34, Aminoácidos F34): 'Lehninger cap. 15; Marzzoco não usado'. A lâmina 22 é a Fig. 13.5 do Marzzoco ('Esquema geral da degradação e síntese de glicogênio no fígado') e a monitoria F27 cita Marzzoco, 4ª ed., como referência. Lidos o cap. 13.1 (p.179-183, cache UC01) e 20.1 (p.303-308): rendeu osmolaridade, 10% de glicose livre, G6Pase no RE com transportador (GSD Ib), glicoquinase × hexoquinase, receptor α1 hepático, GTPase da α e GM; ver achados.",
+   "decisao": "aceito",
+   "motivo_decisao": "Marzzoco e Lehninger lidos na revisão; páginas auditadas em unidades; motivo do fontes.json atualizado"
+  },
+  {
+   "arquivo": "F33-trecho",
+   "confere": false,
+   "motivo": "o recorte do F33 foi só o resumo do Lehninger (PDF 649, 650, 656, 657). Li o capítulo 15.4-15.5 inteiro na cache UC01 (PDF 642-656): rendeu 0,4 M × 0,01 mM, partícula β e rosetas, esgotamento 12-24 h e < 1 h, fosforilase com PLP como catalisador ácido, T1/T2/T3, glicoquinase e GKRP no estado alimentado, CKII e preparação, GM e PP1, músculo sem receptor de glucagon. Ver achados.",
+   "decisao": "aceito",
+   "motivo_decisao": "Marzzoco e Lehninger lidos na revisão; páginas auditadas em unidades; motivo do fontes.json atualizado"
+  }
+ ],
+ "anking": {
+  "secoes": [
+   "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::04_Glycogen",
+   "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::04_Glycogen::Extra",
+   "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::01_Glycogenesis",
+   "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::02_Glycogenolysis",
+   "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::03_Regulation_of_Glycogen_Metabolism",
+   "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::04_Overview_of_Glycogen_Storage",
+   "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::04_Overview_of_Glycogen_Storage_Diseases_(GSDs)",
+   "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::05_Von_Gierke_Disease",
+   "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::06_Pompe_Disease",
+   "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::07_Cori_Disease",
+   "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::08_Andersen_Disease",
+   "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::09_McArdle_Disease",
+   "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::10_Hers_Disease",
+   "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::35_Glycogen_regulation_by_insulin_and_glucagon/epinephrine::*Protein_Signalling",
+   "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::35_Glycogen_regulation_by_insulin_and_glucagon/epinephrine::*Regulation",
+   "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::36_Glycogen",
+   "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::37_Glycogen_storage_diseases::*Basics",
+   "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::37_Glycogen_storage_diseases::*Type_1_Von_Gierke_Disease",
+   "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::37_Glycogen_storage_diseases::*Type_2_Pompe_Disease",
+   "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::37_Glycogen_storage_diseases::*Type_3_Cori_Disease",
+   "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::37_Glycogen_storage_diseases::*Type_4_Andersen_Disease",
+   "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::37_Glycogen_storage_diseases::*Type_5_McArdle_Disease",
+   "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::37_Glycogen_storage_diseases::*Type_6_Hers_Disease",
+   "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::13_Glycogenesis",
+   "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::14_Glycogenolysis",
+   "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::15_Regulation_of_Glycogen_Metabolism",
+   "#AK_Step1_v12::#OME::PreClinical::Biochemistry::Biochemistry_2:_Metabolism::Glycogen_Storage_Diseases",
+   "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::07_Glycogen",
+   "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::08_Glycogen_-_Von_Gierke_&_Cori_Disease",
+   "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::09_Glycogen_-_Pompe_&_Mcardle_Disease",
+   "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::23_Glycogenesis",
+   "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::24_Glycogenolysis",
+   "#AK_Step1_v12::#Pixorize::01_Biochemistry::07_Glycogen_Storage_Diseases::01_Pompe_Disease_(Type_II)",
+   "#AK_Step1_v12::#Pixorize::01_Biochemistry::07_Glycogen_Storage_Diseases::02_Von_Gierke_(Type_I)",
+   "#AK_Step1_v12::#Pixorize::01_Biochemistry::07_Glycogen_Storage_Diseases::03_Cori_Disease_(Type_III)",
+   "#AK_Step1_v12::#Pixorize::01_Biochemistry::07_Glycogen_Storage_Diseases::04_McArdle_Disease_(Type_V)",
+   "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::08_Glycogen_Synthesis_&_Glycogenolysis",
+   "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::09_Hormonal_Regulation_of_Glycogen",
+   "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::17_Glycogen_Storage_Diseases",
+   "(busca ampliada por palavra, 19 consultas em anking-extra.txt: fosforilase-quinase, pp1, gsk3, glicoquinase, reserva, fosfoglicomutase, plp, glicogenina, desramificadora, insulina-enzimas, g6p, amp, pde, glucagon-musculo, fructose26, cori-ciclo, jejum, granulos)",
+   "(NEBLI-vivo: 278 notas encontradas por 41 termos, 212 fora do deck, 140 lidas por palavra-chave)"
+  ],
+  "candidatos": [
+   {
+    "nid": 1474253654941,
+    "secao": "B&B Glycogen",
+    "decisao": "fora: repete o autoral udp-glicose (G1P → UDP-glicose pela pirofosforilase)"
+   },
+   {
+    "nid": 1474253682005,
+    "secao": "B&B Glycogen",
+    "decisao": "fora: repete sintase-14 e limitante-sintese"
+   },
+   {
+    "nid": 1474253697219,
+    "secao": "B&B Glycogen",
+    "decisao": "entra: item L20/M4 (par do sintase-14: a ramificadora faz α-1,6); proposta na falta F2 p.20"
+   },
+   {
+    "nid": 1474253713155,
+    "secao": "B&B Glycogen",
+    "decisao": "ja_no_deck"
+   },
+   {
+    "nid": 1474253994282,
+    "secao": "B&B Glycogen",
+    "decisao": "ja_no_deck"
+   },
+   {
+    "nid": 1553959934518,
+    "secao": "B&B Glycogen",
+    "decisao": "fora: clínica (quadro da McArdle); a doença entra pela enzima em glicogenoses e hers-mcardle"
+   },
+   {
+    "nid": 1556147473179,
+    "secao": "B&B Glycogen",
+    "decisao": "fora: clínica (quadro da Pompe)"
+   },
+   {
+    "nid": 1462128120927,
+    "secao": "B&B Glycogen",
+    "decisao": "fora: outra aula (receptor de insulina, UC03 Ação hormonal)"
+   },
+   {
+    "nid": 1474253744082,
+    "secao": "B&B Glycogen",
+    "decisao": "ja_no_deck: associada sh-1791647350546 (cópia viva)"
+   },
+   {
+    "nid": 1474253749691,
+    "secao": "B&B Glycogen",
+    "decisao": "entra: item M33 do Marzzoco 20.1.3 (receptor α1 hepático); par do sh-1791647350546"
+   },
+   {
+    "nid": 1488248231852,
+    "secao": "B&B Glycogen",
+    "decisao": "fora: clínica (gota secundária)"
+   },
+   {
+    "nid": 1474164561899,
+    "secao": "Bootcamp Glycogenesis",
+    "decisao": "fora: outra aula (glicólise anaeróbia)"
+   },
+   {
+    "nid": 1462038565107,
+    "secao": "Bootcamp Glycogenolysis",
+    "decisao": "fora: outra aula (hormônio tireoidiano)"
+   },
+   {
+    "nid": 1462811101121,
+    "secao": "Bootcamp Glycogenolysis",
+    "decisao": "fora: outra aula (hormônio tireoidiano)"
+   },
+   {
+    "nid": 1516835030026,
+    "secao": "Bootcamp Von Gierke",
+    "decisao": "fora: clínica (fácies \"de boneca\")"
+   },
+   {
+    "nid": 1580587702718,
+    "secao": "Bootcamp Von Gierke",
+    "decisao": "fora: clínica (adenoma hepático)"
+   },
+   {
+    "nid": 1475982846226,
+    "secao": "Bootcamp McArdle",
+    "decisao": "fora: outra aula (carnitina, lipídios)"
+   },
+   {
+    "nid": 1462127745460,
+    "secao": "NinjaNerd Regulation",
+    "decisao": "fora: outra aula (secreção de insulina, UC03)"
+   },
+   {
+    "nid": 1462127759504,
+    "secao": "NinjaNerd Regulation",
+    "decisao": "fora: outra aula (célula β); a cópia viva sh-1792240368598 já existe na UC03"
+   },
+   {
+    "nid": 1462128186045,
+    "secao": "NinjaNerd Regulation",
+    "decisao": "ja_no_deck: associada sh-1791054011372"
+   },
+   {
+    "nid": 1462809621604,
+    "secao": "NinjaNerd Regulation",
+    "decisao": "ja_no_deck: coberta pelo organizador sh-1794624626453"
+   },
+   {
+    "nid": 1474922401297,
+    "secao": "NinjaNerd Regulation",
+    "decisao": "fora: outra aula (túbulo proximal)"
+   },
+   {
+    "nid": 1461857141003,
+    "secao": "NinjaNerd Regulation",
+    "decisao": "fora: outra aula (sinalização, UC01 Fisiologia 24)"
+   },
+   {
+    "nid": 1461857325591,
+    "secao": "NinjaNerd Regulation",
+    "decisao": "fora: outra aula (via da fosfolipase C)"
+   },
+   {
+    "nid": 1461857362486,
+    "secao": "NinjaNerd Regulation",
+    "decisao": "fora: outra aula (IP3)"
+   },
+   {
+    "nid": 1475029140220,
+    "secao": "NinjaNerd Regulation",
+    "decisao": "fora: outra aula (proteína G)"
+   },
+   {
+    "nid": 1476502637223,
+    "secao": "Physeo Glycogen",
+    "decisao": "fora: outra aula (jejum prolongado, UC03 Integração)"
+   },
+   {
+    "nid": 1476502641042,
+    "secao": "Physeo Glycogen",
+    "decisao": "fora: outra aula (gliconeogênese)"
+   },
+   {
+    "nid": 1476502674112,
+    "secao": "Physeo Glycogen",
+    "decisao": "fora: outra aula (corpos cetônicos)"
+   },
+   {
+    "nid": 1476583586358,
+    "secao": "Physeo Glycogen",
+    "decisao": "fora: nome da vitamina B6, fato lateral; o PLP está no verso de fosforolise"
+   },
+   {
+    "nid": 1479430459987,
+    "secao": "Physeo Glycogen",
+    "decisao": "fora: lateral (astrócitos), sem item da aula"
+   },
+   {
+    "nid": 1462128108324,
+    "secao": "Sketchy Carbohydrates",
+    "decisao": "fora: outra aula (receptor de insulina)"
+   },
+   {
+    "nid": 1462232033989,
+    "secao": "Sketchy Carbohydrates",
+    "decisao": "fora: clínica (nefrocalcinose)"
+   },
+   {
+    "nid": 1472160925535,
+    "secao": "Sketchy Carbohydrates",
+    "decisao": "fora: clínica (xantoma)"
+   },
+   {
+    "nid": 1475453283377,
+    "secao": "Sketchy Carbohydrates",
+    "decisao": "fora: clínica (gota)"
+   },
+   {
+    "nid": 1488248202563,
+    "secao": "Sketchy Carbohydrates",
+    "decisao": "fora: clínica (gota)"
+   },
+   {
+    "nid": 1474253835007,
+    "secao": "Bootcamp Cori Disease",
+    "decisao": "entra: item L14/M6 (as duas atividades da desramificadora numa enzima); a corrida o deixou fora por \"lacuna original longa\""
+   },
+   {
+    "nid": 1474164751245,
+    "secao": "Physeo Glycogen",
+    "decisao": "entra via cópia viva sh-1791647349695: item M19 e Lehninger 15.5 (a insulina induz a glicoquinase); a corrida o deixou fora como \"outra aula\""
+   },
+   {
+    "nid": 1474164741147,
+    "secao": "Physeo Glycogen",
+    "decisao": "entra via cópia viva sh-1794624646803: item M17/M19 (glicoquinase no fígado × hexoquinase); a corrida o deixou fora como \"outra aula\""
+   },
+   {
+    "nid": 1474253793186,
+    "secao": "Bootcamp Von Gierke",
+    "decisao": "fora: clínica (lista de achados); o mecanismo (G6P desviada para lactato e pentoses) entra pela cópia viva sh-1794626745475"
+   },
+   {
+    "nid": 1476583592918,
+    "secao": "Physeo Glycogen",
+    "decisao": "fora: lacuna original longa; PLP segue no verso de fosforolise, aceito"
+   },
+   {
+    "nid": 1474164708026,
+    "secao": "Physeo Glycogen",
+    "decisao": "fora: confirmado, \"hexoquinase não é induzida pela insulina\" contradiz o Lehninger e a P3 (a HK II é)"
+   },
+   {
+    "nid": 1556893656936,
+    "secao": "busca: AnKing-MCAT desramificadora",
+    "decisao": "fora: repete limitante-sintese e o par de enzimas, acervo externo"
+   },
+   {
+    "nid": 1556894367318,
+    "secao": "busca: AnKing-MCAT desramificadora",
+    "decisao": "fora: repete 1474253697219 (AnKing principal)"
+   },
+   {
+    "nid": 1556894917168,
+    "secao": "busca: AnKing-MCAT desramificadora",
+    "decisao": "fora: resumo das duas enzimas da glicogenólise, repete limitante-degradacao e desramificadora"
+   },
+   {
+    "nid": 1556895494095,
+    "secao": "busca: AnKing-MCAT desramificadora",
+    "decisao": "fora: repete glicose-livre"
+   },
+   {
+    "nid": 1474164969397,
+    "secao": "busca: glicoquinase",
+    "decisao": "fora: outra aula (diabetes e PFK-2, UC03 Integração)"
+   },
+   {
+    "nid": 1474164778388,
+    "secao": "busca: insulina-enzimas",
+    "decisao": "fora: outra aula (PFK-2, UC01 Glicólise); a PFK-1 induzida pela insulina não tem AnKing"
+   },
+   {
+    "nid": 1462128231420,
+    "secao": "busca: insulina-enzimas",
+    "decisao": "fora: outra aula (gliconeogênese)"
+   },
+   {
+    "nid": 1462131823875,
+    "secao": "busca: fructose26",
+    "decisao": "fora: outra aula (gliconeogênese); o passo PKA → PFK-2 vem pela cópia viva sh-1794624649002"
+   },
+   {
+    "nid": 1474209244126,
+    "secao": "busca: fructose26",
+    "decisao": "fora: outra aula (PFK-1)"
+   },
+   {
+    "nid": 1556506112710,
+    "secao": "busca: AnKing-MCAT",
+    "decisao": "ja_no_deck: baixa afinidade do GLUT2 está no organizador sh-1794624626453"
+   },
+   {
+    "nid": 1701365988803,
+    "secao": "busca: reserva",
+    "decisao": "fora: Cloze-AnKingMa (texto livre) sobre triglicerídeo e osmose; o glicogênio sai melhor pela cópia viva sh-1794592255958"
+   },
+   {
+    "nid": 1581190590300,
+    "secao": "busca: reserva",
+    "decisao": "fora: clínica (cirrose)"
+   },
+   {
+    "nid": 1556897784779,
+    "secao": "busca: reserva",
+    "decisao": "fora: acervo externo, gliconeogênese depois do esgotamento do glicogênio; repete a linha do tempo da cópia viva sh-1794626738724"
+   },
+   {
+    "nid": 1560090694699,
+    "secao": "busca: reserva",
+    "decisao": "fora: acervo externo, estado pós-absortivo; melhor a cópia viva sh-1794626738724"
+   },
+   {
+    "nid": 1794592255958,
+    "secao": "NEBLI-vivo (cópia de outro deck)",
+    "decisao": "entra: associar sh-1794592255958 (por que polímero: osmolaridade)"
+   },
+   {
+    "nid": 1794624646803,
+    "secao": "NEBLI-vivo (cópia de outro deck)",
+    "decisao": "entra: associar sh-1794624646803 (hexoquinase × glicoquinase por tecido)"
+   },
+   {
+    "nid": 1791647349695,
+    "secao": "NEBLI-vivo (cópia de outro deck)",
+    "decisao": "entra: associar sh-1791647349695 (glicoquinase induzida pela insulina)"
+   },
+   {
+    "nid": 1794626738724,
+    "secao": "NEBLI-vivo (cópia de outro deck)",
+    "decisao": "entra: associar sh-1794626738724 (alimentado → glicogênio → gliconeogênese)"
+   },
+   {
+    "nid": 1794626745222,
+    "secao": "NEBLI-vivo (cópia de outro deck)",
+    "decisao": "entra: associar sh-1794626745222 (G6Pase no lúmen do RE com translocador)"
+   },
+   {
+    "nid": 1794626745475,
+    "secao": "NEBLI-vivo (cópia de outro deck)",
+    "decisao": "entra: associar sh-1794626745475 (G6P desviada para lactato e pentoses: mecanismo da Von Gierke)"
+   },
+   {
+    "nid": 1794592658403,
+    "secao": "NEBLI-vivo (cópia de outro deck)",
+    "decisao": "entra: associar sh-1794592658403 (partícula em 12 camadas concêntricas)"
+   },
+   {
+    "nid": 1794624649002,
+    "secao": "NEBLI-vivo (cópia de outro deck)",
+    "decisao": "entra: associar sh-1794624649002 (glucagon → PKA → PFK-2/FBPase-2 → F2,6BP)"
+   },
+   {
+    "nid": 1794624627553,
+    "secao": "NEBLI-vivo (cópia de outro deck)",
+    "decisao": "entra: associar sh-1794624627553 (SGLT no intestino e túbulo, GLUT2 de saída: rim do ex. 7)"
+   },
+   {
+    "nid": 1791647352346,
+    "secao": "NEBLI-vivo (cópia de outro deck)",
+    "decisao": "entra: associar sh-1791647352346 (opcional: GTPase da α e fosfodiesterase terminam o sinal)"
+   },
+   {
+    "nid": 1791647351021,
+    "secao": "NEBLI-vivo (cópia de outro deck)",
+    "decisao": "entra: associar sh-1791647351021 (opcional: fibras rápidas, mais glicogênio)"
+   },
+   {
+    "nid": 1794533399335,
+    "secao": "NEBLI-vivo (cópia de outro deck)",
+    "decisao": "fora: repete sh-1794590089816 (gordura × glicogênio: carbonos reduzidos e sem água)"
+   },
+   {
+    "nid": 1791647354545,
+    "secao": "NEBLI-vivo (cópia de outro deck)",
+    "decisao": "fora: a reserva hepática dura 12-18 h repete sh-1794626738471 com outra conta; só se citar as duas"
+   },
+   {
+    "nid": 1794592658653,
+    "secao": "NEBLI-vivo (cópia de outro deck)",
+    "decisao": "fora: grânulos citosólicos no fígado e no músculo, repete figado-musculo"
+   },
+   {
+    "nid": 1794626750795,
+    "secao": "NEBLI-vivo (cópia de outro deck)",
+    "decisao": "fora: ciclo de Cori não é desta aula"
+   },
+   {
+    "nid": 1794626753598,
+    "secao": "NEBLI-vivo (cópia de outro deck)",
+    "decisao": "fora: etanol e gliconeogênese, outra aula"
+   }
+  ],
+  "nota": "A varredura semântica (nebli.semantica buscar, 11 consultas) estourou o limite de 290 s sem gravar resultado; ficou só palavra, seção inteira e leitura do NEBLI-vivo. As 128 notas das 40 seções da corrida já tinham decisão em 92; as 36 sem decisão estão acima."
+ },
+ "achados": [
+  {
+   "dimensao": "completude",
+   "localizador": "F2 p.9; F2 p.3 (L3); Marzzoco p.179; Lehninger p.643",
+   "evidencia": "lâmina 9: 'Porque estocar o Glicogénio?'; Marzzoco 13.1: 'A vantagem biológica de armazenar glicose na forma polimerizada é a redução da osmolaridade'; Lehninger: 'sua concentração seria de cerca de 0,4 M ... apenas 0,01 mM'; lista L9: 'pergunta que abre a L10' (sem conteúdo)",
+   "impacto": "a pergunta que dá nome ao bloco e a vantagem do polímero (q-0290 a) não têm frente; o porquê de L3 ficou escrito na lista e não virou card",
+   "gravidade": "grave",
+   "proposta": "AnKing/cópia viva: associar sh-1794592255958 (UC01 BQ25 Carboidratos: 'Storing glucose as glycogen keeps the cell's {{c1::osmotic}} pressure low, because thousands of residues count as a single particle'; Extra: 0,4 M de glicose livre no hepatócito contra 0,01 mM em glicogênio). Nenhuma frente do deck diz POR QUE o corpo guarda a glicose como polímero. Cuidado: a lacuna 'osmotic' sai de 'single particle' por química geral; é card de outro deck e não é nosso para reescrever.",
+   "decisao": "aceito",
+   "motivo_decisao": "associada da osmolaridade"
+  },
+  {
+   "dimensao": "completude",
+   "localizador": "F2 p.14; F27 p.4; Lehninger p.644; AnKing 1474253835007",
+   "evidencia": "lâmina 14: 'Enzima desramificadora (glicosil transferase e a1-6 glicosidase) Atividade de uma única enzima.'; monitoria: 'a enzima desramificadora, que apresenta duas atividades'; transfere-3 e glicose-livre repetem a lacuna 'debranching enzyme'",
+   "impacto": "nenhuma frente diz que as duas atividades são uma enzima; AnKing que diz foi descartado por lacuna longa (original não se reescreve por isso)",
+   "gravidade": "leve",
+   "proposta": "AnKing: entra 1474253835007 ('Cori disease is caused by a deficiency of the glycogen debranching enzyme (α-1,6-glucosidase and 4-α-D-glucanotransferase)'), descartado como 'lacuna original longa'. Original AnKing não se reescreve por lacuna longa, e é o único card que diz que as duas atividades são UMA enzima (lâmina 14: 'Atividade de uma única enzima'; monitoria p.4: 'apresenta duas atividades'); os dois cards atuais (transfere-3, glicose-livre) repetem a mesma lacuna 'debranching enzyme' sem dizer isso.",
+   "decisao": "aceito",
+   "motivo_decisao": "AnKing rp-desramificadora-cori (uma enzima, duas atividades), com a lacuna reduzida ao nome"
+  },
+  {
+   "dimensao": "completude",
+   "localizador": "F23 p.2-3 (ex. 6 e 8); F3 p.10; Marzzoco p.181 e p.308; Lehninger p.655",
+   "evidencia": "gabarito ex. 8: 'Glicose convertida em Glicose-6-fosfato pela hexoquinase' (músculo) e 'pela glucoquinase' (fígado); Lehninger: 'a insulina estimula a síntese das hexocinases II e IV'; varredura: '1474164751245 fora: outra aula' e '1474164741147 fora: outra aula'",
+   "impacto": "o ex. 8 e a G6P do fígado depois da refeição (monitoria p.5: a glicoquinase gera G6P que ativa a PP1) ficam sem o passo da glicoquinase; sete cópias vivas existem em UC01 e UC03",
+   "gravidade": "grave",
+   "proposta": "Cópia viva: associar sh-1794624646803 (organizador 'Glucose phosphorylation by tissue': hexokinase em quase todos os tecidos, glucokinase no fígado e nas células β) e sh-1791647349695 ('Is glucokinase activity induced by insulin? Yes'; Extra: a insulina não regula o GLUT2, a glicoquinase prende a glicose no fígado). Os originais AnKing 1474164741147 e 1474164751245 foram descartados como 'outra aula', mas o gabarito ex. 8 (F23) e o Lehninger 15.5 pedem glicoquinase no fígado e hexoquinase no músculo depois da refeição.",
+   "decisao": "aceito",
+   "motivo_decisao": "associadas da glicoquinase × hexoquinase e da indução pela insulina"
+  },
+  {
+   "dimensao": "completude",
+   "localizador": "F13 p.12-14; F19 Q6; Lehninger p.643",
+   "evidencia": "P3: 'A degradação de glicogênio hepático é maior em B que em A' (Verdadeiro) e 'A atividade da enzima fosforilase quinase é maior em A que em B' (Falso); Exercícios II Q6: 'três estados principais ... pós-prandial, pós-absortivo e de jejum'",
+   "impacto": "a questão de 40% da P3 pede o glicogênio ao longo do tempo e nenhum card ordena alimentado, pós-absortivo e jejum; o conferente da lista deu a P3 como coberta",
+   "gravidade": "grave",
+   "proposta": "Cópia viva: associar sh-1794626738724 (UC01 Gliconeogênese: 'After a meal, blood glucose comes first from the gut, then from liver glycogen, and from about 16 hours of fasting mainly from {{c1::gluconeogenesis}}'). Dá a linha do tempo alimentado, pós-absortivo, jejum que a P3 usa nas afirmativas A/B/C. Anotar no relatório que 8 h (Marzzoco), 12-18 h (sh-1791647354545) e 16 h são contas diferentes da mesma reserva, não contradição.",
+   "decisao": "aceito",
+   "motivo_decisao": "associada da linha do tempo alimentado → glicogênio → gliconeogênese"
+  },
+  {
+   "dimensao": "completude",
+   "localizador": "F13 p.14; F27 p.8; F33 p.656",
+   "evidencia": "P3: 'a síntese de hexoquinase II e de fosfofrutoquinase é aumentada e atividade de ... GSK3 é diminuída'; monitoria p.8: 'Ativa enzimas glicolíticas'; Lehninger: 'A insulina estimula a síntese das hexocinases II e IV, PFK-1, piruvato-cinase'; hexoquinase-ii só cita a HK II",
+   "impacto": "a afirmativa verdadeira da P3 tem metade fora dos cards",
+   "gravidade": "leve",
+   "proposta": "Reescrever o Extra de hexoquinase-ii (autoral; hoje 14 palavras, total 34): 'GLUT4 brings glucose in, hexokinase II traps it and glycogen synthase stores it.<br>Insulin also induces phosphofructokinase-1 and pyruvate kinase, two glycolytic enzymes.' (frente 20 + verso 21 = 41 palavras) + bloco '<b>Em português</b>' hexoquinase II. Fonte: Lehninger 15.5 resumo ('A insulina estimula a síntese das hexocinases II e IV, PFK-1, piruvato-cinase'), P3 p.14 e monitoria p.8 ('ativa enzimas glicolíticas'). Nenhum card diz PFK.",
+   "decisao": "aceito",
+   "motivo_decisao": "verso de hexoquinase-ii com a indução de PFK-1 e piruvato quinase pela insulina e bloco Em português"
+  },
+  {
+   "dimensao": "completude",
+   "localizador": "F33 p.650; Marzzoco p.180; Lehninger p.645; q-0324",
+   "evidencia": "Lehninger: 'sítio ativo no lado lumenal do retículo ... transportador específico (T1)'; q-0324: 'Localizada no lúmen do RE'; só sh-1791647348371 'Endoplasmic reticulum' (local)",
+   "impacto": "o porquê do translocador, a variante GSD Ib e o mecanismo da acidose láctica da Von Gierke (G6P desviada) não têm frente",
+   "gravidade": "leve",
+   "proposta": "Cópia viva: associar sh-1794626745222 (UC01 Gliconeogênese: 'Glucose 6-phosphatase has its active site inside the {{c1::lumen}} of the endoplasmic reticulum, so glucose 6-phosphate must first enter through a translocase'). Hoje só existe sh-1791647348371 ('Endoplasmic reticulum' como local); o porquê do translocador e a ligação com o 'GSD Ib' (Marzzoco p.180) e q-0324 ('lúmen do RE') não têm frente. Cópia viva: associar sh-1794626745475 (UC01 Gliconeogênese: 'Glucose 6-phosphate that is not dephosphorylated cannot leave the hepatocyte, so it goes into glycolysis, ending as {{c1::lactate}}, and into the {{c2::pentose phosphate}} pathway'). Mecanismo do Von Gierke (q-0324: acidose láctica, hiperuricemia) sem virar quadro clínico; o AnKing 1474253793186 ficou fora com razão (lista de achados).",
+   "decisao": "aceito",
+   "motivo_decisao": "associadas da G6Pase no lúmen do RE e do destino da G6P presa"
+  },
+  {
+   "dimensao": "completude",
+   "localizador": "F2 p.20; Marzzoco p.307; AnKing 1474253697219 e 1474253749691",
+   "evidencia": "varredura: nenhum dos dois decidido; sh-1791647350546 (receptor β, fígado e músculo) está associada sem o par α; sintase-14 está sem o par da ramificadora",
+   "impacto": "pares incompletos de AnKing HY 4; custam dois cards",
+   "gravidade": "leve",
+   "proposta": "AnKing: entra 1474253697219 ('Branching enzyme catalyzes the formation of α-(1,6) bonds between glucose molecules'), par exato do sintase-14 (glicogênio sintase → α-1,4) que já está no deck; separa as duas enzimas pela ligação que cada uma faz (lâminas 19-20, q-0290). AnKing: entra 1474253749691 ('Glycogen phosphorylase is regulated by positive feedback by {{c1:: epinephrine }} via the {{c2:: α }} receptor (liver only)'), par do sh-1791647350546 que já está associado (receptor β, fígado e músculo). Fonte: Marzzoco 20.1.3 (receptor α1, fosfolipase C, Ca2+ e DAG ativam fosforilase quinase e PKC no fígado).",
+   "decisao": "aceito",
+   "motivo_decisao": "AnKing rp-ramificadora (α-1,6), par do sintase-14"
+  },
+  {
+   "dimensao": "profundidade",
+   "localizador": "F20 p.43; F27 p.1; fosfoglicomutase; udp-glicose",
+   "evidencia": "Liao p.43: 'Como as ligações que formam o glicogênio partem sempre do carbono 1 ... é necessário à célula transferir o grupo fosfato do carbono 6 ao 1'; udp-glicose: 'G1P cannot form the glycosidic bond by itself'",
+   "impacto": "o porquê da fosfoglicomutase na síntese (ligação parte do C1) não está em frente nem verso",
+   "gravidade": "leve",
+   "proposta": "Reescrever o Extra de fosfoglicomutase (autoral; 18 + 15 = 33 hoje): 'Glycogen bonds start at carbon 1, so for synthesis the same enzyme moves the phosphate back from C6 to C1 (reversible reaction).' (frente 18 + verso 22 = 40) + bloco '<b>Em português</b>' fosfoglicomutase. Hoje o porquê do C1 (Liao p.43, monitoria p.1, lista M2/M28) não está em nenhuma frente nem verso.",
+   "decisao": "aceito",
+   "motivo_decisao": "verso de fosfoglicomutase com o porquê do C1 e bloco Em português"
+  },
+  {
+   "dimensao": "profundidade",
+   "localizador": "F23 p.1 (ex. 1); F3 p.9",
+   "evidencia": "gabarito: 'a ligação glicosídica da tirosina da glicogenina com a primeira glicose tecnicamente não se enquadra nesses dois tipos'",
+   "impacto": "a segunda metade da pergunta 1 da apostila só se infere; nenhuma frente a afirma. O mesmo gabarito, no ex. 2c, descreve a fosforilase como se fosse a PP1: não copiar",
+   "gravidade": "leve",
+   "proposta": "Trocar o Extra de pontas (17 palavras, total 43) por: 'The glucose–tyrosine link at the reducing end is neither α-1,4 nor α-1,6.' (12 palavras, total 38); a frase que sai ('many enzyme molecules work on one particle at once') já está em sh-1794592658905. Responde a primeira pergunta do gabarito ex. 1: 'todas as ligações são α-1,4 ou α-1,6? Tecnicamente não'.",
+   "decisao": "aceito",
+   "motivo_decisao": "verso de pontas: a ligação glicose-tirosina não é α-1,4 nem α-1,6 (sem travessão)"
+  },
+  {
+   "dimensao": "completude",
+   "localizador": "F20 p.46; Lehninger p.650",
+   "evidencia": "Liao p.46: 'Each chain has 12 to 14 glucose residues ... second tier, third tier'; Lehninger: '12 camadas ... cerca de 55.000 resíduos'",
+   "impacto": "arquitetura em camadas só no Extra de sh-1794592658048",
+   "gravidade": "leve",
+   "proposta": "Cópia viva: associar sh-1794592658403 (UC01 Carboidratos: 'Glycogen is a branched sphere of up to 12 {{c1::concentric}} layers…'). A arquitetura em camadas (Liao p.46, Lehninger fig. 15-35, lista M29/M32) só existe hoje no Extra de sh-1794592658048.",
+   "decisao": "aceito",
+   "motivo_decisao": "associada da partícula em camadas"
+  },
+  {
+   "dimensao": "completude",
+   "localizador": "F3 p.10 ex. 7; F23 p.2",
+   "evidencia": "gabarito: 'GLUT1 ... barreira hemato encefálica, rins e hemácias ... SGLT1 - intestino delgado e rins ... SGLT2 - rins'; sh-1794624626453 não tem rim nem SGLT",
+   "impacto": "a questão de insulina-dependência por tecido não se responde para o rim",
+   "gravidade": "leve",
+   "proposta": "Associar sh-1794624627553 (UC01 Glicólise).",
+   "decisao": "aceito",
+   "motivo_decisao": "associada do SGLT/GLUT2 no rim"
+  },
+  {
+   "dimensao": "completude",
+   "localizador": "F2 p.27; F2 p.32; F2 p.34; F2 p.38 (opcionais)",
+   "evidencia": "F1 p.14: 'aluno confunde o par a/b (modificação covalente) com o par T/R (alosteria)'; lâmina 38 desenha CKII; lâmina 34 desenha GM; cascata Extra: 'the signal is amplified at every level'",
+   "impacto": "cinco relações menores só em verso ou ausentes; nenhuma é pedida pela prova ou pelo gabarito",
+   "gravidade": "leve",
+   "proposta": "Aceitar todas como estão. Só a CKII teria card (proposta pronta em F2 p.38, adiada); a/b × T/R, GM e amplificação ficam em verso. Não inflar o deck.",
+   "decisao": "rejeitado",
+   "motivo_decisao": "CKII, GM, a/b × T/R e amplificação ficam no verso, sem inflar o deck; CKII adiada"
+  },
+  {
+   "dimensao": "deck",
+   "localizador": "F34 e F33 (descartes); fontes-reconferidas.json",
+   "evidencia": "descarte F34: 'referência é o Lehninger cap. 15; Marzzoco não usado'; a lâmina 22 traz 'Fig. 13.5 Esquema geral da degradação e síntese de glicogênio no fígado' (Marzzoco) e a monitoria cita 'MARZZOCO, Anita; TORRES, Bayardo Baptista. Bioquímica básica. 4. ed.'",
+   "impacto": "terceira vez que o descarte do Marzzoco esconde falta (Lipídios, Aminoácidos, Glicogênio); o recorte do Lehninger foi só o resumo",
+   "gravidade": "grave",
+   "proposta": "Antes de aceitar 'livro X não usado', buscar o título do livro nas lâminas e nas monitorias da própria aula e abrir a cache de todas as UCs. Aqui, o cap. 13.1 e 20.1 do Marzzoco e o 15.4-15.5 do Lehninger renderam as faltas acima.",
+   "decisao": "aceito",
+   "motivo_decisao": "descartes de livro reconferidos; regra levada à ferramenta (o manifesto passa a listar livros da cache)"
+  },
+  {
+   "dimensao": "deck",
+   "localizador": "glicogenoses, glicogenoses-raras, von-gierke, gierke-mecanismo, cori, andersen, hers, hers-mcardle",
+   "evidencia": "11 de 40 cards (27%) são de glicogenoses; a lista admite 'candidatos a retirar são andersen, glicogenoses-raras e hers'",
+   "impacto": "peso do exemplo contra o princípio (GUIA-4 §1.3); todos pela enzima que falta, sem quadro nem tratamento, e a lâmina 41, a monitoria, o ex. 9 e a P3 as trazem",
+   "gravidade": "leve",
+   "proposta": "Manter como está: risco já declarado pelo executor e coberto pela lâmina 41. Se Davi achar demais, retirar glicogenoses-raras (tipos VII e VIII só na lâmina 41 e na tabela do Marzzoco) antes dos outros.",
+   "decisao": "rejeitado",
+   "motivo_decisao": "glicogenoses ficam como estão (risco declarado, lâmina 41); retirar só com pedido de Davi"
+  },
+  {
+   "dimensao": "deck",
+   "localizador": "20 autorais (todos)",
+   "evidencia": "contagem de palavras frente + verso: cascata 55, alosteria-tecido 54, figado-musculo 53, glicogenoses-raras 53, glicogenina 48, inibidor-1 48, efeito-oposto 47; nenhum dos 20 tem o bloco 'Em português'; média 43,4",
+   "impacto": "F4 e F5 da Parte F; os longos entregues e sem comentário ficam (F-20261120-CLAUDE-03), mas todo card tocado por esta revisão passa a ter bloco em português e no máximo 45 palavras",
+   "gravidade": "leve",
+   "proposta": "Só nos cards que as propostas acima reescrevem (hexoquinase-ii, fosfoglicomutase, pontas): contar as palavras na versão final e acrescentar o bloco '<b>Em português</b>'. Os demais, deixar.",
+   "decisao": "aceito",
+   "motivo_decisao": "bloco Em português e contagem só nos reescritos"
+  },
+  {
+   "dimensao": "deck",
+   "localizador": "para a passada 2 (lacuna): cascata, alosteria-tecido, figado-musculo, udp-glicose, efeito-oposto, pontas",
+   "evidencia": "cascata linha 3: 'Kinase that then converts phosphorylase b to a: {{phosphorylase kinase}}' (a raiz da resposta está na pista) e linha 1 'Second messenger made by adenylyl cyclase: {{cyclic AMP}}'; alosteria-tecido: 'Liver phosphorylase is switched off by high {{glucose}}' (ATP e G6P também a desligam, gabarito ex. 12); figado-musculo: 'to keep {{blood glucose}} up for the whole body'; efeito-oposto: 'When glucagon phosphorylates the enzymes' (quem fosforila é a PKA)",
+   "impacto": "defeitos de derivação e de resposta única que vou julgar na passada 2; anotados aqui para não se perderem",
+   "gravidade": "leve",
+   "proposta": "Passada 2: cascata troca a linha 3 por critério (ex. 'Converts phosphorylase b to a by adding phosphate') sem a raiz; alosteria-tecido leva a pista 'by its product' ou lacuna no muscle AMP; efeito-oposto troca 'glucagon phosphorylates' por 'the PKA signal'.",
+   "decisao": "adiado",
+   "motivo_decisao": "as lacunas deriváveis de cascata, alosteria-tecido e efeito-oposto vão para a passada 2 julgar com a rubrica de qualidade"
+  }
+ ]
+}

@@ -134,6 +134,14 @@ class Auditoria(unittest.TestCase):
         self.assertTrue(rp.problemas_auditoria(auditoria(descartes=[]), MAN, EST))
 
 
+class LivroNaCache(unittest.TestCase):
+    def test_descarte_com_texto_na_cache_exige_leitura(self):
+        man = dict(MAN, descartes=[{"arquivo": "F3", "texto_na_cache": ".cache/fontes/UC01/x-Marzzoco.txt"}])
+        self.assertTrue(any("cache" in p for p in rp.problemas_auditoria(auditoria(), man, EST)))
+        a = auditoria(descartes=[{"arquivo": "F3", "confere": True, "lido_na_cache": True}])
+        self.assertEqual(rp.problemas_auditoria(a, man, EST), [])
+
+
 class Qualidade(unittest.TestCase):
     VIVO = {"notas": {"io1": {"modelo": "Image Occlusion", "fields": {"Image": '<img src="a.png">'}},
                       "au": {"modelo": "Cloze", "fields": {"Text": "x {{c1::y}}", "Extra": ""}}}}

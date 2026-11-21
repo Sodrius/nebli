@@ -72,6 +72,16 @@ def _faixa(txt):
     return out
 
 
+def texto_na_cache(original):
+    """Texto já extraído do mesmo livro em .cache/fontes/<UC>/<hash>-<nome>.txt (qualquer UC), se existir."""
+    nome = Path(str(original)).stem
+    if not nome:
+        return None
+    for t in sorted((ROOT / ".cache" / "fontes").glob(f"*/*-{nome}.txt")):
+        return str(t.relative_to(ROOT))
+    return None
+
+
 def manifesto(fontes, lista):
     """Toda unidade que o auditor tem de ler e decidir: página de arquivo lido (trecho declarado ou inteiro),
     questão de prova/exercício da lista, arquivo descartado (conferir o descarte) e achado da busca na UC."""
@@ -79,8 +89,12 @@ def manifesto(fontes, lista):
     unidades, descartes = [], []
     for a in fontes.get("arquivos", []):
         if a.get("estado") == "descartado":
-            descartes.append({"arquivo": a["id"], "categoria": a.get("categoria"), "local": a.get("texto") or a.get("local"),
-                              "motivo_original": a.get("motivo", "")})
+            d = {"arquivo": a["id"], "categoria": a.get("categoria"), "local": a.get("texto") or a.get("local"),
+                 "motivo_original": a.get("motivo", "")}
+            cache = texto_na_cache(a.get("original") or a.get("local") or "")
+            if cache:  # 20/11: o Marzzoco foi descartado sem leitura em 3 decks seguidos, com o texto pronto na cache
+                d["texto_na_cache"] = cache
+            descartes.append(d)
             continue
         if a.get("estado") != "lido":
             continue
@@ -347,6 +361,9 @@ def problemas_auditoria(aud, man, estado):
     falt = [d["arquivo"] for d in man["descartes"] if d["arquivo"] not in dv or "confere" not in dv[d["arquivo"]]]
     if falt:
         out.append(f"descartes não reconferidos: {falt[:6]}")
+    for d0 in man["descartes"]:
+        if d0.get("texto_na_cache") and not (dv.get(d0["arquivo"]) or {}).get("lido_na_cache"):
+            out.append(f"descarte {d0['arquivo']} tem o texto na cache ({d0['texto_na_cache']}): ler e marcar lido_na_cache: true")
     for a, d in dv.items():
         if d.get("confere") is False and d.get("decisao") not in DECISOES:
             out.append(f"descarte errado de {a} sem decisão (ler e auditar o arquivo)")

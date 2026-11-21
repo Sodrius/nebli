@@ -1,0 +1,233 @@
+{
+  "cards": {
+    "figado-musculo": {
+      "nid": 1795103835089,
+      "campos": {
+        "Text": "<b>Liver</b> glycogen, up to {{c1::10}}% of its mass, keeps blood glucose up for the whole body, whereas <b>muscle</b> glycogen, 1 to 2% of its mass, feeds only its own fibers",
+        "Extra": "Muscle holds more glycogen in total because the tissue is far larger"
+      },
+      "sha256": "e01e675804a9f0ce921cf33b72032f694c5ea1ae965a3fb6912558510b8dd2f4",
+      "cards": [
+        1795103835089
+      ],
+      "tem_imagem": false
+    },
+    "pontas": {
+      "nid": 1795103835335,
+      "campos": {
+        "Text": "<b>Synthase</b> and <b>phosphorylase</b> work only at glycogen's many free <u>chain tips</u>, the {{c1::non-reducing}} ends, since its one other end is anchored to glycogenin",
+        "Extra": "<b>Em português</b><br>non-reducing = não redutora<br><br>Each branch adds one more non-reducing end, so many enzyme molecules work on one particle at once<br><br><img src=\"u2bq05-s7.png\" style=\"width:100%;max-width:700px;height:auto\">"
+      },
+      "sha256": "252e46cf2e1be2dff637a5df1dc8d41dad3bb60f1a75d34ca1c403a24f468482",
+      "cards": [
+        1795103835335
+      ],
+      "tem_imagem": true
+    },
+    "fosforolise": {
+      "nid": 1795103835840,
+      "campos": {
+        "Text": "<b>Glycogen phosphorylase</b> cleaves the α-1,4 bond with inorganic phosphate instead of water, so glucose leaves already phosphorylated as {{c1::glucose-1-phosphate}} and cannot escape the cell",
+        "Extra": "This saves the ATP that hexokinase would spend on free glucose.<br>The enzyme uses pyridoxal phosphate (vitamin B6) as coenzyme."
+      },
+      "sha256": "60128a5d7a1931668991a1a80273c7320ddde57e06a4fac1df042256844141a4",
+      "cards": [
+        1795103835840
+      ],
+      "tem_imagem": false
+    },
+    "fosfoglicomutase": {
+      "nid": 1795103836089,
+      "campos": {
+        "Text": "<b>Glucose-1-phosphate</b> cut from glycogen is not a <u>glycolytic intermediate</u>, so it must first pass through {{c1::phosphoglucomutase}}",
+        "Extra": "<b>Em português</b><br>phosphoglucomutase = fosfoglicomutase<br><br>It shifts the phosphate from carbon 1 to carbon 6, and runs backward for glycogen synthesis<br>Phosphoglucose isomerase is the next step, to fructose-6-phosphate"
+      },
+      "sha256": "76877b02fe09a0519e70ed40018c7ef52c75ca0c8b53b4c37343216032cedd43",
+      "cards": [
+        1795103836089
+      ],
+      "tem_imagem": false
+    },
+    "udp-glicose": {
+      "nid": 1795103837712,
+      "campos": {
+        "Text": "Glucose-1-phosphate cannot form the <b>glycosidic bond</b> by itself, so it is activated with UTP into {{c1::UDP-glucose}}, and hydrolysis of the released pyrophosphate makes this step irreversible",
+        "Extra": "The released pyrophosphate is split into 2 Pi, which pulls the reaction forward.<br>The enzyme is UDP-glucose pyrophosphorylase.<br><br>"
+      },
+      "sha256": "e7f0c6b6012cd285ca901009e60a8fec7bbd2a97a0f5672904986ad2d59ecc8a",
+      "cards": [
+        1795103837712
+      ],
+      "tem_imagem": false
+    },
+    "ramificadora": {
+      "nid": 1795103838566,
+      "campos": {
+        "Text": "When a <b>linear chain</b> reaches 12 to 14 residues, the {{c1::branching enzyme}} moves a block inward with an α-1,6 bond, creating a new non-reducing end",
+        "Extra": "More branches make glycogen more soluble and give more ends for synthesis and breakdown at once.<br><br><img src=\"u2bq05-s20.png\" style=\"width:100%;max-width:700px;height:auto\">"
+      },
+      "sha256": "b72296a275537be99a0a0a7f7337fd01bec45e34e28f51f3a1ad5a3c9a28c201",
+      "cards": [
+        1795103838566
+      ],
+      "tem_imagem": true
+    },
+    "glicogenina": {
+      "nid": 1795103838886,
+      "campos": {
+        "Text": "<b>Glycogen synthase</b> can only lengthen an existing chain, so each new particle starts on {{c1::glycogenin}}, which attaches the first glucoses to one of its own tyrosines",
+        "Extra": "After about 6 to 8 residues the synthase takes over.<br>Without glycogenin-1, muscle and heart cells are left with almost no glycogen.<br><br><img src=\"u2bq05-s21.png\" style=\"width:100%;max-width:700px;height:auto\">"
+      },
+      "sha256": "d6e3b863caa92447a4da3339f576ef4a87fe88d22c32b92d3da2119a7342f6c4",
+      "cards": [
+        1795103838886
+      ],
+      "tem_imagem": true
+    },
+    "custo-sintese": {
+      "nid": 1795103839137,
+      "campos": {
+        "Text": "Storing one <b>glucose</b> as glycogen costs {{c1::2}} ATP, paid before the glucose joins the chain",
+        "Extra": "One ATP phosphorylates the glucose (hexokinase) and one remakes the uridine triphosphate (UTP) used to form uridine diphosphate glucose<br>Breakdown by phosphorylase spends no ATP"
+      },
+      "sha256": "e2eaae22e9e5a44923a7d29423e8930070b9f294681d6e0b4b703f5f8b3db609",
+      "cards": [
+        1795103839137
+      ],
+      "tem_imagem": false
+    },
+    "alosteria-tecido": {
+      "nid": 1795103839386,
+      "campos": {
+        "Text": "<b>Liver</b> phosphorylase <u>a</u> is turned off by binding {{c1::glucose}}, whereas <b>muscle</b> phosphorylase <u>b</u> is turned on by binding {{c1::AMP}}",
+        "Extra": "<b>Em português</b><br>glucose = glicose · AMP = monofosfato de adenosina<br><br>Liver glycogen supplies the blood, so glucose is its signal<br>Muscle glycogen feeds contraction, and AMP rises as ATP is spent"
+      },
+      "sha256": "ef07e03c820d1290f4e6d11b7f02b622178cf6b90b9bc46ef607b2426d1b11e9",
+      "cards": [
+        1795103839386
+      ],
+      "tem_imagem": false
+    },
+    "cascata": {
+      "nid": 1795103839636,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Glucagon</b> signal to liver glycogen breakdown, in order:<br><br><u>Second messenger</u>: {{c1::cyclic AMP}}<br><u>Kinase</u> it switches on: {{c1::protein kinase A}}<br><u>Next kinase</u> in the chain: {{c1::phosphorylase kinase}}</div>",
+        "Extra": "<b>Em português</b><br>cyclic AMP = AMP cíclico<br>protein kinase A = proteína quinase A<br>phosphorylase kinase = fosforilase quinase<br><br>Each step is an enzyme, so the signal is amplified at every level<br><br><img src=\"u2bq05-s32.png\" style=\"width:100%;max-width:700px;height:auto\">"
+      },
+      "sha256": "34d8b7bbff86c70d08d343682e2ced444583ba8b6bc4a250b919ab38627c949a",
+      "cards": [
+        1795103839636
+      ],
+      "tem_imagem": true
+    },
+    "inibidor-1": {
+      "nid": 1795103839893,
+      "campos": {
+        "Text": "During fasting or exercise, protein kinase A phosphorylates <b>inhibitor-1</b>, which then blocks {{c1::protein phosphatase 1}} and keeps the breakdown enzymes phosphorylated",
+        "Extra": "PKA also pulls PP1 away from the glycogen particle, so synthase and phosphorylase stay in the state PKA set.<br>Insulin does the reverse and activates PP1.<br><br>"
+      },
+      "sha256": "dd9ad8cc13a13a656c5ee06ab21a9a0c8465650eb152744f7afea79e5cb5e0f4",
+      "cards": [
+        1795103839893
+      ],
+      "tem_imagem": false
+    },
+    "pde": {
+      "nid": 1795103840140,
+      "campos": {
+        "Text": "<b>Insulin</b> ends the glucagon signal on glycogen partly by activating {{c1::phosphodiesterase}}, so <u>cyclic AMP falls</u> and protein kinase A shuts off",
+        "Extra": "<b>Em português</b><br>phosphodiesterase = fosfodiesterase<br><br>It hydrolyzes cyclic AMP into plain AMP, which cannot activate protein kinase A"
+      },
+      "sha256": "e75976e4908dc84b7b0b07374f56438cd886392bd243578cb7ee45ed80d8d006",
+      "cards": [
+        1795103840140
+      ],
+      "tem_imagem": false
+    },
+    "sensor-glicose": {
+      "nid": 1795103840389,
+      "campos": {
+        "Text": "In the liver, glucose bound to phosphorylase a exposes its phosphate to <b>protein phosphatase 1</b>, so the phosphatase is freed to activate {{c1::glycogen synthase}}",
+        "Extra": "High glucose therefore switches the liver from breakdown to storage without any hormone."
+      },
+      "sha256": "02d1e386d0c08932b4717b034e9fbdeb98f4ab7a7fa2329e5e7dfdfde8911d17",
+      "cards": [
+        1795103840389
+      ],
+      "tem_imagem": false
+    },
+    "g6p-pp1": {
+      "nid": 1795103841063,
+      "campos": {
+        "Text": "After a <u>meal</u>, <b>glucose-6-phosphate</b> binds glycogen synthase b and makes it a better substrate for {{c1::protein phosphatase 1}}, which switches it on",
+        "Extra": "<b>Em português</b><br>protein phosphatase 1 = proteína fosfatase 1 (PP1)<br><br>This allosteric signal adds to insulin, so a glucose load alone favors storage<br><br><img src=\"u2bq05-s38.png\" style=\"width:100%;max-width:700px;height:auto\">"
+      },
+      "sha256": "0f3792b00468731443f845a9f765a30281f605640ef50c93b55b13876bd8364f",
+      "cards": [
+        1795103841063
+      ],
+      "tem_imagem": true
+    },
+    "efeito-oposto": {
+      "nid": 1795103841312,
+      "campos": {
+        "Text": "When the glucagon signal phosphorylates both enzymes, <b>phosphorylase</b> turns on and <b>synthase</b> turns off, so breakdown and synthesis do not run together in a {{c1::futile cycle}}",
+        "Extra": "<b>Em português</b><br>futile cycle = ciclo fútil<br><br>Running both at once would just burn ATP with no net change<br>Insulin reverses both by dephosphorylation"
+      },
+      "sha256": "42ecf5579d98bbccd6cf023e1047bd0972122c2d20f70813c4d2c8ccd97768c5",
+      "cards": [
+        1795103841312
+      ],
+      "tem_imagem": false
+    },
+    "hexoquinase-ii": {
+      "nid": 1795103841564,
+      "campos": {
+        "Text": "<b>Insulin</b> raises glucose storage in muscle partly by inducing synthesis of {{c1::hexokinase II}}, which traps the incoming glucose as glucose-6-phosphate",
+        "Extra": "<b>Em português</b><br>hexokinase II = hexoquinase II<br><br>Glucose transporter 4 (GLUT4) brings glucose in, hexokinase II traps it and glycogen synthase stores it<br>The liver relies on hexokinase IV (glucokinase) instead"
+      },
+      "sha256": "e4379658a666cb0e74cad8e40cc3c7a7156e847089d10b26ee8f68526f2f3097",
+      "cards": [
+        1795103841565
+      ],
+      "tem_imagem": false
+    },
+    "glicogenoses": {
+      "nid": 1795103843089,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Glycogen storage diseases</b> by missing enzyme:<br><br><u>Lysosomal</u> α-glucosidase: {{c1::Pompe}}<br><u>Muscle</u> phosphorylase: {{c1::McArdle}}<br><u>Branching</u> enzyme: {{c1::Andersen}}</div>",
+        "Extra": "Pompe fills lysosomes, McArdle cramps muscle in intense exercise, Andersen leaves long unbranched chains<br>Von Gierke, Cori and Hers lack glucose-6-phosphatase, the debranching enzyme and liver phosphorylase"
+      },
+      "sha256": "410930930c14daff3cd08f602bd699df0bcfcb7d6fff9e66492659a9c91ec675",
+      "cards": [
+        1795103843089
+      ],
+      "tem_imagem": false
+    },
+    "hers-mcardle": {
+      "nid": 1795103843694,
+      "campos": {
+        "Text": "<b>Muscle</b> phosphorylase deficiency, which only limits exercise, is {{c1::McArdle}} disease, whereas <b>liver</b> phosphorylase deficiency, which threatens fasting glucose, is {{c1::Hers}} disease",
+        "Extra": "Muscle and liver phosphorylase are isoenzymes from different genes.<br>In McArdle the normal liver enzyme keeps blood glucose up.<br><br>"
+      },
+      "sha256": "15b579af13f1c853d3853edffea0a6545e84553153837eeac7dca8af958757e7",
+      "cards": [
+        1795103843694
+      ],
+      "tem_imagem": false
+    },
+    "glicogenoses-raras": {
+      "nid": 1795103843940,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Glycogen storage diseases</b>, rarer types:<br><br>Type VII, <u>muscle and red cells</u>: {{c1::phosphofructokinase}}<br>Type VIII, <u>liver</u>: {{c1::phosphorylase kinase}}</div>",
+        "Extra": "<b>Em português</b><br>phosphofructokinase = fosfofrutoquinase<br>phosphorylase kinase = fosforilase quinase<br><br>Muscle glycolysis stops at fructose-6-phosphate, so exercise fails as in McArdle<br>Liver phosphorylase stays in the inactive b form"
+      },
+      "sha256": "9c1981cde648580c7cca825e1756da2685c84804cb5acf71904166973eb7491e",
+      "cards": [
+        1795103843940
+      ],
+      "tem_imagem": false
+    }
+  },
+  "instrucoes": "Agente independente: abrir e conferir todas as faces, tamanho do verso, negrito, sublinhado, clozes e figuras no Anki; emitir parecer por card."
+}

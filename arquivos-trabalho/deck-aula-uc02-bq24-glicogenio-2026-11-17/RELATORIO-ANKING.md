@@ -36,7 +36,7 @@ The <b>rate-determining</b> <u>enzyme</u> in glycogenolysis is <b>glycogen phosp
 ```
 Depois:
 ```html
-The <b>rate-determining</b> <u>enzyme</u> in glycogenolysis is <b>glycogen phosphorylase<br></b><br><img style="width:100%;max-width:700px;height:auto" src="efa5f694282cbb6c7645043c363f2f6a.webp">
+The <b>rate-determining</b> <u>enzyme</u> in glycogenolysis is <b>glycogen phosphorylase<br></b><br>
 ```
 
 ## transfere-3 — fonte 1474253718794
@@ -108,7 +108,31 @@ Antes:
 ```
 Depois:
 ```html
-<img style="width:100%;max-width:700px;height:auto" src="efa5f694282cbb6c7645043c363f2f6a.webp">
+
+```
+
+## rp-desramificadora-cori — fonte 1474253835007
+
+**Text** — lacuna reduzida a glycogen debranching enzyme; as duas atividades ficam visíveis entre parênteses (MODELOS-AUTORAL B4; revisão profunda 20/11)
+
+Antes:
+```html
+<div>{{c2::<b>Cori</b>}}<b> disease</b> is caused by a <u>deficiency</u> of the {{c1::<b>glycogen debranching enzyme </b>(α-1,6-glucosidase and 4-α-D-glucanotransferase)::enzyme}}</div>
+```
+Depois:
+```html
+<div>{{c2::Cori}}<b> disease</b> is caused by a <u>deficiency</u> of the {{c1::glycogen debranching enzyme::enzyme}} (α-1,6-glucosidase and 4-α-D-glucanotransferase)</div>
+```
+
+**Extra** — créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original
+
+Antes:
+```html
+<img src="8412e62f35b76d85fa69d4b05169138d.webp" width="800"><br><br><img src="efa5f694282cbb6c7645043c363f2f6a.webp" width="581"><br><i><span style="font-size: 10pt;">Image licensed by <a href="https://physeo.com/">Physeo</a> and used with permission. Purchase full access <a href="https://physeo.com/#sign-up">here</a>.</span></i>
+```
+Depois:
+```html
+<br><br><img style="width:100%;max-width:700px;height:auto" src="efa5f694282cbb6c7645043c363f2f6a.webp">
 ```
 
 ## limitante-sintese — fonte 1474253648328
@@ -148,6 +172,54 @@ Depois:
 <img style="width:100%;max-width:700px;height:auto" src="efa5f694282cbb6c7645043c363f2f6a.webp">
 ```
 
+## rp-ramificadora — fonte 1474253697219
+
+**Text** — negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais
+
+Antes:
+```html
+<div>{{c1::<b>Branching enzyme</b>}} catalyzes the formation of {{c2::<b>α-(1,6)</b>}}<b> bonds </b>between glucose molecules</div>
+```
+Depois:
+```html
+<div>{{c1::Branching enzyme}} catalyzes the formation of {{c2::α-(1,6)}}<b> bonds </b>between glucose molecules</div>
+```
+
+**Extra** — créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original
+
+Antes:
+```html
+<img src="efa5f694282cbb6c7645043c363f2f6a.webp" width="581"><br><i><span style="font-size: 10pt;">Image licensed by <a href="https://physeo.com/">Physeo</a> and used with permission. Purchase full access <a href="https://physeo.com/#sign-up">here</a>.</span></i>
+```
+Depois:
+```html
+<img style="width:100%;max-width:700px;height:auto" src="efa5f694282cbb6c7645043c363f2f6a.webp">
+```
+
+## rp-adrenalina-alfa — fonte 1474253749691
+
+**Text** — negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais
+
+Antes:
+```html
+<div><div><b><i>Glycogen phosphorylase</i></b> is regulated by <u>positive feedback</u> by {{c1::<b>epinephrine</b>}} via the {{c2::<b>α</b>}}<b> receptor</b> (liver <i>only</i>)</div></div>
+```
+Depois:
+```html
+<div><div><b><i>Glycogen phosphorylase</i></b> is regulated by <u>positive feedback</u> by {{c1::epinephrine}} via the {{c2::α}}<b> receptor</b> (liver <i>only</i>)</div></div>
+```
+
+**Extra** — créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original
+
+Antes:
+```html
+<img src="efa5f694282cbb6c7645043c363f2f6a.webp" width="581"><br><i><span style="font-size: 10pt;">Image licensed by <a href="https://physeo.com/">Physeo</a> and used with permission. Purchase full access <a href="https://physeo.com/#sign-up">here</a>.</span></i>
+```
+Depois:
+```html
+
+```
+
 ## sintase-freada — fonte 1474253702427
 
 **Text** — negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais
@@ -169,7 +241,7 @@ Antes:
 ```
 Depois:
 ```html
-<img style="width:100%;max-width:700px;height:auto" src="efa5f694282cbb6c7645043c363f2f6a.webp">
+
 ```
 
 ## von-gierke — fonte 1474253784387
@@ -208,7 +280,7 @@ Depois:
 
 - Pathways dependent on G6Pase outside of gluconeogenesis will also be affected<br><br>
 
-<img style="width:100%;max-width:700px;height:auto" src="8412e62f35b76d85fa69d4b05169138d.webp"><br><br>
+<br><br>
 
 <img style="width:100%;max-width:700px;height:auto" src="efa5f694282cbb6c7645043c363f2f6a.webp">
 ```
@@ -234,7 +306,7 @@ Antes:
 ```
 Depois:
 ```html
-<img style="width:100%;max-width:700px;height:auto" src="8412e62f35b76d85fa69d4b05169138d.webp"><br><br><img style="width:100%;max-width:700px;height:auto" src="efa5f694282cbb6c7645043c363f2f6a.webp">
+<br><br><img style="width:100%;max-width:700px;height:auto" src="efa5f694282cbb6c7645043c363f2f6a.webp">
 ```
 
 ## andersen — fonte 1474253851366
@@ -258,7 +330,7 @@ Glycogen storage disease type 4 <br><br><b>ABCD<br>A</b>ndersen → <b>B</b>ranc
 ```
 Depois:
 ```html
-Glycogen storage disease type 4 <br><br><b>ABCD<br>A</b>ndersen → <b>B</b>ranching <br><b>C</b>ori → <b>D</b>ebranching <br><br><img style="width:100%;max-width:700px;height:auto" src="8412e62f35b76d85fa69d4b05169138d.webp">
+Glycogen storage disease type 4 <br><br><b>ABCD<br>A</b>ndersen → <b>B</b>ranching <br><b>C</b>ori → <b>D</b>ebranching <br><br>
 ```
 
 ## hers — fonte 1474253879101
@@ -282,7 +354,7 @@ Antes:
 ```
 Depois:
 ```html
-<b>H</b>ers = <b>H</b>epatic<br><b>M</b>cArdle's = <b>M</b>uscle<br><br><img style="width:100%;max-width:700px;height:auto" src="8412e62f35b76d85fa69d4b05169138d.webp">
+<b>H</b>ers = <b>H</b>epatic<br><b>M</b>cArdle's = <b>M</b>uscle<br><br>
 ```
 
 ## sh-1791054011372 — fonte 1462128186045
@@ -314,6 +386,19 @@ Depois:
 ## sh-1791647351870 — fonte 1474253771539
 
 Sem alteração nos campos de conteúdo.
+
+## sh-1791647349695 — fonte 1474164712553
+
+**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
+
+Antes:
+```html
+<img src="b8b5066021c0523b1b5b412377292ef5.jpg" width="800"><br><i><span style="font-size: 10pt;">Image licensed by <a class="notion-link-token notion-enable-hover" data-token-index="1" href="https://physeo.com/" rel="noopener noreferrer"><span class="link-annotation-unknown-block-id-1492241425">Physeo</span></a> and used with permission. Purchase full access <a class="notion-link-token notion-enable-hover" data-token-index="3" href="https://physeo.com/#sign-up" rel="noopener noreferrer"><span class="link-annotation-unknown-block-id--382602695">here</span></a>.</span></i>
+```
+Depois:
+```html
+<img src="b8b5066021c0523b1b5b412377292ef5.jpg" width="800"><br><br>- Insulin does not regulate GLUT2, but glucokinase traps glucose in the liver as glucose 6-phosphate
+```
 
 ## sh-1791054011246 — fonte 1462131802276
 

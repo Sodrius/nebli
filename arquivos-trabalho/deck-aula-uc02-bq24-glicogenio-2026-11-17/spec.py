@@ -124,9 +124,7 @@ CARDS = [
     extra='GLUT4 brings the glucose in, hexokinase II phosphorylates it and glycogen synthase stores it.', itens=['M25', 'M26', 'M33', 'L40'], lacuna=LAC_),
  # B5 — glicogenoses como exemplo
  ak('von-gierke', 1474253784387, 'A-aula', A_, 'Von Gierke: glicose-6-fosfatase', 41, "lâmina 41; monitoria A p. 8", itens=['L41', 'M11']),
- au('gierke-mecanismo', 'Without <b>glucose-6-phosphatase</b>, the liver still breaks glycogen down to glucose-6-phosphate but cannot free glucose, so fasting brings severe {{c1::hypoglycemia}} despite full stores',
-    'A-aula', A_, 'mecanismo de Von Gierke', 41, "lâmina 41; monitoria A p. 8",
-    extra='The trapped glucose-6-phosphate activates protein phosphatase 1 and glycogen synthase, so glycogen keeps piling up and the liver enlarges.', itens=['M11', 'L41'], lacuna=LAC_),
+ # 20/11 revisão profunda: gierke-mecanismo retirado (consequência derivável; mecanismo em g6p-pp1, hipoglicemia em von-gierke)
  ak('cori', 1474253837734, 'A-aula', A_, 'Cori: dextrina-limite', 41, "lâmina 41; monitoria A p. 8-9", itens=['L41', 'M12']),
  ak('andersen', 1474253851366, 'R-detalhe', A_, 'Andersen: ramificadora', 41, "lâmina 41", itens=['L41']),
  au('glicogenoses', ORG('<b>Glycogen storage diseases</b>, by the enzyme that is missing:<br><br>Lysosomal α-1,4-glucosidase, glycogen trapped in lysosomes: {{c1::Pompe}}<br>Muscle phosphorylase, cramps in intense exercise: {{c1::McArdle}}<br>Branching enzyme, long unbranched chains: {{c1::Andersen}}'),
@@ -139,6 +137,20 @@ CARDS = [
  au('glicogenoses-raras', "<div data-nebli-organizacao=\"true\"><b>Glycogen storage diseases</b>, rarer types by the missing enzyme:<br><br>Muscle glycolytic enzyme, type VII: {{c1::phosphofructokinase}}<br>Enzyme that activates liver phosphorylase, type VIII: {{c1::phosphorylase kinase}}</div>",
     'R-detalhe', A_, 'glicogenoses VII e VIII', 41, "lâmina 41 (falta do revisor)", extra="Type VII blocks glycolysis in muscle, so glycogen piles up and exercise is limited like McArdle.<br>Type VIII leaves liver phosphorylase unactivated, so the liver keeps its glycogen.", itens=['L41'], organizador=True, lacuna=LAC_),
  sh(1792240363843, 'azul', A_, 'Gs ativa a adenilato ciclase', 32, "lâmina 32; gabarito ex. 11 (falta do revisor; NEBLI UC01 Sinalização)", itens=['L32', 'M21']),
+ # 20/11 — revisão profunda (F-20261120-CLAUDE-11): faltas da auditoria das fontes, cópias vivas e AnKing primeiro
+ sh(1794592255958, 'azul', A_, 'glicogênio mantém a osmolaridade baixa', 3, "lâminas 3 e 9; Marzzoco p. 179; q-0290 (NEBLI UC01 Carboidratos; revisão profunda 20/11)", itens=['L3']),
+ sh(1794592658403, 'rosa', A_, 'partícula em camadas concêntricas', 3, "Liao p. 46; Lehninger fig. 15-35 (NEBLI UC01; revisão profunda 20/11)", itens=['M29', 'M32']),
+ ak('rp-desramificadora-cori', 1474253835007, 'A-aula', A_, 'desramificadora: uma enzima, duas atividades', 14, "lâmina 14; monitoria p. 4 (revisão profunda 20/11)", itens=['L14'],
+    fields_override={'Text': '<div>{{c2::Cori}}<b> disease</b> is caused by a <u>deficiency</u> of the {{c1::glycogen debranching enzyme::enzyme}} (α-1,6-glucosidase and 4-α-D-glucanotransferase)</div>'}),
+ ak('rp-ramificadora', 1474253697219, 'A-aula', A_, 'ramificadora faz α-1,6', 20, "lâminas 19-20; q-0290 (revisão profunda 20/11)", itens=['L20', 'L19']),
+ sh(1794624646803, 'azul', A_, 'hexoquinase × glicoquinase por tecido', 22, "gabarito ex. 6 e 8; Lehninger 15.5 (NEBLI UC01 Glicólise; revisão profunda 20/11)", itens=['M19', 'L22']),
+ sh(1791647349695, 'azul', A_, 'glicoquinase induzida pela insulina', 22, "gabarito ex. 8; Marzzoco p. 181 (NEBLI UC03; revisão profunda 20/11)", itens=['M19']),
+ sh(1794626745222, 'azul', A_, 'G6Pase no lúmen do RE', 27, "Lehninger p. 650; Marzzoco p. 180; q-0324 (NEBLI UC01; revisão profunda 20/11)", itens=['L27']),
+ sh(1794626745475, 'azul', A_, 'G6P presa vira lactato e pentoses', 41, "q-0324; Marzzoco p. 180 (NEBLI UC01; revisão profunda 20/11)", itens=['L41']),
+ ak('rp-adrenalina-alfa', 1474253749691, 'A-aula', A_, 'adrenalina pelo receptor α no fígado', 32, "Marzzoco 20.1.3 (revisão profunda 20/11)", itens=['L32']),
+ sh(1794624649002, 'azul', A_, 'glucagon → PKA → PFK-2', 34, "Lehninger 15.5 (NEBLI UC01 Glicólise; revisão profunda 20/11)", itens=['L34']),
+ sh(1794626738724, 'azul', A_, 'alimentado → glicogênio → gliconeogênese', 38, "P3 p. 12-14; Exercícios II Q6 (NEBLI UC01; revisão profunda 20/11)", itens=['M24', 'L38']),
+ sh(1794624627553, 'rosa', A_, 'SGLT e GLUT2 no rim', 38, "gabarito ex. 7 (NEBLI UC01 Glicólise; revisão profunda 20/11)", itens=['M18']),
 ]
 
 for _k, (_f, _v) in _json.loads((HERE / "etapas" / "correcoes-revisor.json").read_text()).items():  # correções do revisor único, texto pronto
@@ -148,7 +160,8 @@ for _k, (_f, _v) in _json.loads((HERE / "etapas" / "correcoes-revisor.json").rea
 finalizar(CARDS, HERE, BUSCA)
 
 # sem figura repetida: cada figura do acervo num card só (preenchido após o build, se houver repetição)
-STRIP_IMG = {}
+STRIP_IMG = {**{k: ['8412e62f35b76d85fa69d4b05169138d.webp'] for k in ('von-gierke', 'cori', 'andersen', 'hers', 'rp-desramificadora-cori')}, **{k: ['efa5f694282cbb6c7645043c363f2f6a.webp'] for k in ('para-4', 'dextrina-limite', 'sintase-freada', 'rp-adrenalina-alfa')}}  # revisão profunda 20/11
+REESCRITA_MOTIVOS_RP = {'rp-desramificadora-cori': {'Text': 'lacuna reduzida a glycogen debranching enzyme; as duas atividades ficam visíveis entre parênteses (MODELOS-AUTORAL B4; revisão profunda 20/11)'}}
 for c in CARDS:
     if c["kind"] == "autoral" and not c.get("busca"):
         c["busca"] = BUSCA + LAC_ + "."
@@ -157,8 +170,10 @@ REESCRITA_MOTIVOS = {c["key"]: {"Extra": "créditos de imagem tirados do fim, la
                      for c in CARDS if c["kind"] == "text"}
 _SH = {"Text": "nota NEBLI viva de outra aula; esta corrida não a altera", "Extra": "nota NEBLI viva de outra aula; esta corrida não a altera"}
 REESCRITA_MOTIVOS.update({c["key"]: dict(_SH) for c in CARDS if c["kind"] == "compartilhado"})
+for _k, _v in REESCRITA_MOTIVOS_RP.items():
+    REESCRITA_MOTIVOS[_k] = {**REESCRITA_MOTIVOS.get(_k, {}), **_v}
 VERSO = {}
-DUPLICACAO = {"g6p-pp1": "ganho: a G6P ativa a PP1 após a refeição (alosteria); inibidor-1 cobra a PP1 bloqueada no jejum", "hers-mcardle": "ganho: contraste Hers × McArdle pela gravidade; o organizador e o AnKing pedem a enzima de cada doença", "sensor-glicose": "ganho: a glicose hepática libera a PP1 para a sintase (mecanismo do sensor); limitante-sintese só diz qual enzima limita"}
+DUPLICACAO = {"g6p-pp1": "ganho: a G6P torna a sintase b substrato melhor para a PP1 após a refeição (alosteria); inibidor-1 cobra a PP1 bloqueada no jejum", "hers-mcardle": "ganho: contraste Hers × McArdle pela gravidade; o organizador e o AnKing pedem a enzima de cada doença", "sensor-glicose": "ganho: a glicose hepática libera a PP1 para a sintase (mecanismo do sensor); limitante-sintese só diz qual enzima limita"}
 for _k, _v in DUPLICACAO.items():
     next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v
 IMAGENS_VISTAS = {"u2bq05-s7.png": "lâmina 7: partícula com pontos de ramificação e cadeia com α-1,4 e α-1,6, extremidades redutora e não redutoras", "u2bq05-s20.png": "lâmina 20: enzima ramificadora transfere bloco terminal α-1,4 e cria ligação α-1,6", "u2bq05-s21.png": "lâmina 21: glicogenina (Tyr194) inicia, glicogênio sintase alonga, ramificadora ramifica até a partícula", "u2bq05-s32.png": "lâmina 32: glucagon/adrenalina, adenilato ciclase, AMPc, PKA, fosforilase quinase, fosforilase b → a, sintase a → b", "u2bq05-s38.png": "lâmina 38: glicogênio sintase b fosforilada (GSK3, CKII) e a desfosforilada (PP1), com insulina, glucagon, G6P e glicose"}

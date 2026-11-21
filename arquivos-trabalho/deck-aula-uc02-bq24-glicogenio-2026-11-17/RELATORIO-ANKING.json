@@ -1,0 +1,516 @@
+{
+  "selection_hash": "4368b6da61662b19",
+  "notas": [
+    {
+      "key": "limitante-degradacao",
+      "source_nid": 1474253651773,
+      "fields_hash": "c0618b31420f74c5ab5849584d4feefabf62cc60254523a7f79b35942a4c719d",
+      "source_hash": "7fd0bba0306cb853775ab7f589fba7690ac1236f9e075dd2d531d2d76a1b6e0b",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"efa5f694282cbb6c7645043c363f2f6a.webp\" width=\"581\"><br><i><span style=\"font-size: 10pt;\">Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</span></i>",
+          "depois": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"efa5f694282cbb6c7645043c363f2f6a.webp\">",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "para-4",
+      "source_nid": 1474253713155,
+      "fields_hash": "a6b2e65157304aa9563e9d7e2cae0130bcb9ea0dd4f79d42b541715ca5e18e50",
+      "source_hash": "4b578c5dc01a4e804e7ee2d8c9668767ff85ea5060490edec9272afd56dd16f1",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>{{c1::<b><i>Glycogen phosphorylase</i></b>}} liberates {{c2::<b>glucose-1-phosphate</b>}} residues off <u>branched glycogen</u> until 4 glucose units remain on a branch</div>",
+          "depois": "<div>{{c1::Glycogen phosphorylase}} liberates {{c2::glucose-1-phosphate}} residues off <u>branched glycogen</u> until 4 glucose units remain on a branch</div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "The <b>rate-determining</b> <u>enzyme</u> in glycogenolysis is <b>glycogen phosphorylase<br></b><br><img src=\"efa5f694282cbb6c7645043c363f2f6a.webp\" width=\"581\"><br><i><span style=\"font-size: 10pt;\">Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</span></i>",
+          "depois": "The <b>rate-determining</b> <u>enzyme</u> in glycogenolysis is <b>glycogen phosphorylase<br></b><br>",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "transfere-3",
+      "source_nid": 1474253718794,
+      "fields_hash": "44e8c1efd21f10edb07932e3ba5615285b72f23e422f11cc3323fb6deff61e63",
+      "source_hash": "08832460e21508082667733b9c480597400b79170fd4dbc4dac8c7ee43d9e1e9",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>When {{c2::<u>four</u>}} glucose units remain on a branch of glycogen, {{c1::<b>debranching enzyme</b> (<i>4-α-D-glucanotransferase</i>)}} moves 3 glucose residues from the <u>branch</u> to the <u>linkage</u></div>",
+          "depois": "<div>When {{c2::four}} glucose units remain on a branch of glycogen, {{c1::debranching enzyme (4-α-D-glucanotransferase)}} moves 3 glucose residues from the <u>branch</u> to the <u>linkage</u></div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"efa5f694282cbb6c7645043c363f2f6a.webp\" width=\"581\"><br><i><span style=\"font-size: 10pt;\">Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</span></i>",
+          "depois": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"efa5f694282cbb6c7645043c363f2f6a.webp\">",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "glicose-livre",
+      "source_nid": 1474253724106,
+      "fields_hash": "222862d76fcc19ea36d55f71b8df21fae431584403f5ab8346106617cbd00fc3",
+      "source_hash": "56ebb4c434c0b1287d238def26e073531a726aac6c2b8238a3386b89652e98a4",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>When {{c2::<u>one</u>}} glucose unit(s) remains on a branch of glycogen, {{c1::<b>debranching enzyme</b> (<i>α-1,6-glucosidase</i>)}} cleaves off the last residue, liberating glucose</div>",
+          "depois": "<div>When {{c2::one}} glucose unit(s) remains on a branch of glycogen, {{c1::debranching enzyme (α-1,6-glucosidase)}} cleaves off the last residue, liberating glucose</div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"efa5f694282cbb6c7645043c363f2f6a.webp\" width=\"581\"><br><i><span style=\"font-size: 10pt;\">Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</span></i>",
+          "depois": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"efa5f694282cbb6c7645043c363f2f6a.webp\">",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "dextrina-limite",
+      "source_nid": 1474253740038,
+      "fields_hash": "ba3dec347694bbc561b09bb897e88856cc255c749bf8074942cfb678693e2ffb",
+      "source_hash": "5d2e76270a975c926d0995887a6c3d64ffd90575dfb5afba801d60d9914a6578",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>The <u>one</u> to <u>four</u> glucose residues remaining on a branch after <b>glycogen phosphorylase</b> has shortened it are referred to as \"{{c1::<b>limit dextrins</b>}}\" </div>",
+          "depois": "<div>The <u>one</u> to <u>four</u> glucose residues remaining on a branch after <b>glycogen phosphorylase</b> has shortened it are referred to as \"{{c1::limit dextrins}}\" </div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"efa5f694282cbb6c7645043c363f2f6a.webp\" width=\"581\"><br><i><span style=\"font-size: 10pt;\">Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</span></i>",
+          "depois": "",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "rp-desramificadora-cori",
+      "source_nid": 1474253835007,
+      "fields_hash": "2f22e54c6e0205fea714ec4458525876076dfd851d97133c3aeaa6e29a58d4ec",
+      "source_hash": "a08aaefe14558d6386bf66e3021a727e57e3b619045639eb189304402a6bc1bb",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>{{c2::<b>Cori</b>}}<b> disease</b> is caused by a <u>deficiency</u> of the {{c1::<b>glycogen debranching enzyme </b>(α-1,6-glucosidase and 4-α-D-glucanotransferase)::enzyme}}</div>",
+          "depois": "<div>{{c2::Cori}}<b> disease</b> is caused by a <u>deficiency</u> of the {{c1::glycogen debranching enzyme::enzyme}} (α-1,6-glucosidase and 4-α-D-glucanotransferase)</div>",
+          "motivo": "lacuna reduzida a glycogen debranching enzyme; as duas atividades ficam visíveis entre parênteses (MODELOS-AUTORAL B4; revisão profunda 20/11)"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"8412e62f35b76d85fa69d4b05169138d.webp\" width=\"800\"><br><br><img src=\"efa5f694282cbb6c7645043c363f2f6a.webp\" width=\"581\"><br><i><span style=\"font-size: 10pt;\">Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</span></i>",
+          "depois": "<br><br><img style=\"width:100%;max-width:700px;height:auto\" src=\"efa5f694282cbb6c7645043c363f2f6a.webp\">",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "limitante-sintese",
+      "source_nid": 1474253648328,
+      "fields_hash": "c9edf7cb627b990757306934bcde05ac5f0ca01eca7e8326648bfbaceb3015ab",
+      "source_hash": "c574ba16dc20674275ddaf27fcb1b6ad507442c83f0ddfc5079b7314b3d00455",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"efa5f694282cbb6c7645043c363f2f6a.webp\" width=\"581\"><br><i><span style=\"font-size: 10pt;\">Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</span></i>",
+          "depois": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"efa5f694282cbb6c7645043c363f2f6a.webp\">",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "sintase-14",
+      "source_nid": 1474253687945,
+      "fields_hash": "378b19aa926208be5f0ce2047a1777b02ab2a4b533ee56da64d2b6c51e424bfe",
+      "source_hash": "7b9b9122eb218eb0089a11a650af787356e3e7019af803b58c4afb0af807f541",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>The enzyme {{c1::<i><b>glycogen</b> <b>synthase</b></i>}} catalyzes the formation of {{c2::<b>α-(1,4)</b>}}<b> bonds</b> between glucose molecules</div>",
+          "depois": "<div>The enzyme {{c1::glycogen synthase}} catalyzes the formation of {{c2::α-(1,4)}}<b> bonds</b> between glucose molecules</div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"efa5f694282cbb6c7645043c363f2f6a.webp\" width=\"581\"><br><i><span style=\"font-size: 10pt;\">Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</span></i>",
+          "depois": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"efa5f694282cbb6c7645043c363f2f6a.webp\">",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "rp-ramificadora",
+      "source_nid": 1474253697219,
+      "fields_hash": "85953cd42af096be408d334762d9a81febd90f92acbf9f1dd455038925fad934",
+      "source_hash": "d1cd8eaaecbc3b80b3bbf3823a44a8b4ab14d1c8a4ea00f10b72e2e2828ddc53",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>{{c1::<b>Branching enzyme</b>}} catalyzes the formation of {{c2::<b>α-(1,6)</b>}}<b> bonds </b>between glucose molecules</div>",
+          "depois": "<div>{{c1::Branching enzyme}} catalyzes the formation of {{c2::α-(1,6)}}<b> bonds </b>between glucose molecules</div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"efa5f694282cbb6c7645043c363f2f6a.webp\" width=\"581\"><br><i><span style=\"font-size: 10pt;\">Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</span></i>",
+          "depois": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"efa5f694282cbb6c7645043c363f2f6a.webp\">",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "rp-adrenalina-alfa",
+      "source_nid": 1474253749691,
+      "fields_hash": "45d2d0f7910e6cd90da76cb2779223cb47fa334ae1d5cacdf6bc128ca9eaac79",
+      "source_hash": "b687656968466873898115b9529144f29d7787edef2bb53a3e2f8f3f9224961a",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><div><b><i>Glycogen phosphorylase</i></b> is regulated by <u>positive feedback</u> by {{c1::<b>epinephrine</b>}} via the {{c2::<b>α</b>}}<b> receptor</b> (liver <i>only</i>)</div></div>",
+          "depois": "<div><div><b><i>Glycogen phosphorylase</i></b> is regulated by <u>positive feedback</u> by {{c1::epinephrine}} via the {{c2::α}}<b> receptor</b> (liver <i>only</i>)</div></div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"efa5f694282cbb6c7645043c363f2f6a.webp\" width=\"581\"><br><i><span style=\"font-size: 10pt;\">Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</span></i>",
+          "depois": "",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "sintase-freada",
+      "source_nid": 1474253702427,
+      "fields_hash": "dd0f66767090b64871094a01c374cdb83324f28406dfaba10e8674bd4356bdb3",
+      "source_hash": "b7f5c89e83a0dd68d01543214fa6ed06f5e444280a8f7ae4ba811175e058bc38",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><b><i>Glycogen synthase</i></b> is regulated via <u>negative feedback</u> by <b>AMP</b>, {{c1::<b>epinephrine</b>}}, and {{c2::<b>glucagon</b>}}</div>",
+          "depois": "<div><b><i>Glycogen synthase</i></b> is regulated via <u>negative feedback</u> by <b>AMP</b>, {{c1::epinephrine}}, and {{c2::glucagon}}</div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"efa5f694282cbb6c7645043c363f2f6a.webp\" width=\"877\"><br><i><span style=\"font-size: 10pt;\">Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</span></i>",
+          "depois": "",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "von-gierke",
+      "source_nid": 1474253784387,
+      "fields_hash": "e46e3dcfe603f36635286ba9a6616f9d5ad5682be6d8f2cff542b440f3fae2da",
+      "source_hash": "eafe89ff175f7b68b8542f9754f97f29943ce615612d943bfbbb651e18901afc",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "{{c2::<b>Von Gierke</b>}}<b> disease</b> is caused by a <u>deficiency</u> of the enzyme {{c1::<b>glucose-6-phosphatase</b>}}",
+          "depois": "{{c2::Von Gierke}}<b> disease</b> is caused by a <u>deficiency</u> of the enzyme {{c1::glucose-6-phosphatase}}",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "- Glucose-6-phosphatase is important for <u>liver regulation</u> of <b>blood glucose</b><br><br>\n\n- Thus, G6P will <u>build up</u> in the <b>liver</b>, and be <u>shunted</u> into <b>all available pathways</b><br><br>\n\n- Pathways dependent on G6Pase outside of gluconeogenesis will also be affected<br><br>\n\n<img src=\"8412e62f35b76d85fa69d4b05169138d.webp\" width=\"800\"><br><br>\n\n<img src=\"efa5f694282cbb6c7645043c363f2f6a.webp\" width=\"900\"><br>\n<i><span style=\"font-size: 10pt;\">Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</span></i>",
+          "depois": "- Glucose-6-phosphatase is important for <u>liver regulation</u> of <b>blood glucose</b><br><br>\n\n- Thus, G6P will <u>build up</u> in the <b>liver</b>, and be <u>shunted</u> into <b>all available pathways</b><br><br>\n\n- Pathways dependent on G6Pase outside of gluconeogenesis will also be affected<br><br>\n\n<br><br>\n\n<img style=\"width:100%;max-width:700px;height:auto\" src=\"efa5f694282cbb6c7645043c363f2f6a.webp\">",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "cori",
+      "source_nid": 1474253837734,
+      "fields_hash": "19752cbe4d1521727080c6f324237bf86ca46eb2278725b3c4cd748d55424d39",
+      "source_hash": "dcf05cc2562c11cd6a19c2318830991072f558a30bf7b43637326974730c2eb7",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><b>Cori disease</b> is associated with <u>accumulation</u> of {{c1::<b>limit dextrin</b>}}<b>-like</b> structures in the cytosol</div>",
+          "depois": "<div><b>Cori disease</b> is associated with <u>accumulation</u> of {{c1::limit dextrin}}<b>-like</b> structures in the cytosol</div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"8412e62f35b76d85fa69d4b05169138d.webp\" width=\"800\"><br><br><img src=\"efa5f694282cbb6c7645043c363f2f6a.webp\" width=\"581\"><br><i><span style=\"font-size: 10pt;\">Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</span></i>",
+          "depois": "<br><br><img style=\"width:100%;max-width:700px;height:auto\" src=\"efa5f694282cbb6c7645043c363f2f6a.webp\">",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "andersen",
+      "source_nid": 1474253851366,
+      "fields_hash": "8a6b9afb27b2df194fe321c4d7bb1dd87b7327bd568cf47624237888ceb7b515",
+      "source_hash": "da6b7161dd354927e713ef3af0abdedc27c31172bb2cb2927cb1dcc4c0c409ae",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>{{c2::<b>Andersen</b>}}<b> disease</b> is caused by a <u>deficiency</u> of the enzyme {{c1::<b>branching enzyme</b>}}</div>",
+          "depois": "<div>{{c2::Andersen}}<b> disease</b> is caused by a <u>deficiency</u> of the enzyme {{c1::branching enzyme}}</div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "Glycogen storage disease type 4 <br><br><b>ABCD<br>A</b>ndersen → <b>B</b>ranching <br><b>C</b>ori → <b>D</b>ebranching <br><br><img src=\"8412e62f35b76d85fa69d4b05169138d.webp\" width=\"800\">",
+          "depois": "Glycogen storage disease type 4 <br><br><b>ABCD<br>A</b>ndersen → <b>B</b>ranching <br><b>C</b>ori → <b>D</b>ebranching <br><br>",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "hers",
+      "source_nid": 1474253879101,
+      "fields_hash": "06381de961f7198ee82ed0722355bf0b5233790fa08591de40d96e1c7e90615c",
+      "source_hash": "158a34f5ecdba78072b17a4e943c6919395a002f803331af17df5b06dc637ed5",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>{{c2::<b>Hers</b>}}<b> disease</b> is caused by a <u>deficiency</u> of the enzyme {{c1::<b><i>hepatic</i> glycogen phosphorylase</b>}}</div>",
+          "depois": "<div>{{c2::Hers}}<b> disease</b> is caused by a <u>deficiency</u> of the enzyme {{c1::hepatic glycogen phosphorylase}}</div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<b>H</b>ers = <b>H</b>epatic<br><b>M</b>cArdle's = <b>M</b>uscle<br><br><img src=\"8412e62f35b76d85fa69d4b05169138d.webp\" width=\"800\">",
+          "depois": "<b>H</b>ers = <b>H</b>epatic<br><b>M</b>cArdle's = <b>M</b>uscle<br><br>",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791054011372",
+      "source_nid": 1462128186045,
+      "fields_hash": "13e4104f5b7b2921c1750f0835ddd8ea81d800136a0b33345ce06dde3a091a5f",
+      "source_hash": "e20456c9b75db47489b736ca29e5ffcb586f90120566a25fb8bbb2d1dcddc16b",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<b>Exercise</b> can also <u>increase</u> <b>GLUT-4</b> expression (muscle tissue only); end result is <u>decreased</u> <b>blood glucose </b>concentration",
+          "depois": "<b>Exercise</b> can also <u>increase</u> <b>GLUT-4</b> expression (muscle tissue only); end result is <u>decreased</u> <b>blood glucose </b>concentration<br><br>Brain, liver and β cells take up glucose without insulin",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791647348371",
+      "source_nid": 1474253994282,
+      "fields_hash": "40f9247fc5214254b33820d642e1ccb47d98df37cb05b9b36e9a3b280e6dcbe2",
+      "source_hash": "34a3a661ab8e952eaae746fbc0516dff52c78057ffc0821828d265a91884ec4e",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "",
+          "depois": "- Active in glycogenolysis and gluconeogenesis, when glycolysis is inhibited",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791647351870",
+      "source_nid": 1474253771539,
+      "fields_hash": "5e0459f4f9b46db6207f6a4982daebb166fe6fafa56beea23d7c55b19ca7aaad",
+      "source_hash": "00d5711710a849cc376a20d3614c419dcef80fe3d4bce8fb4d9f5dd27a2d33b5",
+      "alteracoes": []
+    },
+    {
+      "key": "sh-1791647349695",
+      "source_nid": 1474164712553,
+      "fields_hash": "7ad67cc049412fd166cc016a37ce99926ab670477f31fca65d936c97e24a522f",
+      "source_hash": "5ea56effe479236e1d5f5c3c2f14f0f46680496c237d28e6f3e21e970897537d",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"b8b5066021c0523b1b5b412377292ef5.jpg\" width=\"800\"><br><i><span style=\"font-size: 10pt;\">Image licensed by <a class=\"notion-link-token notion-enable-hover\" data-token-index=\"1\" href=\"https://physeo.com/\" rel=\"noopener noreferrer\"><span class=\"link-annotation-unknown-block-id-1492241425\">Physeo</span></a> and used with permission. Purchase full access <a class=\"notion-link-token notion-enable-hover\" data-token-index=\"3\" href=\"https://physeo.com/#sign-up\" rel=\"noopener noreferrer\"><span class=\"link-annotation-unknown-block-id--382602695\">here</span></a>.</span></i>",
+          "depois": "<img src=\"b8b5066021c0523b1b5b412377292ef5.jpg\" width=\"800\"><br><br>- Insulin does not regulate GLUT2, but glucokinase traps glucose in the liver as glucose 6-phosphate",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791054011246",
+      "source_nid": 1462131802276,
+      "fields_hash": "43727c6eb764c5602744836fcba2c2c0180a66efc7feafe3e8574a4e36fd591b",
+      "source_hash": "f4ac619ab12dd86315a87dce1de71a2ff084d2f034c6a183620bb43c50042a19",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "",
+          "depois": "In diabetes, unopposed glucagon keeps the liver releasing glucose despite hyperglycemia",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791729316389",
+      "source_nid": 1462128205014,
+      "fields_hash": "b237f3f579f70218d8ee3adb9aa8ed4d9d16d64e41f715541764c093d730c9bc",
+      "source_hash": "92d27b97f822ca4ce2fbf3a54008520c3b5fa035b8167418720aa8903aa12875",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"8fd327716f84d568f7181ae0c50d4a9a.jpg\" width=\"463\"><br><i><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://commons.wikimedia.org/wiki/File:Glycogen_phosphorylase_kinase_control.png\">C. Muessig</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>, via Wikimedia Commons</span></i>",
+          "depois": "- Insulin is the hormone of storage<br>- It also stimulates fat and protein synthesis",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791647344895",
+      "source_nid": 1472435673376,
+      "fields_hash": "6b5e21ac88a6a3a79fc5c91c944c564a9fbcd7668df7772e37285f6138dc3a80",
+      "source_hash": "75f1f820146fa8e8847a0dfff7d9be1c622a6611ddd80bc98ae81c0727af0760",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<div>e.g., due to <u>glucagon</u>; this favors <b>glycogenolysis</b></div><br><div><img src=\"8fd327716f84d568f7181ae0c50d4a9a.jpg\" width=\"715\"><br><i><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://commons.wikimedia.org/wiki/File:Glycogen_phosphorylase_kinase_control.png\">C. Muessig</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>, via Wikimedia Commons</span></i></div>",
+          "depois": "<div>e.g., due to <u>glucagon</u>; this favors <b>glycogenolysis</b></div><br><div><img src=\"8fd327716f84d568f7181ae0c50d4a9a.jpg\" width=\"715\"></div>",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1792240370195",
+      "source_nid": 1472435688940,
+      "fields_hash": "85ca594198507d41d2e556017c5367150edb0f3ce455283b49509fe987d17651",
+      "source_hash": "00e83af316bbc647889d4c7db609f54303a1bd73995ddc1dac4b007ea48aad32",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<div>e.g., due to <u>insulin</u>; this inhibits <b>glycogenolysis</b></div><br><div><img src=\"8fd327716f84d568f7181ae0c50d4a9a.jpg\" width=\"831\"><br><i><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://commons.wikimedia.org/wiki/File:Glycogen_phosphorylase_kinase_control.png\">C. Muessig</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>, via Wikimedia Commons</span></i></div>",
+          "depois": "<div>e.g., due to <u>insulin</u>; this inhibits <b>glycogenolysis</b></div><br><div><img src=\"8fd327716f84d568f7181ae0c50d4a9a.jpg\" width=\"831\"></div>",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791647351996",
+      "source_nid": 1474253761770,
+      "fields_hash": "696d55eb559b91909c34a478b1f7e07d8606d4c21d8b99f0b7171e70b7a9e62d",
+      "source_hash": "f1b62f3c12126dc34d17ca2d1c62728ea269a299c77466ec856dc9a59c99ae89",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"efa5f694282cbb6c7645043c363f2f6a.webp\" width=\"581\"><br><i><span style=\"font-size: 10pt;\">Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</span></i>",
+          "depois": "<img src=\"efa5f694282cbb6c7645043c363f2f6a.webp\" width=\"581\"><br><br>- AMP signals low energy during contraction",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1792240369945",
+      "source_nid": 1474253765696,
+      "fields_hash": "da09c5b53ca605f5453628d32cdc62e54a022576a83de0f8c47eb6800996eb94",
+      "source_hash": "3976c0bf4392a03243d594a6035113827cd9f980131bc5f45e65d001d32c003d",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"efa5f694282cbb6c7645043c363f2f6a.webp\" width=\"581\"><br><i><span style=\"font-size: 10pt;\">Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</span></i>",
+          "depois": "<img src=\"efa5f694282cbb6c7645043c363f2f6a.webp\" width=\"581\"><br><br>- High energy and high glucose mean no need to break glycogen",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791647348245",
+      "source_nid": 1474253912958,
+      "fields_hash": "612a1947f47035f41c251cab3fc0234139ff69620e9d8ebd844c390d4c5e495b",
+      "source_hash": "dc3f1a681e3db376376bc72c312c5964095e082dca694a10414422ce94ed6645",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><b>Muscle</b> cannot participate in <u>gluconeogenesis</u> because it lacks the enzyme {{c1::glucose-6-phosphatase}}</div>",
+          "depois": "<div><b>Muscle</b> cannot release <u>glucose</u> into the blood because it lacks {{c1::glucose-6-phosphatase}}</div>",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"d49bfd1081ec2cb613076a8ee75648dc.jpg\" width=\"800\"><br><span style=\"font-size: 10pt;\"><em>Image licensed by <a class=\"notion-link-token notion-enable-hover\" href=\"https://physeo.com/\" rel=\"noopener noreferrer\" data-token-index=\"1\"><span class=\"link-annotation-unknown-block-id-1492241425\">Physeo</span></a> and used with permission. Purchase full access <a class=\"notion-link-token notion-enable-hover\" href=\"https://physeo.com/#sign-up\" rel=\"noopener noreferrer\" data-token-index=\"3\"><span class=\"link-annotation-unknown-block-id--382602695\">here</span></a>.<br></em></span>\n<br><img src=\"efa5f694282cbb6c7645043c363f2f6a.webp\" width=\"581\"><br><i><span style=\"font-size: 10pt;\">Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</span></i>",
+          "depois": "<img src=\"d49bfd1081ec2cb613076a8ee75648dc.jpg\" width=\"800\"><img src=\"efa5f694282cbb6c7645043c363f2f6a.webp\" width=\"581\"><br><br>- Muscle glucose 6-phosphate stays in the muscle for glycolysis",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791647350546",
+      "source_nid": 1474253744082,
+      "fields_hash": "4adc5901ad73f10c14f615f51deb0f3f33a3bffa4f632edfb8dc5e06a15380c3",
+      "source_hash": "7c8be31120466a32b7b405e8b6055ae004c4dc96117218f7fc16ccdd42cd2595",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"efa5f694282cbb6c7645043c363f2f6a.webp\" width=\"581\"><br><i><span style=\"font-size: 10pt;\">Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</span></i>",
+          "depois": "<img src=\"efa5f694282cbb6c7645043c363f2f6a.webp\" width=\"581\"><br><br>- Through cAMP and PKA, as in the liver",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1792240363843",
+      "source_nid": 1461857237570,
+      "fields_hash": "448adc92a42b1fc831f5eb7b8d4f5ea61b189f36c1e65e44083d0803d37d627d",
+      "source_hash": "b5ff5319e3ead73f24e754e5bb45cd260c2779c30e68222659d30db8f47df705",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "Intrinsic GTPase activity of the G protein α<sub>s</sub> subunit hydrolyzes GTP to GDP and the α<sub>s</sub> subunit returns to its inactive state<br><br><img src=\"b40c086a57d7a3a3fec6855882a4707d.JPG\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: <a href=\"https://commons.wikimedia.org/wiki/File:Beta_adrenergic_receptor_kinase.JPG\">Kitra101 (talk) (Uploads)</a>, Public domain, via Wikimedia Commons</em></span>",
+          "depois": "Intrinsic GTPase activity of the G protein α<sub>s</sub> subunit hydrolyzes GTP to GDP and the α<sub>s</sub> subunit returns to its inactive state<br><br><img src=\"b40c086a57d7a3a3fec6855882a4707d.JPG\">",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791647352121",
+      "source_nid": 1474253707546,
+      "fields_hash": "56f56ec9b0c27415344d09c397c97b74300e630027f3a11c55a90623a094fba5",
+      "source_hash": "558418df4de4a4419263bad0c6307868caea8cfb472141b2f58f3f7d7395cc87",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"efa5f694282cbb6c7645043c363f2f6a.webp\" width=\"581\"><br><i><span style=\"font-size: 10pt;\">Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</span></i>",
+          "depois": "<img src=\"efa5f694282cbb6c7645043c363f2f6a.webp\" width=\"581\"><br><br>- G6P rises when PFK-1 is inhibited, pushing glucose into glycogen",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791647345145",
+      "source_nid": 1472435681635,
+      "fields_hash": "d2277e1db08b8efbd139eec470336755b6b4c534d5eb1b0efd3ae8298b409843",
+      "source_hash": "8e3f4e164c0523fb599d2b1d21fddf2e7308bc8d9f72934b7a905c444ca8f9f2",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<div><div>e.g., due to <u>glucagon</u>; this inhibits <b>glycogenesis</b></div></div><br><div><img src=\"8fd327716f84d568f7181ae0c50d4a9a.jpg\" width=\"463\"><br><i><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://commons.wikimedia.org/wiki/File:Glycogen_phosphorylase_kinase_control.png\">C. Muessig</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>, via Wikimedia Commons</span></i></div>",
+          "depois": "<div><div>e.g., due to <u>glucagon</u>; this inhibits <b>glycogenesis</b></div></div><br><div><img src=\"8fd327716f84d568f7181ae0c50d4a9a.jpg\" style=\"display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto\"></div>",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1792240369692",
+      "source_nid": 1472435698856,
+      "fields_hash": "e5c4a370445eef48c2d4166986e477618de4e1058ec25799d5d7a6b88dbb8623",
+      "source_hash": "4087886c31443fbdcf9fe6e3586fc4bcf7114029ced1f8a2704d2f4f903bfde1",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<div><div>e.g., due to <u>insulin</u>; this favors <b>glycogenesis</b></div></div><br><div><img src=\"8fd327716f84d568f7181ae0c50d4a9a.jpg\" width=\"463\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: <a href=\"https://commons.wikimedia.org/wiki/File:Glycogen_phosphorylase_kinase_control.png\">C. Muessig</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>, via Wikimedia Commons</em></span></div>",
+          "depois": "<div><div>e.g., due to <u>insulin</u>; this favors <b>glycogenesis</b></div></div><br><div><img src=\"8fd327716f84d568f7181ae0c50d4a9a.jpg\" style=\"display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto\"></div>",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    }
+  ]
+}

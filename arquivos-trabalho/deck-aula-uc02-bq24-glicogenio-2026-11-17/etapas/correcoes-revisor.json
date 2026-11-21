@@ -1,11 +1,11 @@
 {
  "figado-musculo": [
-  "<b>Liver</b> glycogen is broken down to keep {{c1::blood glucose}} up for the whole body, whereas <b>muscle</b> glycogen only feeds the fibers that hold it",
-  "Liver keeps 50 to 100 g, about 10% of its mass.<br>Muscle keeps about 2% of its mass, but its large total mass holds more glycogen than the liver.<br><br>"
+  "<b>Liver</b> glycogen, up to {{c1::10}}% of its mass, keeps blood glucose up for the whole body, whereas <b>muscle</b> glycogen, 1 to 2% of its mass, feeds only its own fibers",
+  "Muscle holds more glycogen in total because the tissue is far larger"
  ],
  "pontas": [
-  "Because glycogen's only <u>C1 end</u> is tied to <b>glycogenin</b>, synthase and phosphorylase can act only at the many free <u>C4 ends</u>, called {{c1::non-reducing}} ends",
-  "Each branch adds one more non-reducing end, so many enzyme molecules work on one particle at once.<br><br><img src=\"u2bq05-s7.png\" style=\"width:100%;max-width:700px;height:auto\">"
+  "<b>Synthase</b> and <b>phosphorylase</b> work only at glycogen's many free <u>chain tips</u>, the {{c1::non-reducing}} ends, since its one other end is anchored to glycogenin",
+  "<b>Em português</b><br>non-reducing = não redutora<br><br>Each branch adds one more non-reducing end, so many enzyme molecules work on one particle at once<br><br><img src=\"u2bq05-s7.png\" style=\"width:100%;max-width:700px;height:auto\">"
  ],
  "udp-glicose": [
   "Glucose-1-phosphate cannot form the <b>glycosidic bond</b> by itself, so it is activated with UTP into {{c1::UDP-glucose}}, and hydrolysis of the released pyrophosphate makes this step irreversible",
@@ -21,30 +21,50 @@
  ],
  "custo-sintese": [
   "Storing one <b>glucose</b> as glycogen costs {{c1::2}} ATP, paid before the glucose joins the chain",
-  "One ATP phosphorylates the glucose (hexokinase) and one regenerates the UTP spent on UDP-glucose (UDP + ATP gives UTP + ADP).<br>Breakdown spends no ATP, because phosphorolysis gives glucose-1-phosphate directly.<br><br>"
+  "One ATP phosphorylates the glucose (hexokinase) and one remakes the uridine triphosphate (UTP) used to form uridine diphosphate glucose<br>Breakdown by phosphorylase spends no ATP"
  ],
  "alosteria-tecido": [
-  "<b>Liver</b> phosphorylase is switched off by high {{c1::glucose}}, whereas <b>muscle</b> phosphorylase reads the energy signal and is switched on by AMP",
-  "Liver glycogen exists to supply the blood, so blood glucose is its signal, and AMP barely changes in the liver.<br>Muscle glycogen feeds its own contraction, and AMP rises when ATP is spent.<br><br>"
+  "<b>Liver</b> phosphorylase <u>a</u> is turned off by binding {{c1::glucose}}, whereas <b>muscle</b> phosphorylase <u>b</u> is turned on by binding {{c1::AMP}}",
+  "<b>Em português</b><br>glucose = glicose · AMP = monofosfato de adenosina<br><br>Liver glycogen supplies the blood, so glucose is its signal<br>Muscle glycogen feeds contraction, and AMP rises as ATP is spent"
  ],
  "cascata": [
-  "<div data-nebli-organizacao=\"true\"><b>Glucagon</b> signal to glycogen breakdown in the hepatocyte, in order:<br><br><u>Second messenger</u> made by adenylyl cyclase: {{c1::cyclic AMP}}<br><u>Kinase it activates</u>: {{c1::protein kinase A}}<br><u>Kinase that then</u> converts phosphorylase b to a: {{c1::phosphorylase kinase}}</div>",
-  "Each step is an enzyme, so the signal is amplified at every level.<br>Epinephrine starts the same cascade in muscle.<br><br><img src=\"u2bq05-s32.png\" style=\"width:100%;max-width:700px;height:auto\">"
+  "<div data-nebli-organizacao=\"true\"><b>Glucagon</b> signal to liver glycogen breakdown, in order:<br><br><u>Second messenger</u>: {{c1::cyclic AMP}}<br><u>Kinase</u> it switches on: {{c1::protein kinase A}}<br><u>Next kinase</u> in the chain: {{c1::phosphorylase kinase}}</div>",
+  "<b>Em português</b><br>cyclic AMP = AMP cíclico<br>protein kinase A = proteína quinase A<br>phosphorylase kinase = fosforilase quinase<br><br>Each step is an enzyme, so the signal is amplified at every level<br><br><img src=\"u2bq05-s32.png\" style=\"width:100%;max-width:700px;height:auto\">"
  ],
  "inibidor-1": [
   "During fasting or exercise, protein kinase A phosphorylates <b>inhibitor-1</b>, which then blocks {{c1::protein phosphatase 1}} and keeps the breakdown enzymes phosphorylated",
   "PKA also pulls PP1 away from the glycogen particle, so synthase and phosphorylase stay in the state PKA set.<br>Insulin does the reverse and activates PP1.<br><br>"
  ],
  "g6p-pp1": [
-  "After a meal, accumulating glucose-6-phosphate directly activates {{c1::protein phosphatase 1}}, which dephosphorylates and switches on <b>glycogen synthase</b>",
-  "This allosteric switch adds to insulin, so a high glucose load alone favors storage.<br><br><img src=\"u2bq05-s38.png\" style=\"width:100%;max-width:700px;height:auto\">"
+  "After a <u>meal</u>, <b>glucose-6-phosphate</b> binds glycogen synthase b and makes it a better substrate for {{c1::protein phosphatase 1}}, which switches it on",
+  "<b>Em português</b><br>protein phosphatase 1 = proteína fosfatase 1 (PP1)<br><br>This allosteric signal adds to insulin, so a glucose load alone favors storage<br><br><img src=\"u2bq05-s38.png\" style=\"width:100%;max-width:700px;height:auto\">"
  ],
  "efeito-oposto": [
-  "When glucagon phosphorylates the enzymes, <b>phosphorylase</b> turns on and <b>synthase</b> turns off, so breakdown and synthesis never run together as a {{c1::futile cycle}}",
-  "Insulin does the opposite through dephosphorylation of both enzymes.<br>Protein kinase A (PKA) is the shared switch: it activates phosphorylase kinase and phosphorylates synthase.<br><br>"
+  "When the glucagon signal phosphorylates both enzymes, <b>phosphorylase</b> turns on and <b>synthase</b> turns off, so breakdown and synthesis do not run together in a {{c1::futile cycle}}",
+  "<b>Em português</b><br>futile cycle = ciclo fútil<br><br>Running both at once would just burn ATP with no net change<br>Insulin reverses both by dephosphorylation"
  ],
  "hers-mcardle": [
   "<b>Muscle</b> phosphorylase deficiency, which only limits exercise, is {{c1::McArdle}} disease, whereas <b>liver</b> phosphorylase deficiency, which threatens fasting glucose, is {{c1::Hers}} disease",
   "Muscle and liver phosphorylase are isoenzymes from different genes.<br>In McArdle the normal liver enzyme keeps blood glucose up.<br><br>"
+ ],
+ "hexoquinase-ii": [
+  "<b>Insulin</b> raises glucose storage in muscle partly by inducing synthesis of {{c1::hexokinase II}}, which traps the incoming glucose as glucose-6-phosphate",
+  "<b>Em português</b><br>hexokinase II = hexoquinase II<br><br>Glucose transporter 4 (GLUT4) brings glucose in, hexokinase II traps it and glycogen synthase stores it<br>The liver relies on hexokinase IV (glucokinase) instead"
+ ],
+ "fosfoglicomutase": [
+  "<b>Glucose-1-phosphate</b> cut from glycogen is not a <u>glycolytic intermediate</u>, so it must first pass through {{c1::phosphoglucomutase}}",
+  "<b>Em português</b><br>phosphoglucomutase = fosfoglicomutase<br><br>It shifts the phosphate from carbon 1 to carbon 6, and runs backward for glycogen synthesis<br>Phosphoglucose isomerase is the next step, to fructose-6-phosphate"
+ ],
+ "pde": [
+  "<b>Insulin</b> ends the glucagon signal on glycogen partly by activating {{c1::phosphodiesterase}}, so <u>cyclic AMP falls</u> and protein kinase A shuts off",
+  "<b>Em português</b><br>phosphodiesterase = fosfodiesterase<br><br>It hydrolyzes cyclic AMP into plain AMP, which cannot activate protein kinase A"
+ ],
+ "glicogenoses": [
+  "<div data-nebli-organizacao=\"true\"><b>Glycogen storage diseases</b> by missing enzyme:<br><br><u>Lysosomal</u> α-glucosidase: {{c1::Pompe}}<br><u>Muscle</u> phosphorylase: {{c1::McArdle}}<br><u>Branching</u> enzyme: {{c1::Andersen}}</div>",
+  "Pompe fills lysosomes, McArdle cramps muscle in intense exercise, Andersen leaves long unbranched chains<br>Von Gierke, Cori and Hers lack glucose-6-phosphatase, the debranching enzyme and liver phosphorylase"
+ ],
+ "glicogenoses-raras": [
+  "<div data-nebli-organizacao=\"true\"><b>Glycogen storage diseases</b>, rarer types:<br><br>Type VII, <u>muscle and red cells</u>: {{c1::phosphofructokinase}}<br>Type VIII, <u>liver</u>: {{c1::phosphorylase kinase}}</div>",
+  "<b>Em português</b><br>phosphofructokinase = fosfofrutoquinase<br>phosphorylase kinase = fosforilase quinase<br><br>Muscle glycolysis stops at fructose-6-phosphate, so exercise fails as in McArdle<br>Liver phosphorylase stays in the inactive b form"
  ]
 }

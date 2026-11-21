@@ -1,0 +1,1991 @@
+{
+ "lesson": "2026-uc02-bioquimica-05-metabolismo-glicogenio",
+ "deck": "NEBLI::Primeiro ano::Primeiro semestre::UC02::P3::Bioquímica::29 Metabolismo do glicogênio",
+ "notas": {
+  "figado-musculo": {
+   "nid": 1795103835089,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-figado-musculo",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-05",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "<b>Liver</b> glycogen is broken down to keep {{c1::blood glucose}} up for the whole body, whereas <b>muscle</b> glycogen only feeds the fibers that hold it",
+    "Extra": "Liver keeps 50 to 100 g, about 10% of its mass.<br>Muscle keeps about 2% of its mass, but its large total mass holds more glycogen than the liver.<br><br>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103835089
+    }
+   ]
+  },
+  "pontas": {
+   "nid": 1795103835335,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-pontas",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-11",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "Because glycogen's only <u>C1 end</u> is tied to <b>glycogenin</b>, synthase and phosphorylase can act only at the many free <u>C4 ends</u>, called {{c1::non-reducing}} ends",
+    "Extra": "Each branch adds one more non-reducing end, so many enzyme molecules work on one particle at once.<br><br><img src=\"u2bq05-s7.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103835335
+    }
+   ]
+  },
+  "limitante-degradacao": {
+   "nid": 1795103835590,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::hTacqP",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::04_Glycogen",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::01_Glycogenesis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::02_Glycogenolysis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::03_Regulation_of_Glycogen_Metabolism",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::36_Glycogen",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::14_Glycogenolysis",
+    "#AK_Step1_v12::#OME::04_Organ_Systems::06_Endocrine::05_Pancreas::01_The_Endocrine_Pancreas",
+    "#AK_Step1_v12::#OME::PreClinical::04_Organ_Systems::06_Endocrine::05_Pancreas::01_The_Endocrine_Pancreas",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::07_Glycogen",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::24_Glycogenolysis",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::08_Glycogen_Synthesis_&_Glycogenolysis",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::09_Hormonal_Regulation_of_Glycogen",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-14",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq05-20261119a",
+    "NEBLI::source::nid-1474253651773"
+   ],
+   "fields": {
+    "Text": "<div>What is the <u>rate-limiting enzyme</u> for <b>glycogenolysis</b>? </div><br><div>{{c1::Glycogen phosphorylase}}</div>",
+    "Extra": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"efa5f694282cbb6c7645043c363f2f6a.webp\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103835590
+    }
+   ]
+  },
+  "fosforolise": {
+   "nid": 1795103835840,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-fosforolise",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-18",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "<b>Glycogen phosphorylase</b> cleaves the α-1,4 bond with inorganic phosphate instead of water, so glucose leaves already phosphorylated as {{c1::glucose-1-phosphate}} and cannot escape the cell",
+    "Extra": "This saves the ATP that hexokinase would spend on free glucose.<br>The enzyme uses pyridoxal phosphate (vitamin B6) as coenzyme.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103835840
+    }
+   ]
+  },
+  "fosfoglicomutase": {
+   "nid": 1795103836089,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-fosfoglicomutase",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-19",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "<b>Glucose-1-phosphate</b> released from glycogen enters glycolysis only after {{c1::phosphoglucomutase}} moves its phosphate from carbon 1 to carbon 6",
+    "Extra": "The reaction is reversible, so the same enzyme feeds glycogen synthesis in the opposite direction.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103836089
+    }
+   ]
+  },
+  "para-4": {
+   "nid": 1795103836340,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::hTacqP",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::04_Glycogen",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::01_Glycogenesis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::02_Glycogenolysis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::03_Regulation_of_Glycogen_Metabolism",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::36_Glycogen",
+    "#AK_Step1_v12::#Low/HighYield::4-LowerYield",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::14_Glycogenolysis",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::07_Glycogen",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::23_Glycogenesis",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::24_Glycogenolysis",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::08_Glycogen_Synthesis_&_Glycogenolysis",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-20",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq05-20261119a",
+    "NEBLI::source::nid-1474253713155"
+   ],
+   "fields": {
+    "Text": "<div>{{c1::Glycogen phosphorylase}} liberates {{c2::glucose-1-phosphate}} residues off <u>branched glycogen</u> until 4 glucose units remain on a branch</div>",
+    "Extra": "The <b>rate-determining</b> <u>enzyme</u> in glycogenolysis is <b>glycogen phosphorylase<br></b><br><img style=\"width:100%;max-width:700px;height:auto\" src=\"efa5f694282cbb6c7645043c363f2f6a.webp\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103836340
+    },
+    {
+     "ord": 1,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103836341
+    }
+   ]
+  },
+  "transfere-3": {
+   "nid": 1795103836756,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::04_Glycogen::Extra",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::01_Glycogenesis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::02_Glycogenolysis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::03_Regulation_of_Glycogen_Metabolism",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::36_Glycogen",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::14_Glycogenolysis",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::07_Glycogen",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::24_Glycogenolysis",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::08_Glycogen_Synthesis_&_Glycogenolysis",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-21",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq05-20261119a",
+    "NEBLI::source::nid-1474253718794"
+   ],
+   "fields": {
+    "Text": "<div>When {{c2::four}} glucose units remain on a branch of glycogen, {{c1::debranching enzyme (4-α-D-glucanotransferase)}} moves 3 glucose residues from the <u>branch</u> to the <u>linkage</u></div>",
+    "Extra": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"efa5f694282cbb6c7645043c363f2f6a.webp\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103836757
+    },
+    {
+     "ord": 1,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103836756
+    }
+   ]
+  },
+  "glicose-livre": {
+   "nid": 1795103837116,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::04_Glycogen",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::01_Glycogenesis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::02_Glycogenolysis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::03_Regulation_of_Glycogen_Metabolism",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::36_Glycogen",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::13_Glycogenesis",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::14_Glycogenolysis",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::07_Glycogen",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::24_Glycogenolysis",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::08_Glycogen_Synthesis_&_Glycogenolysis",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::17_Glycogen_Storage_Diseases",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-22",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq05-20261119a",
+    "NEBLI::source::nid-1474253724106"
+   ],
+   "fields": {
+    "Text": "<div>When {{c2::one}} glucose unit(s) remains on a branch of glycogen, {{c1::debranching enzyme (α-1,6-glucosidase)}} cleaves off the last residue, liberating glucose</div>",
+    "Extra": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"efa5f694282cbb6c7645043c363f2f6a.webp\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103837117
+    },
+    {
+     "ord": 1,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103837116
+    }
+   ]
+  },
+  "dextrina-limite": {
+   "nid": 1795103837469,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::04_Glycogen",
+    "#AK_Step1_v12::#B&B::10_GI::02_GI_Physiology::05_Exocrine_Pancreas::Extra",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::01_Glycogenesis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::02_Glycogenolysis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::03_Regulation_of_Glycogen_Metabolism",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::36_Glycogen",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::14_Glycogenolysis",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::07_Glycogen",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::24_Glycogenolysis",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::08_Glycogen_Synthesis_&_Glycogenolysis",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::17_Glycogen_Storage_Diseases",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "#AK_Step2_v12::#SketchyPeds::15_Genetics_&_Metabolism::02_Inborn_Errors_of_Metabolism::07_Glycogen_Storage_Diseases",
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-23",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq05-20261119a",
+    "NEBLI::source::nid-1474253740038"
+   ],
+   "fields": {
+    "Text": "<div>The <u>one</u> to <u>four</u> glucose residues remaining on a branch after <b>glycogen phosphorylase</b> has shortened it are referred to as \"{{c1::limit dextrins}}\" </div>",
+    "Extra": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"efa5f694282cbb6c7645043c363f2f6a.webp\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103837469
+    }
+   ]
+  },
+  "udp-glicose": {
+   "nid": 1795103837712,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-udp-glicose",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-24",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "Glucose-1-phosphate cannot form the <b>glycosidic bond</b> by itself, so it is activated with UTP into {{c1::UDP-glucose}}, and hydrolysis of the released pyrophosphate makes this step irreversible",
+    "Extra": "The released pyrophosphate is split into 2 Pi, which pulls the reaction forward.<br>The enzyme is UDP-glucose pyrophosphorylase.<br><br>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103837712
+    }
+   ]
+  },
+  "limitante-sintese": {
+   "nid": 1795103837964,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::01_Glycogenesis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::02_Glycogenolysis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::03_Regulation_of_Glycogen_Metabolism",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::36_Glycogen",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::13_Glycogenesis",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::15_Regulation_of_Glycogen_Metabolism",
+    "#AK_Step1_v12::#OME::04_Organ_Systems::06_Endocrine::05_Pancreas::01_The_Endocrine_Pancreas",
+    "#AK_Step1_v12::#OME::PreClinical::04_Organ_Systems::06_Endocrine::05_Pancreas::01_The_Endocrine_Pancreas",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::07_Glycogen",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::23_Glycogenesis",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::08_Glycogen_Synthesis_&_Glycogenolysis",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::09_Hormonal_Regulation_of_Glycogen",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-25",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq05-20261119a",
+    "NEBLI::source::nid-1474253648328"
+   ],
+   "fields": {
+    "Text": "<div>What is the <u>rate-limiting enzyme</u> for <b>glycogenesis</b>? </div><br><div>{{c1::Glycogen synthase}}</div>",
+    "Extra": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"efa5f694282cbb6c7645043c363f2f6a.webp\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103837965
+    }
+   ]
+  },
+  "sintase-14": {
+   "nid": 1795103838215,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::04_Glycogen",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::01_Glycogenesis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::02_Glycogenolysis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::03_Regulation_of_Glycogen_Metabolism",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::36_Glycogen",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::13_Glycogenesis",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::15_Regulation_of_Glycogen_Metabolism",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::07_Glycogen",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::23_Glycogenesis",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::08_Glycogen_Synthesis_&_Glycogenolysis",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-26",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq05-20261119a",
+    "NEBLI::source::nid-1474253687945"
+   ],
+   "fields": {
+    "Text": "<div>The enzyme {{c1::glycogen synthase}} catalyzes the formation of {{c2::α-(1,4)}}<b> bonds</b> between glucose molecules</div>",
+    "Extra": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"efa5f694282cbb6c7645043c363f2f6a.webp\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103838215
+    },
+    {
+     "ord": 1,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103838216
+    }
+   ]
+  },
+  "ramificadora": {
+   "nid": 1795103838566,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-ramificadora",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-27",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "When a <b>linear chain</b> reaches 12 to 14 residues, the {{c1::branching enzyme}} moves a block inward with an α-1,6 bond, creating a new non-reducing end",
+    "Extra": "More branches make glycogen more soluble and give more ends for synthesis and breakdown at once.<br><br><img src=\"u2bq05-s20.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103838566
+    }
+   ]
+  },
+  "glicogenina": {
+   "nid": 1795103838886,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-glicogenina",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-28",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "<b>Glycogen synthase</b> can only lengthen an existing chain, so each new particle starts on {{c1::glycogenin}}, which attaches the first glucoses to one of its own tyrosines",
+    "Extra": "After about 6 to 8 residues the synthase takes over.<br>Without glycogenin-1, muscle and heart cells are left with almost no glycogen.<br><br><img src=\"u2bq05-s21.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103838886
+    }
+   ]
+  },
+  "custo-sintese": {
+   "nid": 1795103839137,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-custo-sintese",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-29",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "Storing one <b>glucose</b> as glycogen costs {{c1::2}} ATP, paid before the glucose joins the chain",
+    "Extra": "One ATP phosphorylates the glucose (hexokinase) and one regenerates the UTP spent on UDP-glucose (UDP + ATP gives UTP + ADP).<br>Breakdown spends no ATP, because phosphorolysis gives glucose-1-phosphate directly.<br><br>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103839137
+    }
+   ]
+  },
+  "alosteria-tecido": {
+   "nid": 1795103839386,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-alosteria-tecido",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-41",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "<b>Liver</b> phosphorylase is switched off by high {{c1::glucose}}, whereas <b>muscle</b> phosphorylase reads the energy signal and is switched on by AMP",
+    "Extra": "Liver glycogen exists to supply the blood, so blood glucose is its signal, and AMP barely changes in the liver.<br>Muscle glycogen feeds its own contraction, and AMP rises when ATP is spent.<br><br>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103839386
+    }
+   ]
+  },
+  "cascata": {
+   "nid": 1795103839636,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-cascata",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-45",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Glucagon</b> signal to glycogen breakdown in the hepatocyte, in order:<br><br><u>Second messenger</u> made by adenylyl cyclase: {{c1::cyclic AMP}}<br><u>Kinase it activates</u>: {{c1::protein kinase A}}<br><u>Kinase that then</u> converts phosphorylase b to a: {{c1::phosphorylase kinase}}</div>",
+    "Extra": "Each step is an enzyme, so the signal is amplified at every level.<br>Epinephrine starts the same cascade in muscle.<br><br><img src=\"u2bq05-s32.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103839636
+    }
+   ]
+  },
+  "inibidor-1": {
+   "nid": 1795103839893,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-inibidor-1",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-48",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "During fasting or exercise, protein kinase A phosphorylates <b>inhibitor-1</b>, which then blocks {{c1::protein phosphatase 1}} and keeps the breakdown enzymes phosphorylated",
+    "Extra": "PKA also pulls PP1 away from the glycogen particle, so synthase and phosphorylase stay in the state PKA set.<br>Insulin does the reverse and activates PP1.<br><br>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103839893
+    }
+   ]
+  },
+  "pde": {
+   "nid": 1795103840140,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-pde",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-49",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "To stop <b>glycogen breakdown</b>, {{c1::phosphodiesterase}} converts cyclic AMP into AMP, so protein kinase A returns to its inactive form",
+    "Extra": "Insulin activates phosphodiesterase, one of its ways of ending the glucagon signal.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103840140
+    }
+   ]
+  },
+  "sensor-glicose": {
+   "nid": 1795103840389,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-sensor-glicose",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-51",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "In the liver, glucose bound to phosphorylase a exposes its phosphate to <b>protein phosphatase 1</b>, so the phosphatase is freed to activate {{c1::glycogen synthase}}",
+    "Extra": "High glucose therefore switches the liver from breakdown to storage without any hormone.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103840389
+    }
+   ]
+  },
+  "sintase-freada": {
+   "nid": 1795103840703,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::04_Glycogen",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::04_Energy_Production::04_Regulation_of_Phosphofructokinase",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::05_Carbohydrates::01_Gluconeogenesis:_Pathway",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::03_Regulation_of_Glycogen_Metabolism",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::35_Glycogen_regulation_by_insulin_and_glucagon/epinephrine::*Regulation",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::36_Glycogen",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NBME::32",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::15_Regulation_of_Glycogen_Metabolism",
+    "#AK_Step1_v12::#NinjaNerd::07_Endocrinology::01_Physiology::17_Pancreas:_Glucagon_Function",
+    "#AK_Step1_v12::#OME::04_Organ_Systems::06_Endocrine::05_Pancreas::01_The_Endocrine_Pancreas",
+    "#AK_Step1_v12::#OME::PreClinical::04_Organ_Systems::06_Endocrine::05_Pancreas::01_The_Endocrine_Pancreas",
+    "#AK_Step1_v12::#Physeo::03_Physiology::06_Endocrinology::06_Diabetes",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::02_Glycolysis",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::06_Gluconeogenesis",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::07_Glycogen",
+    "#AK_Step1_v12::#Physeo::09_Pharm::16_Autonomic_Pharm::02_Epinephrine_Norepinephrine",
+    "#AK_Step1_v12::#Physeo::^physeo_image_update",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::23_Glycogenesis",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::09_Hormonal_Regulation_of_Glycogen",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-54",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq05-20261119a",
+    "NEBLI::source::nid-1474253702427"
+   ],
+   "fields": {
+    "Text": "<div><b><i>Glycogen synthase</i></b> is regulated via <u>negative feedback</u> by <b>AMP</b>, {{c1::epinephrine}}, and {{c2::glucagon}}</div>",
+    "Extra": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"efa5f694282cbb6c7645043c363f2f6a.webp\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103840705
+    },
+    {
+     "ord": 1,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103840704
+    }
+   ]
+  },
+  "g6p-pp1": {
+   "nid": 1795103841063,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-g6p-pp1",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-55",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "After a meal, accumulating glucose-6-phosphate directly activates {{c1::protein phosphatase 1}}, which dephosphorylates and switches on <b>glycogen synthase</b>",
+    "Extra": "This allosteric switch adds to insulin, so a high glucose load alone favors storage.<br><br><img src=\"u2bq05-s38.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103841063
+    }
+   ]
+  },
+  "efeito-oposto": {
+   "nid": 1795103841312,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-efeito-oposto",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-58",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "When glucagon phosphorylates the enzymes, <b>phosphorylase</b> turns on and <b>synthase</b> turns off, so breakdown and synthesis never run together as a {{c1::futile cycle}}",
+    "Extra": "Insulin does the opposite through dephosphorylation of both enzymes.<br>Protein kinase A (PKA) is the shared switch: it activates phosphorylase kinase and phosphorylates synthase.<br><br>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103841312
+    }
+   ]
+  },
+  "hexoquinase-ii": {
+   "nid": 1795103841564,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-hexoquinase-ii",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-59",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "<b>Insulin</b> raises glucose storage in muscle partly by inducing synthesis of {{c1::hexokinase II}}, which traps the incoming glucose as glucose-6-phosphate",
+    "Extra": "GLUT4 brings the glucose in, hexokinase II phosphorylates it and glycogen synthase stores it.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103841565
+    }
+   ]
+  },
+  "von-gierke": {
+   "nid": 1795103841812,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::^EXPN::BGedit",
+    "#AK_Other::AnKing_Image::!Subjects::Biochemistry::GSD_Table",
+    "#AK_Other::AnKing_Image::Ian::GSD_Table",
+    "#AK_Other::Only_Step_1&2_Overlap",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::04_Glycogen",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::14_Inborn_Errors_of_Metabolism::Extra",
+    "#AK_Step1_v12::#B&B::13_Immunology::05_Inflammatory_Disorders::01_Gout::Extra",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::05_Carbohydrates::01_Gluconeogenesis:_Pathway",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::05_Von_Gierke_Disease",
+    "#AK_Step1_v12::#COMBANK::Assessment_2",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::37_Glycogen_storage_diseases::*Type_1_Von_Gierke_Disease",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::15_Regulation_of_Glycogen_Metabolism",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry::Biochemistry_2:_Metabolism::Glycogen_Storage_Diseases",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::07_Glycogen",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::08_Glycogen_-_Von_Gierke_&_Cori_Disease",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::07_Glycogen_Storage_Diseases::02_Von_Gierke_(Type_I)",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::17_Glycogen_Storage_Diseases",
+    "#AK_Step1_v12::#UWorld::#UWSA2",
+    "#AK_Step1_v12::#UWorld::Step::6760",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "#AK_Step2_v12::!Shelf::Peds::no_dupes",
+    "#AK_Step2_v12::#AMBOSS::So0yYS",
+    "#AK_Step2_v12::#B&B::09_MSK::01_General::03_Gout::Extra",
+    "#AK_Step2_v12::#Resources_by_rotation::Peds::uworld::endocrine_diabetes_metabolism::endo_dorian",
+    "#AK_Step2_v12::#Resources_by_rotation::Peds::uworld::endocrine_diabetes_metabolism::endo_zanki",
+    "#AK_Step2_v12::#SketchyPeds::15_Genetics_&_Metabolism::02_Inborn_Errors_of_Metabolism::07_Glycogen_Storage_Diseases",
+    "#AK_Step2_v12::#UWorld::COMLEX::28999",
+    "#AK_Step2_v12::#UWorld::Step::3192",
+    "#AK_Step2_v12::Original_decks::Dorian::peds::uw::endo",
+    "#AK_Step2_v12::Original_decks::Zanki_Step_2::Peds::Endocrine,_Diabetes,_&_Metabolism",
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-60",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq05-20261119a",
+    "NEBLI::source::nid-1474253784387"
+   ],
+   "fields": {
+    "Text": "{{c2::Von Gierke}}<b> disease</b> is caused by a <u>deficiency</u> of the enzyme {{c1::glucose-6-phosphatase}}",
+    "Extra": "- Glucose-6-phosphatase is important for <u>liver regulation</u> of <b>blood glucose</b><br><br>\n\n- Thus, G6P will <u>build up</u> in the <b>liver</b>, and be <u>shunted</u> into <b>all available pathways</b><br><br>\n\n- Pathways dependent on G6Pase outside of gluconeogenesis will also be affected<br><br>\n\n<img style=\"width:100%;max-width:700px;height:auto\" src=\"8412e62f35b76d85fa69d4b05169138d.webp\"><br><br>\n\n<img style=\"width:100%;max-width:700px;height:auto\" src=\"efa5f694282cbb6c7645043c363f2f6a.webp\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103841813
+    },
+    {
+     "ord": 1,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103841812
+    }
+   ]
+  },
+  "gierke-mecanismo": {
+   "nid": 1795103842166,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-gierke-mecanismo",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-61",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "Without <b>glucose-6-phosphatase</b>, the liver still breaks glycogen down to glucose-6-phosphate but cannot free glucose, so fasting brings severe {{c1::hypoglycemia}} despite full stores",
+    "Extra": "The trapped glucose-6-phosphate activates protein phosphatase 1 and glycogen synthase, so glycogen keeps piling up and the liver enlarges.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103842166
+    }
+   ]
+  },
+  "cori": {
+   "nid": 1795103842412,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::AnKing_Image::!Subjects::Biochemistry::GSD_Table",
+    "#AK_Other::AnKing_Image::Ian::GSD_Table",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::04_Glycogen::Extra",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::14_Inborn_Errors_of_Metabolism::Extra",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::07_Cori_Disease",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::37_Glycogen_storage_diseases::*Type_3_Cori_Disease",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry::Biochemistry_2:_Metabolism::Glycogen_Storage_Diseases",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::07_Glycogen",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::08_Glycogen_-_Von_Gierke_&_Cori_Disease",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::24_Glycogenolysis",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::07_Glycogen_Storage_Diseases::03_Cori_Disease_(Type_III)",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::17_Glycogen_Storage_Diseases",
+    "#AK_Step1_v12::#UWorld::COMLEX::24141",
+    "#AK_Step1_v12::#UWorld::Step::1030",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "#AK_Step2_v12::#SketchyPeds::15_Genetics_&_Metabolism::02_Inborn_Errors_of_Metabolism::07_Glycogen_Storage_Diseases",
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-62",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq05-20261119a",
+    "NEBLI::source::nid-1474253837734"
+   ],
+   "fields": {
+    "Text": "<div><b>Cori disease</b> is associated with <u>accumulation</u> of {{c1::limit dextrin}}<b>-like</b> structures in the cytosol</div>",
+    "Extra": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"8412e62f35b76d85fa69d4b05169138d.webp\"><br><br><img style=\"width:100%;max-width:700px;height:auto\" src=\"efa5f694282cbb6c7645043c363f2f6a.webp\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103842412
+    }
+   ]
+  },
+  "andersen": {
+   "nid": 1795103842728,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::AnKing_Image::!Subjects::Biochemistry::GSD_Table",
+    "#AK_Other::AnKing_Image::Ian::GSD_Table",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::08_Andersen_Disease",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::37_Glycogen_storage_diseases::*Type_4_Andersen_Disease",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::15_Regulation_of_Glycogen_Metabolism",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry::Biochemistry_2:_Metabolism::Glycogen_Storage_Diseases",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-63",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq05-20261119a",
+    "NEBLI::source::nid-1474253851366"
+   ],
+   "fields": {
+    "Text": "<div>{{c2::Andersen}}<b> disease</b> is caused by a <u>deficiency</u> of the enzyme {{c1::branching enzyme}}</div>",
+    "Extra": "Glycogen storage disease type 4 <br><br><b>ABCD<br>A</b>ndersen → <b>B</b>ranching <br><b>C</b>ori → <b>D</b>ebranching <br><br><img style=\"width:100%;max-width:700px;height:auto\" src=\"8412e62f35b76d85fa69d4b05169138d.webp\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 5,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103842729
+    },
+    {
+     "ord": 1,
+     "flags": 5,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103842728
+    }
+   ]
+  },
+  "glicogenoses": {
+   "nid": 1795103843089,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-glicogenoses",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-64",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Glycogen storage diseases</b>, by the enzyme that is missing:<br><br>Lysosomal α-1,4-glucosidase, glycogen trapped in lysosomes: {{c1::Pompe}}<br>Muscle phosphorylase, cramps in intense exercise: {{c1::McArdle}}<br>Branching enzyme, long unbranched chains: {{c1::Andersen}}</div>",
+    "Extra": "Von Gierke, Cori and Hers lack glucose-6-phosphatase, the debranching enzyme and liver phosphorylase.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103843089
+    }
+   ]
+  },
+  "hers": {
+   "nid": 1795103843337,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::AnKing_Image::!Subjects::Biochemistry::GSD_Table",
+    "#AK_Other::AnKing_Image::Ian::GSD_Table",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::08_Glycogen::10_Hers_Disease",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::37_Glycogen_storage_diseases::*Type_6_Hers_Disease",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::15_Regulation_of_Glycogen_Metabolism",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry::Biochemistry_2:_Metabolism::Glycogen_Storage_Diseases",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-65",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq05-20261119a",
+    "NEBLI::source::nid-1474253879101"
+   ],
+   "fields": {
+    "Text": "<div>{{c2::Hers}}<b> disease</b> is caused by a <u>deficiency</u> of the enzyme {{c1::hepatic glycogen phosphorylase}}</div>",
+    "Extra": "<b>H</b>ers = <b>H</b>epatic<br><b>M</b>cArdle's = <b>M</b>uscle<br><br><img style=\"width:100%;max-width:700px;height:auto\" src=\"8412e62f35b76d85fa69d4b05169138d.webp\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103843338
+    },
+    {
+     "ord": 1,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103843337
+    }
+   ]
+  },
+  "hers-mcardle": {
+   "nid": 1795103843694,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-hers-mcardle",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-66",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "<b>Muscle</b> phosphorylase deficiency, which only limits exercise, is {{c1::McArdle}} disease, whereas <b>liver</b> phosphorylase deficiency, which threatens fasting glucose, is {{c1::Hers}} disease",
+    "Extra": "Muscle and liver phosphorylase are isoenzymes from different genes.<br>In McArdle the normal liver enzyme keeps blood glucose up.<br><br>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103843694
+    }
+   ]
+  },
+  "glicogenoses-raras": {
+   "nid": 1795103843940,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::author::uc02-u2bq05-glicogenoses-raras",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-u2bq05",
+    "NEBLI::ordem::u2bq05-67",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq05-20261119a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Glycogen storage diseases</b>, rarer types by the missing enzyme:<br><br>Muscle glycolytic enzyme, type VII: {{c1::phosphofructokinase}}<br>Enzyme that activates liver phosphorylase, type VIII: {{c1::phosphorylase kinase}}</div>",
+    "Extra": "Type VII blocks glycolysis in muscle, so glycogen piles up and exercise is limited like McArdle.<br>Type VIII leaves liver phosphorylase unactivated, so the liver keeps its glycogen.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 5,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1795103843940
+    }
+   ]
+  }
+ },
+ "associadas": [
+  {
+   "nid": 1791054011246,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div><b>Glucagon</b> <i>increases</i> <u>blood glucose concentration</u> by increasing {{c1::<b>glycogenolysis</b>}}<b> </b>and gluconeogenesis,  while simultaneously inhibiting {{c1::<b>glycogen</b>}} formation from glucose</div>",
+    "Extra": "In diabetes, unopposed glucagon keeps the liver releasing glucose despite hyperglycemia"
+   }
+  },
+  {
+   "nid": 1791054011372,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div>Insulin <b>increases glucose transport</b> to <b>{{c1::muscle}}</b> and <b>{{c1::adipose}} tissue</b> by directing the insertion of the {{c2::<b>GLUT-4</b>}} transporter into the cell membranes</div>",
+    "Extra": "<b>Exercise</b> can also <u>increase</u> <b>GLUT-4</b> expression (muscle tissue only); end result is <u>decreased</u> <b>blood glucose </b>concentration<br><br>Brain, liver and β cells take up glucose without insulin"
+   }
+  },
+  {
+   "nid": 1791647344895,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div><div>Phosphorylation of<i> <b>glycogen phosphorylase</b></i> causes enzyme {{c1::activation::activation/inactivation}} </div></div>",
+    "Extra": "<div>e.g., due to <u>glucagon</u>; this favors <b>glycogenolysis</b></div><br><div><img src=\"8fd327716f84d568f7181ae0c50d4a9a.jpg\" width=\"715\"></div>"
+   }
+  },
+  {
+   "nid": 1791647345020,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "In the <b>liver</b>, high glucose shifts <b>phosphorylase a</b> to its inactive {{c1::<b>T</b>}} state",
+    "Extra": "This lets the liver stop glycogen breakdown when glucose is plentiful"
+   }
+  },
+  {
+   "nid": 1791647345145,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div><div>Phosphorylation of<i> <b>glycogen synthase</b></i> causes enzyme {{c1::inactivation::activation/inactivation}}</div></div>",
+    "Extra": "<div><div>e.g., due to <u>glucagon</u>; this inhibits <b>glycogenesis</b></div></div><br><div><img src=\"8fd327716f84d568f7181ae0c50d4a9a.jpg\" style=\"display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto\"></div>"
+   }
+  },
+  {
+   "nid": 1791647345743,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "{{c1::<b>Liver</b>}} <b>glycogen</b> maintains <b>blood glucose</b> for the whole body",
+    "Extra": "Muscle glycogen, larger in total, is used only by the muscle itself"
+   }
+  },
+  {
+   "nid": 1791647348245,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div><b>Muscle</b> cannot release <u>glucose</u> into the blood because it lacks {{c1::glucose-6-phosphatase}}</div>",
+    "Extra": "<img src=\"d49bfd1081ec2cb613076a8ee75648dc.jpg\" width=\"800\"><img src=\"efa5f694282cbb6c7645043c363f2f6a.webp\" width=\"581\"><br><br>- Muscle glucose 6-phosphate stays in the muscle for glycolysis"
+   }
+  },
+  {
+   "nid": 1791647348371,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div><div><div>Where in the <u>cell</u> does conversion of <b>glucose-6-phosphate → glucose</b> take place?</div><br><div>{{c1::Endoplasmic reticulum}}</div></div></div>",
+    "Extra": "- Active in glycogenolysis and gluconeogenesis, when glycolysis is inhibited"
+   }
+  },
+  {
+   "nid": 1791647348495,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "Unlike the <b>muscle enzyme</b>, <b>liver glycogen phosphorylase</b> is insensitive to {{c1::<b>AMP</b>}}",
+    "Extra": "Liver phosphorylase is controlled mainly by glucagon and by glucose"
+   }
+  },
+  {
+   "nid": 1791647349446,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<b>Glucagon</b> drives liver glycogen breakdown, whereas <b>muscle glycogen breakdown</b> responds to {{c1::<b>epinephrine</b>}}",
+    "Extra": "Liver glycogen serves the whole body; muscle glycogen serves the muscle"
+   }
+  },
+  {
+   "nid": 1791647349819,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<b>Insulin</b> turns <b>glycogen synthase</b> on by activating {{c1::<b>protein phosphatase 1</b>}}",
+    "Extra": "The same dephosphorylation turns glycogen phosphorylase off<br>Insulin also inactivates GSK3 and PKA"
+   }
+  },
+  {
+   "nid": 1791647350546,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div><div><b><i>Glycogen phosphorylase</i></b> is regulated by <u>positive feedback</u> by {{c1::<b>epinephrine</b>}} via the {{c2::<b>β</b>}}<b> receptor</b> (liver <i>and</i> muscle)</div></div>",
+    "Extra": "<img src=\"efa5f694282cbb6c7645043c363f2f6a.webp\" width=\"581\"><br><br>- Through cAMP and PKA, as in the liver"
+   }
+  },
+  {
+   "nid": 1791647351870,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div>In <u>skeletal muscle</u>, <b>glycogenolysis</b> ultimately produces {{c1::<b>glucose-6-phosphate</b>}}, which is rapidly metabolized during exercise</div>",
+    "Extra": "<b>Muscle</b> <u>lacks</u> glucose-6-phosphatase"
+   }
+  },
+  {
+   "nid": 1791647351996,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div><div><i><b>Glycogen </b><b>phosphorylase</b></i> is regulated via <u>positive feedback</u> by {{c1::AMP}} (muscle)</div></div>",
+    "Extra": "<img src=\"efa5f694282cbb6c7645043c363f2f6a.webp\" width=\"581\"><br><br>- AMP signals low energy during contraction"
+   }
+  },
+  {
+   "nid": 1791647352121,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div><b><i>Glycogen synthase</i></b> is up-regulated by {{c1::<b>insulin</b>}}, {{c2::<b>cortisol</b>}}, and {{c3::<b>glucose-6-phosphate</b>}}</div>",
+    "Extra": "<img src=\"efa5f694282cbb6c7645043c363f2f6a.webp\" width=\"581\"><br><br>- G6P rises when PFK-1 is inhibited, pushing glucose into glycogen"
+   }
+  },
+  {
+   "nid": 1791729316389,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div><b>Insulin</b> decreases <u>blood glucose concentration</u> by promoting synthesis and storage of {{c1::<b>glycogen</b>}} in the {{c2::<b>muscle</b>}} and {{c2::<b>liver</b>}}, while simultaneously inhibiting {{c1::<b>glycogenolysis</b>}} </div>",
+    "Extra": "- Insulin is the hormone of storage<br>- It also stimulates fat and protein synthesis"
+   }
+  },
+  {
+   "nid": 1791729317761,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "Insulin activates <b>PKB</b>, which phosphorylates and inactivates {{c1::<b>GSK-3</b>}}, so <b>glycogen synthase</b> stays dephosphorylated and active",
+    "Extra": "PKB is also called Akt"
+   }
+  },
+  {
+   "nid": 1791731887453,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "In fasting, <b>PKA</b> activates {{c1::<b>phosphorylase kinase</b>}} and inactivates <b>glycogen synthase</b>",
+    "Extra": "Phosphorylase kinase then activates glycogen phosphorylase"
+   }
+  },
+  {
+   "nid": 1792240363843,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div>In the <u>adenylyl cyclase</u> mechanism of cellular signaling, the {{c2::<b>α<sub>s</sub>-GTP</b>}}<b> complex</b> <i>activates</i> <b>adenylyl cyclase</b>, which catalyzes the conversion of {{c1::<b>ATP</b>}} to {{c1::<b>cAMP</b>}} </div>",
+    "Extra": "Intrinsic GTPase activity of the G protein α<sub>s</sub> subunit hydrolyzes GTP to GDP and the α<sub>s</sub> subunit returns to its inactive state<br><br><img src=\"b40c086a57d7a3a3fec6855882a4707d.JPG\">"
+   }
+  },
+  {
+   "nid": 1792240369692,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div><div>Dephosphorylation of<i> <b>glycogen synthase</b></i> causes enzyme {{c1::activation::activation/inactivation}} </div></div>",
+    "Extra": "<div><div>e.g., due to <u>insulin</u>; this favors <b>glycogenesis</b></div></div><br><div><img src=\"8fd327716f84d568f7181ae0c50d4a9a.jpg\" style=\"display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto\"></div>"
+   }
+  },
+  {
+   "nid": 1792240369945,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div><b><i>Glycogen phosphorylase</i></b> is regulated via <u>negative feedback</u> by <b>ATP</b>, <b>insulin</b>, and {{c3::<b>glucose-6-phosphate</b>}}</div>",
+    "Extra": "<img src=\"efa5f694282cbb6c7645043c363f2f6a.webp\" width=\"581\"><br><br>- High energy and high glucose mean no need to break glycogen"
+   }
+  },
+  {
+   "nid": 1792240370195,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div><div>Dephosphorylation of<i> <b>glycogen phosphorylase</b></i> causes enzyme {{c1::inactivation::activation/inactivation}}</div></div>",
+    "Extra": "<div>e.g., due to <u>insulin</u>; this inhibits <b>glycogenolysis</b></div><br><div><img src=\"8fd327716f84d568f7181ae0c50d4a9a.jpg\" width=\"831\"></div>"
+   }
+  },
+  {
+   "nid": 1794590089816,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "Because its many OH groups bond water, <b>glycogen</b> is stored with 3-4 g of water per gram, so the same energy weighs about {{c1::10}} times more than stored as fat",
+    "Extra": "1 g of fat stores as 1 g.<br>The same energy as glycogen takes about 2.25 g of glycogen plus 7 to 9 g of water."
+   }
+  },
+  {
+   "nid": 1794592251009,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\">The <b>bond</b> decides the shape of glucose polymers:<br><br>- β(1→4), straight chains that stack side by side: {{c1::cellulose}}<br>- α(1→4), unbranched, curls into a helix: {{c1::amylose}}</div>",
+    "Extra": "Same monomer, same carbons joined: only the anomeric configuration changes, and with it the shape and the function.<br>Amylopectin and glycogen are also α, with branches.<br><br><img src=\"bq25-s59.png\" style=\"width:100%;max-width:700px;height:auto\">"
+   }
+  },
+  {
+   "nid": 1794592256206,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Glycogen</b> bonds, like amylopectin but more branched:<br><br>- in each linear chain: {{c1::α(1→4)}}<br>- at each branch point, every 8-12 residues: {{c1::α(1→6)}}</div>",
+    "Extra": "Amylopectin branches every 24-30 residues, glycogen every 8-12.<br>The branches make the molecule a compact sphere.<br><br><img src=\"bq25-s87.png\" style=\"width:100%;max-width:700px;height:auto\">"
+   }
+  },
+  {
+   "nid": 1794592657805,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Glucose polymers</b> by bond and branching:<br><br>- α(1→4), unbranched: {{c1::amylose}}<br>- α(1→4) with α(1→6) branches every 24-30 residues: {{c1::amylopectin}}<br>- α(1→4) with α(1→6) branches every 8-12 residues: {{c1::glycogen}}<br>- β(1→4), unbranched: {{c1::cellulose}}</div>",
+    "Extra": "Starch is amylose plus amylopectin, all α, so humans digest it.<br>Only the β bond of cellulose changes the shape: straight chains no human enzyme can cut."
+   }
+  },
+  {
+   "nid": 1794592658048,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "A <b>glycogen</b> molecule has {{c1::one}} reducing end, bound to the protein {{c2::glycogenin}}, and many non-reducing ends",
+    "Extra": "Glycogenin starts the synthesis, so the first glucose (the reducing end) stays attached to it.<br>The molecule grows in up to 12 concentric layers.<br>Each branch adds one more non-reducing end, never a reducing one."
+   }
+  },
+  {
+   "nid": 1794592658905,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "Its many branches give <b>glycogen</b> many {{c1::non-reducing}} ends, where enzymes add or remove glucose at the same time, so glucose is released fast",
+    "Extra": "Amylose, a single chain, has one non-reducing end and releases glucose slowly.<br><br><img src=\"bq25-s89.png\" style=\"width:100%;max-width:700px;height:auto\">"
+   }
+  },
+  {
+   "nid": 1794623083532,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<b>Muscle glycogen</b> breakdown is stimulated by {{c1::Ca2+}}, which also triggers contraction, and by {{c2::adrenaline}}, which rises during exercise",
+    "Extra": "It starts anaerobic because the muscle O2 reserve (myoglobin) is small."
+   }
+  },
+  {
+   "nid": 1794624626453,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Glucose transporters</b> by tissue:<br><br>- red cells and blood-brain barrier, basal uptake: {{c1::GLUT1}}<br>- liver and β cells, low affinity: {{c1::GLUT2}}<br>- neurons, high affinity: {{c1::GLUT3}}<br>- muscle and fat, insulin-dependent: {{c1::GLUT4}}</div>",
+    "Extra": "All four work by facilitated diffusion, down the gradient."
+   }
+  },
+  {
+   "nid": 1794626738471,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<b>Liver glycogen</b> keeps blood glucose up between meals but is not enough beyond about {{c1::8}} hours of fasting, when gluconeogenesis takes over",
+    "Extra": "Its share falls after about 8 h, and it is fully used up in 12 to 18 h.<br>Gluconeogenesis also covers the overnight fast."
+   }
+  },
+  {
+   "nid": 1794626744972,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<b>Liver and kidney</b> release free glucose into the blood because they express {{c1::glucose 6-phosphatase}}, the last step of glycogenolysis and gluconeogenesis",
+    "Extra": "Glucose 6-phosphate cannot cross the plasma membrane, so free glucose leaves by GLUT2.<br>Small-intestine epithelium also has the enzyme, while muscle and brain do not."
+   }
+  },
+  {
+   "nid": 1794626750298,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "Under <b>glucagon</b>, glucose 6-phosphate from liver glycogen is not burned by the hepatocyte, because low fructose 2,6-bisphosphate keeps {{c1::phosphofructokinase-1}} off, so it leaves as glucose",
+    "Extra": "In the heart, adrenaline acting through cAMP raises fructose 2,6-bisphosphate instead, so cardiac muscle burns its own glycogen."
+   }
+  },
+  {
+   "nid": 1794659934150,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "Phosphorylase kinase uses ATP to phosphorylate a {{c1::serine}} of glycogen <b>phosphorylase</b> b, converting it into the more active phosphorylase a",
+    "Extra": "Phosphorylase phosphatase removes the phosphate and returns it to the b form.<br><br><img src=\"bq21-fosforilase.png\" style=\"width:100%;max-width:700px;height:auto\">"
+   }
+  },
+  {
+   "nid": 1794895116214,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Glucose-6-phosphate</b> fates by what the cell needs:<br><br>Storage for later: {{c1::glycogen}}<br>Energy as ATP: {{c1::glycolysis}}<br>NADPH and a sugar for nucleotides: {{c1::pentose phosphate pathway}}</div>",
+    "Extra": "Glucose is trapped as glucose-6-phosphate right after it enters, so this is the branch point.<br>The third route builds and protects instead of yielding energy."
+   }
+  }
+ ]
+}
