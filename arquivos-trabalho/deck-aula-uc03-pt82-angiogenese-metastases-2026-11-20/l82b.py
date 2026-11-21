@@ -1,0 +1,19 @@
+import json
+I=[]
+def it(id_,fonte,ref,bloco,saber,tipo,porque="",arquivo=None,paginas=None,fora=""):
+    d={"id":id_,"fonte":fonte,"ref":ref,"bloco":bloco,"saber":saber,"tipo":tipo,"porque":porque,"fora":fora}
+    if arquivo: d["arquivo"]=arquivo
+    if paginas: d["paginas"]=paginas
+    I.append(d)
+# B2 — o equilibrio de moduladores (laminas 6-12, 25-27; transcricao 16-26, 48-52)
+it("L6","lamina","6","B2","Os moduladores da angiogenese: VEGF, PlGF, angiopoietinas/Tie2, FGF-1/2, PDGF, TGF-alfa/beta, TNF-alfa, COX-2, efrinas, endotelina, NOS, integrinas, VE-caderinas, ativadores de plasminogenio, MMPs e citocinas","T4","a lista mostra que quase todo mediador da inflamacao e do reparo tambem modula vaso")
+it("F3p16","transcricao","Transcrição, p. 16","B2","O VEGF e o mais importante mas nao o unico; os demais moduladores sao os mesmos mediadores ja vistos na inflamacao (PDGF das plaquetas, TGF do macrofago M2, COX-2, endotelina, oxido nitrico, integrinas, ativadores de plasminogenio)","T1","o professor conecta a aula de inflamacao: nao ha maquinaria nova, ha uso da que existe",arquivo="F3",paginas=[16])
+it("L7","lamina","7-9","B2","O equilibrio entre fatores pro e antiangiogenicos; do lado pro, VEGF, FGF e PDGF-B","T4","a angiogenese nao e ligada ou desligada: e um saldo entre dois grupos")
+it("F3p18","transcricao","Transcrição, p. 18","B2","Com predominio antiangiogenico ha menos proliferacao de vaso e mais maturacao; com predominio pro-angiogenico produz-se muito vaso imaturo, fenestrado, permeavel e anastomosado","T1","o mesmo excesso que nutre o tumor e o que deixa o vaso defeituoso, e e dai que vem a metastase",arquivo="F3",paginas=[18])
+it("F3p20","transcricao","Transcrição, p. 20","B2","Os antiangiogenicos endogenos (trombospondina, angiostatina, endostatina, canstatina, tunstatina) sao expressos sobretudo pelo endotelio e por algumas celulas epiteliais, e controlam a proliferacao permitindo a maturacao","T1","o freio e constitutivo: o tumor nao precisa inventar o pro, basta desequilibrar",arquivo="F3",paginas=[20])
+it("F3p26","transcricao","Transcrição, p. 26","B2","Cada inibidor endogeno age num ponto: endostatina induz apoptose da celula endotelial e impede o broto, angiostatina inibe a sintese de proteinas da proliferacao, e trombospondina inibe migracao e adesao do endotelio","T2","sao tres modos diferentes de impedir o mesmo broto, e e isso que a prova cobra como mecanismo",arquivo="F3",paginas=[26])
+it("F3p22","transcricao","Transcrição, p. 22","B2","O VEGF e o primeiro mecanismo angiogenico ativado pela neoplasia e permanece presente em todo o ciclo tumoral: age no endotelio do vaso e estimula o brotamento; depois entram FGF e TGF, porque o tumor que cresce destroi o tecido vizinho e induz fibrose","T1","e o que justifica mirar VEGF na terapia em vez de FGF: ele esta no evento inicial e acompanha tudo",arquivo="F3",paginas=[22])
+it("F3p50","transcricao","Transcrição, p. 50","B2","A hipoxia por si so induz angiogenese: o HIF-1 se acumula, vai ao nucleo e favorece a transcricao de VEGF","T2","e o elo entre o tumor que cresce demais e o sinal que manda fazer vaso",arquivo="F3",paginas=[50])
+it("F3p48","transcricao","Transcrição, p. 48","B2","Nos tumores pequenos prevalece a secrecao de fatores antiangiogenicos; nao se sabe exatamente o que dispara a virada, mas mutacao de p53 ou do proprio gene do VEGF pode aumentar a producao de VEGF","T1","o gatilho angiogenico e um evento da progressao, nao algo presente desde o inicio",arquivo="F3",paginas=[48])
+it("L27","lamina","27","B2","Em varios tumores o numero de vasos se relaciona inversamente com a sobrevida do doente","T1","e o que torna a densidade vascular um marcador prognostico e justifica a terapia antiangiogenica")
+json.dump(I,open("itens-b2.json","w"),ensure_ascii=False,indent=1);print(len(I))

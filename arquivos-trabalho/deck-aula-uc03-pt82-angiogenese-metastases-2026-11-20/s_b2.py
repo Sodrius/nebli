@@ -1,0 +1,48 @@
+ # ──────────────── B2 · o equilíbrio de moduladores (lâminas 6-12, 25-27; transcrição p. 16-26, 48-52) ────────────────
+ au('saldo-pro-anti', 'Angiogenesis is not switched on or off but decided by a <b>balance</b>: with the antiangiogenic side ahead the vessel {{c1::matures}}, and with the pro side ahead many immature vessels are made',
+    'V-pilar', B2, 'o princípio que organiza o bloco', 7, 'lâminas 7 a 9 e transcrição p. 18: o equilíbrio',
+    extra='The tumor does not create the pro side: it <b>tips the balance</b><br>Excess pro gives fenestrated, permeable, anastomosed vessels' + IMG('pt82-leito-anormal.png'),
+    itens=['L7', 'F3p18'],
+    lacuna=L('o acervo lista fatores pró e anti; nenhum card trata a angiogênese como saldo entre os dois')),
+ au('moduladores-conhecidos', 'The modulators of angiogenesis are the <u>same mediators</u> of inflammation and repair: PDGF from platelets, TGF from the M2 macrophage, COX-2, endothelin, nitric oxide and {{c1::integrins}}',
+    'A-aula', B2, 'de onde vêm os moduladores', 6, 'lâmina 6 e transcrição p. 16: a lista e a origem',
+    extra='Nothing here is <b>exclusive</b> to the tumor<br>VEGF is the most important, but far from the only one',
+    itens=['L6', 'F3p16'],
+    lacuna=L('o acervo tem cada mediador na sua via; falta vê-los como um só conjunto que modula vaso')),
+ au('inibidores-endogenos', ORG('<b>Endogenous inhibitors</b>, each at its own point:<br><br>'
+    '<u>Kills the endothelial cell</u>: {{c1::endostatin}}<br>'
+    '<u>Blocks protein synthesis</u>: {{c1::angiostatin}}<br>'
+    '<u>Blocks migration and adhesion</u>: {{c2::thrombospondin}}'),
+    'V-pilar', B2, 'os três modos de frear a angiogênese', 26, 'transcrição p. 26: cada inibidor num ponto diferente',
+    extra='<b>Em português</b><br>endostatin = endostatina<br><br>Three different ways to stop the <b>same sprout</b>, which is what makes the group worth knowing',
+    itens=['F3p26', 'F3p20'],
+    lacuna=L('o AnKing cita os inibidores como nomes; nenhum card separa o ponto de ação de cada um')),
+ au('vegf-evento-inicial', 'The <b>VEGF</b> is the <u>first</u> angiogenic mechanism the neoplasm turns on and stays present through the whole tumor cycle, which is why therapy aims at it and not at {{c1::FGF}}',
+    'V-pilar', B2, 'por que o VEGF é o alvo e não os outros', 23, 'transcrição p. 22 e p. 28: o evento inicial',
+    extra='FGF and TGF come later, when the growing tumor <b>destroys</b> the neighbouring tissue and induces fibrosis<br>Hitting the first step reaches every stage' + IMG('pt82-vegf-inicial.png'),
+    itens=['F3p22', 'F3p28'],
+    lacuna=L('o acervo tem VEGF como fator; falta a razão temporal que o torna o alvo escolhido')),
+ au('hif-hipoxia', 'Hypoxia alone induces angiogenesis: the <b>HIF-1</b> accumulates, goes to the nucleus and drives the transcription of {{c1::VEGF}}',
+    'A-aula', B2, 'o elo entre crescer demais e mandar fazer vaso', 25, 'transcrição p. 50: o mecanismo da hipóxia',
+    extra='The mass that outgrows its supply <b>signals for more supply</b><br>The same HIF also shifts the cell to a non-oxidative metabolism',
+    itens=['F3p50'],
+    lacuna=L('o AnKing tem HIF-1α na doença de von Hippel-Lindau; falta o uso dele no gatilho angiogênico comum')),
+ au('gatilho-angiogenico', 'In <u>small</u> tumors the antiangiogenic secretion prevails, and the switch that raises VEGF may come from a mutation in {{c1::p53}} or in the VEGF gene itself',
+    'A-aula', B2, 'quando e como a virada acontece', 26, 'transcrição p. 48: o gatilho e o que se sabe dele',
+    extra='The angiogenic switch is an event <b>of progression</b>, not something present from the start<br>What exactly triggers it is still unknown',
+    itens=['F3p48', 'F65rob'],
+    lacuna=L('nenhum card do acervo trata o switch angiogênico nem liga p53 ao VEGF')),
+ au('etapas-angiogenese', ORG('<b>Angiogenesis</b>, step by step:<br><br>'
+    '<u>Widens the vessel</u>: {{c1::vasodilation}}<br>'
+    '<u>Lets the sprout out</u>: {{c1::pericyte}} detachment<br>'
+    '<u>Moves and multiplies</u>: {{c2::endothelial}} cells<br>'
+    '<u>Closes the process</u>: {{c2::suppression}}'),
+    'A-aula', B2, 'a sequência que transforma fazer vaso num processo', 6, 'apostila guia de Patologia, aula 18: as etapas nomeadas',
+    extra='Nitric oxide widens and VEGF raises permeability<br>The last step is <b>suppression</b> of proliferation, which is the maturation',
+    itens=['F29p69'],
+    lacuna=L('o acervo não traz a sequência das etapas; sem ela a angiogênese vira um evento só')),
+ au('vasos-e-sobrevida', 'In several tumors the <u>number of vessels</u> runs <b>inversely</b> with the patient survival, which is what turns vessel density into a target worth {{c1::blocking}}',
+    'A-aula', B2, 'a consequência clínica do bloco', 27, 'lâmina 27 e transcrição p. 52: a correlação inversa',
+    extra='More angiogenesis means more growth, so less survival<br>It is the argument that justified the <b>antiangiogenic</b> trials',
+    itens=['L27'],
+    lacuna=L('nenhum card do acervo liga densidade vascular a sobrevida')),

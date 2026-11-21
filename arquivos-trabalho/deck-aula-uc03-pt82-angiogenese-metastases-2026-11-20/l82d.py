@@ -1,0 +1,20 @@
+import json
+I=[]
+def it(id_,fonte,ref,bloco,saber,tipo,porque="",arquivo=None,paginas=None,fora=""):
+    d={"id":id_,"fonte":fonte,"ref":ref,"bloco":bloco,"saber":saber,"tipo":tipo,"porque":porque,"fora":fora}
+    if arquivo: d["arquivo"]=arquivo
+    if paginas: d["paginas"]=paginas
+    I.append(d)
+# B5 — invasao local (laminas 28-35; transcricao 54-72)
+it("L28","lamina","28","B5","Invasao local: rompe a capsula, nos malignos tem relacao com a velocidade de crescimento, tem importancia clinica na ressecabilidade e e criterio de malignidade","T1","a invasao e o que define maligno e o que decide se a cirurgia cura")
+it("F3p54","transcricao","Transcrição, p. 54","B5","O que empurra a invasao e a falta de espaco: o tumor cresce, comprime e precisa invadir; uma neoplasia que nao invadiu tem excisao cirurgica curativa com sobrevida total","T1","da o porque da invasao e a consequencia clinica no mesmo raciocinio",arquivo="F3",paginas=[54])
+it("F3p56","transcricao","Transcrição, p. 56","B5","A diferenca entre invasao e metastase e que a metastase e um implante descontinuo; invadir o tecido local ja e maligno, e dali a celula pode invadir um vaso e se disseminar","T1","separa os dois conceitos que a prova costuma confundir",arquivo="F3",paginas=[56])
+it("L32","lamina","32","B5","As quatro etapas da invasao: as celulas se soltam umas das outras, aderem aos componentes da matriz extracelular, degradam a matriz e migram","T4","e a espinha do bloco, e cada etapa tem a sua molecula")
+it("L33","lamina","33","B5","O complexo E-caderina-catenina e critico para a adesividade e a arquitetura do epitelio, e sua perda esta envolvida em dediferenciacao, invasao, metastase e sobrevida reduzida","T2","e a molecula da primeira etapa, e explica por que invadir e perder diferenciacao andam juntos")
+it("F3p67","transcricao","Transcrição, p. 67","B5","Perder E-caderina da capacidade de invasao mas tambem faz perder diferenciacao, porque e a juncao intercelular que separa a membrana apical da basolateral e mantem a polaridade da celula epitelial","T1","e o mecanismo que liga os dois efeitos: sem juncao nao ha polaridade, e sem polaridade nao ha funcao diferenciada",arquivo="F3",paginas=[67])
+it("F3p63","transcricao","Transcrição, p. 63","B5","No epitelio normal a membrana basal e continua, sem falhas; para atravessa-la a celula precisa produzir metaloproteinase. As duas mutacoes necessarias para invadir sao uma que diminua a molecula de adesao e outra que aumente a metaloproteinase","T1","e a resposta direta a pergunta de prova sobre que alteracoes dao capacidade de invasao",arquivo="F3",paginas=[63])
+it("L34","lamina","34","B5","As celulas tumorais secretam proteases que degradam colageno e proteoglicanos da matriz e podem induzir celulas estromais a secretar mais MMP-2 (colagenase IV) e catepsina D; os niveis de protease se correlacionam com prognostico e invasao, o que motivou drogas anti-metaloproteinase","T2","nomeia as enzimas e liga a dosagem ao prognostico")
+it("F3p65","transcricao","Transcrição, p. 65","B5","A migracao usa o mesmo mecanismo da celula inflamatoria, ligando e desligando moleculas de adesao em componentes da matriz e emitindo pseudopodes, mas a celula neoplasica destroi a matriz com metaloproteinase, elastase e colagenase para abrir espaco","T1","mostra que a novidade nao e o movimento, e a destruicao que o acompanha",arquivo="F3",paginas=[65])
+it("L35","lamina","35","B5","A migracao depende de ligacao com glicoproteinas da matriz e da expressao de moleculas de adesao","T2","e a terceira etapa, e a molecula de adesao aqui serve para avancar, nao para ficar parada")
+it("F25p598","livro","Mega-resumo UC03, p. 598","B5","Na locomocao a celula liga-se a matriz na extremidade de avanco, solta-se na extremidade final e contrai o citoesqueleto de actina; produtos de clivagem da matriz (colageno, laminina) e fatores de crescimento como IGF-I e II sao quimiotaticos para a celula tumoral","T2","detalha o passo a passo que a lamina so nomeia",arquivo="F25",paginas=[598])
+json.dump(I,open("itens-b5.json","w"),ensure_ascii=False,indent=1);print(len(I))
