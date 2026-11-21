@@ -6,7 +6,7 @@ _sys.path.insert(0, str(HERE.parents[1]))
 from nebli.spec_lib import ak, au, sh, kh, ORG, finalizar, acervo, _call
 
 PIPELINE_VERSAO = 20
-REESCRITA_MOTIVOS = {"ak1554573463064": {"Text": "a segunda lacuna (mais de 3 palavras) virou texto visível, pela regra de forma; o conteúdo é o mesmo"}, "ak1719432902825": {"Text": "formatação tirada de dentro da lacuna (regra de forma); conteúdo igual"}, "ak1467682236755": {"Text": "formatação tirada de dentro das lacunas (regra de forma); conteúdo igual"}}
+REESCRITA_MOTIVOS = {"rp-basal-tronco": {"Extra": "figura de 3413 px com tabela ilegível e créditos dentro retirada (regra de imagem; revisão profunda 21/11)"}, "rp-linfoblasto-b": {"Text": "sublinhado tirado de dentro da lacuna (regra de forma; revisão profunda 21/11)", "Extra": "crédito da Wikimedia retirado da figura (regra de imagem; revisão profunda 21/11)"}, "rp-linfoblasto-t": {"Text": "sublinhado tirado de dentro da lacuna (regra de forma; revisão profunda 21/11)", "Extra": "mesma figura do linfoblasto B, com crédito; fica num card só (MEMORY §5; revisão profunda 21/11)"}, "ak1554573463064": {"Text": "a segunda lacuna (mais de 3 palavras) virou texto visível, pela regra de forma; o conteúdo é o mesmo"}, "ak1719432902825": {"Text": "formatação tirada de dentro da lacuna (regra de forma); conteúdo igual"}, "ak1467682236755": {"Text": "formatação tirada de dentro das lacunas (regra de forma); conteúdo igual"}}
 _MOT_AK = "formatação tirada de dentro da lacuna ou crédito de figura retirado (regras de forma e de imagem); conteúdo igual"
 SECOES_MOTIVO = ""
 SECOES_DA_AULA = []
@@ -85,7 +85,7 @@ CARDS = [
  au("tronco-org", ORG("<b>Stem cells</b> by what they can generate:<br><br>The embryo and also its annexes: {{c1::totipotent}}<br>Cells of all three germ layers, but no annexes: {{c1::pluripotent}}<br>A few cell types of a single tissue: {{c1::multipotent}}"),
     "V-pilar", "B2", "tipos de célula-tronco", 12, "lâminas 12 a 15, resumo P1 e P1 2022", organizador=True,
     extra="Embryonic stem cells are pluripotent, while adult, or tissue, stem cells are multipotent.",
-    itens=["L12", "L13", "L14", "L15", "F3p9", "F4p3"], lacuna=LAC('"totipotent pluripotent multipotent stem cells"')),
+    itens=["RP1", "L12", "L13", "L14", "L15", "F3p9", "F4p3"], lacuna=LAC('"totipotent pluripotent multipotent stem cells"')),
  S(1793984244203, "verde", "B2", "totipotente", 13, "V-pilar: totipotente gera até a placenta (UC03 Patologia 65)", ["L13", "F4p3"]),
  S(1793984244646, "verde", "B2", "pluripotente", 14, "V-pilar: pluripotente gera tudo menos a placenta (UC03 Patologia 65)", ["L14"]),
  S(1793984245050, "verde", "B2", "multipotente", 15, "V-pilar: multipotente gera tipos de uma linhagem (UC03 Patologia 65)", ["L15"]),
@@ -201,6 +201,50 @@ CARDS = [
     itens=["L56", "F3p9"], lacuna=LAC('"induced pluripotent stem cells no embryos"')),
  S(1791631347767, "verde", "B5", "iPS por quatro fatores", 56, "V-pilar: fibroblastos reprogramados por quatro fatores (UC03 Biologia Molecular 52)", ["L56"]),
  S(1791631347892, "azul", "B5", "c-Myc é oncogene", 56, "A-aula: risco do c-Myc na reprogramação (UC03 Biologia Molecular 52)", ["L56"]),
+ # 21/11 — revisão profunda (F-20261120-CLAUDE-11): faltas da auditoria, AnKing primeiro
+ ak('rp-morfogenos', 1713812625477, 'A-aula', 'B5', 'morfógenos dependem da concentração', 5, 'lâmina 5 (revisão profunda 21/11)', itens=['L5'], origin='AnKing-MCAT'),
+ sh(1794544529925, 'azul', 'B5', 'neurônios dependem de fatores do alvo', 5, 'NEBLI Biologia Celular 40 (revisão profunda 21/11)', itens=['L5']),
+ sh(1794545462789, 'azul', 'B5', 'apoptose entre os dígitos', 6, 'NEBLI Biologia Celular 41 (revisão profunda 21/11)', itens=['L6']),
+ sh(1795108227578, 'azul', 'B5', 'derivados dos folhetos (aula 26)', 7, 'NEBLI Embriologia 26 (revisão profunda 21/11)', itens=['L7']),
+ sh(1795107431381, 'azul', 'B5', 'massa celular interna × trofectoderma', 14, 'NEBLI Embriologia 24 (revisão profunda 21/11)', itens=['L14']),
+ sh(1793875226975, 'azul', 'B5', 'célula-tronco somática só do próprio tecido', 15, 'NEBLI Patologia 65 (revisão profunda 21/11)', itens=['L15']),
+ au('rp-gurdon', '{{c1::Gurdon}} put the nucleus of a <b>differentiated</b> frog cell into an enucleated egg and got a <u>whole animal</u>, so differentiation does not lose genes',
+    'R-detalhe', 'B5', 'transferência nuclear de Gurdon', 20, 'Alberts p. 1252-1253; apostila p. 25 (revisão profunda 21/11)',
+    extra='Cell types differ in which genes they express, not in which genes they have', itens=['L20'], lacuna=LAC('"revisão profunda 21/11: AnKing, Referências Externas e NEBLI vivo sem card desta relação"')),
+ au('rp-genetica-epigenetica', 'A gene silenced <b>epigenetically</b>, by a <u>chromatin change</u>, stays off in the daughter cells but, unlike a mutation, can be reset when the body makes {{c1::germ cells}}',
+    'A-aula', 'B5', 'herança genética × epigenética', 23, 'lâmina 23; Alberts p. 412; P1 2022 Q1d (revisão profunda 21/11)',
+    extra='<b>Em português</b><br>germ cells = células germinativas<br><br>The mark sits on chromatin, not on the DNA sequence, so it can be erased', itens=['L23', 'RP2', 'RP4'], lacuna=LAC('"revisão profunda 21/11: AnKing, Referências Externas e NEBLI vivo sem card desta relação"')),
+ sh(1794629475841, 'azul', 'B5', 'príon replica só a proteína', 24, 'NEBLI Bioquímica 09 (revisão profunda 21/11)', itens=['L24']),
+ au('rp-feedback-memoria', 'The form of <b>cell memory</b> found in <u>all species</u>, and probably the most common, is {{c1::positive feedback}}',
+    'A-aula', 'B5', 'retroalimentação positiva e memória', 25, 'lâmina 25; Alberts p. 401-402; Liao p. 27 (revisão profunda 21/11)',
+    extra='<b>Em português</b><br>positive feedback = retroalimentação positiva<br><br>A brief signal switches on a transcription regulator that activates its own gene<br>Each division gives it to both daughters, so the pattern outlasts the signal', itens=['L25', 'RP2', 'RP4'], lacuna=LAC('"revisão profunda 21/11: AnKing, Referências Externas e NEBLI vivo sem card desta relação"')),
+ sh(1792082183634, 'azul', 'B5', 'leitor e escritor de marcas nas histonas', 27, 'NEBLI Biologia Molecular 52 (revisão profunda 21/11)', itens=['L27']),
+ sh(1791631345616, 'azul', 'B5', 'heterocromatina constitutiva', 27, 'NEBLI Biologia Molecular 52 (revisão profunda 21/11)', itens=['L27']),
+ sh(1791630178145, 'azul', 'B5', 'X inativado pelo Xist', 28, 'NEBLI Biologia Molecular 54 (revisão profunda 21/11)', itens=['L28']),
+ sh(1791630178270, 'azul', 'B5', 'Xist cobre o próprio cromossomo', 28, 'NEBLI Biologia Molecular 54 (revisão profunda 21/11)', itens=['L28']),
+ au('rp-assim-divisional', ORG('<b>Asymmetry</b> between stem-cell daughters:<br><br><u>Born different</u>: {{c1::divisional}}<br><u>Born alike</u>: {{c1::environmental}}'),
+    'A-aula', 'B5', 'assimetria ambiental × divisional', 38, 'lâminas 38 e 40; Alberts p. 1222; P1 2022 Q1e (revisão profunda 21/11)',
+    extra='<b>Em português</b><br>divisional asymmetry = assimetria divisional<br>environmental asymmetry = assimetria ambiental<br><br>Divisional: the mother polarizes a determinant and passes it to one daughter<br>Environmental: the niche signals decide which daughter stays a stem cell', itens=['L39', 'RP3', 'RP4'], lacuna=LAC('"revisão profunda 21/11: AnKing, Referências Externas e NEBLI vivo sem card desta relação"')),
+ sh(1790980910905, 'azul', 'B5', 'criptas: células-tronco do intestino', 44, 'NEBLI (revisão profunda 21/11)', itens=['L45']),
+ sh(1790980913229, 'azul', 'B5', 'Paneth protege as células-tronco', 44, 'NEBLI (revisão profunda 21/11)', itens=['L45']),
+ sh(1790980916280, 'azul', 'B5', 'nicho da cripta no cólon', 44, 'NEBLI (revisão profunda 21/11)', itens=['L45']),
+ ak('rp-basal-tronco', 1488502261762, 'A-aula', 'B5', 'camada basal da epiderme é a de células-tronco', 46, 'lâmina 46; Liao p. 32 (revisão profunda 21/11)', itens=['L46'], fields_override={'Extra': ''}),
+ sh(1794896560786, 'azul', 'B5', 'células basais dividem e sobem', 46, 'NEBLI Histologia 01 (revisão profunda 21/11)', itens=['L46']),
+ sh(1794534568633, 'azul', 'B5', 'bloqueio da replicação atinge as células que se dividem', 46, 'NEBLI Biologia Molecular 21; Questões I Q13 (revisão profunda 21/11)', itens=['RP4']),
+ sh(1793875230950, 'azul', 'B5', 'hipóxia e VEGF fazem brotar capilares', 47, 'NEBLI Patologia 65 (revisão profunda 21/11)', itens=['L47']),
+ sh(1795123623392, 'azul', 'B5', 'nicho osteoblástico × vascular', 49, 'NEBLI Histologia 04 (revisão profunda 21/11)', itens=['L49', 'RP4']),
+ sh(1795123626638, 'azul', 'B5', 'mieloide → eritroblasto', 49, 'NEBLI Histologia 04 (revisão profunda 21/11)', itens=['L49']),
+ sh(1795123626893, 'azul', 'B5', 'mieloide → mieloblasto', 49, 'NEBLI Histologia 04 (revisão profunda 21/11)', itens=['L49']),
+ sh(1795123627144, 'azul', 'B5', 'mieloide → monoblasto', 49, 'NEBLI Histologia 04 (revisão profunda 21/11)', itens=['L49']),
+ sh(1795123627393, 'azul', 'B5', 'mieloide → megacarioblasto', 49, 'NEBLI Histologia 04 (revisão profunda 21/11)', itens=['L49']),
+ ak('rp-linfoblasto-b', 1480563864179, 'R-detalhe', 'B5', 'linfoblasto B', 49, 'lâmina 49 (revisão profunda 21/11)', itens=['L49'], fields_override={'Text': '<b>Lymphoid stem cells</b> may differentiate into {{c1::B lymphoblasts}}, which mature into <b>naive B cells</b> and then <b>plasma cells</b>', 'Extra': '<img src="3cc3628727cfe2c485b0540e5caf20c4.jpg" style="width:100%;max-width:700px;height:auto">'}),
+ ak('rp-linfoblasto-t', 1480563868792, 'R-detalhe', 'B5', 'linfoblasto T', 49, 'lâmina 49 (revisão profunda 21/11)', itens=['L49'], fields_override={'Text': '<b>Lymphoid stem cells</b> may differentiate into {{c1::T lymphoblasts}}, which mature into <b>naive T cells</b> and then <b>CD4<sup>+</sup></b> / <b>CD8<sup>+</sup> T cells</b>', 'Extra': ''}),
+ au('rp-blastema', "In a newt's amputated limb, muscle fibres dedifferentiate and form a {{c1::blastema}}, yet their daughters rebuild <b>only muscle</b>",
+    'R-detalhe', 'B5', 'blastema e regeneração', 51, 'lâmina 51; Alberts p. 1249 (revisão profunda 21/11)',
+    extra='<b>Em português</b><br>blastema = blastema (broto de regeneração)<br>dedifferentiate = desdiferenciar<br><br>Cells keep their origin, so regeneration does not make them pluripotent', itens=['L51'], lacuna=LAC('"revisão profunda 21/11: AnKing, Referências Externas e NEBLI vivo sem card desta relação"')),
+ au('rp-ips-fatores', ORG('<b>Yamanaka factors</b> besides Oct4:<br><br><u>Master regulators</u>: {{c1::Sox2}} and {{c1::Klf4}}<br><u>Oncogene</u>: {{c1::c-Myc}}'),
+    'A-aula', 'B5', 'fatores de Yamanaka', 56, 'lâmina 56; Alberts p. 1254 (revisão profunda 21/11)',
+    extra='<b>Em português</b><br>iPS (induced pluripotent stem) cells = células-tronco de pluripotência induzida<br>Oct4 = octamer-binding transcription factor 4<br>Sox2 = SRY-box 2<br>Klf4 = Krüppel-like factor 4<br>c-Myc = cellular myelocytomatosis oncogene<br><br>Oct4, Sox2 and Klf4 alone can reprogram a fibroblast, so c-Myc is not essential', itens=['L56', 'RP3'], lacuna=LAC('"revisão profunda 21/11: AnKing, Referências Externas e NEBLI vivo sem card desta relação"')),
 ]
 
 BOLD = {}
@@ -221,6 +265,10 @@ for c in CARDS:
         if _v:
             c["extra"] = _v
 
+for _k, (_f, _v) in _json.loads((HERE / "etapas" / "correcoes-revisor.json").read_text()).items():  # correções da revisão profunda, texto pronto
+    _c = next(c for c in CARDS if c["key"] == _k)
+    _c["text"], _c["extra"] = _f, _v
+
 _VERDES = []
 for _c in CARDS:
     if _c.get("cod", "").startswith("V-p"):
@@ -239,7 +287,7 @@ for c in CARDS:
         c["busca"] = BUSCA + "Para este card: " + c.get("lacuna", "")
 
 VERSO = {}
-DUPLICACAO = {"tronco-org": "ganho: as três cópias da Patologia 65 cobram cada tipo isolado; este os compara pelo que geram, como a P1 cobra", "hematopoese-exemplo": "ganho: a cópia da aula 04 cobra as linhagens; este dá a célula hematopoética como exemplo de célula-tronco adulta"}
+DUPLICACAO = {"rp-feedback-memoria": "ganho: a retroalimentação positiva é a forma de memória presente em todas as espécies e provavelmente a mais comum (Alberts p. 402); mecanismos-org a lista entre os mecanismos", "rp-ips-fatores": "ganho: os quatro nomes de Yamanaka, que só estavam no verso; as cópias da Biologia Molecular 52 cobram o fato e o risco do c-Myc", "tronco-org": "ganho: as três cópias da Patologia 65 cobram cada tipo isolado; este os compara pelo que geram, como a P1 cobra", "hematopoese-exemplo": "ganho: a cópia da aula 04 cobra as linhagens; este dá a célula hematopoética como exemplo de célula-tronco adulta"}
 DUPLICACAO.pop("pseudounipolar_", None)
 for _k, _v in DUPLICACAO.items():
     next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v

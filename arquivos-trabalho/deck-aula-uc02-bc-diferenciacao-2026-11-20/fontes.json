@@ -272,8 +272,8 @@
    "local": ".cache/fontes/UC02/be87e75032dd-Liao - Histologia.pdf",
    "texto": ".cache/fontes/UC02/be87e75032dd-Liao - Histologia.txt",
    "paginas": 188,
-   "estado": "descartado",
-   "motivo": "Liao: o texto é de histologia e não trata de células-tronco nem de epigenética",
+   "estado": "lido",
+   "motivo": "Liao: o texto é de histologia e não trata de células-tronco nem de epigenética | reaberto na revisão profunda de 21/11: Liao p. 20-34 é o resumo desta aula",
    "caracteres": 112017
   },
   {
@@ -388,8 +388,8 @@
    "local": ".cache/fontes/UC02/5192b52d0fb8-Questões de Histologia I.pdf",
    "texto": ".cache/fontes/UC02/5192b52d0fb8-Questões de Histologia I.txt",
    "paginas": 4,
-   "estado": "descartado",
-   "motivo": "lista de questões de histologia: nenhuma página de diferenciação celular no texto extraído",
+   "estado": "lido",
+   "motivo": "lista de questões de histologia: nenhuma página de diferenciação celular no texto extraído | reaberto na revisão profunda de 21/11: é a lista de exercícios desta aula, com gabarito",
    "caracteres": 10379
   },
   {
@@ -539,7 +539,7 @@
    "texto": null,
    "paginas": 0,
    "estado": "descartado",
-   "motivo": "Kierszenbaum: livro grande sem texto extraído; fora do tema da aula"
+   "motivo": "Kierszenbaum tem camada de texto; o revisor leu PDF p. 110-111 (propriedades da célula-tronco, teratoma, telomerase) em 21/11; extração automática pendente"
   },
   {
    "id": "F40",
@@ -551,7 +551,7 @@
    "texto": null,
    "paginas": 0,
    "estado": "descartado",
-   "motivo": "Ross: livro grande sem texto extraído; fora do tema da aula"
+   "motivo": "Ross tem camada de texto; o revisor leu PDF p. 188-190 (derivados dos folhetos) em 21/11; extração automática pendente"
   }
  ],
  "busca_uc": {

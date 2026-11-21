@@ -1,308 +1,368 @@
 {
- "revisor": {
-  "papel": "independente",
-  "execucao": "conferente-formatacao-final-uc02-bc02-2026-11-20T06:43:55-03:00-recorrecao"
- },
- "cards": {
-  "virchow": {
-   "nid": 1795151218628,
-   "sha256": "fee9714a308cc40e7c8c3c63d623759ce20ac431549b1a9d8b81a4736a87bd0a",
-   "cards": [
-    1795151218628
-   ],
-   "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Lacuna de 1 palavra 'preexisting', resposta unica (omnis cellula e cellula), nao repetida na frente; negrito 'cell' no contexto; verso de 1 linha sobre linhagens, sem hifen, ponto e virgula ou travessao; HTML limpo."
+  "revisor": {
+    "papel": "independente",
+    "execucao": "conferente-formatacao-bc02-2026-11-21T06:44:24-03:00"
   },
-  "diferenciacao-def": {
-   "nid": 1795151218880,
-   "sha256": "8fe7319b5e1076509c8703f9267900c971001b8a076a035df5fb66e28b88e693",
-   "cards": [
-    1795151218880
-   ],
-   "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Lacuna 'proteins' (1 palavra) com resposta unica; negrito so em 'efficiency', fora da lacuna; verso de 1 linha com exemplo actina/miosina; sem espaco duplo nem tag aberta."
-  },
-  "sinais-org": {
-   "nid": 1795151219130,
-   "sha256": "ed555010b25cb26cba36baf52421676850efe0e253badead1288e25556314ccb",
-   "cards": [
-    1795151219130
-   ],
-   "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Organizador com 3 lacunas c1 (mitogens, growth factors, survival factors), cada linha com criterio visivel (dividir, aumentar, escapar da apoptose); div fechada, negrito 'Extracellular signals' (2 palavras); verso de 2 linhas sem pontuacao proibida."
-  },
-  "homeostase": {
-   "nid": 1795151219382,
-   "sha256": "df3ea62b1c587fd86419f22ae122f70d56449eca79692e69b1d09318bf36c0c0",
-   "cards": [
-    1795151219382
-   ],
-   "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Lacuna 'division' unica, raiz nao aparece no resto da frente; negrito 'death' no contexto; verso de 1 linha ligando a diferenciacao; HTML correto."
-  },
-  "gastrula": {
-   "nid": 1795151219630,
-   "sha256": "68272168e4615916ea0ed07d19615d4d216c909d884dccf797d1d8db49d97e0e",
-   "cards": [
-    1795151219631
-   ],
-   "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Lacuna 'gastrula' (1 palavra), nao repetida; negrito 'germ layers' (2 palavras) fora da lacuna; verso de 1 linha sobre potencial limitado de cada folheto; cards [1795151219631] copiado da entrada."
-  },
-  "potencia-inversa": {
-   "nid": 1795151219880,
-   "sha256": "c314a4b3a30ee7fbb7e9cc2c705833dca5c54e6c1e23ec19ac8ac565978921b4",
-   "cards": [
-    1795151219880
-   ],
-   "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Lacuna 'falls' com resposta direcional unica (potencia cai quando especializacao sobe); negrito 'potency' com definicao em aposto; verso de 1 linha zigoto vs neuronio; sem problema de HTML."
-  },
-  "celula-tronco": {
-   "nid": 1795151220132,
-   "sha256": "038adb3b94171d35218b67f025a8df8abaecbca10498d010c51052cfd75e601a",
-   "cards": [
-    1795151220132
-   ],
-   "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Lacuna 'self-renewal' (1 termo), 'self' e 'renew' nao aparecem no resto da frente; negrito 'differentiate' fora da lacuna; verso de 1 linha (aleatorio vs necessidades do corpo), sem pontuacao proibida."
-  },
-  "estocastico": {
-   "nid": 1795151220379,
-   "sha256": "4b75ed2c063fcca30164526a4923caa0d0d4de45f7cb0a02203d111e00a8c544",
-   "cards": [
-    1795151220379
-   ],
-   "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Lacuna 'random' unica; negrito 'needs of the body' (4 palavras, no limite); verso de 1 linha nomeando modelos estocastico e indutivo, que nao vaza a resposta na frente."
-  },
-  "tronco-org": {
-   "nid": 1795151220701,
-   "sha256": "22dc5044abea39e847d4b6c58e51dc31c9ccb46f95fa253a3618b907a0880d87",
-   "cards": [
-    1795151220701
-   ],
-   "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Organizador com 3 lacunas c1 (totipotent, pluripotent, multipotent), criterio por linha (embriao+anexos, tres folhetos sem anexos, poucos tipos de um tecido); negrito 'Stem cells'; div fechada; verso de 1 linha."
-  },
-  "expressao-genica": {
-   "nid": 1795151220954,
-   "sha256": "8659e19e02a401f20419d88d9fc3a809fa58e9a36fc6a7ce569d0b33f904eb39",
-   "cards": [
-    1795151220954
-   ],
-   "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Lacuna 'expression' (1 palavra) unica; negrito 'DNA' com sigla expandida; verso de 1 linha sobre proteinas reguladoras; HTML limpo."
-  },
-  "memoria-celular": {
-   "nid": 1795151221205,
-   "sha256": "c0646608a341cb7e8bdd0e7a5dd714643fd0d0f621d499629a9018a9295ba166",
-   "cards": [
-    1795151221205
-   ],
-   "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Lacuna 'memory' unica, nao aparece no resto da frente; negrito 'DNA' com expansao; verso de 2 linhas (celula hepatica, heranca epigenetica) sem hifen, ponto e virgula ou travessao."
-  },
-  "mecanismos-cis": {
-   "nid": 1795151221454,
-   "sha256": "953a3a493b6874683ff8900004c910856006acc696bd9cf4873727381b13cf86",
-   "cards": [
-    1795151221454
-   ],
-   "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Organizador com 2 lacunas c1 (methylation, histone modification), criterio por linha (marcas em citosinas, etiquetas nas proteinas do cromossomo); negrito 'Epigenetic mechanisms'; div fechada; verso 1 linha."
-  },
-  "mecanismos-org": {
-   "nid": 1795151221707,
-   "sha256": "1b6635dd582481e8ab6fa430440e0766ed0d27ba747e35b83999797b78c91566",
-   "cards": [
-    1795151221707
-   ],
-   "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Organizador com 2 lacunas c1 (positive feedback, protein conformation), criterio visivel por linha (regulador que se autoativa, molecula mal dobrada como prions); negrito 2 palavras; verso de 1 linha; HTML ok."
-  },
-  "eucromatina": {
-   "nid": 1795151221954,
-   "sha256": "4f5cac3fb5a2932c846c0dd108082520e099bb3282b7335e967c5ec465c947c0",
-   "cards": [
-    1795151221954
-   ],
-   "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Lacuna 'euchromatin' (1 palavra), raiz 'chromatin' nao aparece na frente; negrito 'protein'; verso de 1 linha contrastando heterocromatina; sem espaco duplo nem tag aberta."
-  },
-  "x-mosaico": {
-   "nid": 1795151222205,
-   "sha256": "fc846df736192ba4b86e1f89204cf29626b718c17e34b5b4369c30629a9d6568",
-   "cards": [
-    1795151222205
-   ],
-   "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Lacuna 'mosaic' unica; negrito 'female embryo' (2 palavras); verso de 2 linhas (duas populacoes, drumstick em neutrofilos). Observacao nao bloqueante: o aposto '(X, a sex chromosome)' na frente e redundante e pode ser enxugado."
-  },
-  "ambiente": {
-   "nid": 1795151223231,
-   "sha256": "319f2de3360a0c83f393f9ceb6cbb4716f27d7da855c034d46ae3d0fd0650c65",
-   "cards": [
-    1795151223231
-   ],
-   "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Lacuna 'famine' (1 palavra), resposta unica; negrito 'environment' no contexto; verso de 1 linha sobre marca hereditaria sem mudar a sequencia; HTML limpo."
-  },
-  "nicho": {
-   "nid": 1795151223832,
-   "sha256": "d5fd9030a1ca26ea986847e6fe8d5df30dc2c64717a41dfaf30ffff0d1d5f693",
-   "cards": [
-    1795151223832
-   ],
-   "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Lacuna 'niche' unica, descrita como microambiente local sem repetir o termo; negrito 'signals and contacts' (3 palavras); verso de 1 linha; sem pontuacao proibida."
-  },
-  "assimetrica": {
-   "nid": 1795151224081,
-   "sha256": "91b8dec71fb68563a4d992a25705b94b5f4a00365866585206fec92e3a24b24c",
-   "cards": [
-    1795151224082
-   ],
-   "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Lacuna 'contact' (1 palavra); negrito 'asymmetric division' (2 palavras) no fim, fora da lacuna; verso de 1 linha (assimetria vem do ambiente); cards [1795151224082] copiado da entrada."
-  },
-  "fita-imortal": {
-   "nid": 1795151224331,
-   "sha256": "c735f18a923aa16d209a406b2acc01744e724b0e3b430d6fcf2f9cd4d7143107",
-   "cards": [
-    1795151224331
-   ],
-   "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Lacuna 'immortal strand' (2 palavras), nenhuma das duas na frente; negrito 'template'; sigla DNA expandida; verso de 1 linha sobre protecao contra erros de replicacao."
-  },
-  "combinacoes": {
-   "nid": 1795151224652,
-   "sha256": "53b165aed07de6eb7d7c28a41c74df9249508097f565a88d5768eb8b153aedd3",
-   "cards": [
-    1795151224652
-   ],
-   "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Lacuna 'eight' (1 palavra) com resposta numerica unica (2^3); negrito 'transcriptional regulator' (2 palavras); verso de 1 linha sobre logica combinatoria; HTML ok."
-  },
-  "nicho-vascular": {
-   "nid": 1795151224905,
-   "sha256": "01aaac2038dc85a5ee003cc036e222b109b7b6fc9838744920cae6951d9aa3b4",
-   "cards": [
-    1795151224905
-   ],
-   "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Lacuna 'vascular' (1 palavra); negrito 'quiescent' no contexto e explicado no verso de 1 linha. Observacao nao bloqueante: o par 'endosteal niche' na frente estreita a resposta por contraste, mas ainda exige lembrar o nome do outro nicho."
-  },
-  "teciduais-org": {
-   "nid": 1795151225156,
-   "sha256": "846bb329d846fec98c3c87c2c068b9c7920b32e9dcd87326549e834cccfde317",
-   "cards": [
-    1795151225156
-   ],
-   "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Organizador com 3 lacunas c1 (stem cell, transit amplifying, specialized), criterio por linha (rara/potente, comprometida/divide rapido, trabalha/nao divide); negrito 'Tissue renewal'; div fechada; verso de 1 linha sobre progenitores."
-  },
-  "angiogenese": {
-   "nid": 1795151225405,
-   "sha256": "e5e3ca7077b105c82a6fd3a093956b2c32261fa46dd5a065ff98fd90bb1e095a",
-   "cards": [
-    1795151225405
-   ],
-   "imagem_vista": true,
-   "veredito": "aprovado",
-   "analise": "Imagem bc02-angiogenese.png aberta: microscopia eletronica de varredura real de capilares, dois paineis legiveis 'control' e '60 hours after wounding' com barras de 100 um, sem credito embaixo nem linhas de chamada orfas, combina com o texto '(right)'. Lacuna 'continues in adults' (3 palavras); negrito 'angiogenesis'; o ';' encontrado e so do atributo style da img; verso de 2 linhas (VEGF, questao de prova)."
-  },
-  "medula-tronco": {
-   "nid": 1795151225652,
-   "sha256": "3488264fbcfa39449aa72f4ff415c7273e6d6fce8281dd91117a3ca7815675b2",
-   "cards": [
-    1795151225652
-   ],
-   "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Lacuna 'rejection' (1 palavra) unica; negrito 'bone marrow' (2 palavras); verso de 1 linha sobre vantagem etica das celulas-tronco adultas; HTML limpo."
-  },
-  "hematopoese-exemplo": {
-   "nid": 1795151225903,
-   "sha256": "988a69c7e1afb2f7fa1788c284df852345200b3c38ab59750a5ad3673bd2e649",
-   "cards": [
-    1795151225903
-   ],
-   "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Lacuna 'hematopoietic' unica, raiz nao aparece no resto da frente; negrito 'bone marrow'; verso de 1 linha sobre celulas do sangue especializadas e de vida curta; sem pontuacao proibida."
-  },
-  "reversao": {
-   "nid": 1795151226155,
-   "sha256": "ddc59c4ea208603b64bb52985df82ef840038ecd4adc4f02852f72ca915df6d1",
-   "cards": [
-    1795151226155
-   ],
-   "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Lacuna 'gene expression' (2 palavras); negrito 'epigenetic memory' (2 palavras) fora da lacuna; verso de 1 linha sobre regeneracao de membros; HTML ok."
-  },
-  "pax4": {
-   "nid": 1795151226404,
-   "sha256": "b70bd26e4a66b52d3701da00a81528cf8b33277ff2c07197b36060e61e88fbca",
-   "cards": [
-    1795151226405
-   ],
-   "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Frente corrigida: a expansão '(paired box 4)' saiu da frente e ficou só no verso, então nada entrega o nome do gene; lacuna 'Pax4' (1 palavra) com resposta única garantida por 'single gene' (Ngn3/Pdx1/MafA exigem combinação). Negrito 'insulin-producing' (1 palavra) fora da lacuna. Verso de 1 linha sem hífen, ponto e vírgula ou travessão. Fato correto (Collombat 2009, células alfa de camundongo viram beta-like)."
-  },
-  "transdiferenciacao": {
-   "nid": 1795151226729,
-   "sha256": "1e4f07d251b697f7e906cac8b6de4afad7165fbe264d902b33676a6b4ed076b8",
-   "cards": [
-    1795151226729
-   ],
-   "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Lacuna 'transdifferentiation' (1 palavra); a raiz 'differentiat' nao aparece no resto da frente (usa 'direct conversion'); negrito 'beta cells'; verso de 1 linha sobre insulina e diabetes tipo 1."
-  },
-  "cultura": {
-   "nid": 1795151226977,
-   "sha256": "a1354c34dfa2ccf420c2a8534a8808fb37729e018e759905d530351c39a9b95c",
-   "cards": [
-    1795151226977
-   ],
-   "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Lacuna 'signals' (1 palavra); negrito 'Wnt' no contexto, explicado no verso; verso de 2 linhas (celula le os sinais no prato, Wnt e proteina secretada); HTML limpo."
-  },
-  "ips-vantagem": {
-   "nid": 1795151227230,
-   "sha256": "58169ee626fbede6f28673cfd1e3b01c3d1c12c1fc286351ede463e646e2afe1",
-   "cards": [
-    1795151227230
-   ],
-   "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Lacuna 'embryos' (1 palavra), nao aparece na frente; negrito 'adult somatic cells' (3 palavras); verso de 1 linha com os quatro genes Oct3/4, Sox2, c-Myc e Klf4; sem pontuacao proibida."
+  "cards": {
+    "virchow": {
+      "nid": 1795151218628,
+      "sha256": "57165da4a912142d839caf6d6ac9bef0f7667853409f9ef2bd17ec854beda182",
+      "cards": [
+        1795151218628
+      ],
+      "veredito": "aprovado",
+      "analise": "Epônimo Virchow com resposta única, que não sai do texto; negrito em division, fora da lacuna; verso de 1 linha sobre linhagem até o zigoto; sem bloco Em português porque a resposta é epônimo; sem ; nem hífen.",
+      "imagem_vista": false
+    },
+    "diferenciacao-def": {
+      "nid": 1795151218880,
+      "sha256": "8fe7319b5e1076509c8703f9267900c971001b8a076a035df5fb66e28b88e693",
+      "cards": [
+        1795151218880
+      ],
+      "imagem_vista": false,
+      "veredito": "aprovado",
+      "analise": "Lacuna 'proteins' (1 palavra) com resposta unica; negrito so em 'efficiency', fora da lacuna; verso de 1 linha com exemplo actina/miosina; sem espaco duplo nem tag aberta."
+    },
+    "sinais-org": {
+      "nid": 1795151219130,
+      "sha256": "ed555010b25cb26cba36baf52421676850efe0e253badead1288e25556314ccb",
+      "cards": [
+        1795151219130
+      ],
+      "imagem_vista": false,
+      "veredito": "aprovado",
+      "analise": "Organizador com 3 lacunas c1 (mitogens, growth factors, survival factors), cada linha com criterio visivel (dividir, aumentar, escapar da apoptose); div fechada, negrito 'Extracellular signals' (2 palavras); verso de 2 linhas sem pontuacao proibida."
+    },
+    "homeostase": {
+      "nid": 1795151219382,
+      "sha256": "df3ea62b1c587fd86419f22ae122f70d56449eca79692e69b1d09318bf36c0c0",
+      "cards": [
+        1795151219382
+      ],
+      "imagem_vista": false,
+      "veredito": "aprovado",
+      "analise": "Lacuna 'division' unica, raiz nao aparece no resto da frente; negrito 'death' no contexto; verso de 1 linha ligando a diferenciacao; HTML correto."
+    },
+    "gastrula": {
+      "nid": 1795151219630,
+      "sha256": "666303d6ebc232741711c2a757992554efac33dbc8c93f6a93e652f3ec082f2c",
+      "cards": [
+        1795151219631
+      ],
+      "veredito": "aprovado",
+      "analise": "Lacuna gastrula de 1 palavra, conforme a lâmina 7; nenhuma raiz entrega a resposta; negrito em embryonic stage, fora da lacuna; Em português traduz a resposta; verso de 1 linha.",
+      "imagem_vista": false
+    },
+    "potencia-inversa": {
+      "nid": 1795151219880,
+      "sha256": "c314a4b3a30ee7fbb7e9cc2c705833dca5c54e6c1e23ec19ac8ac565978921b4",
+      "cards": [
+        1795151219880
+      ],
+      "imagem_vista": false,
+      "veredito": "aprovado",
+      "analise": "Lacuna 'falls' com resposta direcional unica (potencia cai quando especializacao sobe); negrito 'potency' com definicao em aposto; verso de 1 linha zigoto vs neuronio; sem problema de HTML."
+    },
+    "celula-tronco": {
+      "nid": 1795151220132,
+      "sha256": "038adb3b94171d35218b67f025a8df8abaecbca10498d010c51052cfd75e601a",
+      "cards": [
+        1795151220132
+      ],
+      "imagem_vista": false,
+      "veredito": "aprovado",
+      "analise": "Lacuna 'self-renewal' (1 termo), 'self' e 'renew' nao aparecem no resto da frente; negrito 'differentiate' fora da lacuna; verso de 1 linha (aleatorio vs necessidades do corpo), sem pontuacao proibida."
+    },
+    "estocastico": {
+      "nid": 1795151220379,
+      "sha256": "4b75ed2c063fcca30164526a4923caa0d0d4de45f7cb0a02203d111e00a8c544",
+      "cards": [
+        1795151220379
+      ],
+      "imagem_vista": false,
+      "veredito": "aprovado",
+      "analise": "Lacuna 'random' unica; negrito 'needs of the body' (4 palavras, no limite); verso de 1 linha nomeando modelos estocastico e indutivo, que nao vaza a resposta na frente."
+    },
+    "tronco-org": {
+      "nid": 1795151220701,
+      "sha256": "b415a1d558848a6a253a2a8c1a50605a8c6c1b0346e36904a31d1cd140cb2d80",
+      "cards": [
+        1795151220701
+      ],
+      "veredito": "aprovado",
+      "analise": "Organizador com 3 lacunas; pistas de no máximo 2 palavras sublinhadas (Embryo + annexes, Embryo only, Few types), sem raiz toti/pluri/multi; toda linha tem lacuna; Em português dos três termos; verso de 1 linha.",
+      "imagem_vista": false
+    },
+    "expressao-genica": {
+      "nid": 1795151220954,
+      "sha256": "8659e19e02a401f20419d88d9fc3a809fa58e9a36fc6a7ce569d0b33f904eb39",
+      "cards": [
+        1795151220954
+      ],
+      "imagem_vista": false,
+      "veredito": "aprovado",
+      "analise": "Lacuna 'expression' (1 palavra) unica; negrito 'DNA' com sigla expandida; verso de 1 linha sobre proteinas reguladoras; HTML limpo."
+    },
+    "memoria-celular": {
+      "nid": 1795151221205,
+      "sha256": "c0646608a341cb7e8bdd0e7a5dd714643fd0d0f621d499629a9018a9295ba166",
+      "cards": [
+        1795151221205
+      ],
+      "imagem_vista": false,
+      "veredito": "aprovado",
+      "analise": "Lacuna 'memory' unica, nao aparece no resto da frente; negrito 'DNA' com expansao; verso de 2 linhas (celula hepatica, heranca epigenetica) sem hifen, ponto e virgula ou travessao."
+    },
+    "mecanismos-cis": {
+      "nid": 1795151221454,
+      "sha256": "953a3a493b6874683ff8900004c910856006acc696bd9cf4873727381b13cf86",
+      "cards": [
+        1795151221454
+      ],
+      "imagem_vista": false,
+      "veredito": "aprovado",
+      "analise": "Organizador com 2 lacunas c1 (methylation, histone modification), criterio por linha (marcas em citosinas, etiquetas nas proteinas do cromossomo); negrito 'Epigenetic mechanisms'; div fechada; verso 1 linha."
+    },
+    "mecanismos-org": {
+      "nid": 1795151221707,
+      "sha256": "1b6635dd582481e8ab6fa430440e0766ed0d27ba747e35b83999797b78c91566",
+      "cards": [
+        1795151221707
+      ],
+      "imagem_vista": false,
+      "veredito": "aprovado",
+      "analise": "Organizador com 2 lacunas c1 (positive feedback, protein conformation), criterio visivel por linha (regulador que se autoativa, molecula mal dobrada como prions); negrito 2 palavras; verso de 1 linha; HTML ok."
+    },
+    "eucromatina": {
+      "nid": 1795151221954,
+      "sha256": "4f5cac3fb5a2932c846c0dd108082520e099bb3282b7335e967c5ec465c947c0",
+      "cards": [
+        1795151221954
+      ],
+      "imagem_vista": false,
+      "veredito": "aprovado",
+      "analise": "Lacuna 'euchromatin' (1 palavra), raiz 'chromatin' nao aparece na frente; negrito 'protein'; verso de 1 linha contrastando heterocromatina; sem espaco duplo nem tag aberta."
+    },
+    "x-mosaico": {
+      "nid": 1795151222205,
+      "sha256": "fc846df736192ba4b86e1f89204cf29626b718c17e34b5b4369c30629a9d6568",
+      "cards": [
+        1795151222205
+      ],
+      "imagem_vista": false,
+      "veredito": "aprovado",
+      "analise": "Lacuna 'mosaic' unica; negrito 'female embryo' (2 palavras); verso de 2 linhas (duas populacoes, drumstick em neutrofilos). Observacao nao bloqueante: o aposto '(X, a sex chromosome)' na frente e redundante e pode ser enxugado."
+    },
+    "ambiente": {
+      "nid": 1795151223231,
+      "sha256": "30fa0f939f763a6b581d9301030a288b215cd98d5247b3056760e182496d731e",
+      "cards": [
+        1795151223231
+      ],
+      "veredito": "aprovado",
+      "analise": "Lacuna famine, conforme a lâmina 34 (sobreviventes de fome), não derivável; negrito em environment; Em português presente; verso com ressalva e desmetilação após a fecundação (Alberts); 45 palavras, dentro do limite de editado.",
+      "imagem_vista": false
+    },
+    "nicho": {
+      "nid": 1795151223832,
+      "sha256": "d5fd9030a1ca26ea986847e6fe8d5df30dc2c64717a41dfaf30ffff0d1d5f693",
+      "cards": [
+        1795151223832
+      ],
+      "imagem_vista": false,
+      "veredito": "aprovado",
+      "analise": "Lacuna 'niche' unica, descrita como microambiente local sem repetir o termo; negrito 'signals and contacts' (3 palavras); verso de 1 linha; sem pontuacao proibida."
+    },
+    "assimetrica": {
+      "nid": 1795151224081,
+      "sha256": "bfd0c43693075f4dd651aa61d4d3e826ae8905d38074be5c6326157e9a5d1a46",
+      "cards": [
+        1795151224082
+      ],
+      "veredito": "aprovado",
+      "analise": "Lacuna undifferentiated: a oposição foi retirada da frente; negrito no local (edge of its niche) e sublinhado na pista (in contact); Em português traduz a resposta; verso de 2 linhas com o porquê e o nome environmental asymmetry; 45 palavras.",
+      "imagem_vista": false
+    },
+    "fita-imortal": {
+      "nid": 1795151224331,
+      "sha256": "c735f18a923aa16d209a406b2acc01744e724b0e3b430d6fcf2f9cd4d7143107",
+      "cards": [
+        1795151224331
+      ],
+      "imagem_vista": false,
+      "veredito": "aprovado",
+      "analise": "Lacuna 'immortal strand' (2 palavras), nenhuma das duas na frente; negrito 'template'; sigla DNA expandida; verso de 1 linha sobre protecao contra erros de replicacao."
+    },
+    "combinacoes": {
+      "nid": 1795151224652,
+      "sha256": "417de090a21bf6de0c5bdab1c4c8f024f5ea41fbc19b6e1b25de85acbcc5c581",
+      "cards": [
+        1795151224652
+      ],
+      "veredito": "aprovado",
+      "analise": "Lacuna de 2 palavras com dica 'protein class', que exclui 'genes'; 2 elevado a 3 = 8 fica visível, mas não é a lacuna; negrito em cell types, fora da lacuna; Em português presente; verso de 1 linha com o contraste de um regulador mestre por tipo.",
+      "imagem_vista": false
+    },
+    "nicho-vascular": {
+      "nid": 1795151224905,
+      "sha256": "01aaac2038dc85a5ee003cc036e222b109b7b6fc9838744920cae6951d9aa3b4",
+      "cards": [
+        1795151224905
+      ],
+      "imagem_vista": false,
+      "veredito": "aprovado",
+      "analise": "Lacuna 'vascular' (1 palavra); negrito 'quiescent' no contexto e explicado no verso de 1 linha. Observacao nao bloqueante: o par 'endosteal niche' na frente estreita a resposta por contraste, mas ainda exige lembrar o nome do outro nicho."
+    },
+    "teciduais-org": {
+      "nid": 1795151225156,
+      "sha256": "846bb329d846fec98c3c87c2c068b9c7920b32e9dcd87326549e834cccfde317",
+      "cards": [
+        1795151225156
+      ],
+      "imagem_vista": false,
+      "veredito": "aprovado",
+      "analise": "Organizador com 3 lacunas c1 (stem cell, transit amplifying, specialized), criterio por linha (rara/potente, comprometida/divide rapido, trabalha/nao divide); negrito 'Tissue renewal'; div fechada; verso de 1 linha sobre progenitores."
+    },
+    "angiogenese": {
+      "nid": 1795151225405,
+      "sha256": "e5e3ca7077b105c82a6fd3a093956b2c32261fa46dd5a065ff98fd90bb1e095a",
+      "cards": [
+        1795151225405
+      ],
+      "imagem_vista": true,
+      "veredito": "aprovado",
+      "analise": "Imagem bc02-angiogenese.png aberta: microscopia eletronica de varredura real de capilares, dois paineis legiveis 'control' e '60 hours after wounding' com barras de 100 um, sem credito embaixo nem linhas de chamada orfas, combina com o texto '(right)'. Lacuna 'continues in adults' (3 palavras); negrito 'angiogenesis'; o ';' encontrado e so do atributo style da img; verso de 2 linhas (VEGF, questao de prova)."
+    },
+    "medula-tronco": {
+      "nid": 1795151225652,
+      "sha256": "9b01a1fe97243ab41ab8b7e86754123d00d9877e6c0575f35cc6801e29db816e",
+      "cards": [
+        1795151225652
+      ],
+      "veredito": "aprovado",
+      "analise": "Lacuna bone marrow, conforme Junqueira p.259 (doador e receptor são a mesma pessoa); negrito em without rejection, que é a pista; Em português presente; verso de 1 linha sem ; nem hífen.",
+      "imagem_vista": false
+    },
+    "hematopoese-exemplo": {
+      "nid": 1795151225903,
+      "sha256": "988a69c7e1afb2f7fa1788c284df852345200b3c38ab59750a5ad3673bd2e649",
+      "cards": [
+        1795151225903
+      ],
+      "imagem_vista": false,
+      "veredito": "aprovado",
+      "analise": "Lacuna 'hematopoietic' unica, raiz nao aparece no resto da frente; negrito 'bone marrow'; verso de 1 linha sobre celulas do sangue especializadas e de vida curta; sem pontuacao proibida."
+    },
+    "reversao": {
+      "nid": 1795151226155,
+      "sha256": "ddc59c4ea208603b64bb52985df82ef840038ecd4adc4f02852f72ca915df6d1",
+      "cards": [
+        1795151226155
+      ],
+      "imagem_vista": false,
+      "veredito": "aprovado",
+      "analise": "Lacuna 'gene expression' (2 palavras); negrito 'epigenetic memory' (2 palavras) fora da lacuna; verso de 1 linha sobre regeneracao de membros; HTML ok."
+    },
+    "pax4": {
+      "nid": 1795151226404,
+      "sha256": "b70bd26e4a66b52d3701da00a81528cf8b33277ff2c07197b36060e61e88fbca",
+      "cards": [
+        1795151226405
+      ],
+      "imagem_vista": false,
+      "veredito": "aprovado",
+      "analise": "Frente corrigida: a expansão '(paired box 4)' saiu da frente e ficou só no verso, então nada entrega o nome do gene; lacuna 'Pax4' (1 palavra) com resposta única garantida por 'single gene' (Ngn3/Pdx1/MafA exigem combinação). Negrito 'insulin-producing' (1 palavra) fora da lacuna. Verso de 1 linha sem hífen, ponto e vírgula ou travessão. Fato correto (Collombat 2009, células alfa de camundongo viram beta-like)."
+    },
+    "transdiferenciacao": {
+      "nid": 1795151226729,
+      "sha256": "1e4f07d251b697f7e906cac8b6de4afad7165fbe264d902b33676a6b4ed076b8",
+      "cards": [
+        1795151226729
+      ],
+      "imagem_vista": false,
+      "veredito": "aprovado",
+      "analise": "Lacuna 'transdifferentiation' (1 palavra); a raiz 'differentiat' nao aparece no resto da frente (usa 'direct conversion'); negrito 'beta cells'; verso de 1 linha sobre insulina e diabetes tipo 1."
+    },
+    "cultura": {
+      "nid": 1795151226977,
+      "sha256": "a1354c34dfa2ccf420c2a8534a8808fb37729e018e759905d530351c39a9b95c",
+      "cards": [
+        1795151226977
+      ],
+      "imagem_vista": false,
+      "veredito": "aprovado",
+      "analise": "Lacuna 'signals' (1 palavra); negrito 'Wnt' no contexto, explicado no verso; verso de 2 linhas (celula le os sinais no prato, Wnt e proteina secretada); HTML limpo."
+    },
+    "ips-vantagem": {
+      "nid": 1795151227230,
+      "sha256": "58169ee626fbede6f28673cfd1e3b01c3d1c12c1fc286351ede463e646e2afe1",
+      "cards": [
+        1795151227230
+      ],
+      "imagem_vista": false,
+      "veredito": "aprovado",
+      "analise": "Lacuna 'embryos' (1 palavra), nao aparece na frente; negrito 'adult somatic cells' (3 palavras); verso de 1 linha com os quatro genes Oct3/4, Sox2, c-Myc e Klf4; sem pontuacao proibida."
+    },
+    "rp-gurdon": {
+      "nid": 1795254194029,
+      "sha256": "f8c0dc9f61d9df83e22cd05317ce0e93312646c9061d327ff462fd4ffc83dda4",
+      "cards": [
+        1795254194029
+      ],
+      "veredito": "aprovado",
+      "analise": "Epônimo Gurdon (material da aula, linha 518; Alberts Fig. 7-2), não derivável; negrito em differentiated e sublinhado em whole animal; verso de 1 linha; 39 palavras; sem bloco Em português porque a resposta é epônimo.",
+      "imagem_vista": false
+    },
+    "rp-genetica-epigenetica": {
+      "nid": 1795254194332,
+      "sha256": "6dedb82ceb89859f95e383ffab0b414802fb7964c484f4d97304d35ff8cb73ef",
+      "cards": [
+        1795254194332
+      ],
+      "veredito": "aprovado",
+      "analise": "Lacuna germ cells (lâmina 23: o gene Y volta a ligar na produção de células germinativas); 'somatic' não aparece, então não sai por oposição; negrito em epigenetically e sublinhado em chromatin change; Em português presente; 44 palavras.",
+      "imagem_vista": false
+    },
+    "rp-feedback-memoria": {
+      "nid": 1795254194633,
+      "sha256": "2cef0354639897950ad7d0bb04bc0ac295e48534ab700cc09a27ebdb03d43209",
+      "cards": [
+        1795254194633
+      ],
+      "veredito": "aprovado",
+      "analise": "Lacuna positive feedback com fonte (Alberts p.402: presente em todas as espécies, 'probably' a mais comum), sem definição na frente; negrito em cell memory e sublinhado em all species; Em português presente; verso de 2 linhas com o como; 44 palavras.",
+      "imagem_vista": false
+    },
+    "rp-assim-divisional": {
+      "nid": 1795254194933,
+      "sha256": "8f596427f5d90a208ae951267e1735b9f6fa81347747b2f260b68969c59159be",
+      "cards": [
+        1795254194933
+      ],
+      "veredito": "aprovado",
+      "analise": "Organizador de 2 lacunas; as pistas Born different e Born alike vêm do Alberts ('sister cells born different') e não contêm sinônimo de ambiente; Em português dos dois termos; verso de 2 linhas; 35 palavras.",
+      "imagem_vista": false
+    },
+    "rp-blastema": {
+      "nid": 1795254196207,
+      "sha256": "d12ad7c82f41530575c12c7d22d8843e5703ab5b4c4d2f5897bc5a7883953bdf",
+      "cards": [
+        1795254196208
+      ],
+      "veredito": "aprovado",
+      "analise": "Lacuna blastema, não derivável; restrição por origem conforme Alberts p.1249 ('muscle-derived cells give rise only to muscle'); negrito em only muscle; Em português presente; verso de 1 linha; 29 palavras.",
+      "imagem_vista": false
+    },
+    "rp-ips-fatores": {
+      "nid": 1795254196507,
+      "sha256": "3686e9508b78789d5d5568ab071758dcc376d455934e06bb16f47a656c514056",
+      "cards": [
+        1795254196508
+      ],
+      "veredito": "aprovado",
+      "analise": "Organizador de 3 lacunas; pista Master regulators do Alberts e pista Oncogene; siglas por extenso no bloco; verso de 1 linha (Oct4, Sox2 e Klf4 bastam, então c-Myc não é essencial); sem metatexto nem ;; 27 palavras.",
+      "imagem_vista": false
+    }
   }
- }
 }

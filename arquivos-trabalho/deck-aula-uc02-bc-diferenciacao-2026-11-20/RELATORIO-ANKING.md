@@ -74,6 +74,67 @@ Depois:
 Panel C in figure below:<br>Micro RNAs (miRNAs) are embedded in a multi-protein complex termed RNA-induced silencing complex (RISC) and they <b>repress gene expression</b> by complementary binding to 3' untranslated region (3' UTR)<br><br><img alt="File:Schematic diagram of epigenetic mechanisms.jpg" src="152666223bf9a71ad7a851e637c66422.webp">
 ```
 
+## rp-basal-tronco — fonte 1488502261762
+
+**Extra** — figura de 3413 px com tabela ilegível e créditos dentro retirada (regra de imagem; revisão profunda 21/11)
+
+Antes:
+```html
+<img src="2b5e7156d2ac6df8a3aaf0a737822a1c.webp" width="1400px">
+```
+Depois:
+```html
+
+```
+
+## rp-linfoblasto-b — fonte 1480563864179
+
+**Text** — sublinhado tirado de dentro da lacuna (regra de forma; revisão profunda 21/11)
+
+Antes:
+```html
+<b>Lymphoid stem cells</b> may differentiate into {{c1::<u>B lymphoblasts</u>}}, which mature into <b>naive B cells</b> and then <b>plasma cells</b>
+```
+Depois:
+```html
+<b>Lymphoid stem cells</b> may differentiate into {{c1::B lymphoblasts}}, which mature into <b>naive B cells</b> and then <b>plasma cells</b>
+```
+
+**Extra** — crédito da Wikimedia retirado da figura (regra de imagem; revisão profunda 21/11)
+
+Antes:
+```html
+<img src="3cc3628727cfe2c485b0540e5caf20c4.jpg" alt="File:Hematopoietic System of the Bone Marrow.jpg - Wikimedia Commons" width="740"><br><span style="font-size: 10pt;"><i>Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Hematopoietic_System_of_the_Bone_Marrow.jpg">JulieJenksButteCollege</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons</i></span>
+```
+Depois:
+```html
+<img src="3cc3628727cfe2c485b0540e5caf20c4.jpg" style="width:100%;max-width:700px;height:auto">
+```
+
+## rp-linfoblasto-t — fonte 1480563868792
+
+**Text** — sublinhado tirado de dentro da lacuna (regra de forma; revisão profunda 21/11)
+
+Antes:
+```html
+<b>Lymphoid stem cells</b> may differentiate into {{c1::<u>T lymphoblasts</u>}}, which mature into <b>naive T cells</b> and then <b>CD4<sup>+</sup></b> / <b>CD8<sup>+</sup> T cells</b>
+```
+Depois:
+```html
+<b>Lymphoid stem cells</b> may differentiate into {{c1::T lymphoblasts}}, which mature into <b>naive T cells</b> and then <b>CD4<sup>+</sup></b> / <b>CD8<sup>+</sup> T cells</b>
+```
+
+**Extra** — mesma figura do linfoblasto B, com crédito; fica num card só (MEMORY §5; revisão profunda 21/11)
+
+Antes:
+```html
+<img src="3cc3628727cfe2c485b0540e5caf20c4.jpg" alt="File:Hematopoietic System of the Bone Marrow.jpg - Wikimedia Commons" width="700"><br><span style="font-size: 10pt;"><i>Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Hematopoietic_System_of_the_Bone_Marrow.jpg">JulieJenksButteCollege</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons</i></span>
+```
+Depois:
+```html
+
+```
+
 ## sh-1793984244203 — fonte 1554057640901
 
 **Text** — cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo
@@ -191,6 +252,32 @@ Depois:
 - Via <u>relaxation</u> of the DNA coil<br>- <u><b>A</b></u>cetylation <b><u>A</u></b>ctivates<br><br><div><img src="2b3c014f7b6246215989d136b48c31e2.webp"><br></div>
 ```
 
+## sh-1790980910905 — fonte 1486608763486
+
+**Extra** — cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo
+
+Antes:
+```html
+Replace enterocytes/goblet cells
+```
+Depois:
+```html
+Replace enterocytes/goblet cells<br><br>Stem cells at the crypt base renew the epithelium every 3–5 days<br><br>
+```
+
+## sh-1790980913229 — fonte 1486608768857
+
+**Extra** — cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo
+
+Antes:
+```html
+Involved in regulation of intestinal bacteria and may protect adjacent stem cells
+```
+Depois:
+```html
+Involved in regulation of intestinal bacteria and may protect adjacent stem cells<br><br>Paneth cells sit at the crypt base and protect the stem cells<br><br><img src="6ed10e996487c756d74e8c25ac3d2c41-fig.png">
+```
+
 ## sh-1795123622792 — fonte 1480563819782
 
 **Extra** — cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo
@@ -202,4 +289,100 @@ Antes:
 Depois:
 ```html
 <img src="3cc3628727cfe2c485b0540e5caf20c4.jpg" width="680">
+```
+
+## sh-1795123626638 — fonte 1480563839363
+
+**Text** — cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo
+
+Antes:
+```html
+<div><b>Myeloid stem cells</b> may differentiate into {{c1::<u>erythroblasts</u>}}, which mature into <b>RBCs</b></div>
+```
+Depois:
+```html
+<div><b>Myeloid stem cells</b> may differentiate into {{c1::erythroblasts}}, which mature into <b>RBCs</b></div>
+```
+
+**Extra** — cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo
+
+Antes:
+```html
+<img src="3cc3628727cfe2c485b0540e5caf20c4.jpg" alt="File:Hematopoietic System of the Bone Marrow.jpg - Wikimedia Commons" width="670"><br><span style="font-size: 10pt;"><i>Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Hematopoietic_System_of_the_Bone_Marrow.jpg">JulieJenksButteCollege</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons</i></span>
+```
+Depois:
+```html
+
+```
+
+## sh-1795123626893 — fonte 1480563845392
+
+**Text** — cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo
+
+Antes:
+```html
+<div><b>Myeloid stem cells</b> may differentiate into {{c1::<u>myeloblasts</u>}}, which mature into <b>granulocytes</b> </div>
+```
+Depois:
+```html
+<div><b>Myeloid stem cells</b> may differentiate into {{c1::myeloblasts}}, which mature into <b>granulocytes</b> </div>
+```
+
+**Extra** — cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo
+
+Antes:
+```html
+e.g., neutrophils, basophils, eosinophils<br><br><img src="3cc3628727cfe2c485b0540e5caf20c4.jpg" alt="File:Hematopoietic System of the Bone Marrow.jpg - Wikimedia Commons" width="670"><br><span style="font-size: 10pt;"><i>Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Hematopoietic_System_of_the_Bone_Marrow.jpg">JulieJenksButteCollege</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons</i></span>
+```
+Depois:
+```html
+e.g., neutrophils, basophils, eosinophils
+```
+
+## sh-1795123627144 — fonte 1480563853971
+
+**Text** — cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo
+
+Antes:
+```html
+<div><div><b>Myeloid stem cells</b> may differentiate into {{c1::<u>monoblasts</u>}}, which mature into <b>monocytes</b></div></div>
+```
+Depois:
+```html
+<div><div><b>Myeloid stem cells</b> may differentiate into {{c1::monoblasts}}, which mature into <b>monocytes</b></div></div>
+```
+
+**Extra** — cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo
+
+Antes:
+```html
+<img src="3cc3628727cfe2c485b0540e5caf20c4.jpg" alt="File:Hematopoietic System of the Bone Marrow.jpg - Wikimedia Commons" width="670"><br><span style="font-size: 10pt;"><i>Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Hematopoietic_System_of_the_Bone_Marrow.jpg">JulieJenksButteCollege</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons</i></span>
+```
+Depois:
+```html
+
+```
+
+## sh-1795123627393 — fonte 1480563859218
+
+**Text** — cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo
+
+Antes:
+```html
+<div><div><b>Myeloid stem cells</b> may differentiate into {{c1::<u>megakaryoblasts</u>}}, which mature into <b>megakaryocytes</b></div></div>
+```
+Depois:
+```html
+<div><div><b>Myeloid stem cells</b> may differentiate into {{c1::megakaryoblasts}}, which mature into <b>megakaryocytes</b></div></div>
+```
+
+**Extra** — cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo
+
+Antes:
+```html
+<img src="3cc3628727cfe2c485b0540e5caf20c4.jpg" alt="File:Hematopoietic System of the Bone Marrow.jpg - Wikimedia Commons" width="670"><br><span style="font-size: 10pt;"><i>Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Hematopoietic_System_of_the_Bone_Marrow.jpg">JulieJenksButteCollege</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons</i></span>
+```
+Depois:
+```html
+
 ```

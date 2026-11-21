@@ -595,6 +595,76 @@
    "paginas": [
     3
    ]
+  },
+  {
+   "id": "RP1",
+   "fonte": "apostila",
+   "ref": "Liao Histologia p. 21-24",
+   "arquivo": "F18",
+   "paginas": [
+    21,
+    22,
+    23,
+    24
+   ],
+   "bloco": "B1",
+   "tipo": "T1",
+   "saber": "Diferenciação × potencialidade e célula-tronco com alta potência e divisão sem limite",
+   "porque": "quanto mais especializada a célula, menos destinos ela ainda pode seguir",
+   "fora": ""
+  },
+  {
+   "id": "RP2",
+   "fonte": "apostila",
+   "ref": "Liao Histologia p. 25-30",
+   "arquivo": "F18",
+   "paginas": [
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+   ],
+   "bloco": "B1",
+   "tipo": "T1",
+   "saber": "Herança epigenética por retroalimentação, histonas, metilação do DNA e microRNA",
+   "porque": "a marca ou a proteína reguladora passa às filhas sem mudar a sequência",
+   "fora": ""
+  },
+  {
+   "id": "RP3",
+   "fonte": "apostila",
+   "ref": "Liao Histologia p. 31-34",
+   "arquivo": "F18",
+   "paginas": [
+    31,
+    32,
+    33,
+    34
+   ],
+   "bloco": "B1",
+   "tipo": "T1",
+   "saber": "Assimetria ambiental e divisional, progenitoras comprometidas, angiogênese por VEGF e indução da pluripotência",
+   "porque": "a posição no nicho ou o determinante herdado decidem o destino da filha",
+   "fora": ""
+  },
+  {
+   "id": "RP4",
+   "fonte": "exercicio",
+   "ref": "Questões I Q4-Q13 e Q17",
+   "arquivo": "F27",
+   "paginas": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "bloco": "B1",
+   "tipo": "T1",
+   "saber": "Lista da aula: potência, herança epigenética, retroalimentação, metilação, mosaicismo do X, assimetrias, progenitoras, quimioterapia e nichos",
+   "porque": "cada questão pede o porquê de um mecanismo da aula",
+   "fora": ""
   }
  ],
  "laminas_sem_conteudo": {
@@ -612,10 +682,16 @@
   "43": "repete a lâmina 19",
   "44": "repete a lâmina 39"
  },
- "paginas_sem_conteudo": {},
+ "paginas_sem_conteudo": {
+  "F18": {
+   "20": "capa da seção Diferenciação Celular, sem conteúdo"
+  }
+ },
  "trechos": {
   "F3": "8-10",
   "F4": "3",
-  "F38": "42,73-74,259"
+  "F38": "42,73-74,259",
+  "F18": "20-34",
+  "F27": "1-4"
  }
 }

@@ -1,5 +1,5 @@
 {
-  "selection_hash": "344419f1da48fd54",
+  "selection_hash": "b27137934ea962ef",
   "notas": [
     {
       "key": "ak1554573463064",
@@ -58,6 +58,60 @@
           "antes": "Panel C in figure below:<br>Micro RNAs (miRNAs) are embedded in a multi-protein complex termed RNA-induced silencing complex (RISC) and they <b>repress gene expression</b> by complementary binding to 3' untranslated region (3' UTR)<br><br><img alt=\"File:Schematic diagram of epigenetic mechanisms.jpg\" src=\"152666223bf9a71ad7a851e637c66422.webp\"><br><span style=\"font-size: 10pt;\"><i>Photo Credit:&nbsp;<a href=\"https://commons.wikimedia.org/wiki/File:Schematic_diagram_of_epigenetic_mechanisms.jpg\">Wahane S, Halawani D, Zhou X and Zou H</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>, via Wikimedia Commons</i></span>",
           "depois": "Panel C in figure below:<br>Micro RNAs (miRNAs) are embedded in a multi-protein complex termed RNA-induced silencing complex (RISC) and they <b>repress gene expression</b> by complementary binding to 3' untranslated region (3' UTR)<br><br><img alt=\"File:Schematic diagram of epigenetic mechanisms.jpg\" src=\"152666223bf9a71ad7a851e637c66422.webp\">",
           "motivo": "formatação tirada de dentro da lacuna ou crédito de figura retirado (regras de forma e de imagem); conteúdo igual"
+        }
+      ]
+    },
+    {
+      "key": "rp-basal-tronco",
+      "source_nid": 1488502261762,
+      "fields_hash": "a5cf0dd26c88e8d4eceebeba1a5c76a8c1ff6b0644bc0180631c284387d7195f",
+      "source_hash": "0961144fc31ecd1013b40f084b2ea74b1d6fe6081f03a8597b775c858ab3acaf",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"2b5e7156d2ac6df8a3aaf0a737822a1c.webp\" width=\"1400px\">",
+          "depois": "",
+          "motivo": "figura de 3413 px com tabela ilegível e créditos dentro retirada (regra de imagem; revisão profunda 21/11)"
+        }
+      ]
+    },
+    {
+      "key": "rp-linfoblasto-b",
+      "source_nid": 1480563864179,
+      "fields_hash": "cf8854828c4e794fceb9edfa4d2e2aeb62c66e8b3107f15b6b44f9a8802370f1",
+      "source_hash": "880c0ecc5de38cfa566a01c71c0dca8c87a51818f6b1720ff0c7547b395240f1",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<b>Lymphoid stem cells</b> may differentiate into {{c1::<u>B lymphoblasts</u>}}, which mature into <b>naive B cells</b> and then <b>plasma cells</b>",
+          "depois": "<b>Lymphoid stem cells</b> may differentiate into {{c1::B lymphoblasts}}, which mature into <b>naive B cells</b> and then <b>plasma cells</b>",
+          "motivo": "sublinhado tirado de dentro da lacuna (regra de forma; revisão profunda 21/11)"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"3cc3628727cfe2c485b0540e5caf20c4.jpg\" alt=\"File:Hematopoietic System of the Bone Marrow.jpg - Wikimedia Commons\" width=\"740\"><br><span style=\"font-size: 10pt;\"><i>Photo credit: <a href=\"https://commons.wikimedia.org/wiki/File:Hematopoietic_System_of_the_Bone_Marrow.jpg\">JulieJenksButteCollege</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>, via Wikimedia Commons</i></span>",
+          "depois": "<img src=\"3cc3628727cfe2c485b0540e5caf20c4.jpg\" style=\"width:100%;max-width:700px;height:auto\">",
+          "motivo": "crédito da Wikimedia retirado da figura (regra de imagem; revisão profunda 21/11)"
+        }
+      ]
+    },
+    {
+      "key": "rp-linfoblasto-t",
+      "source_nid": 1480563868792,
+      "fields_hash": "c7a5e0126c434c2b1072aa355496ef83f40124a81ef41eca015b4fff6d05dcd6",
+      "source_hash": "c6eff84bf6a916735490cf91fe980bfd8d6e100b0d297de678d7e82c73818ec2",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<b>Lymphoid stem cells</b> may differentiate into {{c1::<u>T lymphoblasts</u>}}, which mature into <b>naive T cells</b> and then <b>CD4<sup>+</sup></b> / <b>CD8<sup>+</sup> T cells</b>",
+          "depois": "<b>Lymphoid stem cells</b> may differentiate into {{c1::T lymphoblasts}}, which mature into <b>naive T cells</b> and then <b>CD4<sup>+</sup></b> / <b>CD8<sup>+</sup> T cells</b>",
+          "motivo": "sublinhado tirado de dentro da lacuna (regra de forma; revisão profunda 21/11)"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"3cc3628727cfe2c485b0540e5caf20c4.jpg\" alt=\"File:Hematopoietic System of the Bone Marrow.jpg - Wikimedia Commons\" width=\"700\"><br><span style=\"font-size: 10pt;\"><i>Photo credit: <a href=\"https://commons.wikimedia.org/wiki/File:Hematopoietic_System_of_the_Bone_Marrow.jpg\">JulieJenksButteCollege</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>, via Wikimedia Commons</i></span>",
+          "depois": "",
+          "motivo": "mesma figura do linfoblasto B, com crédito; fica num card só (MEMORY §5; revisão profunda 21/11)"
         }
       ]
     },
@@ -171,6 +225,34 @@
       ]
     },
     {
+      "key": "sh-1790980910905",
+      "source_nid": 1486608763486,
+      "fields_hash": "3f7e0e3c53425c45557e2712c5661a56eaa7f3e2e96fe4893a7494ef2ad60123",
+      "source_hash": "cbda24f8267935fcfdd3d30813d7aabc264cacfacc7e98934d8f19a60a5b334a",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "Replace enterocytes/goblet cells",
+          "depois": "Replace enterocytes/goblet cells<br><br>Stem cells at the crypt base renew the epithelium every 3–5 days<br><br>",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1790980913229",
+      "source_nid": 1486608768857,
+      "fields_hash": "07a378004eec0c522bb0eed597f5ec3e20e62e5f2253a791f733d12ec317448f",
+      "source_hash": "125ce258727261aa80acaebb3c2ccc2686f1d212babc55fb520647799037a5f3",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "Involved in regulation of intestinal bacteria and may protect adjacent stem cells",
+          "depois": "Involved in regulation of intestinal bacteria and may protect adjacent stem cells<br><br>Paneth cells sit at the crypt base and protect the stem cells<br><br><img src=\"6ed10e996487c756d74e8c25ac3d2c41-fig.png\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
       "key": "sh-1795123622792",
       "source_nid": 1480563819782,
       "fields_hash": "7c82a39dcd8043403dcb5df8d4a791b3cb52abb0cb443d37282ec5a2519d99fa",
@@ -180,6 +262,86 @@
           "campo": "Extra",
           "antes": "<img src=\"3cc3628727cfe2c485b0540e5caf20c4.jpg\" alt=\"File:Hematopoietic System of the Bone Marrow.jpg - Wikimedia Commons\" width=\"680\"><br><span style=\"font-size: 10pt;\"><i>Photo credit: <a href=\"https://commons.wikimedia.org/wiki/File:Hematopoietic_System_of_the_Bone_Marrow.jpg\">JulieJenksButteCollege</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>, via Wikimedia Commons</i></span>",
           "depois": "<img src=\"3cc3628727cfe2c485b0540e5caf20c4.jpg\" width=\"680\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1795123626638",
+      "source_nid": 1480563839363,
+      "fields_hash": "f6f7f2172b79717af03a1d3df574a37b4374c86fe98334053c7028e49305fc7b",
+      "source_hash": "4e144d9ee8cc924271c5467c73575111e7d5bb585367b0168cc0cd5338c76fa5",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><b>Myeloid stem cells</b> may differentiate into {{c1::<u>erythroblasts</u>}}, which mature into <b>RBCs</b></div>",
+          "depois": "<div><b>Myeloid stem cells</b> may differentiate into {{c1::erythroblasts}}, which mature into <b>RBCs</b></div>",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"3cc3628727cfe2c485b0540e5caf20c4.jpg\" alt=\"File:Hematopoietic System of the Bone Marrow.jpg - Wikimedia Commons\" width=\"670\"><br><span style=\"font-size: 10pt;\"><i>Photo credit: <a href=\"https://commons.wikimedia.org/wiki/File:Hematopoietic_System_of_the_Bone_Marrow.jpg\">JulieJenksButteCollege</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>, via Wikimedia Commons</i></span>",
+          "depois": "",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1795123626893",
+      "source_nid": 1480563845392,
+      "fields_hash": "0997ed42a53383ab8dd08f3335fa58315fd4a89f4206b6d25fd0af52bc095a0e",
+      "source_hash": "f3fcf7e09ecdbafd0ecee79d5050b5770358cb74ab71ec73e6a0f93db2d7c531",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><b>Myeloid stem cells</b> may differentiate into {{c1::<u>myeloblasts</u>}}, which mature into <b>granulocytes</b> </div>",
+          "depois": "<div><b>Myeloid stem cells</b> may differentiate into {{c1::myeloblasts}}, which mature into <b>granulocytes</b> </div>",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "e.g., neutrophils, basophils, eosinophils<br><br><img src=\"3cc3628727cfe2c485b0540e5caf20c4.jpg\" alt=\"File:Hematopoietic System of the Bone Marrow.jpg - Wikimedia Commons\" width=\"670\"><br><span style=\"font-size: 10pt;\"><i>Photo credit: <a href=\"https://commons.wikimedia.org/wiki/File:Hematopoietic_System_of_the_Bone_Marrow.jpg\">JulieJenksButteCollege</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>, via Wikimedia Commons</i></span>",
+          "depois": "e.g., neutrophils, basophils, eosinophils",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1795123627144",
+      "source_nid": 1480563853971,
+      "fields_hash": "5a15f7774f317c1e0c4490c79d9a59ecab1ec300285072bc55a28ab4783e1324",
+      "source_hash": "6b052bcd230f75c2c0a1a55b911978c3505612046abbf8dd40476950afb13f1b",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><div><b>Myeloid stem cells</b> may differentiate into {{c1::<u>monoblasts</u>}}, which mature into <b>monocytes</b></div></div>",
+          "depois": "<div><div><b>Myeloid stem cells</b> may differentiate into {{c1::monoblasts}}, which mature into <b>monocytes</b></div></div>",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"3cc3628727cfe2c485b0540e5caf20c4.jpg\" alt=\"File:Hematopoietic System of the Bone Marrow.jpg - Wikimedia Commons\" width=\"670\"><br><span style=\"font-size: 10pt;\"><i>Photo credit: <a href=\"https://commons.wikimedia.org/wiki/File:Hematopoietic_System_of_the_Bone_Marrow.jpg\">JulieJenksButteCollege</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>, via Wikimedia Commons</i></span>",
+          "depois": "",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1795123627393",
+      "source_nid": 1480563859218,
+      "fields_hash": "b8cc2bbe211dce0f5037afdef67a729ed8d79cf64e1a536e7022e7d9fcf51f4d",
+      "source_hash": "f30fa4d5df2fd31bb688a12b90982b923735cbf6ff5bc4bd5d2bcfe32751890d",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><div><b>Myeloid stem cells</b> may differentiate into {{c1::<u>megakaryoblasts</u>}}, which mature into <b>megakaryocytes</b></div></div>",
+          "depois": "<div><div><b>Myeloid stem cells</b> may differentiate into {{c1::megakaryoblasts}}, which mature into <b>megakaryocytes</b></div></div>",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"3cc3628727cfe2c485b0540e5caf20c4.jpg\" alt=\"File:Hematopoietic System of the Bone Marrow.jpg - Wikimedia Commons\" width=\"670\"><br><span style=\"font-size: 10pt;\"><i>Photo credit: <a href=\"https://commons.wikimedia.org/wiki/File:Hematopoietic_System_of_the_Bone_Marrow.jpg\">JulieJenksButteCollege</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>, via Wikimedia Commons</i></span>",
+          "depois": "",
           "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
         }
       ]
