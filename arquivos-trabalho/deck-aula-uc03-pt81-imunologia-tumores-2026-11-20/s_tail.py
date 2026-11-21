@@ -21,7 +21,7 @@ for _k, _v in DUPLICACAO.items():
 IMAGENS_VISTAS = {}
 REVISAO = {}
 ESCOPO = {"objetivo": "entender por que o sistema imune, que reconhece e molda o tumor, falha no paciente com câncer",
-          "centrais": [["núcleo da aula: a falha da vigilância e os mecanismos de escape", 'resposta-ou-tolerancia', 'estado-do-tecido', 'ferramentas-efetoras', 'burnet-vigilancia', 'shankaran-ifn', 'imunoedicao-fases', 'tres-conclusoes', 'sneaking-through', 'paralelismo-escape', 'escape-dois-grupos', 'perda-classe-i', 'nk-resgate', 'warburg-acidifica', 'dendritica-induz-treg', 'pdl1-porta', 'infiltrado-supressor', 'mudanca-de-alvo', 'ak-treg-foxp3']],
+          "centrais": [["núcleo da aula: a falha da vigilância e os mecanismos de escape", 'resposta-ou-tolerancia', 'estado-do-tecido', 'ferramentas-efetoras', 'burnet-vigilancia', 'shankaran-ifn', 'imunoedicao-fases', 'tres-conclusoes', 'sneaking-through', 'paralelismo-escape', 'escape-dois-grupos', 'perda-classe-i', 'nk-resgate', 'warburg-acidifica', 'dendritica-induz-treg', 'pdl1-porta', 'infiltrado-supressor', 'mudanca-de-alvo', 'ak-treg-foxp3', 'treg-ganha-apc', 'quatro-estrategias', 'heterogeneidade-peso']],
           "exemplos": ["L23", "L25"],
           "outras_aulas": ["agentes carcinogênicos (77 e 78)", "terapia pelo perfil molecular (76)", "angiogênese e metástase (82)"]}
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))

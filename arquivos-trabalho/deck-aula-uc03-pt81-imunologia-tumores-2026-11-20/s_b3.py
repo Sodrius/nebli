@@ -1,12 +1,12 @@
  # ──────────────── B3 · por que o sistema falha (lâminas 14-16; transcrição p. 28-32) ────────────────
- au('sneaking-through', 'A small tumor grows <b>unnoticed</b> because, <u>breaking no tissue</u>, it offers the pattern receptors no {{c1::danger signal}}',
+ au('sneaking-through', 'A small tumor grows <b>unnoticed</b>: <u>breaking no tissue</u>, it gives pattern receptors no {{c1::danger signal}}',
     'V-pilar', B3, 'o sneaking through', 14, 'lâmina 14 e transcrição p. 28: o primeiro motivo da falha',
-    extra='<b>Em português</b><br>danger signal = sinal de perigo<br><br>The adaptive response needs the <b>innate alarm</b> first<br>Without it the tumor antigen reaches the node in a tolerizing context',
+    extra='<b>Em português</b><br>danger signal = sinal de perigo<br><br>No PAMP or DAMP, so the antigen meets the node in a <b>tolerizing</b> context',
     itens=['L14'],
     lacuna=L('o acervo tem PAMP e DAMP como definição; falta o uso disso para explicar por que o tumor passa')),
  au('antigeno-constitutivo', 'By the time the tumor <b>breaks tissue</b>, its antigens were <u>already there</u>, so the system reads them as {{c1::constitutive}}',
     'A-aula', B3, 'por que o alarme tardio não resolve', 14, 'transcrição p. 28: a memória já formada',
-    extra='What was <b>tolerated</b> while it was small stays tolerated<br>Memory was built on the earlier decision',
+    extra='<b>Em português</b><br>constitutive = constitutivo<br><br>What was <b>tolerated</b> while small stays tolerated: memory was built on the earlier decision',
     itens=['F2p28'],
     lacuna=L('nenhum card explica por que o reconhecimento tardio não reverte a tolerância')),
  au('paralelismo-escape', 'Tumor progression and the escape mechanisms develop <b>in parallel</b>, because a clone that proliferates and breaks tissue <u>without escaping</u> is {{c1::eliminated}}',
@@ -14,15 +14,15 @@
     extra='Escape is <b>selected</b> alongside proliferation, immortality and angiogenesis<br>Only the clone with both reaches the clinic',
     itens=['L15', 'F2p30'],
     lacuna=L('o AnKing lista a evasão como hallmark; falta o porquê de ela ser obrigatória e não acessória')),
- au('escape-dois-grupos', ORG('<b>Escape</b> mechanisms, by where they sit:<br><br>'
-    '<u>In the cell</u>: {{c1::intrinsic}}<br>'
-    '<u>Around it</u>: {{c1::microenvironment}}'),
+ au('escape-dois-grupos', ORG('Tumor <b>escape</b>, by origin:<br><br>'
+    '<u>Own cell</u>: evades {{c1::recognition}}<br>'
+    '<u>Surroundings</u>: {{c1::infiltrating}} leukocytes'),
     'V-pilar', B3, 'o eixo que organiza o resto da aula', 16, 'lâmina 16: a divisão que o professor segue',
-    extra='<b>Em português</b><br>microenvironment = microambiente<br><br>The Abbas splits them the same way: losing antigen or class I on one side, <b>inhibitory ligands</b> and TGF-β on the other',
+    extra='<b>Em português</b><br>recognition = reconhecimento<br><br>Abbas splits it the same way: lost antigen or class I on one side, <b>inhibitory ligands</b> and TGF-β on the other',
     itens=['L16', 'F71c'],
     lacuna=L('o acervo mistura os mecanismos; a divisão da aula é o que torna a lista memorizável')),
- au('tumor-nao-e-parasita', 'The tumor is <u>not</u> a parasite in the strict sense: a parasite was selected to <b>spare</b> the host, while the tumor destroys its own microenvironment and {{c1::dies with it}}',
+ au('tumor-nao-e-parasita', 'A <b>parasite</b> is selected to <u>spare</u> its host, but the tumor destroys its own microenvironment and {{c1::dies with it}}',
     'A-aula', B3, 'o que a microevolução dentro do corpo seleciona', 16, 'transcrição p. 32: a analogia que o professor corrige',
-    extra='Selection inside one body rewards the <b>short term</b> only<br>There is no generation after this one to pay the price',
+    extra='Selection inside one body rewards the <b>short term</b> only<br>No later generation pays the price',
     itens=['F2p32'],
     lacuna=L('nenhum card do acervo traz a analogia nem a correção dela')),
