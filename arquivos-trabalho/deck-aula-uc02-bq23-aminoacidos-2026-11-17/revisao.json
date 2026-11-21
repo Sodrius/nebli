@@ -114,31 +114,32 @@
  "cards": [
   {
    "key": "sem-estoque",
-   "veredito": "corrigir",
+   "veredito": "ok",
    "profundidade": "explica",
    "gravidade": "leve",
-   "problema": "Frente com 34 palavras (corte ~28): duas causas empilhadas antes do número. O negrito caiu em 'protein', palavra genérica, e não em 'no store', que é o que explica. A faixa 50-100 g vem do gabarito da monitoria; a lâmina 4 diz ~100 g, aceitável porque o verso traz a conta.",
+   "problema": "revisão profunda 20/11 (passadas 1 e 2 do revisor-mestre); decisões em revisao-profunda/",
    "padroes": [
     "tamanho-card",
     "negrito"
    ],
    "frente": "With <b>no store</b> of protein and some amino acids oxidized every day, an adult must eat about {{c1::50 to 100}} g of protein to replace the nitrogen lost",
    "verso": "About 400 g of body protein are broken down daily and 300 to 350 g are recycled.<br>Amino acids eaten beyond need are deaminated and their carbon is stored as fat or burned.<br><br>",
-   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json)"
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "balanco-n",
    "veredito": "ok",
-   "profundidade": "explica",
+   "profundidade": "descreve",
    "analise": "Organizador em pé, título com o eixo (N ingerido menos N excretado), critério visível por linha, 3 lacunas no mesmo índice, classificação da lâmina 7 e do gabarito; o sinal sai do conceito, não de pista lexical. Verso dá a ureia (90%) e o porquê (sem estoque, o balanço mostra construir ou perder tecido).",
-   "resolucao": "ok"
+   "resolucao": "texto final no plano, conferido pela formatação final independente",
+   "problema": "revisão profunda 20/11 (passadas 1 e 2 do revisor-mestre); decisões em revisao-profunda/"
   },
   {
    "key": "complementar",
-   "veredito": "corrigir",
+   "veredito": "ok",
    "profundidade": "explica",
    "gravidade": "grave",
-   "problema": "A lacuna 'complementary' é só o rótulo e sai do próprio enunciado ('lack different... supplies all of them'): lacuna fácil demais e nome solto. O que a lâmina 13 ensina para decorar é qual aminoácido falta em qual alimento (arroz e cereais: lisina; feijão: metionina), que o verso só cita como 'lysine or methionine', sem dizer quem é quem.",
+   "problema": "revisão profunda 20/11 (passadas 1 e 2 do revisor-mestre); decisões em revisao-profunda/",
    "padroes": [
     "lacuna-ruim",
     "resposta-visivel",
@@ -146,7 +147,7 @@
    ],
    "frente": "<b>Rice</b> is short of {{c1::lysine}} and <b>beans</b> of {{c1::methionine}}, so eating them in the <u>same meal</u> supplies every essential amino acid",
    "verso": "This is the <b>complementary effect</b>, vital in vegetarian diets, whose proteins are less abundant and less digestible.<br><br>",
-   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json)"
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "kwashiorkor",
@@ -157,24 +158,24 @@
   },
   {
    "key": "esqueleto",
-   "veredito": "corrigir",
+   "veredito": "ok",
    "profundidade": "explica",
    "gravidade": "grave",
-   "problema": "A lacuna 'acetyl-CoA' sai pelo radical e por oposição: 'acetoacetyl-CoA' está escrito logo depois, e o primeiro ramo já deu 'pyruvate or a Krebs intermediate'. A lacuna ainda cobre o produto e não a relação que a lâmina 16 ensina (por que o cetogênico não vira glicose, que está só no verso).",
+   "problema": "revisão profunda 20/11 (passadas 1 e 2 do revisor-mestre); decisões em revisao-profunda/",
    "padroes": [
     "resposta-visivel",
     "lacuna-ruim"
    ],
    "frente": "A <b>ketogenic</b> amino acid cannot make glucose because its carbon skeleton ends as {{c1::acetyl-CoA}}, which <u>cannot be turned back into oxaloacetate</u>",
    "verso": "Glucogenic amino acids give pyruvate or a Krebs intermediate, so their carbon can become glucose.<br>Leucine and lysine are the only purely ketogenic ones.<br><br><img src=\"u2bq04-s49.png\" style=\"width:100%;max-width:700px;height:auto\">",
-   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json)"
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "absorcao",
-   "veredito": "corrigir",
-   "profundidade": "descreve",
+   "veredito": "ok",
+   "profundidade": "explica",
    "gravidade": "leve",
-   "problema": "Frase da lâmina 24 com lacuna em 'secondary active' enquanto 'Na+-coupled' já está escrito (é a definição): sai por equivalência e admite 'active' ou 'cotransport'. A lacuna melhor é o sódio, que explica o transporte; o termo 'secondary active' e o porquê vão ao verso.",
+   "problema": "revisão profunda 20/11 (passadas 1 e 2 do revisor-mestre); decisões em revisao-profunda/",
    "padroes": [
     "lacuna-ruim",
     "resposta-visivel",
@@ -182,33 +183,33 @@
    ],
    "frente": "Free amino acids enter the <b>enterocyte</b> on group-specific carriers (neutral, acidic, basic) driven by the {{c1::sodium}} gradient",
    "verso": "Because the carriers need that gradient, absorption is secondary active transport, kept up by the Na<sup>+</sup>/K<sup>+</sup> pump.<br>Di- and tripeptides use a separate H<sup>+</sup>-coupled carrier.<br><br>",
-   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json)"
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "proteases",
-   "veredito": "corrigir",
-   "profundidade": "explica",
+   "veredito": "ok",
+   "profundidade": "descreve",
    "gravidade": "leve",
-   "problema": "O título 'where each protease cuts' promete a lista toda, mas a lâmina 25 dá seis enzimas e o card traz três (faltam tripsina e elastase): lista incompleta apresentada como completa. Proposta: dividir em dois organizadores, este só das pontas da cadeia e um novo dos cortes internos (ver completude, slide 25).",
+   "problema": "revisão profunda 20/11 (passadas 1 e 2 do revisor-mestre); decisões em revisao-profunda/",
    "padroes": [
     "organizador"
    ],
    "frente": "<b>Protein digestion</b>, enzymes that cut from the chain ends:<br><br>From the C-terminal end: {{c1::carboxypeptidase}}<br>From the N-terminal end, on the brush border: {{c1::aminopeptidase}}",
    "verso": "Di- and tripeptides are finished inside the enterocyte by intracellular peptidases.<br>Endopeptidases such as trypsin, chymotrypsin and elastase cut inside the chain first.<br><br>",
-   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json)"
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "meia-vida",
-   "veredito": "corrigir",
+   "veredito": "ok",
    "profundidade": "explica",
    "gravidade": "leve",
-   "problema": "O verso só repete a frente ('breakdown is regulated, not random'); o que a lâmina 30 acrescenta é a definição de meia-vida e que proteína defeituosa também dura pouco.",
+   "problema": "revisão profunda 20/11 (passadas 1 e 2 do revisor-mestre); decisões em revisao-profunda/",
    "padroes": [
     "verso"
    ],
    "frente": "<b>Regulatory enzymes</b> such as ornithine decarboxylase last minutes while hemoglobin lasts 120 days, because a short {{c1::half-life}} lets the cell change an enzyme's level quickly",
    "verso": "Half-life is the time for half of the molecules to be degraded.<br>Defective proteins also have very short half-lives, so the cell clears them fast.<br><br>",
-   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json)"
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "glutamato-coletor",
@@ -219,78 +220,79 @@
   },
   {
    "key": "transaminacao",
-   "veredito": "corrigir",
+   "veredito": "ok",
    "profundidade": "explica",
    "gravidade": "grave",
-   "problema": "Figura errada para o card: u2bq04-s48 é o esquema da bicicleta de Krebs (glutamato, NH4+, fumarato, malato, NADH, 3 ATP), não a transaminação; Davi reprova imagem que mostra outra coisa. A figura certa é a lâmina 36 (glutamato + oxaloacetato ⇌ aspartato + α-cetoglutarato, aspartato aminotransferase), recortada sem o título. A s48 é a figura que falta no card bicicleta.",
+   "problema": "revisão profunda 20/11 (passadas 1 e 2 do revisor-mestre); decisões em revisao-profunda/",
    "padroes": [
     "imagem"
    ],
    "frente": "<b>Transamination</b> only swaps an amino group between an amino acid and an α-keto acid, so it is {{c1::reversible}} and releases no free ammonia",
    "verso": "The amino group rides on pyridoxal phosphate (vitamin B6) between the two substrates.<br>Aspartate aminotransferase, for example, moves the amino group of glutamate onto oxaloacetate.<br><br><img src=\"u2bq04-s36.png\" style=\"width:100%;max-width:700px;height:auto\">",
-   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json); figura nova u2bq04-s36.png recortada sem título"
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "glutamina-2n",
-   "veredito": "corrigir",
+   "veredito": "ok",
    "profundidade": "explica",
    "gravidade": "leve",
-   "problema": "Duas ideias na frente (síntese com ATP e o porquê do transporte); a glutamina sintetase com ATP é detalhe que o verso comporta, e a frente fica mais curta. Falta no verso o vizinho que confunde, a alanina com 1 N, e o item de monitoria B (glutamina sintetase não usa B6).",
+   "problema": "revisão profunda 20/11 (passadas 1 e 2 do revisor-mestre); decisões em revisao-profunda/",
    "padroes": [
     "tamanho-card",
     "verso"
    ],
    "frente": "<b>Peripheral tissues</b> ship ammonia to the liver mostly as <b>glutamine</b> because it is nontoxic and carries {{c1::two}} nitrogens",
    "verso": "Glutamine synthetase adds free ammonia to glutamate using ATP and needs no vitamin B6.<br>Alanine carries only one nitrogen, plus carbon for glucose.<br>In the liver and kidney, glutaminase frees the ammonia again.<br><br>",
-   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json)"
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "gdh",
-   "veredito": "corrigir",
-   "profundidade": "descreve",
+   "veredito": "ok",
+   "profundidade": "explica",
    "gravidade": "grave",
-   "problema": "Card descritivo de enzima: 'GDH oxidatively deaminates glutamate, releasing NH4+' diz o que ela faz, mas não onde isso se encaixa no processo (a mesma falha do Anti 1791631346241). A raiz 'glutamate' está escrita na frente. Situar na ureia (um dos dois N) dá o porquê e deixa a lacuna no elo da cadeia.",
+   "problema": "revisão profunda 20/11 (passadas 1 e 2 do revisor-mestre); decisões em revisao-profunda/",
    "padroes": [
     "nao-ensina",
     "resposta-visivel"
    ],
    "frente": "Of the two nitrogens of urea, one is released as free ammonium when {{c1::glutamate dehydrogenase}} oxidizes glutamate in <b>liver mitochondria</b>",
    "verso": "The reaction also regenerates α-ketoglutarate and reduces NAD<sup>+</sup> or NADP<sup>+</sup>.<br>The other nitrogen of urea comes from aspartate.<br><br>",
-   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json)"
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "argininossuccinato",
-   "veredito": "corrigir",
+   "veredito": "ok",
    "profundidade": "explica",
    "gravidade": "grave",
-   "problema": "A figura u2bq04-s46 é o recorte da lâmina com as marcações do professor (caixas azuis em NH4+/HCO3-, aspartato, ureia e arginina; caixa verde em ATP→AMP; círculo no fumarato), e mostra o ciclo todo quando o card cobra uma etapa. Marcação de slide é defeito de imagem. Também: a frente já mostra 'arginine and fumarate', que são as lacunas do AnKing argininosuccinase, e a resposta é a deste outro card; tirar a segunda metade da frente.",
+   "problema": "revisão profunda 20/11 (passadas 1 e 2 do revisor-mestre); decisões em revisao-profunda/",
    "padroes": [
     "imagem",
     "repeticao"
    ],
    "frente": "In the cytosol, <b>citrulline</b> condenses with aspartate, spending ATP down to AMP, to form {{c1::argininosuccinate}}",
    "verso": "This step brings in the second nitrogen of urea and costs 2 ATP equivalents.<br>Argininosuccinase then cleaves it into arginine and fumarate.<br><br><img src=\"u2bq04-ciclo-ureia-limpo.png\" style=\"width:100%;max-width:700px;height:auto\">",
-   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json); figura u2bq04-ciclo-ureia-limpo.png sem título e sem molduras, rótulo FUMARATO refeito"
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "bicicleta",
-   "veredito": "corrigir",
+   "veredito": "ok",
    "profundidade": "explica",
    "gravidade": "grave",
-   "problema": "Sem figura em conteúdo que se desenha: dois ciclos ligados por fumarato/oxaloacetato, NADH e 3 ATP. A lâmina 48 (u2bq04-s48.png, limpa, focal) hoje está no card errado (transaminacao) e é exatamente o esquema deste card.",
+   "problema": "revisão profunda 20/11 (passadas 1 e 2 do revisor-mestre); decisões em revisao-profunda/",
    "padroes": [
     "imagem"
    ],
    "frente": "The fumarate released by the <b>urea cycle</b> returns to malate and oxaloacetate, and that oxidation yields {{c1::NADH}}, which pays back part of the 4 ATP spent per urea",
    "verso": "Oxaloacetate is then transaminated back to aspartate, closing the loop between the two cycles.<br><br><img src=\"u2bq04-s48.png\" style=\"width:100%;max-width:700px;height:auto\">",
-   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json); figura s48 movida para este card"
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "custo-ureia",
    "veredito": "ok",
    "profundidade": "explica",
    "analise": "Número com a conta da fonte (Modelo 'Scar formation'): a frente diz de onde vêm os NADH, a lacuna é o saldo e o verso mostra os 4 ATP gastos, iguais à monitoria A p. 4 e B p. 4. A resposta '2' sai por aritmética para quem sabe que a ureia sai de 2 aminoácidos, o que é conhecimento. Está no topo do risco de leech (números 4, 6, 2, 1 no mesmo ciclo).",
-   "resolucao": "ok"
+   "resolucao": "texto final no plano, conferido pela formatação final independente",
+   "problema": "revisão profunda 20/11 (passadas 1 e 2 do revisor-mestre); decisões em revisao-profunda/"
   },
   {
    "key": "cps-deficiencia",
@@ -302,30 +304,31 @@
   {
    "key": "pku",
    "veredito": "ok",
-   "profundidade": "explica",
+   "profundidade": "descreve",
    "analise": "Enzima ausente → substrato e fenilpiruvato acumulam → dano ao cérebro; um card clínico só, com a associação de sempre. Verso com a tirosina que passa a ser essencial. Sugestão opcional: trocar 'Autosomal recessive' por uma linha dizendo que a fenilalanina bloqueada desvia por transaminação para fenilpiruvato (fenilcetona), que dá o nome à doença.",
-   "resolucao": "ok"
+   "resolucao": "texto final no plano, conferido pela formatação final independente",
+   "problema": "revisão profunda 20/11 (passadas 1 e 2 do revisor-mestre); decisões em revisao-profunda/"
   },
   {
    "key": "alt-ast",
-   "veredito": "corrigir",
+   "veredito": "ok",
    "profundidade": "explica",
    "gravidade": "leve",
-   "problema": "A lacuna 'liver' sai por exclusão: 'muscle or heart' estão escritos logo depois; a parte que se decora é a relação (enzima intracelular → dano tecidual), que a lacuna não cobra. As siglas estão expandidas, o que é bom.",
+   "problema": "revisão profunda 20/11 (passadas 1 e 2 do revisor-mestre); decisões em revisao-profunda/",
    "padroes": [
     "lacuna-ruim",
     "resposta-visivel"
    ],
    "frente": "Because <b>ALT</b> and <b>AST</b> (alanine and aspartate aminotransferases) work <u>inside</u> liver, muscle and heart cells, a high level in the blood means {{c1::tissue damage}}",
    "verso": "ALT is cytosolic and more specific for liver.<br>AST is also mitochondrial and abundant in heart and muscle.<br><br>",
-   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json)"
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "nag-arginina",
-   "veredito": "corrigir",
+   "veredito": "ok",
    "profundidade": "explica",
    "gravidade": "grave",
-   "problema": "Frase torta ('boosts the making of the obligate activator of... N-acetylglutamate') e a frente copia o AnKing nag ('NAG is an obligate activator of CPS I'), então a resposta é a mesma do outro card e uma entrega a outra. O que a lâmina 60 e a monitoria A p. 6 acrescentam é a arginina ativar a NAG sintase: a lacuna deve estar na arginina. O 'it' do verso é ambíguo.",
+   "problema": "revisão profunda 20/11 (passadas 1 e 2 do revisor-mestre); decisões em revisao-profunda/",
    "padroes": [
     "escrita",
     "repeticao",
@@ -333,7 +336,7 @@
    ],
    "frente": "A protein-rich meal raises liver {{c1::arginine}}, which activates the enzyme that makes <b>N-acetylglutamate</b>, the activator of carbamoyl phosphate synthetase I",
    "verso": "So urea output follows the amount of amino acid being broken down.<br>Glucagon in fasting also raises N-acetylglutamate.<br><br>",
-   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json)"
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "pool",
@@ -346,10 +349,10 @@
   {
    "key": "ciclo-citosol",
    "veredito": "ok",
-   "profundidade": "explica",
+   "profundidade": "descreve",
    "gravidade": "",
-   "problema": "card proposto pelo revisor na completude (texto dele, ajustado só onde o gate pediu)",
-   "resolucao": "ok"
+   "problema": "revisão profunda 20/11 (passadas 1 e 2 do revisor-mestre); decisões em revisao-profunda/",
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "cps1-etapa",
@@ -362,34 +365,34 @@
   {
    "key": "cps1-limitante",
    "veredito": "ok",
-   "profundidade": "explica",
+   "profundidade": "descreve",
    "gravidade": "",
-   "problema": "card proposto pelo revisor na completude (texto dele, ajustado só onde o gate pediu)",
-   "resolucao": "ok"
+   "problema": "revisão profunda 20/11 (passadas 1 e 2 do revisor-mestre); decisões em revisao-profunda/",
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "plp",
    "veredito": "ok",
    "profundidade": "explica",
    "gravidade": "",
-   "problema": "card proposto pelo revisor na completude (texto dele, ajustado só onde o gate pediu)",
-   "resolucao": "ok"
+   "problema": "revisão profunda 20/11 (passadas 1 e 2 do revisor-mestre); decisões em revisao-profunda/",
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "nitrogenados",
    "veredito": "ok",
-   "profundidade": "explica",
+   "profundidade": "descreve",
    "gravidade": "",
-   "problema": "card proposto pelo revisor na completude (texto dele, ajustado só onde o gate pediu)",
-   "resolucao": "ok"
+   "problema": "revisão profunda 20/11 (passadas 1 e 2 do revisor-mestre); decisões em revisao-profunda/",
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "sintese-11",
    "veredito": "ok",
    "profundidade": "explica",
    "gravidade": "",
-   "problema": "card proposto pelo revisor na completude (texto dele, ajustado só onde o gate pediu)",
-   "resolucao": "ok"
+   "problema": "revisão profunda 20/11 (passadas 1 e 2 do revisor-mestre); decisões em revisao-profunda/",
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "lactente",
@@ -402,18 +405,18 @@
   {
    "key": "endopeptidases",
    "veredito": "ok",
-   "profundidade": "explica",
+   "profundidade": "descreve",
    "gravidade": "",
-   "problema": "card proposto pelo revisor na completude (texto dele, ajustado só onde o gate pediu)",
-   "resolucao": "ok"
+   "problema": "revisão profunda 20/11 (passadas 1 e 2 do revisor-mestre); decisões em revisao-profunda/",
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "bloqueios",
    "veredito": "ok",
-   "profundidade": "explica",
+   "profundidade": "descreve",
    "gravidade": "",
-   "problema": "card proposto pelo revisor na completude (texto dele, ajustado só onde o gate pediu)",
-   "resolucao": "ok"
+   "problema": "revisão profunda 20/11 (passadas 1 e 2 do revisor-mestre); decisões em revisao-profunda/",
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "alanina-pk",
@@ -422,6 +425,27 @@
    "gravidade": "",
    "problema": "card proposto pelo revisor na completude (texto dele, ajustado só onde o gate pediu)",
    "resolucao": "ok"
+  },
+  {
+   "key": "rp-proteolise-ubiquitina",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "revisão profunda 20/11 (passadas 1 e 2 do revisor-mestre); decisões em revisao-profunda/",
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
+  },
+  {
+   "key": "rp-ureia-compartimentos",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "revisão profunda 20/11 (passadas 1 e 2 do revisor-mestre); decisões em revisao-profunda/",
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
+  },
+  {
+   "key": "rp-ureia-regulacao",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "revisão profunda 20/11 (passadas 1 e 2 do revisor-mestre); decisões em revisao-profunda/",
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   }
  ],
  "risco_leech": [
@@ -482,5 +506,5 @@
   "faltas": 11,
   "observacao_figuras": "12 AnKing e 3 autorais com figura (15 de 32 notas). A figura do ciclo da ureia 90c36d4a82c3c9e712a85a6cf310cc6b.webp aparece em 7 notas AnKing (texto e figura mantidos pela regra); nos autorais, nenhuma figura se repete, mas a s48 está no card errado e a s46 tem marcação de slide."
  },
- "plan_hash_final": "9e914f965dae2b06"
+ "plan_hash_final": "2fb7210a8dc88703"
 }

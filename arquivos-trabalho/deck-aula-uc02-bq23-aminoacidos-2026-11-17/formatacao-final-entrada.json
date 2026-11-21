@@ -1,0 +1,401 @@
+{
+  "cards": {
+    "sem-estoque": {
+      "nid": 1794914371572,
+      "campos": {
+        "Text": "With <b>no store</b> of protein and some amino acids oxidized every day, an adult must eat about {{c1::50 to 100}} g of protein to replace the nitrogen lost",
+        "Extra": "About 400 g of body protein are broken down daily and 300 to 350 g are recycled.<br>Amino acids eaten beyond need are deaminated and their carbon is stored as fat or burned.<br><br>"
+      },
+      "sha256": "e20703731918b1e6808b48029b979afade85ea48a0b7816ff9c929e6b2412f99",
+      "cards": [
+        1794914371572
+      ],
+      "tem_imagem": false
+    },
+    "nitrogenados": {
+      "nid": 1794914371822,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\">Excreted end products of nitrogen compounds made from amino acids:<br><br>Muscle <b>energy reserve</b>: {{c1::creatinine}}<br><b>Purine</b> bases: {{c1::uric acid}}<br><b>Heme</b>: {{c1::bilirubin}}</div>",
+        "Extra": "<b>Em português</b><br>creatinine = creatinina<br>uric acid = ácido úrico<br>bilirubin = bilirrubina<br><br>Their nitrogen is excreted, not recycled, so the diet must replace it<br>Shed mucosa, skin, hair and nails lose protein too"
+      },
+      "sha256": "109bf74ef0677fcdebbd5d3746a3772aedae8bc4f272abd5126806d20e9454e6",
+      "cards": [
+        1794914371822
+      ],
+      "tem_imagem": false
+    },
+    "balanco-n": {
+      "nid": 1794914372491,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\">Nitrogen balance, nitrogen eaten minus nitrogen excreted:<br><br><b>Growing</b>, pregnant or repairing tissue: {{c1::positive}}<br><b>Adequate</b> diet in a healthy adult: {{c1::zero}}<br><b>Fasting</b>, illness or a missing essential amino acid: {{c1::negative}}</div>",
+        "Extra": "About 90% of excreted nitrogen leaves as urea in the urine.<br>With no protein store, the balance shows whether the body is building or losing tissue."
+      },
+      "sha256": "9d70d56eeac7452194f339af37f6047ebb82aedf368a0270658938745ab8c9d2",
+      "cards": [
+        1794914372491
+      ],
+      "tem_imagem": false
+    },
+    "pool": {
+      "nid": 1794914373100,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Free amino acid pool</b>, after catabolism:<br><br>The <b>amino group</b> leaves as ammonia and then {{c1::urea}}<br>The <b>carbon skeleton</b> becomes {{c1::glucose}} or {{c1::fat}}, or is burned for energy</div>",
+        "Extra": "Amino acids enter the pool from the diet and from body protein.<br>Anabolism draws on it for proteins, nonprotein nitrogen products and nonessential amino acids."
+      },
+      "sha256": "60a508875492559d685b0aa024fff30b3e5fbcee20a907cd9f151fae9a860b0e",
+      "cards": [
+        1794914373100
+      ],
+      "tem_imagem": false
+    },
+    "lactente": {
+      "nid": 1794914373350,
+      "campos": {
+        "Text": "Per kilogram of body weight, an <b>infant</b> needs about {{c1::eight}} times more essential amino acids than an adult, because growth keeps nitrogen balance positive",
+        "Extra": "About 714 against 84 mg/kg/day (FAO/WHO/UNU table, slide 10)."
+      },
+      "sha256": "971207352a0ea9a12e9286d99b4ac732635a63b35cc2151701d2f46ccc658e3b",
+      "cards": [
+        1794914373350
+      ],
+      "tem_imagem": false
+    },
+    "sintese-11": {
+      "nid": 1794914373601,
+      "campos": {
+        "Text": "Human cells can synthesize <u>only</u> {{c1::11}} of the 20 amino acids and keep <b>no amino acid reserve</b>, so the rest must come from the diet",
+        "Extra": "Essential amino acids are the ones with no synthetic pathway in the body.<br>Tyrosine comes from phenylalanine and cysteine from methionine, so they turn essential if those run short."
+      },
+      "sha256": "58cc584b14329636ad9febb0d1bb06f4059df2faef4ddf7bd8f4cdc4d634f92d",
+      "cards": [
+        1794914373601
+      ],
+      "tem_imagem": false
+    },
+    "complementar": {
+      "nid": 1794914373849,
+      "campos": {
+        "Text": "<b>Rice</b> is short of {{c1::lysine}} and <b>beans</b> of {{c1::methionine}}, so eating them in the <u>same meal</u> supplies every essential amino acid",
+        "Extra": "This is the <b>complementary effect</b>, vital in vegetarian diets, whose proteins are less abundant and less digestible.<br><br>"
+      },
+      "sha256": "4020420b6b9ff7a09076e13498dab68c73a51ae947de373b9d91f48f18afff0f",
+      "cards": [
+        1794914373849
+      ],
+      "tem_imagem": false
+    },
+    "kwashiorkor": {
+      "nid": 1794914374099,
+      "campos": {
+        "Text": "<b>Kwashiorkor</b>, a lack of protein with enough calories, causes edema because low plasma {{c1::albumin}} lowers oncotic pressure",
+        "Extra": "Marasmus is the lack of both calories and protein, with wasting but little edema."
+      },
+      "sha256": "7ea1529e902e24e6494c06e76edb05743872cc8bf12d538fada553c199d1aec6",
+      "cards": [
+        1794914374100
+      ],
+      "tem_imagem": false
+    },
+    "esqueleto": {
+      "nid": 1794914374418,
+      "campos": {
+        "Text": "A <b>ketogenic</b> amino acid cannot make glucose because its carbon skeleton ends as {{c1::acetyl-CoA}}, which <u>cannot be turned back into oxaloacetate</u>",
+        "Extra": "Glucogenic amino acids give pyruvate or a Krebs intermediate, so their carbon can become glucose.<br>Leucine and lysine are the only purely ketogenic ones.<br><br><img src=\"u2bq04-s49.png\" style=\"width:100%;max-width:700px;height:auto\">"
+      },
+      "sha256": "eb0427a6f88d0fec3980224a2fcb8cf35f7a0d102d06e6ffc81809929f1168d5",
+      "cards": [
+        1794914374418
+      ],
+      "tem_imagem": true
+    },
+    "absorcao": {
+      "nid": 1794914374674,
+      "campos": {
+        "Text": "Free amino acids enter the <b>enterocyte</b> on group-specific carriers (neutral, acidic, basic) driven by the {{c1::sodium}} gradient",
+        "Extra": "Because the carriers need that gradient, absorption is secondary active transport, kept up by the Na<sup>+</sup>/K<sup>+</sup> pump.<br>Di- and tripeptides use a separate H<sup>+</sup>-coupled carrier.<br><br>"
+      },
+      "sha256": "fa958fd189e7db5556eed6a451d5f36395b433339551287b934c2705d897e667",
+      "cards": [
+        1794914374674
+      ],
+      "tem_imagem": false
+    },
+    "proteases": {
+      "nid": 1794914374926,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\">Exopeptidases that free amino acids from the chain ends:<br><br><b>Pancreatic</b>: {{c1::carboxypeptidase}}<br><b>Brush border</b>: {{c1::aminopeptidase}}</div>",
+        "Extra": "<b>Em português</b><br>carboxypeptidase = carboxipeptidase<br>aminopeptidase = aminopeptidase<br><br>Endopeptidases such as trypsin cut inside the chain first<br>Di- and tripeptides are finished inside the enterocyte"
+      },
+      "sha256": "18655fba3445b1daa7ff177ddb039ba52e0db1900a6e1dcffafc31f6a60c9c71",
+      "cards": [
+        1794914374926
+      ],
+      "tem_imagem": false
+    },
+    "endopeptidases": {
+      "nid": 1794914375180,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\">Protein digestion, where the pancreatic endopeptidases cut:<br><br>After <b>basic</b> residues: {{c1::trypsin}}<br>After <b>aromatic</b> residues: {{c1::chymotrypsin}}<br>After <b>small aliphatic</b> residues: {{c1::elastase}}</div>",
+        "Extra": "<b>Em português</b><br>trypsin = tripsina<br>chymotrypsin = quimotripsina<br>elastase = elastase<br><br>All three cut inside the chain, so they make peptides that the exopeptidases then shorten."
+      },
+      "sha256": "35cd866ab81d31ea1a2d8df27fbe47421ac1af6b2539a8263c7e1eb5f17cfc82",
+      "cards": [
+        1794914375180
+      ],
+      "tem_imagem": false
+    },
+    "meia-vida": {
+      "nid": 1794914375424,
+      "campos": {
+        "Text": "<b>Ornithine decarboxylase</b> has a half-life of only {{c1::minutes}}, so the cell can change its level quickly, unlike hemoglobin, which lasts 120 days",
+        "Extra": "<b>Em português</b><br>ornithine decarboxylase = ornitina descarboxilase<br>half-life = meia-vida<br><br>Half-life is the time for half the molecules to be degraded"
+      },
+      "sha256": "647d3c95b38579ffc4a3d592d07afa70f7732c8d1cae80966b482b997a612c8d",
+      "cards": [
+        1794914375425
+      ],
+      "tem_imagem": false
+    },
+    "glutamato-coletor": {
+      "nid": 1794914375673,
+      "campos": {
+        "Text": "Most amino acids hand their amino group to {{c1::α-ketoglutarate}}, so nitrogen from many sources converges on one carrier, <b>glutamate</b>, before being disposed of",
+        "Extra": "The carbon skeleton left behind is an α-keto acid."
+      },
+      "sha256": "34f5e76ae6cb12d553fb307b2948487664f4bbb0ed5f647b8851c29cedbee9af",
+      "cards": [
+        1794914375673
+      ],
+      "tem_imagem": false
+    },
+    "transaminacao": {
+      "nid": 1794914375925,
+      "campos": {
+        "Text": "<b>Transaminases</b> move an amino group between two substrates without releasing ammonia, and their <u>equilibrium constant</u> is close to {{c1::1}}",
+        "Extra": "<b>Em português</b><br>equilibrium constant = constante de equilíbrio<br><br>So the reaction runs either way, and the same enzymes strip amino groups or make nonessential amino acids<br>Aspartate aminotransferase moves the amino group from glutamate to oxaloacetate<br><br><img src=\"u2bq04-s36.png\" style=\"width:100%;max-width:700px;height:auto\">"
+      },
+      "sha256": "9d4dd7692dd01dd76a1cf0f736c5ba5431d430d23ac394dc1830391c0634d22e",
+      "cards": [
+        1794914375925
+      ],
+      "tem_imagem": true
+    },
+    "plp": {
+      "nid": 1794914376176,
+      "campos": {
+        "Text": "Every <b>aminotransferase</b> carries the amino group between its two substrates on a coenzyme made from vitamin {{c1::B6}}",
+        "Extra": "<b>Em português</b><br>pyridoxal phosphate = piridoxal-fosfato<br><br>The coenzyme is pyridoxal phosphate, which holds the amino group as pyridoxamine phosphate between the two half-reactions"
+      },
+      "sha256": "bc238e36c444430ef7840b7e651c0180d14a14dd28a09292ebc260459e6d5743",
+      "cards": [
+        1794914376176
+      ],
+      "tem_imagem": false
+    },
+    "alanina-pk": {
+      "nid": 1794914376851,
+      "campos": {
+        "Text": "In the liver, <b>alanine</b> arriving from muscle inhibits {{c1::pyruvate kinase}}, so glycolysis slows and pyruvate is free for gluconeogenesis",
+        "Extra": "Glucagon adds to this by lowering fructose 2,6-bisphosphate, which switches glycolysis off."
+      },
+      "sha256": "8f1e39490bf665bef617dadad4f3308788a392570e15357a97d2234ae961d18c",
+      "cards": [
+        1794914376851
+      ],
+      "tem_imagem": false
+    },
+    "glutamina-2n": {
+      "nid": 1794914377102,
+      "campos": {
+        "Text": "<b>Peripheral tissues</b> ship ammonia to the liver mostly as <b>glutamine</b> because it is nontoxic and carries {{c1::two}} nitrogens",
+        "Extra": "Glutamine synthetase adds free ammonia to glutamate using ATP and needs no vitamin B6.<br>Alanine carries only one nitrogen, plus carbon for glucose.<br>In the liver and kidney, glutaminase frees the ammonia again.<br><br>"
+      },
+      "sha256": "ff28c64bc5703fcbfeb2568f4c9fe71b52b0c83e99620b1a1760480116297d41",
+      "cards": [
+        1794914377102
+      ],
+      "tem_imagem": false
+    },
+    "gdh": {
+      "nid": 1794914377351,
+      "campos": {
+        "Text": "In <b>liver mitochondria</b>, the main nitrogen carrier is deaminated by {{c1::glutamate dehydrogenase}}, releasing free ammonium for urea",
+        "Extra": "<b>Em português</b><br>glutamate dehydrogenase = glutamato desidrogenase<br><br>The reaction also regenerates α-ketoglutarate and reduces NAD+ or NADP+<br>The other nitrogen of urea comes from aspartate"
+      },
+      "sha256": "816aefd390d024525754c11059e1e62c56c6c462ef233a0a421f1f724a8ff583",
+      "cards": [
+        1794914377351
+      ],
+      "tem_imagem": false
+    },
+    "argininossuccinato": {
+      "nid": 1794914379101,
+      "campos": {
+        "Text": "In the cytosol, <b>citrulline</b> condenses with aspartate, spending ATP down to AMP, to form {{c1::argininosuccinate}}",
+        "Extra": "This step brings in the second nitrogen of urea and costs 2 ATP equivalents.<br>Argininosuccinase then cleaves it into arginine and fumarate.<br><br><img src=\"u2bq04-marz175-ass.png\" style=\"width:100%;max-width:700px;height:auto\">"
+      },
+      "sha256": "9d92d4a8175eca0d269985ae6cec2754b34ece761605c2a5df5e951df338863e",
+      "cards": [
+        1794914379101
+      ],
+      "tem_imagem": true
+    },
+    "ciclo-citosol": {
+      "nid": 1794914380050,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\">Urea cycle, the cytosolic steps in order:<br><br>Citrulline <b>joins</b> aspartate, spending ATP: {{c1::argininosuccinate}}<br>A <b>lyase</b> splits that into fumarate and: {{c1::arginine}}<br><b>Hydrolysis</b> then frees urea and regenerates: {{c1::ornithine}}</div>",
+        "Extra": "<b>Em português</b><br>argininosuccinate = argininossuccinato<br>arginine = arginina<br>ornithine = ornitina<br><br>The enzymes are argininosuccinate synthetase, argininosuccinase and arginase.<br>Ornithine goes back into the mitochondria to take up another carbamoyl phosphate.<br>Fumarate leaves the cycle toward the Krebs cycle."
+      },
+      "sha256": "37e105170c34d0f1fc4ddcb38accc1742cf8331d7985efa81c7f714104e1766a",
+      "cards": [
+        1794914380050
+      ],
+      "tem_imagem": false
+    },
+    "cps1-etapa": {
+      "nid": 1794914380369,
+      "campos": {
+        "Text": "In liver mitochondria, <b>carbamoyl phosphate synthetase I</b> fixes ammonia and bicarbonate into carbamoyl phosphate, spending {{c1::2}} ATP",
+        "Extra": "This is the first step of the urea cycle and brings in its first nitrogen.<br>The other 2 ATP of the cycle are spent at argininosuccinate synthetase."
+      },
+      "sha256": "e8386c145cf2ead683c74abab7f738c2d9736750a38de1deaf303822e13fe915",
+      "cards": [
+        1794914380369
+      ],
+      "tem_imagem": false
+    },
+    "bicicleta": {
+      "nid": 1794914380622,
+      "campos": {
+        "Text": "The urea cycle hands {{c1::fumarate}} to the <b>Krebs cycle</b>, which turns it into oxaloacetate and sends it back as <u>aspartate</u>",
+        "Extra": "<b>Em português</b><br>fumarate = fumarato<br><br>On the way, malate dehydrogenase yields NADH, paying back part of the 4 ATP spent per urea<br><br><img src=\"u2bq04-s48.png\" style=\"width:100%;max-width:700px;height:auto\">"
+      },
+      "sha256": "08ef2568e4bb315498a027befb11e451eedd06bb481b1c1c53111a2a31709d36",
+      "cards": [
+        1794914380622
+      ],
+      "tem_imagem": true
+    },
+    "custo-ureia": {
+      "nid": 1794914380875,
+      "campos": {
+        "Text": "Counting the NADH from glutamate dehydrogenase and from malate dehydrogenase, <b>each urea</b> leaves a net gain of about {{c1::2}} ATP",
+        "Extra": "<b>Em português</b><br>glutamate dehydrogenase = glutamato desidrogenase<br><br>That is about 1 ATP per amino acid deaminated, after the 4 ATP the cycle spends<br>Without the glutamate dehydrogenase NADH, the net is a cost of about 1 ATP"
+      },
+      "sha256": "2ea7eca2577f302b29570341d6c6df4fda618d085a20fa4050cf860164393978",
+      "cards": [
+        1794914380875
+      ],
+      "tem_imagem": false
+    },
+    "cps-deficiencia": {
+      "nid": 1794914381675,
+      "campos": {
+        "Text": "Without carbamoyl phosphate synthetase I the liver cannot fix <b>ammonia</b>, so blood ammonia rises while blood {{c1::urea}} falls",
+        "Extra": "Ornithine transcarbamoylase deficiency blocks the next step with the same result."
+      },
+      "sha256": "28deff9134edbfbc04d1c678cbfba5c64e99de7ae4aef4dca2aa70f6b206bce1",
+      "cards": [
+        1794914381675
+      ],
+      "tem_imagem": false
+    },
+    "pku": {
+      "nid": 1794914382174,
+      "campos": {
+        "Text": "In <b>phenylketonuria</b>, the missing enzyme is phenylalanine {{c1::hydroxylase}}, so phenylalanine builds up and is <u>shunted to phenylpyruvate</u>, which harms the developing brain",
+        "Extra": "<b>Em português</b><br>phenylalanine hydroxylase = fenilalanina hidroxilase<br><br>The enzyme normally makes tyrosine, so tyrosine runs short and less melanin leaves skin and hair pale<br>Phenylpyruvate competes with pyruvate for the mitochondrial carrier, so brain ATP falls"
+      },
+      "sha256": "5d87eb4288d4c2d50fa7e152ca518e60f96255b88e2d991a6e407ff893c3b555",
+      "cards": [
+        1794914382174
+      ],
+      "tem_imagem": false
+    },
+    "bloqueios": {
+      "nid": 1794914382951,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\">Urea cycle block, what piles up behind it:<br><br>Step releasing <b>fumarate</b>: {{c1::argininosuccinate}}<br>Step releasing <b>urea</b>: {{c1::arginine}}<br>Steps making or using <b>carbamoyl phosphate</b>: {{c1::ammonia}}</div>",
+        "Extra": "<b>Em português</b><br>argininosuccinate = argininossuccinato<br>arginine = arginina<br>ammonia = amônia<br><br>The cycle backs up toward its entry, so these blocks also raise blood ammonia<br>Blocking argininosuccinate synthetase raises citrulline"
+      },
+      "sha256": "80bb9437c76d357e60164eca606d04e40c3130d1a976d71d2c99ab213f1d8c8a",
+      "cards": [
+        1794914382951
+      ],
+      "tem_imagem": false
+    },
+    "alt-ast": {
+      "nid": 1794914383201,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\">Aminotransferases that leak into blood on cell injury, by compartment:<br><br><b>ALT</b>, alanine aminotransferase: {{c1::cytosolic}}<br><b>AST</b>, aspartate aminotransferase: {{c1::mitochondrial}}</div>",
+        "Extra": "<b>Em português</b><br>cytosolic = citosólica<br>mitochondrial = mitocondrial<br><br>ALT is mostly in liver, AST also in heart and muscle<br>AST is mostly mitochondrial, with a smaller cytosolic form<br>Both rise in blood when cells break, because they work inside cells"
+      },
+      "sha256": "5e0f564eaeb34bdd97075448f03bdc075a24ead03307b5de4f91c462063bcc6f",
+      "cards": [
+        1794914383201
+      ],
+      "tem_imagem": false
+    },
+    "nag-arginina": {
+      "nid": 1794914383799,
+      "campos": {
+        "Text": "A protein-rich meal raises liver {{c1::arginine}}, which activates the enzyme that makes <b>N-acetylglutamate</b>, the activator of carbamoyl phosphate synthetase I",
+        "Extra": "So urea output follows the amount of amino acid being broken down.<br>Glucagon in fasting also raises N-acetylglutamate.<br><br>"
+      },
+      "sha256": "07ac0a67a921a3b68ff91ea07e68356ec9f1e188702b209e9d958defb6717005",
+      "cards": [
+        1794914383799
+      ],
+      "tem_imagem": false
+    },
+    "cps1-limitante": {
+      "nid": 1794914384050,
+      "campos": {
+        "Text": "The enzyme that <b>commits ammonia</b> to the urea cycle and needs <u>N-acetylglutamate</u> is {{c1::carbamoyl phosphate synthetase}} I",
+        "Extra": "<b>Em português</b><br>carbamoyl phosphate synthetase I = carbamoil-fosfato sintetase I<br><br>It works only with N-acetylglutamate bound, so its activity follows the amino acid load"
+      },
+      "sha256": "195e36e34d0ac205cc0d61d50a8b6c3205b707081f33cc40955e6613e8e773d0",
+      "cards": [
+        1794914384050
+      ],
+      "tem_imagem": false
+    },
+    "rp-proteolise-ubiquitina": {
+      "nid": 1795221259172,
+      "campos": {
+        "Text": "In fasting, <b>glucagon</b> and tumor necrosis factor make muscle <u>tag its proteins</u> for destruction with {{c1::ubiquitin}}",
+        "Extra": "<b>Em português</b><br>ubiquitin = ubiquitina<br>proteasome = proteassomo<br><br>The proteasome then degrades them, and the freed amino acids leave muscle as alanine and glutamine<br>Low insulin lets this run unchecked"
+      },
+      "sha256": "026f96fc30d79f488e91770284f3ef78880bbd68f0dbf5f645a463ef1ec9ea4f",
+      "cards": [
+        1795221259172
+      ],
+      "tem_imagem": false
+    },
+    "rp-ureia-compartimentos": {
+      "nid": 1795221260349,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\">Urea cycle enzymes by compartment:<br><br><b>Steps 1 and 2</b>, carbamoyl phosphate synthetase I and ornithine transcarbamoylase: {{c1::mitochondria}}<br><b>Steps 3 to 5</b>, argininosuccinate synthetase, argininosuccinate lyase and arginase: {{c1::cytosol}}</div>",
+        "Extra": "<b>Em português</b><br>mitochondria = mitocôndria<br>cytosol = citosol<br><br>Citrulline leaves the mitochondrion and ornithine returns, so the cycle spans both compartments<br><br><img src=\"u2bq04-marz175-mito.png\" style=\"width:100%;max-width:700px;height:auto\">"
+      },
+      "sha256": "5268790d7a68aa335e5fc98d1f8a36fbf4a117a9d5f87d898a62008243fb52ee",
+      "cards": [
+        1795221260350
+      ],
+      "tem_imagem": true
+    },
+    "rp-ureia-regulacao": {
+      "nid": 1795221260948,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\">Urea cycle output follows the amino acid load at two speeds:<br><br><b>Fast</b>, allosteric: {{c1::N-acetylglutamate}} activates carbamoyl phosphate synthetase I<br><b>Slow</b>, more enzyme made on a protein-rich diet and in {{c1::fasting}}</div>",
+        "Extra": "<b>Em português</b><br>N-acetylglutamate = N-acetilglutamato<br>fasting = jejum<br><br>In fasting, muscle protein breakdown sends more amino acids to the liver"
+      },
+      "sha256": "1134515d98486a2ff8bf85034da3156f08ebee93422fd39b19ad4299b9423c69",
+      "cards": [
+        1795221260948
+      ],
+      "tem_imagem": false
+    }
+  },
+  "instrucoes": "Agente independente: abrir e conferir todas as faces, tamanho do verso, negrito, sublinhado, clozes e figuras no Anki; emitir parecer por card."
+}

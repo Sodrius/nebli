@@ -41,7 +41,7 @@ Depois:
 
 ## rp-diabetes-catabolismo — fonte 1462327073683
 
-**Text** — lacuna reduzida a glucagon, o resto da expressão fica visível (MODELOS-AUTORAL B4; revisão profunda 20/11)
+**Text** — só o hormônio na lacuna; lipólise e proteólise visíveis (MODELOS-AUTORAL B4; revisão profunda 20/11)
 
 Antes:
 ```html
@@ -49,10 +49,10 @@ Antes:
 ```
 Depois:
 ```html
-<div>Why does <b>type 1 diabetes mellitus</b> present with <b>weight loss</b> and <b>decreased muscle mass?</b></div><br><div>Increased {{c1::lipolysis and proteolysis::2}} due to unopposed {{c1::glucagon}} from lack of insulin</div>
+<div>Why does <b>type 1 diabetes mellitus</b> present with <b>weight loss</b> and <b>decreased muscle mass</b>?</div><br><div>Increased lipolysis and proteolysis due to unopposed {{c1::glucagon}} from lack of insulin</div>
 ```
 
-**Extra** — créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original
+**Extra** — figura clínica T1 × T2 retirada (não mostra a proteólise) e uma linha de mecanismo no lugar (revisão profunda 20/11)
 
 Antes:
 ```html
@@ -60,7 +60,7 @@ Antes:
 ```
 Depois:
 ```html
-<img style="width:100%;max-width:700px;height:auto" src="22993d36835f411dc6956c53337acb76.webp"px">
+Without insulin, glucagon drives muscle protein breakdown and fat release
 ```
 
 ## rp-ast — fonte 1476241324062
@@ -84,7 +84,7 @@ Antes:
 ```
 Depois:
 ```html
-<div>Mediated by the enzyme <b>aspartate transaminase</b> (AST)<br></div><br><div><img style="width:100%;max-width:700px;height:auto" src="115291b7559767dad1b510d9b420364d.webp"><br></div>
+<div>Mediated by the enzyme <b>aspartate transaminase</b> (AST)<br></div><br><div><br></div>
 ```
 
 ## glutaminase-rim — fonte 1476241353018
@@ -132,7 +132,7 @@ Antes:
 ```
 Depois:
 ```html
-<div>NH<sub>3</sub> comes from <b>glutamine</b> or <b>glutamate</b> </div><br><div><img style="width:100%;max-width:700px;height:auto" src="865aeb4798e6fefe9eff9a343397874c.webp"><br></div><br><img style="width:100%;max-width:700px;height:auto" src="90c36d4a82c3c9e712a85a6cf310cc6b.webp">
+<div>NH<sub>3</sub> comes from <b>glutamine</b> or <b>glutamate</b> </div><br><div><br></div><br>
 ```
 
 ## ureia-figado — fonte 1476312230861
@@ -158,7 +158,7 @@ Antes:
 ```
 Depois:
 ```html
-<div><img style="width:100%;max-width:700px;height:auto" src="90c36d4a82c3c9e712a85a6cf310cc6b.webp"><br></div><br><div><img style="width:100%;max-width:700px;height:auto" alt="File:Urea Cycle.jpg" src="16ff2c73f58fe2c4e800fcda196996e0.jpg"></div>
+<div><br></div><br><div><img style="width:100%;max-width:700px;height:auto" alt="File:Urea Cycle.jpg" src="16ff2c73f58fe2c4e800fcda196996e0.jpg"></div>
 ```
 
 ## otc — fonte 1476312274542
@@ -206,7 +206,7 @@ Antes:
 ```
 Depois:
 ```html
-<img style="width:100%;max-width:700px;height:auto" src="90c36d4a82c3c9e712a85a6cf310cc6b.webp">
+
 ```
 
 ## arginase — fonte 1476312293646
@@ -230,7 +230,7 @@ Antes:
 ```
 Depois:
 ```html
-<div>- Ornithine is now ready to <u>accept</u> another <b>carbamoyl phosphate</b> in order to <u>excrete</u> its <b>ammonia</b></div><br><div>- <u>Treatment</u> of arginase deficiency consists of <b>low protein diet</b> <u>without</u> <b>arginine</b><br></div><br><div><u>Arginase deficiency</u> manifests as:</div><div>- Progressive development of <b>spastic diplegia</b></div><div>- <b>Abnormal choreoathetoid movements</b></div><div>- <b>Growth delay</b></div><div>- <u>Elevated</u> <b>arginine levels</b> with mild / no hyperammonemia</div><br><div><img style="width:100%;max-width:700px;height:auto" src="90c36d4a82c3c9e712a85a6cf310cc6b.webp"><br></div>
+<div>- Ornithine is now ready to <u>accept</u> another <b>carbamoyl phosphate</b> in order to <u>excrete</u> its <b>ammonia</b></div><br><div>- <u>Treatment</u> of arginase deficiency consists of <b>low protein diet</b> <u>without</u> <b>arginine</b><br></div><br><div><u>Arginase deficiency</u> manifests as:</div><div>- Progressive development of <b>spastic diplegia</b></div><div>- <b>Abnormal choreoathetoid movements</b></div><div>- <b>Growth delay</b></div><div>- <u>Elevated</u> <b>arginine levels</b> with mild / no hyperammonemia</div><br><div><br></div>
 ```
 
 ## pah-bh4 — fonte 1476328041130
@@ -302,7 +302,7 @@ Can be <u>acquired</u> (e.g., liver disease) or <u>hereditary</u> (e.g., urea cy
 ```
 Depois:
 ```html
-Can be <u>acquired</u> (e.g., liver disease) or <u>hereditary</u> (e.g., urea cycle enzyme deficiencies)<br><br><img style="width:100%;max-width:700px;height:auto" src="f2152759b7556a1c6b3fddb2349029d1.jpg">
+Can be <u>acquired</u> (e.g., liver disease) or <u>hereditary</u> (e.g., urea cycle enzyme deficiencies)<br><br>
 ```
 
 ## homogentisato — fonte 1476328264132

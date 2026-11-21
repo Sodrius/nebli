@@ -1,5 +1,5 @@
 {
-  "selection_hash": "9c06b8a78c4fe63e",
+  "selection_hash": "2fb7210a8dc88703",
   "notas": [
     {
       "key": "excrecao-n",
@@ -38,27 +38,27 @@
     {
       "key": "rp-diabetes-catabolismo",
       "source_nid": 1462327073683,
-      "fields_hash": "fa0f9604563bcb1e9eb4f1c62025658c8984f144d061f6644516dbfd6ab0cde2",
+      "fields_hash": "8f150c7d5f47813b30dede813a74c49864f4d99133efcfb1611f962a92507e19",
       "source_hash": "e8bbc56a248baa8165cf4ca931dd40689352ba8efdd7e505b2ce7103027a0df5",
       "alteracoes": [
         {
           "campo": "Text",
           "antes": "<div>Why does <b>type 1 diabetes mellitus</b> present with <b>weight loss</b> and <b>decreased muscle mass?</b></div><br><div>Increased {{c1::<u>lipolysis</u> and <u>proteolysis</u>::2}} due to unopposed {{c1::glucagon from lack of insulin}}</div>",
-          "depois": "<div>Why does <b>type 1 diabetes mellitus</b> present with <b>weight loss</b> and <b>decreased muscle mass?</b></div><br><div>Increased {{c1::lipolysis and proteolysis::2}} due to unopposed {{c1::glucagon}} from lack of insulin</div>",
-          "motivo": "lacuna reduzida a glucagon, o resto da expressão fica visível (MODELOS-AUTORAL B4; revisão profunda 20/11)"
+          "depois": "<div>Why does <b>type 1 diabetes mellitus</b> present with <b>weight loss</b> and <b>decreased muscle mass</b>?</div><br><div>Increased lipolysis and proteolysis due to unopposed {{c1::glucagon}} from lack of insulin</div>",
+          "motivo": "só o hormônio na lacuna; lipólise e proteólise visíveis (MODELOS-AUTORAL B4; revisão profunda 20/11)"
         },
         {
           "campo": "Extra",
           "antes": "<img src=\"22993d36835f411dc6956c53337acb76.webp\" width=\"850px\">",
-          "depois": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"22993d36835f411dc6956c53337acb76.webp\"px\">",
-          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+          "depois": "Without insulin, glucagon drives muscle protein breakdown and fat release",
+          "motivo": "figura clínica T1 × T2 retirada (não mostra a proteólise) e uma linha de mecanismo no lugar (revisão profunda 20/11)"
         }
       ]
     },
     {
       "key": "rp-ast",
       "source_nid": 1476241324062,
-      "fields_hash": "051400f8c51e32edd8ec1862c7bfef4667e3b9e8696711808657eb0005c7b029",
+      "fields_hash": "4df2244c6a87cbbe47ec873eca2d3445cdd9266be9dc3ac9c7259df3b7100fa7",
       "source_hash": "70e39c09e5ec299d9686fc818a6bbfa30b4969a2d8ddf5c52629a8f42af3f659",
       "alteracoes": [
         {
@@ -70,7 +70,7 @@
         {
           "campo": "Extra",
           "antes": "<div>Mediated by the enzyme <b>aspartate transaminase</b> (AST)<br></div><br><div><img src=\"115291b7559767dad1b510d9b420364d.webp\" width=\"954\"><br></div>",
-          "depois": "<div>Mediated by the enzyme <b>aspartate transaminase</b> (AST)<br></div><br><div><img style=\"width:100%;max-width:700px;height:auto\" src=\"115291b7559767dad1b510d9b420364d.webp\"><br></div>",
+          "depois": "<div>Mediated by the enzyme <b>aspartate transaminase</b> (AST)<br></div><br><div><br></div>",
           "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
         }
       ]
@@ -98,7 +98,7 @@
     {
       "key": "ureia-2n",
       "source_nid": 1476241236345,
-      "fields_hash": "ac32049cbfcb07dda5f941bc142e1307ac8c0d7e46e9dc9777468f6210901f3d",
+      "fields_hash": "6362c9f7ec6641f262e295bacaf9e4180e3d51856dd411eae861b4a05658b929",
       "source_hash": "dd9f6a06ab7b3428e3276715a7c1cef1eb243e82555a30b9d5f212aba3521b25",
       "alteracoes": [
         {
@@ -110,7 +110,7 @@
         {
           "campo": "Extra",
           "antes": "<div>NH<sub>3</sub> comes from <b>glutamine</b> or <b>glutamate</b> </div><br><div><img src=\"865aeb4798e6fefe9eff9a343397874c.webp\" width=\"1061\"><br></div><br><img src=\"90c36d4a82c3c9e712a85a6cf310cc6b.webp\" width=\"803\"><br>",
-          "depois": "<div>NH<sub>3</sub> comes from <b>glutamine</b> or <b>glutamate</b> </div><br><div><img style=\"width:100%;max-width:700px;height:auto\" src=\"865aeb4798e6fefe9eff9a343397874c.webp\"><br></div><br><img style=\"width:100%;max-width:700px;height:auto\" src=\"90c36d4a82c3c9e712a85a6cf310cc6b.webp\">",
+          "depois": "<div>NH<sub>3</sub> comes from <b>glutamine</b> or <b>glutamate</b> </div><br><div><br></div><br>",
           "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
         }
       ]
@@ -132,13 +132,13 @@
     {
       "key": "ureia-compartimentos",
       "source_nid": 1476308261892,
-      "fields_hash": "c3dcdc85bfb2151560154a1cb0116bf47fc225be80858f22efc19b0e9ca65ec5",
+      "fields_hash": "8ccb0758b318fa66cbbfa7091da915a4d89cf5cadef918ab61ac86d133a77dc0",
       "source_hash": "378c800f2ae928fed42cccc9ca9e93be8592b4b8f8523ebf0288f860525780ed",
       "alteracoes": [
         {
           "campo": "Extra",
           "antes": "<div><img src=\"90c36d4a82c3c9e712a85a6cf310cc6b.webp\" width=\"803\"><br></div><br><div><img alt=\"File:Urea Cycle.jpg\" src=\"16ff2c73f58fe2c4e800fcda196996e0.jpg\" width=\"452\"></div><div><em style=\"font-size: 10pt;\">Photo credit: <a href=\"https://www.wikidoc.org/index.php/File:Urea_Cycle.jpg\">WikiDoc </a>by <a href=\"https://www.wikidoc.org/index.php/User:YazanDaaboul\">Yazan Daaboul</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a></em></div>",
-          "depois": "<div><img style=\"width:100%;max-width:700px;height:auto\" src=\"90c36d4a82c3c9e712a85a6cf310cc6b.webp\"><br></div><br><div><img style=\"width:100%;max-width:700px;height:auto\" alt=\"File:Urea Cycle.jpg\" src=\"16ff2c73f58fe2c4e800fcda196996e0.jpg\"></div>",
+          "depois": "<div><br></div><br><div><img style=\"width:100%;max-width:700px;height:auto\" alt=\"File:Urea Cycle.jpg\" src=\"16ff2c73f58fe2c4e800fcda196996e0.jpg\"></div>",
           "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
         }
       ]
@@ -166,7 +166,7 @@
     {
       "key": "argininossuccinase",
       "source_nid": 1476312287986,
-      "fields_hash": "5cd52184b57988f2282ee5fd1e8132ded9bbacd081925c70304f0ea95e4cef78",
+      "fields_hash": "5c0618e779a57865babc9c6745bbe927ba4490b7525571585821c6e6cef1fec8",
       "source_hash": "64135948d4b0fe12689cbeb3478151071e4c4957c307856c0e41307a534cc42a",
       "alteracoes": [
         {
@@ -178,7 +178,7 @@
         {
           "campo": "Extra",
           "antes": "<img src=\"90c36d4a82c3c9e712a85a6cf310cc6b.webp\" width=\"803\">",
-          "depois": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"90c36d4a82c3c9e712a85a6cf310cc6b.webp\">",
+          "depois": "",
           "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
         }
       ]
@@ -186,7 +186,7 @@
     {
       "key": "arginase",
       "source_nid": 1476312293646,
-      "fields_hash": "45f9aa35e819a1aa6c12ac0f69ca5cbb9ace8dd8be006e670bd7f88ea8490155",
+      "fields_hash": "66929093624fbd4aec9bc135559bdf44b10fbd54925a6c978a6c87e561b1f1fa",
       "source_hash": "6fc4519ee031ad016c2a09125e2d822373cbd9c6b0fcb6f80ff5de0c0766ca5b",
       "alteracoes": [
         {
@@ -198,7 +198,7 @@
         {
           "campo": "Extra",
           "antes": "<div>- Ornithine is now ready to <u>accept</u> another <b>carbamoyl phosphate</b> in order to <u>excrete</u> its <b>ammonia</b></div><br><div>- <u>Treatment</u> of arginase deficiency consists of <b>low protein diet</b> <u>without</u> <b>arginine</b><br></div><br><div><u>Arginase deficiency</u> manifests as:</div><div>- Progressive development of <b>spastic diplegia</b></div><div>- <b>Abnormal choreoathetoid movements</b></div><div>- <b>Growth delay</b></div><div>- <u>Elevated</u> <b>arginine levels</b> with mild / no hyperammonemia</div><br><div><img src=\"90c36d4a82c3c9e712a85a6cf310cc6b.webp\" width=\"803\"><br></div>",
-          "depois": "<div>- Ornithine is now ready to <u>accept</u> another <b>carbamoyl phosphate</b> in order to <u>excrete</u> its <b>ammonia</b></div><br><div>- <u>Treatment</u> of arginase deficiency consists of <b>low protein diet</b> <u>without</u> <b>arginine</b><br></div><br><div><u>Arginase deficiency</u> manifests as:</div><div>- Progressive development of <b>spastic diplegia</b></div><div>- <b>Abnormal choreoathetoid movements</b></div><div>- <b>Growth delay</b></div><div>- <u>Elevated</u> <b>arginine levels</b> with mild / no hyperammonemia</div><br><div><img style=\"width:100%;max-width:700px;height:auto\" src=\"90c36d4a82c3c9e712a85a6cf310cc6b.webp\"><br></div>",
+          "depois": "<div>- Ornithine is now ready to <u>accept</u> another <b>carbamoyl phosphate</b> in order to <u>excrete</u> its <b>ammonia</b></div><br><div>- <u>Treatment</u> of arginase deficiency consists of <b>low protein diet</b> <u>without</u> <b>arginine</b><br></div><br><div><u>Arginase deficiency</u> manifests as:</div><div>- Progressive development of <b>spastic diplegia</b></div><div>- <b>Abnormal choreoathetoid movements</b></div><div>- <b>Growth delay</b></div><div>- <u>Elevated</u> <b>arginine levels</b> with mild / no hyperammonemia</div><br><div><br></div>",
           "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
         }
       ]
@@ -246,7 +246,7 @@
     {
       "key": "hiperamonemia-akg",
       "source_nid": 1476312404296,
-      "fields_hash": "7e26f5fa4ca9e2e3d9a7182d6db8f25e95beb4e6b476992c8c1c4777d626d34f",
+      "fields_hash": "da704e64cf23b971cae5943fe6d0b5dcc65272e6216e22e9372d969227d669cb",
       "source_hash": "0c60f554b6af4ac952a2932538e0c541340ca8f9f2d9bf434117e0aec7bd8bd3",
       "alteracoes": [
         {
@@ -258,7 +258,7 @@
         {
           "campo": "Extra",
           "antes": "Can be <u>acquired</u> (e.g., liver disease) or <u>hereditary</u> (e.g., urea cycle enzyme deficiencies)<br><br><img src=\"f2152759b7556a1c6b3fddb2349029d1.jpg\" width=\"932\"><br><i><span style=\"font-size: 10pt;\">Photo credit: Voss CM, Arildsen L, Nissen JD, Waagepetersen HS, Schousboe A, Maechler P, Ott P, Vilstrup H and Walls AB (2021) Glutamate Dehydrogenase Is Important for Ammonia Fixation and Amino Acid Homeostasis in Brain During Hyperammonemia. Front. Neurosci. 15:646291. doi: <a href=\"https://doi.org/10.3389/fnins.2021.646291\">10.3389/fnins.2021.646291</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a></span></i>",
-          "depois": "Can be <u>acquired</u> (e.g., liver disease) or <u>hereditary</u> (e.g., urea cycle enzyme deficiencies)<br><br><img style=\"width:100%;max-width:700px;height:auto\" src=\"f2152759b7556a1c6b3fddb2349029d1.jpg\">",
+          "depois": "Can be <u>acquired</u> (e.g., liver disease) or <u>hereditary</u> (e.g., urea cycle enzyme deficiencies)<br><br>",
           "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
         }
       ]

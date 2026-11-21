@@ -974,8 +974,8 @@
    "impacto": "Resposta derivável da raiz ou da própria descrição (Padrões consolidados 1 e 2).",
    "gravidade": "grave",
    "proposta": "Propostas prontas nas quatro chaves do qualidade.json (cards › proposta); todas com até 45 palavras, Em português e teste da derivação.",
-   "decisao": "",
-   "motivo_decisao": ""
+   "decisao": "aceito",
+   "motivo_decisao": "proposta aplicada como dada (frente/verso conferidos pelos gates e pela formatação final); bloco Em português nos autorais reescritos"
   },
   {
    "dimensao": "imagem",
@@ -984,8 +984,8 @@
    "impacto": "Figura da rota principal com resto de retoque e carga errada.",
    "gravidade": "grave",
    "proposta": "Recortar a Figura 17.5 do Marzzoco (PDF p.243 de 976b2d5f9301-Marzzoco - Bioquímica Básica.pdf, em .cache/fontes/UC01), a ≥220 dpi, do topo da caixa 'NH4+ + HCO3−' até 'FUMARATO', sem a equação nem a legenda. Em argininossuccinato usar só o lado direito (citrulina → argininossuccinato → fumarato); a figura inteira vai para rp-ureia-compartimentos. Alternativa: Lehninger Figura 18-10 (PDF p.735).",
-   "decisao": "",
-   "motivo_decisao": ""
+   "decisao": "aceito",
+   "motivo_decisao": "figura 90c36 mantida só em ureia-figado; tiradas a do ciclo da alanina de ureia-2n e rp-ast, a ilegível de hiperamonemia-akg e a clínica de rp-diabetes-catabolismo; recortes da Fig. 17.5 do Marzzoco em rp-ureia-compartimentos e argininossuccinato; o traço da s36 fica (leve)"
   },
   {
    "dimensao": "imagem",
@@ -994,8 +994,8 @@
    "impacto": "A mesma figura sete vezes deixa de agregar; só otc e nag apontam o que a lacuna cobra.",
    "gravidade": "leve",
    "proposta": "Manter inteira em otc e nag; recortar por região em ureia-figado (ureia → sangue → rim → urina), argininossuccinase (argininosuccinato → arginina + fumarato → TCA) e arginase (arginina + H2O → ureia + ornitina); tirar de ureia-2n (a figura 865aeb é a errada, ficar com a 90c36 inteira) e de ureia-compartimentos (fica a 16ff2).",
-   "decisao": "",
-   "motivo_decisao": ""
+   "decisao": "aceito",
+   "motivo_decisao": "figura 90c36 mantida só em ureia-figado; tiradas a do ciclo da alanina de ureia-2n e rp-ast, a ilegível de hiperamonemia-akg e a clínica de rp-diabetes-catabolismo; recortes da Fig. 17.5 do Marzzoco em rp-ureia-compartimentos e argininossuccinato; o traço da s36 fica (leve)"
   },
   {
    "dimensao": "verso",
@@ -1004,8 +1004,8 @@
    "impacto": "Dois irmãos dão saldos contrários.",
    "gravidade": "grave",
    "proposta": "Ver proposta em custo-ureia (verso com o custo sem o NADH da desaminação).",
-   "decisao": "",
-   "motivo_decisao": ""
+   "decisao": "ajustado",
+   "motivo_decisao": "verso diz as duas contas (com e sem o NADH da glutamato desidrogenase), o que tira a contradição com bicicleta; qual convenção cai em prova continua para Davi"
   },
   {
    "dimensao": "verso",
@@ -1014,8 +1014,8 @@
    "impacto": "Clínica e tratamento na Bioquímica.",
    "gravidade": "leve",
    "proposta": "Cortar o Extra de arginase e tirar a figura de rp-diabetes-catabolismo (propostas nos cards).",
-   "decisao": "",
-   "motivo_decisao": ""
+   "decisao": "ajustado",
+   "motivo_decisao": "arginase é AnKing: o Extra original fica (MEMORY §5, acrescentar e não apagar); só a figura repetida saiu"
   }
  ]
 }

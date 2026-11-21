@@ -3,11 +3,13 @@
   "MEMORY.md": [
    "Revisão profunda (§8) da aula de metabolismo de aminoácidos: deck vivo como base, toda página das fontes auditada, cada questão respondida só com os cards; ciclo da ureia, transaminação e desaminação, destino dos esqueletos de carbono e regulação com o porquê.",
    "§2 bioquímica sem clínica: hiperamonemia como doença, fenilcetonúria como quadro e tratamento ficam fora; entra o mecanismo (por que a amônia é tóxica, por que o ciclo da ureia se liga ao de Krebs).",
-   "Tab: regeneração geral fica para quando Davi liberar; esta revisão não gera Tab."
+   "Tab: regeneração geral fica para quando Davi liberar; esta revisão não gera Tab.",
+   "Comando Shift (20/11b): Davi marca negrito e sublinhado ruins e o executor corrige o card e avalia o deck de origem inteiro com exemplos X/gostei; o destaque deve levantar o critério que distingue a resposta, e é isso que a revisão profunda aplica aqui."
   ],
   "flashcards/projeto/MODELOS-AUTORAL.md": [
    "Padrões consolidados (20/11): química geral entrega a resposta, negrito no tema, sigla sozinha, verso com metatexto, organizador com linha sem lacuna; em aminoácidos o vazamento típico é o nome do produto derivável do substrato (α-cetoglutarato → glutamato) e a sigla da enzima (ALT, AST, CPS-I).",
-   "Parte G: comando repetido = dimensão errada; zero destaque fora da lacuna é defeito; via, sigla ou célula exclusivas entregam a resposta; confiro cada fato do verso contra os irmãos do deck (o erro da insulina no fígado escapou na Depuração)."
+   "Parte G: comando repetido = dimensão errada; zero destaque fora da lacuna é defeito; via, sigla ou célula exclusivas entregam a resposta; confiro cada fato do verso contra os irmãos do deck (o erro da insulina no fígado escapou na Depuração).",
+   "Comando Shift no MODELOS (20/11b): ler a frente com a lacuna tapada e conferir verso e irmãos; na Aminoácidos 12 cards tinham o título ou o tema como único destaque e foram corrigidos pelo mesmo critério."
   ],
   "flashcards/projeto/GUIA-4-AULA.md": [
    "§3b.1 toda prova da UC: as provas da UC02 têm questões de aminoácidos (ureia, transaminases, CPS-I na P3 composta p. 11 e 13); o deck tem de deixar escrever cada gabarito na ordem pedida.",
@@ -19,14 +21,14 @@
   ]
  },
  "leitura_sha256": {
-  "MEMORY.md": "5283bee8fe8f8a79921c278200c3df94d5ddf215b85d635bb3b8322cdfa137cf",
-  "flashcards/projeto/MODELOS-AUTORAL.md": "e73b9d645e2f09fab55856d9818c7459b514cbc6adae40fbfdff494ef812abec",
+  "MEMORY.md": "6a8462a6fc4f96fe412731adde27540a11a40ecf416cce862e805e568d3df587",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "5ae6cb7e8a8977a13268ca0e8f55884ec1470f1587439d09e384529db5103034",
   "flashcards/projeto/GUIA-4-AULA.md": "43a6ff8069edb00fec9186b039d07740d9bd6c200c7d1e51ba757a3f11feaf4e",
   "flashcards/projeto/EXECUCAO-DECK-AULA.md": "004b6b221776d20cdec5947538dc3a452e1de05a211703fd2ff3d88c13578290"
  },
  "guias_sha256": {
-  "GUIA-1-REGRAS.md": "fab3f01454b5008aa868c198ede97fa641fd3be8754d4fe36ed6d9fdbf97f79e",
-  "MODELOS-AUTORAL.md": "e73b9d645e2f09fab55856d9818c7459b514cbc6adae40fbfdff494ef812abec"
+  "GUIA-1-REGRAS.md": "d22750ff5aa3468d2c276f30afb037c0f76e9949ba290e137311cbb941167e0d",
+  "MODELOS-AUTORAL.md": "5ae6cb7e8a8977a13268ca0e8f55884ec1470f1587439d09e384529db5103034"
  },
  "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007",
  "feedbacks_lidos_ate": "F-20261120-CLAUDE-13",

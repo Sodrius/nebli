@@ -161,8 +161,8 @@
     "NEBLI::run::uc02-bq04-20261117a"
    ],
    "fields": {
-    "Text": "<div data-nebli-organizacao=\"true\"><b>Nonprotein nitrogen compounds</b> made from amino acids, and what they become:<br><br>Phosphocreatine: {{c1::creatinine}}<br>Purines: {{c1::uric acid}}<br>Heme: {{c1::bilirubin}}</div>",
-    "Extra": "Their nitrogen leaves in urine and feces and is not recycled into protein, so the diet must replace it.<br>The same happens to proteins lost with mucosa, skin, hair and nails.",
+    "Text": "<div data-nebli-organizacao=\"true\">Excreted end products of nitrogen compounds made from amino acids:<br><br>Muscle <b>energy reserve</b>: {{c1::creatinine}}<br><b>Purine</b> bases: {{c1::uric acid}}<br><b>Heme</b>: {{c1::bilirubin}}</div>",
+    "Extra": "<b>Em português</b><br>creatinine = creatinina<br>uric acid = ácido úrico<br>bilirubin = bilirrubina<br><br>Their nitrogen is excreted, not recycled, so the diet must replace it<br>Shed mucosa, skin, hair and nails lose protein too",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -182,7 +182,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "ce576416358f1914",
+   "fields_hash": "222bcb43e2e6b3fc",
    "cards": [
     {
      "n": 1,
@@ -318,7 +318,7 @@
     "NEBLI::run::uc02-bq04-20261117a"
    ],
    "fields": {
-    "Text": "<div data-nebli-organizacao=\"true\"><b>Nitrogen balance</b>, nitrogen eaten minus nitrogen excreted:<br><br>Growth, pregnancy, tissue repair: {{c1::positive}}<br>Adequate diet in a healthy adult: {{c1::zero}}<br>Fasting, illness, diet missing an essential amino acid: {{c1::negative}}</div>",
+    "Text": "<div data-nebli-organizacao=\"true\">Nitrogen balance, nitrogen eaten minus nitrogen excreted:<br><br><b>Growing</b>, pregnant or repairing tissue: {{c1::positive}}<br><b>Adequate</b> diet in a healthy adult: {{c1::zero}}<br><b>Fasting</b>, illness or a missing essential amino acid: {{c1::negative}}</div>",
     "Extra": "About 90% of excreted nitrogen leaves as urea in the urine.<br>With no protein store, the balance shows whether the body is building or losing tissue.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -339,7 +339,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "980a2d8a116bae4f",
+   "fields_hash": "55bcef88c6e52f27",
    "cards": [
     {
      "n": 1,
@@ -608,7 +608,7 @@
     "NEBLI::run::uc02-bq04-20261117a"
    ],
    "fields": {
-    "Text": "<b>Human cells</b> can synthesize only {{c1::11}} of the 20 amino acids and keep no amino acid reserve, so the rest must come from the diet",
+    "Text": "Human cells can synthesize <u>only</u> {{c1::11}} of the 20 amino acids and keep <b>no amino acid reserve</b>, so the rest must come from the diet",
     "Extra": "Essential amino acids are the ones with no synthetic pathway in the body.<br>Tyrosine comes from phenylalanine and cysteine from methionine, so they turn essential if those run short.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -629,7 +629,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "cc67ba5f5190334e",
+   "fields_hash": "ea19bb2bab253774",
    "cards": [
     {
      "n": 1,
@@ -968,8 +968,8 @@
     "NEBLI::run::uc02-bq04-20261117a"
    ],
    "fields": {
-    "Text": "<b>Protein digestion</b>, enzymes that cut from the chain ends:<br><br>From the C-terminal end: {{c1::carboxypeptidase}}<br>From the N-terminal end, on the brush border: {{c1::aminopeptidase}}",
-    "Extra": "Di- and tripeptides are finished inside the enterocyte by intracellular peptidases.<br>Endopeptidases such as trypsin, chymotrypsin and elastase cut inside the chain first.<br><br>",
+    "Text": "<div data-nebli-organizacao=\"true\">Exopeptidases that free amino acids from the chain ends:<br><br><b>Pancreatic</b>: {{c1::carboxypeptidase}}<br><b>Brush border</b>: {{c1::aminopeptidase}}</div>",
+    "Extra": "<b>Em português</b><br>carboxypeptidase = carboxipeptidase<br>aminopeptidase = aminopeptidase<br><br>Endopeptidases such as trypsin cut inside the chain first<br>Di- and tripeptides are finished inside the enterocyte",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -989,7 +989,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "957e65b7050c7a49",
+   "fields_hash": "6f8c144e913b9819",
    "cards": [
     {
      "n": 1,
@@ -1040,8 +1040,8 @@
     "NEBLI::run::uc02-bq04-20261117a"
    ],
    "fields": {
-    "Text": "<div data-nebli-organizacao=\"true\"><b>Protein digestion</b>, where the pancreatic endopeptidases cut:<br><br>After basic residues: {{c1::trypsin}}<br>After aromatic residues: {{c1::chymotrypsin}}<br>After small aliphatic residues: {{c1::elastase}}</div>",
-    "Extra": "All three cut inside the chain, so they make peptides that the exopeptidases then shorten.",
+    "Text": "<div data-nebli-organizacao=\"true\">Protein digestion, where the pancreatic endopeptidases cut:<br><br>After <b>basic</b> residues: {{c1::trypsin}}<br>After <b>aromatic</b> residues: {{c1::chymotrypsin}}<br>After <b>small aliphatic</b> residues: {{c1::elastase}}</div>",
+    "Extra": "<b>Em português</b><br>trypsin = tripsina<br>chymotrypsin = quimotripsina<br>elastase = elastase<br><br>All three cut inside the chain, so they make peptides that the exopeptidases then shorten.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -1061,7 +1061,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "732ec88ebea0e51c",
+   "fields_hash": "0f82ada1910f0ff4",
    "cards": [
     {
      "n": 1,
@@ -1112,8 +1112,8 @@
     "NEBLI::run::uc02-bq04-20261117a"
    ],
    "fields": {
-    "Text": "In fasting, glucagon and tumor necrosis factor make muscle <u>tag its proteins</u> with {{c1::ubiquitin}}, so the <b>proteasome</b> degrades them",
-    "Extra": "<b>Em português</b><br>ubiquitin = ubiquitina<br><br>The freed amino acids leave muscle as alanine and glutamine for liver gluconeogenesis<br>Low insulin lets this run unchecked",
+    "Text": "In fasting, <b>glucagon</b> and tumor necrosis factor make muscle <u>tag its proteins</u> for destruction with {{c1::ubiquitin}}",
+    "Extra": "<b>Em português</b><br>ubiquitin = ubiquitina<br>proteasome = proteassomo<br><br>The proteasome then degrades them, and the freed amino acids leave muscle as alanine and glutamine<br>Low insulin lets this run unchecked",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -1133,7 +1133,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "67c84bc43b73fcf1",
+   "fields_hash": "df5c2b9c9d6e4f79",
    "cards": [
     {
      "n": 1,
@@ -1201,8 +1201,8 @@
     "NEBLI::source::nid-1462327073683"
    ],
    "fields": {
-    "Text": "<div>Why does <b>type 1 diabetes mellitus</b> present with <b>weight loss</b> and <b>decreased muscle mass?</b></div><br><div>Increased {{c1::lipolysis and proteolysis::2}} due to unopposed {{c1::glucagon}} from lack of insulin</div>",
-    "Extra": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"22993d36835f411dc6956c53337acb76.webp\"px\">",
+    "Text": "<div>Why does <b>type 1 diabetes mellitus</b> present with <b>weight loss</b> and <b>decreased muscle mass</b>?</div><br><div>Increased lipolysis and proteolysis due to unopposed {{c1::glucagon}} from lack of insulin</div>",
+    "Extra": "Without insulin, glucagon drives muscle protein breakdown and fat release",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -1222,7 +1222,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "fa0f9604563bcb1e",
+   "fields_hash": "8f150c7d5f47813b",
    "cards": [
     {
      "n": 1,
@@ -1273,8 +1273,8 @@
     "NEBLI::run::uc02-bq04-20261117a"
    ],
    "fields": {
-    "Text": "<b>Regulatory enzymes</b> such as ornithine decarboxylase last minutes while hemoglobin lasts 120 days, because a short {{c1::half-life}} lets the cell change an enzyme's level quickly",
-    "Extra": "Half-life is the time for half of the molecules to be degraded.<br>Defective proteins also have very short half-lives, so the cell clears them fast.<br><br>",
+    "Text": "<b>Ornithine decarboxylase</b> has a half-life of only {{c1::minutes}}, so the cell can change its level quickly, unlike hemoglobin, which lasts 120 days",
+    "Extra": "<b>Em português</b><br>ornithine decarboxylase = ornitina descarboxilase<br>half-life = meia-vida<br><br>Half-life is the time for half the molecules to be degraded",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -1294,7 +1294,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "48ab89eb3399a98a",
+   "fields_hash": "cf6eacded45b4f76",
    "cards": [
     {
      "n": 1,
@@ -1420,8 +1420,8 @@
     "NEBLI::run::uc02-bq04-20261117a"
    ],
    "fields": {
-    "Text": "<b>Transamination</b> only swaps an amino group between an amino acid and an α-keto acid, so it is {{c1::reversible}} and releases no free ammonia",
-    "Extra": "The amino group rides on pyridoxal phosphate (vitamin B6) between the two substrates.<br>Aspartate aminotransferase, for example, moves the amino group of glutamate onto oxaloacetate.<br><br><img src=\"u2bq04-s36.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Text": "<b>Transaminases</b> move an amino group between two substrates without releasing ammonia, and their <u>equilibrium constant</u> is close to {{c1::1}}",
+    "Extra": "<b>Em português</b><br>equilibrium constant = constante de equilíbrio<br><br>So the reaction runs either way, and the same enzymes strip amino groups or make nonessential amino acids<br>Aspartate aminotransferase moves the amino group from glutamate to oxaloacetate<br><br><img src=\"u2bq04-s36.png\" style=\"width:100%;max-width:700px;height:auto\">",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -1441,7 +1441,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "7ba1f76744e0488f",
+   "fields_hash": "8083e96121aba3a2",
    "cards": [
     {
      "n": 1,
@@ -1504,7 +1504,7 @@
    ],
    "fields": {
     "Text": "<div>In the <i>liver</i>, <b>glutamate</b> may transfer its NH<sub>3</sub> to {{c1::oxaloacetate}}, forming {{c2::aspartate}} and {{c3::α-ketoglutarate}}</div>",
-    "Extra": "<div>Mediated by the enzyme <b>aspartate transaminase</b> (AST)<br></div><br><div><img style=\"width:100%;max-width:700px;height:auto\" src=\"115291b7559767dad1b510d9b420364d.webp\"><br></div>",
+    "Extra": "<div>Mediated by the enzyme <b>aspartate transaminase</b> (AST)<br></div><br><div><br></div>",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -1524,7 +1524,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "051400f8c51e32ed",
+   "fields_hash": "4df2244c6a87cbbe",
    "cards": [
     {
      "n": 1,
@@ -1586,8 +1586,8 @@
     "NEBLI::run::uc02-bq04-20261117a"
    ],
    "fields": {
-    "Text": "Every <b>aminotransferase</b> carries the amino group between its two substrates on {{c1::pyridoxal phosphate}}, the coenzyme made from vitamin B6",
-    "Extra": "The coenzyme takes the amino group from one substrate and hands it to the α-keto acid.",
+    "Text": "Every <b>aminotransferase</b> carries the amino group between its two substrates on a coenzyme made from vitamin {{c1::B6}}",
+    "Extra": "<b>Em português</b><br>pyridoxal phosphate = piridoxal-fosfato<br><br>The coenzyme is pyridoxal phosphate, which holds the amino group as pyridoxamine phosphate between the two half-reactions",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -1607,7 +1607,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "ab58832f5631e7a6",
+   "fields_hash": "7548f4415b0cb42c",
    "cards": [
     {
      "n": 1,
@@ -1885,8 +1885,8 @@
     "NEBLI::run::uc02-bq04-20261117a"
    ],
    "fields": {
-    "Text": "Of the two nitrogens of urea, one is released as free ammonium when {{c1::glutamate dehydrogenase}} oxidizes glutamate in <b>liver mitochondria</b>",
-    "Extra": "The reaction also regenerates α-ketoglutarate and reduces NAD<sup>+</sup> or NADP<sup>+</sup>.<br>The other nitrogen of urea comes from aspartate.<br><br>",
+    "Text": "In <b>liver mitochondria</b>, the main nitrogen carrier is deaminated by {{c1::glutamate dehydrogenase}}, releasing free ammonium for urea",
+    "Extra": "<b>Em português</b><br>glutamate dehydrogenase = glutamato desidrogenase<br><br>The reaction also regenerates α-ketoglutarate and reduces NAD+ or NADP+<br>The other nitrogen of urea comes from aspartate",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -1906,7 +1906,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "ead85caa7de85874",
+   "fields_hash": "5015ea63cf6eb735",
    "cards": [
     {
      "n": 1,
@@ -1970,7 +1970,7 @@
    ],
    "fields": {
     "Text": "<div><b>Urea</b> has <u>two</u> <b>nitrogen molecules</b>, one from {{c1::NH<sub>3</sub>}} and one from {{c2::aspartate}}</div>",
-    "Extra": "<div>NH<sub>3</sub> comes from <b>glutamine</b> or <b>glutamate</b> </div><br><div><img style=\"width:100%;max-width:700px;height:auto\" src=\"865aeb4798e6fefe9eff9a343397874c.webp\"><br></div><br><img style=\"width:100%;max-width:700px;height:auto\" src=\"90c36d4a82c3c9e712a85a6cf310cc6b.webp\">",
+    "Extra": "<div>NH<sub>3</sub> comes from <b>glutamine</b> or <b>glutamate</b> </div><br><div><br></div><br>",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -1990,7 +1990,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "ac32049cbfcb07dd",
+   "fields_hash": "6362c9f7ec6641f2",
    "cards": [
     {
      "n": 1,
@@ -2135,7 +2135,7 @@
    ],
    "fields": {
     "Text": "Does the <b>urea cycle</b> occur in the <u>cytoplasm</u> or <u>mitochondria</u>? <br><br><div>{{c1::Both :)}}</div>",
-    "Extra": "<div><img style=\"width:100%;max-width:700px;height:auto\" src=\"90c36d4a82c3c9e712a85a6cf310cc6b.webp\"><br></div><br><div><img style=\"width:100%;max-width:700px;height:auto\" alt=\"File:Urea Cycle.jpg\" src=\"16ff2c73f58fe2c4e800fcda196996e0.jpg\"></div>",
+    "Extra": "<div><br></div><br><div><img style=\"width:100%;max-width:700px;height:auto\" alt=\"File:Urea Cycle.jpg\" src=\"16ff2c73f58fe2c4e800fcda196996e0.jpg\"></div>",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -2155,7 +2155,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "c3dcdc85bfb21515",
+   "fields_hash": "8ccb0758b318fa66",
    "cards": [
     {
      "n": 1,
@@ -2315,7 +2315,7 @@
    ],
    "fields": {
     "Text": "In the cytosol, <b>citrulline</b> condenses with aspartate, spending ATP down to AMP, to form {{c1::argininosuccinate}}",
-    "Extra": "This step brings in the second nitrogen of urea and costs 2 ATP equivalents.<br>Argininosuccinase then cleaves it into arginine and fumarate.<br><br><img src=\"u2bq04-ciclo-ureia-limpo.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Extra": "This step brings in the second nitrogen of urea and costs 2 ATP equivalents.<br>Argininosuccinase then cleaves it into arginine and fumarate.<br><br><img src=\"u2bq04-marz175-ass.png\" style=\"width:100%;max-width:700px;height:auto\">",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -2335,7 +2335,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "d5e797cc002d47b3",
+   "fields_hash": "47660453eb199dcf",
    "cards": [
     {
      "n": 1,
@@ -2396,7 +2396,7 @@
    ],
    "fields": {
     "Text": "<div><b>Argininosuccinate</b> may be broken down into {{c1::arginine}} and {{c2::fumarate}} via the enzyme <i>argininosuccinase</i></div>",
-    "Extra": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"90c36d4a82c3c9e712a85a6cf310cc6b.webp\">",
+    "Extra": "",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -2416,7 +2416,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "5cd52184b57988f2",
+   "fields_hash": "5c0618e779a57865",
    "cards": [
     {
      "n": 1,
@@ -2487,7 +2487,7 @@
    ],
    "fields": {
     "Text": "<div><b>Arginine</b> may be broken down into<b> </b>{{c1::ornithine}} and {{c1::urea}} via the enzyme {{c3::arginase}}</div>",
-    "Extra": "<div>- Ornithine is now ready to <u>accept</u> another <b>carbamoyl phosphate</b> in order to <u>excrete</u> its <b>ammonia</b></div><br><div>- <u>Treatment</u> of arginase deficiency consists of <b>low protein diet</b> <u>without</u> <b>arginine</b><br></div><br><div><u>Arginase deficiency</u> manifests as:</div><div>- Progressive development of <b>spastic diplegia</b></div><div>- <b>Abnormal choreoathetoid movements</b></div><div>- <b>Growth delay</b></div><div>- <u>Elevated</u> <b>arginine levels</b> with mild / no hyperammonemia</div><br><div><img style=\"width:100%;max-width:700px;height:auto\" src=\"90c36d4a82c3c9e712a85a6cf310cc6b.webp\"><br></div>",
+    "Extra": "<div>- Ornithine is now ready to <u>accept</u> another <b>carbamoyl phosphate</b> in order to <u>excrete</u> its <b>ammonia</b></div><br><div>- <u>Treatment</u> of arginase deficiency consists of <b>low protein diet</b> <u>without</u> <b>arginine</b><br></div><br><div><u>Arginase deficiency</u> manifests as:</div><div>- Progressive development of <b>spastic diplegia</b></div><div>- <b>Abnormal choreoathetoid movements</b></div><div>- <b>Growth delay</b></div><div>- <u>Elevated</u> <b>arginine levels</b> with mild / no hyperammonemia</div><br><div><br></div>",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -2507,7 +2507,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "45f9aa35e819a1aa",
+   "fields_hash": "66929093624fbd4a",
    "cards": [
     {
      "n": 1,
@@ -2564,8 +2564,8 @@
     "NEBLI::run::uc02-bq04-20261117a"
    ],
    "fields": {
-    "Text": "<div data-nebli-organizacao=\"true\"><b>Urea cycle</b>, the cytosolic steps in order:<br><br>Citrulline joins aspartate, spending ATP: {{c1::argininosuccinate}}<br>A lyase splits that into fumarate and: {{c1::arginine}}<br>Hydrolysis then frees urea and regenerates: {{c1::ornithine}}</div>",
-    "Extra": "The enzymes are argininosuccinate synthetase, argininosuccinase and arginase.<br>Ornithine goes back into the mitochondria to take up another carbamoyl phosphate.<br>Fumarate leaves the cycle toward the Krebs cycle.",
+    "Text": "<div data-nebli-organizacao=\"true\">Urea cycle, the cytosolic steps in order:<br><br>Citrulline <b>joins</b> aspartate, spending ATP: {{c1::argininosuccinate}}<br>A <b>lyase</b> splits that into fumarate and: {{c1::arginine}}<br><b>Hydrolysis</b> then frees urea and regenerates: {{c1::ornithine}}</div>",
+    "Extra": "<b>Em português</b><br>argininosuccinate = argininossuccinato<br>arginine = arginina<br>ornithine = ornitina<br><br>The enzymes are argininosuccinate synthetase, argininosuccinase and arginase.<br>Ornithine goes back into the mitochondria to take up another carbamoyl phosphate.<br>Fumarate leaves the cycle toward the Krebs cycle.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -2585,7 +2585,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "36246a65c20e668f",
+   "fields_hash": "6fb04f3768f9c249",
    "cards": [
     {
      "n": 1,
@@ -2707,8 +2707,8 @@
     "NEBLI::run::uc02-bq04-20261117a"
    ],
    "fields": {
-    "Text": "<div data-nebli-organizacao=\"true\">Urea cycle enzymes by compartment:<br><br><b>Steps 1 and 2</b>, carbamoyl phosphate synthetase I and ornithine transcarbamylase: {{c1::mitochondria}}<br><b>Steps 3 to 5</b>, argininosuccinate synthetase, argininosuccinate lyase and arginase: {{c1::cytosol}}</div>",
-    "Extra": "<b>Em português</b><br>mitochondria = mitocôndria<br>cytosol = citosol<br><br>Citrulline leaves the mitochondrion and ornithine returns, so the cycle spans both compartments",
+    "Text": "<div data-nebli-organizacao=\"true\">Urea cycle enzymes by compartment:<br><br><b>Steps 1 and 2</b>, carbamoyl phosphate synthetase I and ornithine transcarbamoylase: {{c1::mitochondria}}<br><b>Steps 3 to 5</b>, argininosuccinate synthetase, argininosuccinate lyase and arginase: {{c1::cytosol}}</div>",
+    "Extra": "<b>Em português</b><br>mitochondria = mitocôndria<br>cytosol = citosol<br><br>Citrulline leaves the mitochondrion and ornithine returns, so the cycle spans both compartments<br><br><img src=\"u2bq04-marz175-mito.png\" style=\"width:100%;max-width:700px;height:auto\">",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -2728,7 +2728,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "7a6a78b8fe05f465",
+   "fields_hash": "fec83832ae1fb88f",
    "cards": [
     {
      "n": 1,
@@ -2780,8 +2780,8 @@
     "NEBLI::run::uc02-bq04-20261117a"
    ],
    "fields": {
-    "Text": "The fumarate released by the <b>urea cycle</b> returns to malate and oxaloacetate, and that oxidation yields {{c1::NADH}}, which pays back part of the 4 ATP spent per urea",
-    "Extra": "Oxaloacetate is then transaminated back to aspartate, closing the loop between the two cycles.<br><br><img src=\"u2bq04-s48.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Text": "The urea cycle hands {{c1::fumarate}} to the <b>Krebs cycle</b>, which turns it into oxaloacetate and sends it back as <u>aspartate</u>",
+    "Extra": "<b>Em português</b><br>fumarate = fumarato<br><br>On the way, malate dehydrogenase yields NADH, paying back part of the 4 ATP spent per urea<br><br><img src=\"u2bq04-s48.png\" style=\"width:100%;max-width:700px;height:auto\">",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -2801,7 +2801,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "18d83a49d5d88a85",
+   "fields_hash": "57d7f8794d58f11b",
    "cards": [
     {
      "n": 1,
@@ -2853,8 +2853,8 @@
     "NEBLI::run::uc02-bq04-20261117a"
    ],
    "fields": {
-    "Text": "Counting the NADH from glutamate dehydrogenase and from malate dehydrogenase, <b>each urea</b> leaves a net gain of about {{c1::2}} ATP, or 1 per amino acid deaminated",
-    "Extra": "4 ATP are spent: 2 at carbamoyl phosphate synthetase I and 2 at argininosuccinate synthetase.",
+    "Text": "Counting the NADH from glutamate dehydrogenase and from malate dehydrogenase, <b>each urea</b> leaves a net gain of about {{c1::2}} ATP",
+    "Extra": "<b>Em português</b><br>glutamate dehydrogenase = glutamato desidrogenase<br><br>That is about 1 ATP per amino acid deaminated, after the 4 ATP the cycle spends<br>Without the glutamate dehydrogenase NADH, the net is a cost of about 1 ATP",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -2874,7 +2874,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "c72a4aebdf7564d1",
+   "fields_hash": "73b74e4361106929",
    "cards": [
     {
      "n": 1,
@@ -3014,6 +3014,7 @@
    "itens": [
     "L52"
    ],
+   "duplicacao_ok": "ganho: fumarato como fim da via da fenilalanina e da tirosina; em bicicleta é o produto do ciclo da ureia que liga ao Krebs",
    "order": 59,
    "origin": "AnKing",
    "model": "NEBLI AnKing independente - v3",
@@ -3203,7 +3204,7 @@
    ],
    "fields": {
     "Text": "<div><b>Hyperammonemia</b> results in <u>excess</u> <b>NH<sub>3</sub></b>, which <i>depletes</i> {{c1::α-ketoglutarate}}, leading to inhibition of the TCA cycle </div>",
-    "Extra": "Can be <u>acquired</u> (e.g., liver disease) or <u>hereditary</u> (e.g., urea cycle enzyme deficiencies)<br><br><img style=\"width:100%;max-width:700px;height:auto\" src=\"f2152759b7556a1c6b3fddb2349029d1.jpg\">",
+    "Extra": "Can be <u>acquired</u> (e.g., liver disease) or <u>hereditary</u> (e.g., urea cycle enzyme deficiencies)<br><br>",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -3223,7 +3224,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "7e26f5fa4ca9e2e3",
+   "fields_hash": "da704e64cf23b971",
    "cards": [
     {
      "n": 1,
@@ -3255,7 +3256,7 @@
     1487469931164
    ],
    "motivo": "A-aula: lâminas 51, 53, 55 e 57",
-   "duplicacao_ok": "",
+   "duplicacao_ok": "ganho: autoral liga a falta da enzima ao fenilpiruvato e ao dano cerebral; o AnKing pah-bh4 cobra o cofator BH4 da mesma enzima",
    "itens": [
     "L51",
     "L53",
@@ -3278,8 +3279,8 @@
     "NEBLI::run::uc02-bq04-20261117a"
    ],
    "fields": {
-    "Text": "In <b>phenylketonuria</b>, phenylalanine hydroxylase is missing, so phenylalanine and {{c1::phenylpyruvate}} accumulate and damage the developing brain",
-    "Extra": "<b>Em português</b><br>phenylpyruvate = fenilpiruvato<br><br>Phenylpyruvate competes with pyruvate for the mitochondrial carrier, so brain ATP falls<br>Less tyrosine means less melanin, so skin and hair are pale",
+    "Text": "In <b>phenylketonuria</b>, the missing enzyme is phenylalanine {{c1::hydroxylase}}, so phenylalanine builds up and is <u>shunted to phenylpyruvate</u>, which harms the developing brain",
+    "Extra": "<b>Em português</b><br>phenylalanine hydroxylase = fenilalanina hidroxilase<br><br>The enzyme normally makes tyrosine, so tyrosine runs short and less melanin leaves skin and hair pale<br>Phenylpyruvate competes with pyruvate for the mitochondrial carrier, so brain ATP falls",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -3299,7 +3300,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "1fcc04e947af1db8",
+   "fields_hash": "5a86249fbe9d4c49",
    "cards": [
     {
      "n": 1,
@@ -3447,8 +3448,8 @@
     "NEBLI::run::uc02-bq04-20261117a"
    ],
    "fields": {
-    "Text": "<div data-nebli-organizacao=\"true\"><b>Urea cycle blocks</b>, what builds up before the missing enzyme:<br><br>Argininosuccinase missing: {{c1::argininosuccinate}}<br>Arginase missing: {{c1::arginine}}<br>Carbamoyl phosphate synthetase I or OTC missing: {{c1::ammonia}}</div>",
-    "Extra": "Each block piles up the substrate just before it.<br>Citrullinemia (argininosuccinate synthetase) raises citrulline.",
+    "Text": "<div data-nebli-organizacao=\"true\">Urea cycle block, what piles up behind it:<br><br>Step releasing <b>fumarate</b>: {{c1::argininosuccinate}}<br>Step releasing <b>urea</b>: {{c1::arginine}}<br>Steps making or using <b>carbamoyl phosphate</b>: {{c1::ammonia}}</div>",
+    "Extra": "<b>Em português</b><br>argininosuccinate = argininossuccinato<br>arginine = arginina<br>ammonia = amônia<br><br>The cycle backs up toward its entry, so these blocks also raise blood ammonia<br>Blocking argininosuccinate synthetase raises citrulline",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -3468,7 +3469,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "e0a704288b2efa34",
+   "fields_hash": "7388993d638203bf",
    "cards": [
     {
      "n": 1,
@@ -3519,8 +3520,8 @@
     "NEBLI::run::uc02-bq04-20261117a"
    ],
    "fields": {
-    "Text": "<div data-nebli-organizacao=\"true\">Urea cycle output follows the amino acid load at two speeds:<br><br><b>Fast</b>, allosteric: {{c1::N-acetylglutamate}} activates carbamoyl phosphate synthetase I<br><b>Slow</b>, fasting or protein-rich diet: more cycle {{c1::enzymes}}</div>",
-    "Extra": "<b>Em português</b><br>N-acetylglutamate = N-acetilglutamato<br><br>A protein-free diet lowers the enzymes, sparing nitrogen",
+    "Text": "<div data-nebli-organizacao=\"true\">Urea cycle output follows the amino acid load at two speeds:<br><br><b>Fast</b>, allosteric: {{c1::N-acetylglutamate}} activates carbamoyl phosphate synthetase I<br><b>Slow</b>, more enzyme made on a protein-rich diet and in {{c1::fasting}}</div>",
+    "Extra": "<b>Em português</b><br>N-acetylglutamate = N-acetilglutamato<br>fasting = jejum<br><br>In fasting, muscle protein breakdown sends more amino acids to the liver",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -3540,7 +3541,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "e50b90f00c8a233e",
+   "fields_hash": "1f54b4063b712879",
    "cards": [
     {
      "n": 1,
@@ -3592,8 +3593,8 @@
     "NEBLI::run::uc02-bq04-20261117a"
    ],
    "fields": {
-    "Text": "Because <b>ALT</b> and <b>AST</b> (alanine and aspartate aminotransferases) work <u>inside</u> liver, muscle and heart cells, a high level in the blood means {{c1::tissue damage}}",
-    "Extra": "ALT is cytosolic and more specific for liver.<br>AST is also mitochondrial and abundant in heart and muscle.<br><br>",
+    "Text": "<div data-nebli-organizacao=\"true\">Aminotransferases that leak into blood on cell injury, by compartment:<br><br><b>ALT</b>, alanine aminotransferase: {{c1::cytosolic}}<br><b>AST</b>, aspartate aminotransferase: {{c1::mitochondrial}}</div>",
+    "Extra": "<b>Em português</b><br>cytosolic = citosólica<br>mitochondrial = mitocondrial<br><br>ALT is mostly in liver, AST also in heart and muscle<br>AST is mostly mitochondrial, with a smaller cytosolic form<br>Both rise in blood when cells break, because they work inside cells",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -3613,7 +3614,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "41d7983d43255346",
+   "fields_hash": "6125e5c2f5daf411",
    "cards": [
     {
      "n": 1,
@@ -3822,8 +3823,8 @@
     "NEBLI::run::uc02-bq04-20261117a"
    ],
    "fields": {
-    "Text": "Because it commits ammonia to the cycle and needs an activator, <b>carbamoyl phosphate synthetase I</b> is the {{c1::rate-limiting}} enzyme of the urea cycle",
-    "Extra": "It works only with N-acetylglutamate bound, so its activity follows the amino acid load.",
+    "Text": "The enzyme that <b>commits ammonia</b> to the urea cycle and needs <u>N-acetylglutamate</u> is {{c1::carbamoyl phosphate synthetase}} I",
+    "Extra": "<b>Em português</b><br>carbamoyl phosphate synthetase I = carbamoil-fosfato sintetase I<br><br>It works only with N-acetylglutamate bound, so its activity follows the amino acid load",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -3843,7 +3844,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "a88a87153909f187",
+   "fields_hash": "57274c78bbe67408",
    "cards": [
     {
      "n": 1,
@@ -4178,7 +4179,10 @@
   "u2bq04-s36.png": "img/u2bq04-s36.png",
   "u2bq04-s48.png": "img/u2bq04-s48.png",
   "u2bq04-s49.png": "img/u2bq04-s49.png",
-  "u2bq04-ciclo-ureia-limpo.png": "img/u2bq04-ciclo-ureia-limpo.png"
+  "u2bq04-ciclo-ureia-limpo.png": "img/u2bq04-ciclo-ureia-limpo.png",
+  "u2bq04-marz175.png": "img/u2bq04-marz175.png",
+  "u2bq04-marz175-ass.png": "img/u2bq04-marz175-ass.png",
+  "u2bq04-marz175-mito.png": "img/u2bq04-marz175-mito.png"
  },
  "clones": {
   "NEBLI Anatomy independente - v2": "NEBLI Anatomy independente - v1",
@@ -4203,7 +4207,7 @@
   "compartilhados_associados": 20,
   "creditos_removidos": 2
  },
- "selection_hash": "9c06b8a78c4fe63e",
+ "selection_hash": "2fb7210a8dc88703",
  "anking_compartilhados": [
   {
    "key": "sh-1794686901670",

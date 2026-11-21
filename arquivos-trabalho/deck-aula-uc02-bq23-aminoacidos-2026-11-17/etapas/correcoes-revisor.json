@@ -16,43 +16,79 @@
   "Because the carriers need that gradient, absorption is secondary active transport, kept up by the Na<sup>+</sup>/K<sup>+</sup> pump.<br>Di- and tripeptides use a separate H<sup>+</sup>-coupled carrier.<br><br>"
  ],
  "proteases": [
-  "<b>Protein digestion</b>, enzymes that cut from the chain ends:<br><br>From the C-terminal end: {{c1::carboxypeptidase}}<br>From the N-terminal end, on the brush border: {{c1::aminopeptidase}}",
-  "Di- and tripeptides are finished inside the enterocyte by intracellular peptidases.<br>Endopeptidases such as trypsin, chymotrypsin and elastase cut inside the chain first.<br><br>"
+  "<div data-nebli-organizacao=\"true\">Exopeptidases that free amino acids from the chain ends:<br><br><b>Pancreatic</b>: {{c1::carboxypeptidase}}<br><b>Brush border</b>: {{c1::aminopeptidase}}</div>",
+  "<b>Em português</b><br>carboxypeptidase = carboxipeptidase<br>aminopeptidase = aminopeptidase<br><br>Endopeptidases such as trypsin cut inside the chain first<br>Di- and tripeptides are finished inside the enterocyte"
  ],
  "meia-vida": [
-  "<b>Regulatory enzymes</b> such as ornithine decarboxylase last minutes while hemoglobin lasts 120 days, because a short {{c1::half-life}} lets the cell change an enzyme's level quickly",
-  "Half-life is the time for half of the molecules to be degraded.<br>Defective proteins also have very short half-lives, so the cell clears them fast.<br><br>"
+  "<b>Ornithine decarboxylase</b> has a half-life of only {{c1::minutes}}, so the cell can change its level quickly, unlike hemoglobin, which lasts 120 days",
+  "<b>Em português</b><br>ornithine decarboxylase = ornitina descarboxilase<br>half-life = meia-vida<br><br>Half-life is the time for half the molecules to be degraded"
  ],
  "transaminacao": [
-  "<b>Transamination</b> only swaps an amino group between an amino acid and an α-keto acid, so it is {{c1::reversible}} and releases no free ammonia",
-  "The amino group rides on pyridoxal phosphate (vitamin B6) between the two substrates.<br>Aspartate aminotransferase, for example, moves the amino group of glutamate onto oxaloacetate.<br><br><img src=\"u2bq04-s36.png\" style=\"width:100%;max-width:700px;height:auto\">"
+  "<b>Transaminases</b> move an amino group between two substrates without releasing ammonia, and their <u>equilibrium constant</u> is close to {{c1::1}}",
+  "<b>Em português</b><br>equilibrium constant = constante de equilíbrio<br><br>So the reaction runs either way, and the same enzymes strip amino groups or make nonessential amino acids<br>Aspartate aminotransferase moves the amino group from glutamate to oxaloacetate<br><br><img src=\"u2bq04-s36.png\" style=\"width:100%;max-width:700px;height:auto\">"
  ],
  "glutamina-2n": [
   "<b>Peripheral tissues</b> ship ammonia to the liver mostly as <b>glutamine</b> because it is nontoxic and carries {{c1::two}} nitrogens",
   "Glutamine synthetase adds free ammonia to glutamate using ATP and needs no vitamin B6.<br>Alanine carries only one nitrogen, plus carbon for glucose.<br>In the liver and kidney, glutaminase frees the ammonia again.<br><br>"
  ],
  "gdh": [
-  "Of the two nitrogens of urea, one is released as free ammonium when {{c1::glutamate dehydrogenase}} oxidizes glutamate in <b>liver mitochondria</b>",
-  "The reaction also regenerates α-ketoglutarate and reduces NAD<sup>+</sup> or NADP<sup>+</sup>.<br>The other nitrogen of urea comes from aspartate.<br><br>"
+  "In <b>liver mitochondria</b>, the main nitrogen carrier is deaminated by {{c1::glutamate dehydrogenase}}, releasing free ammonium for urea",
+  "<b>Em português</b><br>glutamate dehydrogenase = glutamato desidrogenase<br><br>The reaction also regenerates α-ketoglutarate and reduces NAD+ or NADP+<br>The other nitrogen of urea comes from aspartate"
  ],
  "argininossuccinato": [
   "In the cytosol, <b>citrulline</b> condenses with aspartate, spending ATP down to AMP, to form {{c1::argininosuccinate}}",
-  "This step brings in the second nitrogen of urea and costs 2 ATP equivalents.<br>Argininosuccinase then cleaves it into arginine and fumarate.<br><br><img src=\"u2bq04-ciclo-ureia-limpo.png\" style=\"width:100%;max-width:700px;height:auto\">"
+  "This step brings in the second nitrogen of urea and costs 2 ATP equivalents.<br>Argininosuccinase then cleaves it into arginine and fumarate.<br><br><img src=\"u2bq04-marz175-ass.png\" style=\"width:100%;max-width:700px;height:auto\">"
  ],
  "bicicleta": [
-  "The fumarate released by the <b>urea cycle</b> returns to malate and oxaloacetate, and that oxidation yields {{c1::NADH}}, which pays back part of the 4 ATP spent per urea",
-  "Oxaloacetate is then transaminated back to aspartate, closing the loop between the two cycles.<br><br><img src=\"u2bq04-s48.png\" style=\"width:100%;max-width:700px;height:auto\">"
+  "The urea cycle hands {{c1::fumarate}} to the <b>Krebs cycle</b>, which turns it into oxaloacetate and sends it back as <u>aspartate</u>",
+  "<b>Em português</b><br>fumarate = fumarato<br><br>On the way, malate dehydrogenase yields NADH, paying back part of the 4 ATP spent per urea<br><br><img src=\"u2bq04-s48.png\" style=\"width:100%;max-width:700px;height:auto\">"
  ],
  "alt-ast": [
-  "Because <b>ALT</b> and <b>AST</b> (alanine and aspartate aminotransferases) work <u>inside</u> liver, muscle and heart cells, a high level in the blood means {{c1::tissue damage}}",
-  "ALT is cytosolic and more specific for liver.<br>AST is also mitochondrial and abundant in heart and muscle.<br><br>"
+  "<div data-nebli-organizacao=\"true\">Aminotransferases that leak into blood on cell injury, by compartment:<br><br><b>ALT</b>, alanine aminotransferase: {{c1::cytosolic}}<br><b>AST</b>, aspartate aminotransferase: {{c1::mitochondrial}}</div>",
+  "<b>Em português</b><br>cytosolic = citosólica<br>mitochondrial = mitocondrial<br><br>ALT is mostly in liver, AST also in heart and muscle<br>AST is mostly mitochondrial, with a smaller cytosolic form<br>Both rise in blood when cells break, because they work inside cells"
  ],
  "nag-arginina": [
   "A protein-rich meal raises liver {{c1::arginine}}, which activates the enzyme that makes <b>N-acetylglutamate</b>, the activator of carbamoyl phosphate synthetase I",
   "So urea output follows the amount of amino acid being broken down.<br>Glucagon in fasting also raises N-acetylglutamate.<br><br>"
  ],
  "pku": [
-  "In <b>phenylketonuria</b>, phenylalanine hydroxylase is missing, so phenylalanine and {{c1::phenylpyruvate}} accumulate and damage the developing brain",
-  "<b>Em português</b><br>phenylpyruvate = fenilpiruvato<br><br>Phenylpyruvate competes with pyruvate for the mitochondrial carrier, so brain ATP falls<br>Less tyrosine means less melanin, so skin and hair are pale"
+  "In <b>phenylketonuria</b>, the missing enzyme is phenylalanine {{c1::hydroxylase}}, so phenylalanine builds up and is <u>shunted to phenylpyruvate</u>, which harms the developing brain",
+  "<b>Em português</b><br>phenylalanine hydroxylase = fenilalanina hidroxilase<br><br>The enzyme normally makes tyrosine, so tyrosine runs short and less melanin leaves skin and hair pale<br>Phenylpyruvate competes with pyruvate for the mitochondrial carrier, so brain ATP falls"
+ ],
+ "nitrogenados": [
+  "<div data-nebli-organizacao=\"true\">Excreted end products of nitrogen compounds made from amino acids:<br><br>Muscle <b>energy reserve</b>: {{c1::creatinine}}<br><b>Purine</b> bases: {{c1::uric acid}}<br><b>Heme</b>: {{c1::bilirubin}}</div>",
+  "<b>Em português</b><br>creatinine = creatinina<br>uric acid = ácido úrico<br>bilirubin = bilirrubina<br><br>Their nitrogen is excreted, not recycled, so the diet must replace it<br>Shed mucosa, skin, hair and nails lose protein too"
+ ],
+ "balanco-n": [
+  "<div data-nebli-organizacao=\"true\">Nitrogen balance, nitrogen eaten minus nitrogen excreted:<br><br><b>Growing</b>, pregnant or repairing tissue: {{c1::positive}}<br><b>Adequate</b> diet in a healthy adult: {{c1::zero}}<br><b>Fasting</b>, illness or a missing essential amino acid: {{c1::negative}}</div>",
+  "About 90% of excreted nitrogen leaves as urea in the urine.<br>With no protein store, the balance shows whether the body is building or losing tissue."
+ ],
+ "sintese-11": [
+  "Human cells can synthesize <u>only</u> {{c1::11}} of the 20 amino acids and keep <b>no amino acid reserve</b>, so the rest must come from the diet",
+  "Essential amino acids are the ones with no synthetic pathway in the body.<br>Tyrosine comes from phenylalanine and cysteine from methionine, so they turn essential if those run short."
+ ],
+ "endopeptidases": [
+  "<div data-nebli-organizacao=\"true\">Protein digestion, where the pancreatic endopeptidases cut:<br><br>After <b>basic</b> residues: {{c1::trypsin}}<br>After <b>aromatic</b> residues: {{c1::chymotrypsin}}<br>After <b>small aliphatic</b> residues: {{c1::elastase}}</div>",
+  "<b>Em português</b><br>trypsin = tripsina<br>chymotrypsin = quimotripsina<br>elastase = elastase<br><br>All three cut inside the chain, so they make peptides that the exopeptidases then shorten."
+ ],
+ "plp": [
+  "Every <b>aminotransferase</b> carries the amino group between its two substrates on a coenzyme made from vitamin {{c1::B6}}",
+  "<b>Em português</b><br>pyridoxal phosphate = piridoxal-fosfato<br><br>The coenzyme is pyridoxal phosphate, which holds the amino group as pyridoxamine phosphate between the two half-reactions"
+ ],
+ "ciclo-citosol": [
+  "<div data-nebli-organizacao=\"true\">Urea cycle, the cytosolic steps in order:<br><br>Citrulline <b>joins</b> aspartate, spending ATP: {{c1::argininosuccinate}}<br>A <b>lyase</b> splits that into fumarate and: {{c1::arginine}}<br><b>Hydrolysis</b> then frees urea and regenerates: {{c1::ornithine}}</div>",
+  "<b>Em português</b><br>argininosuccinate = argininossuccinato<br>arginine = arginina<br>ornithine = ornitina<br><br>The enzymes are argininosuccinate synthetase, argininosuccinase and arginase.<br>Ornithine goes back into the mitochondria to take up another carbamoyl phosphate.<br>Fumarate leaves the cycle toward the Krebs cycle."
+ ],
+ "custo-ureia": [
+  "Counting the NADH from glutamate dehydrogenase and from malate dehydrogenase, <b>each urea</b> leaves a net gain of about {{c1::2}} ATP",
+  "<b>Em português</b><br>glutamate dehydrogenase = glutamato desidrogenase<br><br>That is about 1 ATP per amino acid deaminated, after the 4 ATP the cycle spends<br>Without the glutamate dehydrogenase NADH, the net is a cost of about 1 ATP"
+ ],
+ "bloqueios": [
+  "<div data-nebli-organizacao=\"true\">Urea cycle block, what piles up behind it:<br><br>Step releasing <b>fumarate</b>: {{c1::argininosuccinate}}<br>Step releasing <b>urea</b>: {{c1::arginine}}<br>Steps making or using <b>carbamoyl phosphate</b>: {{c1::ammonia}}</div>",
+  "<b>Em português</b><br>argininosuccinate = argininossuccinato<br>arginine = arginina<br>ammonia = amônia<br><br>The cycle backs up toward its entry, so these blocks also raise blood ammonia<br>Blocking argininosuccinate synthetase raises citrulline"
+ ],
+ "cps1-limitante": [
+  "The enzyme that <b>commits ammonia</b> to the urea cycle and needs <u>N-acetylglutamate</u> is {{c1::carbamoyl phosphate synthetase}} I",
+  "<b>Em português</b><br>carbamoyl phosphate synthetase I = carbamoil-fosfato sintetase I<br><br>It works only with N-acetylglutamate bound, so its activity follows the amino acid load"
  ]
 }

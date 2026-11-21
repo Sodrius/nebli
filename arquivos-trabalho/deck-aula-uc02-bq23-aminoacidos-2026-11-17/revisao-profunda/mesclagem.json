@@ -1,7 +1,42 @@
 {
  "do_vivo": [],
  "editados": [
-  "pku.Extra"
+  "nitrogenados.Text",
+  "nitrogenados.Extra",
+  "balanco-n.Text",
+  "sintese-11.Text",
+  "proteases.Text",
+  "proteases.Extra",
+  "endopeptidases.Text",
+  "endopeptidases.Extra",
+  "meia-vida.Text",
+  "meia-vida.Extra",
+  "transaminacao.Text",
+  "transaminacao.Extra",
+  "plp.Text",
+  "plp.Extra",
+  "gdh.Text",
+  "gdh.Extra",
+  "ureia-2n.Extra",
+  "ureia-compartimentos.Extra",
+  "argininossuccinato.Extra",
+  "argininossuccinase.Extra",
+  "arginase.Extra",
+  "ciclo-citosol.Text",
+  "ciclo-citosol.Extra",
+  "bicicleta.Text",
+  "bicicleta.Extra",
+  "custo-ureia.Text",
+  "custo-ureia.Extra",
+  "hiperamonemia-akg.Extra",
+  "pku.Text",
+  "pku.Extra",
+  "bloqueios.Text",
+  "bloqueios.Extra",
+  "alt-ast.Text",
+  "alt-ast.Extra",
+  "cps1-limitante.Text",
+  "cps1-limitante.Extra"
  ],
  "novos": [
   "rp-proteolise-ubiquitina",
@@ -12,5 +47,5 @@
   "rp-ureia-regulacao"
  ],
  "conflitos": [],
- "plan_hash": "9c06b8a78c4fe63e"
+ "plan_hash": "2fb7210a8dc88703"
 }
