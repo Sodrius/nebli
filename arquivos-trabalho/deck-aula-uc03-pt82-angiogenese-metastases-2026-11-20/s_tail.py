@@ -28,8 +28,7 @@ ESCOPO = {"objetivo": "entender como o tumor resolve nutrir-se, pela angiogênes
                         "vegf-evento-inicial", "vaso-nasce-imaturo", "leito-defeituoso", "vaso-ruim-ajuda",
                         "nao-destruir-o-vaso", "porque-invadir", "ressecabilidade", "invasao-x-metastase",
                         "duas-mutacoes-invadir", "caderina-e-polaridade", "etapas-invasao", "metastase-ineficiente",
-                        "vias-de-disseminacao", "sitios-preferenciais", "homing-territorio", "quimiocina-cxcr4",
-                        "assinatura-metastatica", "perfil-invasao-prova", "bevacizumabe-mecanismo"]],
+                        "vias-de-disseminacao", "sitios-preferenciais", "homing-territorio", "assinatura-metastatica", "perfil-invasao-prova", "bevacizumabe-mecanismo", "vias-de-disseminacao"]],
           "exemplos": ["L14", "F3p34"],
           "outras_aulas": ["imunologia dos tumores (81)", "terapia pelo perfil molecular (76)", "carcinogênese sequencial (79)"]}
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))
