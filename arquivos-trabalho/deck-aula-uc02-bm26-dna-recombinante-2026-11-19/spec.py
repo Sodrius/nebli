@@ -16,7 +16,7 @@ SHORT = "u2bm02"
 LESSON = "2026-uc02-biologia-molecular-02-dna-recombinante"
 DECK = "NEBLI::UC02::P3::Biologia Molecular::22 DNA recombinante"
 CRITERIOS = "MEMORY + MODELOS-AUTORAL + GUIA-4 + pipeline v20, 19/11/2026"
-_FIG = ("s16", "s20", "s25", "s29", "s34", "s38", "s40", "s42", "s47", "s48", "s48-recorte", "s51")
+_FIG = ("s16", "s20", "s25", "s25-tabela", "s29", "s34", "s38", "s40", "s42", "s47", "s48", "s48-recorte", "s51")
 MEDIA = {f"u2bm02-{k}.png": f"img/u2bm02-{k}.png" for k in _FIG}
 IMG = lambda k: f'<br><br><img src="u2bm02-{k}.png" style="width:100%;max-width:700px;height:auto">'
 BUSCA = ("Três caminhos (19/11/2026): seções do recurso do tema lidas inteiras (B&B Laboratory Techniques PCR; Bootcamp Genetics 05 PCR; First Aid Laboratory Techniques PCR, Molecular cloning, Transgenic; busca/secoes); palavra no NEBLI vivo (PCR, Taq, restriction enzyme, sticky ends, ligase, cloning vector, ddNTP, electrophoresis, ethidium, transformation); significado. ")
@@ -135,8 +135,48 @@ CARDS = [
     'A-aula', A_, 'gel do pUC19', 42, "lâmina 42 (falta do revisor)", extra="A circular plasmid cut at n sites gives n fragments, so the number of bands reveals the number of sites.<br>EcoRI alone gives one band: it only linearizes the plasmid." + IMG('s42'), itens=['L42'], lacuna=LAC_),
  au('mapa', "Placing an insert so it spares the origin and the resistance gene of a <b>plasmid</b> requires knowing where each enzyme cuts, shown by its {{c1::restriction map}}",
     'A-aula', A_, 'mapa de restrição', 47, "RESUMO P1 p. 22 (falta do revisor)", extra="pBR322 is the example: EcoRI, PstI and SalI at known positions.", itens=['M2'], lacuna=LAC_),
- au('enzimas-celula', "<b>DNA</b> is easy to study: a chosen region can be isolated, obtained in large amounts and {{c1::sequenced}} at thousands of nucleotides per hour",
-    'R-detalhe', A_, 'DNA fácil de analisar', 4, "lâmina 4 (falta do revisor)", extra="Sequencing reads thousands of nucleotides per hour.", itens=['L4'], lacuna=LAC_),
+ # 21/11 revisão profunda: enzimas-celula retirado (lacuna sequenced derivável; as três operações da lâmina 4 têm cards próprios)
+ # 21/11 — revisão profunda (F-20261120-CLAUDE-11): faltas da auditoria (lista PAE Ex.4-5, livros), cópias vivas e AnKing primeiro
+ ak('rp-microarray-1', 1468605624923, 'R-detalhe', A_, 'microarranjo de DNA', 7, "Zaha cap. 16 resumo (revisão profunda 21/11)", itens=['M18']),
+ ak('rp-microarray-2', 1468605629127, 'R-detalhe', A_, 'microarranjo de DNA', 7, "Zaha cap. 16 resumo (revisão profunda 21/11)", itens=['M18']),
+ ak('rp-knock-out', 1468605731516, 'R-detalhe', A_, 'animal knock-out', 7, "lâmina 7; Zaha cap. 16 (revisão profunda 21/11)", itens=['L7']),
+ sh(1793199687733, 'azul', A_, 'PCR de RNA', 25, "PAE Ex.5 (NEBLI UC03; revisão profunda 21/11)", itens=['RP4']),
+ sh(1793199686053, 'azul', A_, 'ensaios de ácido nucleico', 25, "PAE Ex.5 (NEBLI UC03; revisão profunda 21/11)", itens=['RP4']),
+ sh(1795087764570, 'azul', A_, 'PCR em tempo real', 25, "PAE Ex.5 (NEBLI; revisão profunda 21/11)", itens=['RP4']),
+ au('rp-pcr-tubo', ORG('PCR mix, besides the heat-stable polymerase:<br><br>Pairs with the <b>flanking</b> sequences: {{c1::primers}}<br><b>Copied</b> strand: {{c1::template}}<br><b>Building</b> blocks: {{c1::dNTPs}}'),
+    'A-aula', A_, 'componentes da PCR', 19, "lâminas 12 e 19 (revisão profunda 21/11)",
+    extra='<b>Em português</b><br>primers = iniciadores<br>template = molde<br>dNTPs = desoxinucleosídeos trifosfato<br><br>In the polymerase chain reaction (PCR), a heat-stable polymerase extends the primers along the template', itens=['L12', 'L19'], organizador=True, lacuna=LAC_),
+ au('rp-tres-ferramentas', ORG('Gene cloning uses three tools:<br><br><b>Cuts</b> at a site: {{c1::restriction enzyme}}<br><b>Carries</b> the insert, such as a plasmid: {{c1::vector}}<br><b>Seals</b> the joint: {{c1::DNA ligase}}'),
+    'A-aula', A_, 'três ferramentas da clonagem', 26, "lâmina 26 (revisão profunda 21/11)",
+    extra='<b>Em português</b><br>restriction enzyme = enzima de restrição<br>vector = vetor<br><br>The same enzyme on insert and vector gives matching ends', itens=['L26', 'M1'], organizador=True, lacuna=LAC_),
+ sh(1793199680111, 'azul', A_, 'Southern blot detecta DNA', 37, "PAE Ex.4 Q4 (NEBLI UC03; revisão profunda 21/11)", itens=['RP1']),
+ sh(1793199680457, 'azul', A_, 'Northern blot detecta RNA', 37, "PAE Ex.4 (NEBLI UC03; revisão profunda 21/11)", itens=['RP1']),
+ sh(1793199686555, 'azul', A_, 'Western blot detecta proteína', 37, "PAE Ex.4 (NEBLI UC03; revisão profunda 21/11)", itens=['RP1']),
+ sh(1793199680805, 'azul', A_, 'sonda e hibridização', 37, "PAE Ex.4 (NEBLI UC03; revisão profunda 21/11)", itens=['RP1']),
+ sh(1793199682607, 'azul', A_, 'sonda e hibridização', 37, "PAE Ex.4 (NEBLI UC03; revisão profunda 21/11)", itens=['RP1']),
+ sh(1793199682855, 'azul', A_, 'blot e sonda', 37, "PAE Ex.4 (NEBLI UC03; revisão profunda 21/11)", itens=['RP1']),
+ sh(1793199686904, 'azul', A_, 'blot e sonda', 37, "PAE Ex.4 (NEBLI UC03; revisão profunda 21/11)", itens=['RP1']),
+ sh(1793199681607, 'azul', A_, 'blot e sonda', 37, "PAE Ex.4 (NEBLI UC03; revisão profunda 21/11)", itens=['RP1']),
+ ak('rp-rflp', 1468597206819, 'A-aula', A_, 'RFLP', 43, "PAE Ex.4 Q4; Lehninger cap. 9 (revisão profunda 21/11)", itens=['RP1']),
+ ak('rp-northern-1', 1468549263734, 'R-detalhe', A_, 'Northern blot', 37, "Lehninger cap. 9 (revisão profunda 21/11)", itens=['RP1']),
+ ak('rp-northern-2', 1468549269015, 'R-detalhe', A_, 'Northern blot', 37, "Lehninger cap. 9 (revisão profunda 21/11)", itens=['RP1']),
+ au('rp-mstii', 'Fetal DNA cut with <b>MstII</b> and probed for β-globin on a {{c1::Southern}} blot shows a longer band for the sickle allele, whose mutation <u>erases an MstII site</u>',
+    'A-aula', A_, 'falciforme por Southern e MstII', 43, "PAE Ex.4 Q4 (revisão profunda 21/11)",
+    extra='<b>Em português</b><br>Southern blot = transferência de Southern<br><br>Normal DNA is cut at that site and gives a shorter band<br>Carriers show both bands', itens=['RP1', 'L43'], lacuna=LAC_),
+ ak('rp-cdna-mrna', 1468549189226, 'A-aula', A_, 'cDNA começa pelo mRNA', 45, "Alberts p. 472; Zaha p. 343 (revisão profunda 21/11)", itens=['RP2'],
+    fields_override={'Extra': 'Isolating the mRNA is the first step of a cDNA library, not of every cloning'}),
+ ak('rp-cdna-rt', 1468549192518, 'A-aula', A_, 'transcriptase reversa faz cDNA sem íntrons', 45, "Alberts p. 472; Zaha p. 343 (revisão profunda 21/11)", itens=['RP2']),
+ sh(1791730477209, 'azul', A_, 'cDNA no plasmídeo', 45, "PAE Ex.4 Q6 (NEBLI UC03; revisão profunda 21/11)", itens=['RP2']),
+ au('rp-cdna-biblioteca', 'A clone with the <b>uninterrupted</b> coding sequence of a human gene, ready to be expressed in bacteria, comes from a {{c1::cDNA}} library',
+    'A-aula', A_, 'biblioteca de cDNA × genômica', 45, "Alberts p. 472; Zaha p. 342-343; PAE Ex.4 Q6 (revisão profunda 21/11)",
+    extra='<b>Em português</b><br>cDNA = DNA complementar<br><br>Bacteria cannot splice out introns<br>A genomic library keeps the introns in overlapping pieces of chromosomal DNA', itens=['RP2', 'M18'], lacuna=LAC_),
+ au('rp-pbr322-pst', 'A fragment cloned at the <b>PstI</b> site of pBR322 breaks one resistance gene, so recombinant colonies still grow on {{c1::tetracycline}} but not on the other drug',
+    'A-aula', A_, 'inativação insercional no pBR322', 47, "lâmina 47; Lehninger Fig. 9-4 (revisão profunda 21/11)",
+    extra='<b>Em português</b><br>tetracycline = tetraciclina<br><br>PstI lies inside the ampicillin resistance gene<br>An empty vector resists both drugs', itens=['RP3', 'L47'], lacuna=LAC_),
+ sh(1791664583846, 'azul', A_, 'β-galactosidase cliva X-gal em azul', 47, "PAE Ex.4 Q5 (NEBLI; revisão profunda 21/11)", itens=['RP3']),
+ au('rp-vetor-expressao', 'A plasmid that carries a <b>bacterial</b> <u>promoter and ribosome-binding site</u> next to its cloning site is an {{c1::expression}} vector',
+    'A-aula', A_, 'vetor de expressão', 48, "Zaha p. 345; P1 composta 2022 (revisão profunda 21/11)",
+    extra='<b>Em português</b><br>expression vector = vetor de expressão<br>ribosome-binding site = sítio de ligação ao ribossomo<br><br>E. coli RNA polymerase does not read human promoters, so a gene in a plain cloning vector is copied but not made into protein', itens=['M5', 'L48'], lacuna=LAC_),
 ]
 
 for _k, (_f, _v) in _json.loads((HERE / "etapas" / "correcoes-revisor.json").read_text()).items():  # correções do revisor único, texto pronto
@@ -147,6 +187,7 @@ finalizar(CARDS, HERE, BUSCA)
 
 # sem figura repetida: cada figura do acervo num card só (preenchido após o build, se houver repetição)
 STRIP_IMG = {}
+REESCRITA_MOTIVOS_RP = {'rp-cdna-mrna': {'Extra': 'linha NEBLI: isolar o mRNA é o primeiro passo da biblioteca de cDNA, não de toda clonagem (revisão profunda 21/11)'}}
 for c in CARDS:
     if c["kind"] == "autoral" and not c.get("busca"):
         c["busca"] = BUSCA + LAC_ + "."
@@ -155,11 +196,13 @@ REESCRITA_MOTIVOS = {c["key"]: {"Extra": "créditos de imagem tirados do fim, la
                      for c in CARDS if c["kind"] == "text"}
 _SH = {"Text": "nota NEBLI viva de outra aula; esta corrida não a altera", "Extra": "nota NEBLI viva de outra aula; esta corrida não a altera"}
 REESCRITA_MOTIVOS.update({c["key"]: dict(_SH) for c in CARDS if c["kind"] == "compartilhado"})
+for _k, _v in REESCRITA_MOTIVOS_RP.items():
+    REESCRITA_MOTIVOS[_k] = {**REESCRITA_MOTIVOS.get(_k, {}), **_v}
 VERSO = {}
-DUPLICACAO = {"ligase-grupos": "ganho: grupos que a ligase exige para selar; ddntp cobra a falta do 3-OH que para a síntese", "taq": "ganho: por que a Taq viabilizou a PCR (sobrevive à desnaturação); o compartilhado só diz que ela alonga", "ddntp": "ganho: o ddNTP para a síntese por falta do 3-OH; ligase-grupos cobra o mesmo grupo como substrato da ligase", "dois-estagios": "ganho: ordem da clonagem (vetor, transformação, transformante); o compartilhado de transferência gênica compara transformação, transdução e conjugação", "mesma-enzima": "ganho: por que a mesma enzima é exigida (a enzima define as pontas); o compartilhado diz que a ligase une o híbrido"}
+DUPLICACAO = {"rp-vetor-expressao": "ganho: o vetor que traz promotor e sítio de ligação ao ribossomo para a bactéria fazer a proteína humana; rp-northern-2 cobra expressão gênica medida pelo RNA", "rp-cdna-biblioteca": "ganho: por que só o cDNA serve para expressar em bactéria (sem íntrons) e o contraste com a genômica; rp-cdna-rt cobra a enzima que copia o mRNA", "ligase-grupos": "ganho: grupos que a ligase exige para selar; ddntp cobra a falta do 3-OH que para a síntese", "taq": "ganho: por que a Taq viabilizou a PCR (sobrevive à desnaturação); o compartilhado só diz que ela alonga", "ddntp": "ganho: o ddNTP para a síntese por falta do 3-OH; ligase-grupos cobra o mesmo grupo como substrato da ligase", "dois-estagios": "ganho: ordem da clonagem (vetor, transformação, transformante); o compartilhado de transferência gênica compara transformação, transdução e conjugação", "mesma-enzima": "ganho: por que a mesma enzima é exigida (a enzima define as pontas); o compartilhado diz que a ligase une o híbrido"}
 for _k, _v in DUPLICACAO.items():
     next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v
-IMAGENS_VISTAS = {"u2bm02-s25.png": "lâmina 25: tabela de ciclos × número de amplicons até 30 ciclos", "u2bm02-s40.png": "lâmina 40: estrutura do brometo de etídio e intercalação entre as bases", "u2bm02-s42.png": "lâmina 42: gel do pUC19 cortado com EcoRI, HindIII e combinações, com mapa de sítios", "u2bm02-s48-recorte.png": "lâmina 48: ligação ao vetor, introdução na célula e seleção no antibiótico, sem a moldura", "u2bm02-s51.png": "lâmina 51: DNA do fago λ linear de 48.500 pb com sítios cos nas pontas", "u2bm02-s16.png": "lâmina 16: atividade da DNA pol I com pico em 38 °C e da Taq em 72 °C", "u2bm02-s20.png": "lâmina 20: ciclo da PCR com desnaturação 93-95 °C, anelamento 37-65 °C, extensão 72 °C, 25-35 ciclos", "u2bm02-s29.png": "lâmina 29: metilação de base no sítio GATATC impede o corte pela enzima de restrição", "u2bm02-s34.png": "lâmina 34: sequência palindrômica com eixo de simetria e pontos de clivagem desalinhados", "u2bm02-s38.png": "lâmina 38: cuba de eletroforese, fragmentos menores migram adiante dos maiores", "u2bm02-s47.png": "lâmina 47: plasmídeo pBR322 com Ori, resistência a ampicilina e tetraciclina, sítios EcoRI, PstI, SalI", "u2bm02-s48.png": "lâmina 48: DNA estranho ligado ao vetor plasmidial, introdução na célula e seleção no antibiótico"}
+IMAGENS_VISTAS = {"u2bm02-s25-tabela.png": "lâmina 25: tabela de ciclos e número de amplicons, de 1 a 30 ciclos (recorte só da tabela)", "u2bm02-s25.png": "lâmina 25: tabela de ciclos × número de amplicons até 30 ciclos", "u2bm02-s40.png": "lâmina 40: estrutura do brometo de etídio e intercalação entre as bases", "u2bm02-s42.png": "lâmina 42: gel do pUC19 cortado com EcoRI, HindIII e combinações, com mapa de sítios", "u2bm02-s48-recorte.png": "lâmina 48: ligação ao vetor, introdução na célula e seleção no antibiótico, sem a moldura", "u2bm02-s51.png": "lâmina 51: DNA do fago λ linear de 48.500 pb com sítios cos nas pontas", "u2bm02-s16.png": "lâmina 16: atividade da DNA pol I com pico em 38 °C e da Taq em 72 °C", "u2bm02-s20.png": "lâmina 20: ciclo da PCR com desnaturação 93-95 °C, anelamento 37-65 °C, extensão 72 °C, 25-35 ciclos", "u2bm02-s29.png": "lâmina 29: metilação de base no sítio GATATC impede o corte pela enzima de restrição", "u2bm02-s34.png": "lâmina 34: sequência palindrômica com eixo de simetria e pontos de clivagem desalinhados", "u2bm02-s38.png": "lâmina 38: cuba de eletroforese, fragmentos menores migram adiante dos maiores", "u2bm02-s47.png": "lâmina 47: plasmídeo pBR322 com Ori, resistência a ampicilina e tetraciclina, sítios EcoRI, PstI, SalI", "u2bm02-s48.png": "lâmina 48: DNA estranho ligado ao vetor plasmidial, introdução na célula e seleção no antibiótico"}
 REVISAO = {}
 _V = [c["key"] for c in CARDS if c["kind"] != "compartilhado" and str(c.get("motivo", "")).split(":")[0] in ("V-pilar", "V-prova", "V-hy")]
 ESCOPO = {"objetivo": "como se isola, multiplica e lê um gene e para que serve", "centrais": [["núcleo: clonagem, PCR, enzimas de restrição, ligase, vetores, transformação, sequenciamento"] + _V], "exemplos": ["insulina recombinante", "perfil forense por STR"], "outras_aulas": ["replicação (UC01)", "mutação e DNA móvel (UC02)", "virologia prática e genética bacteriana (UC03)"]}

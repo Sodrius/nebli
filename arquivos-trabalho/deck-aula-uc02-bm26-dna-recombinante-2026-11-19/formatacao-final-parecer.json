@@ -1,7 +1,7 @@
 {
  "revisor": {
   "papel": "independente",
-  "execucao": "claude-sonnet-gate12-u2bm02-20261119-1"
+  "execucao": "conferente-formatacao-bm26-2026-11-21T03:06:02-03:00"
  },
  "cards": {
   "clone": {
@@ -14,28 +14,14 @@
    "analise": "Lacuna única 'colony' de uma palavra; negrito só em molecular cloning (o universo); verso de uma linha com o porquê da cópia idêntica, sem hífen, travessão ou ponto e vírgula.",
    "imagem_vista": false
   },
-  "enzimas-celula": {
-   "nid": 1795106518530,
-   "sha256": "e08e5834bc5b38b7e4256406992e3ed3d0d20fba1098333caf0eabba618d1c37",
-   "cards": [
-    1795106518530
-   ],
-   "veredito": "aprovado",
-   "analise": "O verso só repete a frente (milhares de nucleotídeos por hora) e não agrega nada; o negrito está em 'DNA', palavra genérica que não discrimina. Negrito passa para o trecho que carrega a ideia e o verso ganha o como. | 17/11: correção do próprio conferente gravada literalmente no campo vivo e conferida.",
-   "imagem_vista": false,
-   "correcao": {
-    "frente": "DNA is easy to study: a <b>chosen region</b> can be isolated, obtained in large amounts and {{c1::sequenced}} at thousands of nucleotides per hour",
-    "verso": "A chosen region is isolated by cloning or PCR and then read by Sanger sequencing."
-   }
-  },
   "usos": {
    "nid": 1795106518784,
-   "sha256": "ced3f260f780d84ddbbd79fb70b924c39b3af3b1d69c759bddb59ed54f22f3c5",
+   "sha256": "ccd5065d0f3e2b7d882e33fa86b2bf16a6b08652d8d184769a1c53d7591eadd6",
    "cards": [
     1795106518784
    ],
    "veredito": "aprovado",
-   "analise": "Organizador com título em negrito, linha vazia e três lacunas c1 de uma palavra, cada uma com critério visível sem entregar a resposta; verso de três linhas diretas sem hífen.",
+   "analise": "Organizador de duas linhas, lacunas insulin (first drug) e paternity, únicas e não deriváveis da pista; negrito first e sublinhado length variants; Em português e verso de 3 linhas sem hífen.",
    "imagem_vista": false
   },
   "dois-estagios": {
@@ -90,62 +76,62 @@
   },
   "ciclo-temp": {
    "nid": 1795106520333,
-   "sha256": "7ee1f338730eecebdcb1027369c071c774f8622d96dbd82d53d11ea316ddf2c7",
+   "sha256": "573301631a2dda8bdcaea60d22390b90e9627a508d8b362d33f645d977b90994",
    "cards": [
     1795106520333
    ],
    "veredito": "aprovado",
-   "analise": "Organizador com três lacunas de temperatura, uma por etapa; verso de três linhas com o porquê. Figura u2bm02-s20 aberta: ciclo desnaturação, anelamento, extensão com 25-35 ciclos, legível, focal, sem fonte, abaixo do texto.",
+   "analise": "PCR por extenso no título, negrito no verbo de cada linha fora da lacuna, 3 lacunas numéricas conferidas na lâmina 20; verso com Taq por extenso e o porquê; figura s20 aberta a 390 px, legível.",
    "imagem_vista": true
   },
   "dobra": {
    "nid": 1795106520584,
-   "sha256": "cf831236e266270d49ad3e0629147f9f0f1fd7ba9e2db36243b5ed535b59698a",
+   "sha256": "c03174cb58089404f42da7c7273586b79636d9f1ebc41c9a4bf99602fc80408f",
    "cards": [
     1795106520584
    ],
    "veredito": "aprovado",
-   "analise": "Lacuna única 2ⁿ com o porquê (molde) no negrito template; verso de duas linhas corretas (cópias delimitadas surgem no ciclo 3). Figura u2bm02-s25 aberta: amplicons por ciclo e tabela, legível e focal, sem legenda de fonte.",
+   "analise": "Lacuna 2ⁿ sem a pista da duplicação na frente (porquê no verso); conta ciclo 3/4 conferida (2ⁿ−2n); negrito n cycles; tabela s25 aberta a 390 px, legível.",
    "imagem_vista": true
   },
   "str": {
    "nid": 1795106520832,
-   "sha256": "4a03aa8b8739b66bf30baf8061d0ec2cb900788b9c2fd3d446eca0e6ec3695e9",
+   "sha256": "894657b120c61e93db43258dfd3aaf88c1bc30912fd07688aeca3c0c2b9c913d",
    "cards": [
     1795106520832
    ],
    "veredito": "aprovado",
-   "analise": "PCR escrito por extenso com sigla; sublinhado em length differs between people induz a resposta; lacuna 'short tandem repeats' de três palavras; verso de uma linha com o porquê do padrão de bandas.",
+   "analise": "Lacuna short tandem repeats única (PCR e 13 loci excluem VNTR, Lehninger CODIS 13 loci); Em português presente; CODIS por extenso; destaques fora da lacuna.",
    "imagem_vista": false
   },
   "metilacao": {
    "nid": 1795106521083,
-   "sha256": "a7c9ca9a42459731dee920f987be8d83b0977ee7df8828f0ee6cd5eb4f0bfc75",
+   "sha256": "c3599fd91dc534f5d4470b481d7616a1f4f2c9c48b7589c283244b938fe2a6ad",
    "cards": [
     1795106521083
    ],
    "veredito": "aprovado",
-   "analise": "Lacuna única 'methyl'; negrito em phage DNA, o alvo. Figura u2bm02-s29 aberta: metilação do GATATC que impede o corte e estrutura da adenina metilada, legível e focal, sem fonte; texto acima da imagem.",
+   "analise": "Lacuna methyl não derivável do texto; bloco Em português grupo metila; verso com o porquê; figura s29 aberta a 390 px, confere com a lâmina 29.",
    "imagem_vista": true
   },
   "tipo-ii": {
    "nid": 1795106521331,
-   "sha256": "b075a8f710534fa9abe8546f01fe698163ac24b0905f2a36e223207c98d7348b",
+   "sha256": "17ebc8f0d056e11de40f2a715608301a2f65c4aab85e6b58a998b6de7734bb07",
    "cards": [
     1795106521332
    ],
    "veredito": "aprovado",
-   "analise": "Lacuna 'type II' de duas palavras, única, com o porquê (corte dentro do sítio palindrômico, extremidades previsíveis); negrito em restriction enzymes; verso de uma linha.",
+   "analise": "Lacuna type II única; sublinhado cut within como pista; verso corrigido com tipo I >1.000 pb e tipo III ~25 pb conforme Lehninger, sem sigla solta.",
    "imagem_vista": false
   },
   "reto-coesivo": {
    "nid": 1795106643556,
-   "sha256": "1241b2f4cb20a4fc3517e8fa0092761f47d1261e166dfaf6cad2dc86d92f6af6",
+   "sha256": "8870e09fbf31d8245c8ececc52ed7bf3f7d03faeb5a5135feb103c301006cdee",
    "cards": [
     1795106643556
    ],
    "veredito": "aprovado",
-   "analise": "Lacuna 'sticky' única, contraste blunt x sticky pelo eixo de simetria em negrito. Figura u2bm02-s34 aberta: palíndromo com pontos de clivagem fora do eixo e rótulos legíveis, sem fonte; verso de duas linhas com exemplos de enzimas.",
+   "analise": "Organizador c1+c1, sem oposição visível; HaeIII reto e EcoRI desalinhado conferidos na lâmina 32; Em português; verso sem absoluto; figura s34 aberta a 390 px.",
    "imagem_vista": true
   },
   "nomenclatura": {
@@ -160,12 +146,12 @@
   },
   "gel": {
    "nid": 1795106644133,
-   "sha256": "2c84d724bc3a0f55ae9362c3317e7b7e758366a014f669d1b98693af69c6c913",
+   "sha256": "733c9f4238b060433e2c442f55228866993c5e65a2a4d3ebe09ba5c4061fab63",
    "cards": [
     1795106644133
    ],
    "veredito": "aprovado",
-   "analise": "Lacuna 'positive' única com o porquê (fosfatos negativos); verso de duas linhas. Figura u2bm02-s38 aberta: cuba com poços, polos - e + e migração dos menores, legível e focal; a frase do próprio esquema fica dentro do desenho, não é legenda de fonte.",
+   "analise": "Lacuna positive não sai do texto (carga do DNA só no verso); verso com o porquê; figura s38 aberta a 390 px, legível, confere com a lâmina 38.",
    "imagem_vista": true
   },
   "brometo": {
@@ -210,17 +196,13 @@
   },
   "vetores": {
    "nid": 1795106645383,
-   "sha256": "36cc2a5a0cbcdc5c712eba51038b5ef08f293eb4b5c58bc66ce89fadf877e6ab",
+   "sha256": "1b350d74ad6ae9363a33f67495080e78cfae075005451628deb34270dc22d593",
    "cards": [
     1795106645383
    ],
    "veredito": "aprovado",
-   "analise": "A sigla YAC é resposta de lacuna e nunca aparece com o nome por extenso (só BAC é expandida no verso), contra a regra de sigla com nome. Verso mantido em três linhas, com a expansão incluída. | 17/11: correção do próprio conferente gravada literalmente no campo vivo e conferida.",
-   "imagem_vista": false,
-   "correcao": {
-    "frente": "<div data-nebli-organizacao=\"true\"><b>Cloning vectors</b>, by insert size:<br><br>Under 10 kb, circular DNA copied in bacteria: {{c1::plasmid}}<br>35 to 50 kb, vector packaged in a phage head: {{c1::cosmid}}<br>100 to 1,000 kb, carried in yeast: {{c1::YAC}}</div>",
-    "verso": "YAC is a yeast artificial chromosome, copied in yeast like its own chromosome.<br>Phage λ (inserts of 9 to 23 kb) and bacterial artificial chromosomes (BAC) are also used.<br>Libraries of many clones can hold a whole genome or its cDNA."
-   }
+   "analise": "YAC sem pista yeast (centrômero e telômeros, Zaha 2.2.5); faixas sublinhadas, negrito insert size; Em português; YAC e BAC por extenso no verso.",
+   "imagem_vista": false
   },
   "ligase-grupos": {
    "nid": 1795106645673,
@@ -234,22 +216,22 @@
   },
   "pbr322": {
    "nid": 1795106645932,
-   "sha256": "d63680190601282faedfcac6bd8f4c5c87437c8b2cb58f645dbd062ddde0eeaa",
+   "sha256": "e95efcc14b75ea43f83b7f51829f02ff3063f0296373db3d77c3d0022fe82962",
    "cards": [
     1795106645932
    ],
    "veredito": "aprovado",
-   "analise": "Lacuna 'antibiotic-resistance' única, negrito em pBR322; verso de duas linhas com o porquê de PstI e SalI. Figura u2bm02-s47 aberta: mapa do pBR322 com Ori, AmpR, TetR e EcoRI, PstI, SalI, focal e legível, sem fonte.",
+   "analise": "Lacuna origin of replication sem raiz visível (multiplies); não repete rp-pbr322-pst; Em português; figura s47 aberta a 390 px, confere com a lâmina 47.",
    "imagem_vista": true
   },
   "mapa": {
    "nid": 1795106646181,
-   "sha256": "aa1085864a48af6302f55445794dbdde5f42e653a2d7b830a4040510aa603e17",
+   "sha256": "4fb758cd916a2bb802a7c4e5b0c788d1014c17b6ca792ff6370ab3b1eaf79d03",
    "cards": [
     1795106646182
    ],
    "veredito": "aprovado",
-   "analise": "Lacuna 'restriction map' de duas palavras, única; negrito em plasmid; verso de uma linha com o exemplo pBR322, sem imagem.",
+   "analise": "Lacuna restriction map sem where each enzyme cuts na frente; sublinhado e negrito fora da lacuna; Em português; verso com fato novo, sem hífen.",
    "imagem_vista": false
   },
   "selecao": {
@@ -268,12 +250,12 @@
   },
   "lambda-meio": {
    "nid": 1795106646682,
-   "sha256": "843ed0a01733af7ba4fd7f90c4f86281fef444b1a394ff2a24ee26a2cb72922a",
+   "sha256": "e6899cd5d1ad5107f9ed531cbde1d8ba74f49e9dd87bd09daac082c221a8f568",
    "cards": [
     1795106646682
    ],
    "veredito": "aprovado",
-   "analise": "Lacuna única 'lytic'; negrito em nutrient-rich, o fator que decide o estado; verso de uma linha com o vizinho lisogênico e o meio pobre.",
+   "analise": "Lacuna nutrient-rich conferida na lâmina 50; negrito Phage λ e sublinhado lytic; Em português; verso com o vizinho lisogênico.",
    "imagem_vista": false
   },
   "cos": {
@@ -308,12 +290,12 @@
   },
   "ddntp": {
    "nid": 1795106647748,
-   "sha256": "d96e0aa3f423a75bd401327eeb778403edd63b55156f4d3a9ceaba3aec04f975",
+   "sha256": "ba24a512bce45110c09841a2e90bb537cf874d80e3659811ad41ebf22f15b579",
    "cards": [
     1795106647748
    ],
    "veredito": "aprovado",
-   "analise": "Sigla ddNTP com nome por extenso; lacuna 3'-OH única com o porquê da terminação; verso de uma linha com a separação por tamanho.",
+   "analise": "Lacuna dideoxynucleotide, 3'-OH só no verso (Lehninger); negrito stops growing fora da lacuna; Em português correto.",
    "imagem_vista": false
   },
   "sanger-auto": {
@@ -329,6 +311,66 @@
     "frente": "In <b>automated</b> Sanger sequencing, <u>one tube</u> is enough because each dideoxynucleotide (ddNTP) carries its own {{c1::fluorophore}}, so the last base of every fragment can be read in the same run",
     "verso": "The manual method used four tubes, one ddNTP each, read side by side on a gel."
    }
+  },
+  "rp-pcr-tubo": {
+   "nid": 1795241079675,
+   "sha256": "56a88565640455f45b6d35c3e0620ffd057f3f663928d88e145a076841c22eb5",
+   "cards": [
+    1795241079675
+   ],
+   "veredito": "aprovado",
+   "analise": "Três lacunas c1 únicas, negrito por linha; Em português com dNTP = desoxinucleosídeos trifosfato (Lehninger); PCR por extenso no verso; 35 palavras.",
+   "imagem_vista": false
+  },
+  "rp-tres-ferramentas": {
+   "nid": 1795241079978,
+   "sha256": "49e61d0dabcabd2b6bd17facb44f434e7095312083791bb6cf35131f1ec045d4",
+   "cards": [
+    1795241079978
+   ],
+   "veredito": "aprovado",
+   "analise": "Três lacunas únicas pela função (lâmina 26), negrito no verbo de cada linha; Em português; verso com o porquê; 33 palavras.",
+   "imagem_vista": false
+  },
+  "rp-mstii": {
+   "nid": 1795241081175,
+   "sha256": "d917229a24086ed10074d3644f949890791beb2763d69e11aa7721883f5ae5c1",
+   "cards": [
+    1795241081175
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna Southern não derivável; negrito MstII e sublinhado no sítio perdido; fato do PAE Ex.4 Q4; Em português; 44 palavras.",
+   "imagem_vista": false
+  },
+  "rp-cdna-biblioteca": {
+   "nid": 1795241082150,
+   "sha256": "ad73bd690fd67a0533e3983e8e8286136d649410ae5072523c3e62cc62c41bfb",
+   "cards": [
+    1795241082150
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna cDNA única (genômica excluída pelo uninterrupted); verso com porquê (íntrons); Em português; 40 palavras.",
+   "imagem_vista": false
+  },
+  "rp-pbr322-pst": {
+   "nid": 1795241082452,
+   "sha256": "edad2f9586b9dfb22c5e81304beccd351a3528fb7fec004373f8e588e95b3ef8",
+   "cards": [
+    1795241082452
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna tetracycline única, PstI no gene amp conferido na lâmina 47; Em português; verso com porquê; 39 palavras.",
+   "imagem_vista": false
+  },
+  "rp-vetor-expressao": {
+   "nid": 1795241082750,
+   "sha256": "a4a6f796167ae0d6ab51d7dc3f21692996a81fbe26cbc9756e3540763d653cf7",
+   "cards": [
+    1795241082750
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna expression com promotor e RBS visíveis (Lehninger, vetores de expressão); sem absoluto falso; Em português; 42 palavras.",
+   "imagem_vista": false
   }
  }
 }

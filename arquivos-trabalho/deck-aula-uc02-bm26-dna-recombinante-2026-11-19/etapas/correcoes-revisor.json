@@ -1,11 +1,11 @@
 {
  "usos": [
-  "<div data-nebli-organizacao=\"true\"><b>Recombinant DNA technology</b>, main uses:<br><br>Bacteria carrying the human gene make the hormone that lowers blood glucose: {{c1::insulin}}<br>Linking a crime-scene DNA sample to a person: {{c1::forensics}}<br>Finding a pathogen or mutation by reading it directly in DNA: {{c1::diagnosis}}</div>",
-  "Growth hormone, vaccines and industrial enzymes are also made in bacteria.<br>Paternity tests use the same DNA profiles as forensics.<br>A DNA sequence is specific to a person or a pathogen, so reading it identifies them."
+  "<div data-nebli-organizacao=\"true\">Recombinant DNA technology, main uses:<br><br>The <b>first</b> human protein drug made by bacteria: {{c1::insulin}}<br>DNA <u>length variants</u> identify a person in crime scenes and {{c1::paternity}} tests</div>",
+  "<b>Em português</b><br>paternity test = teste de paternidade<br><br>Bacteria also make growth hormone, vaccines and industrial enzymes<br>DNA also diagnoses genetic and infectious disease, because each sequence is specific to a person or a pathogen<br>A bacterium carrying a human gene is a <b>chimeric</b> organism"
  ],
  "str": [
   "<b>Forensic DNA profiles</b> amplify by polymerase chain reaction (PCR) 13 loci whose <u>length differs between people</u>, the {{c1::short tandem repeats}}",
-  "Each locus is a short unit repeated a different number of times in each person, so the PCR products give a personal band pattern on the gel (CODIS database)."
+  "<b>Em português</b><br>short tandem repeats = repetições curtas em tandem<br><br>Each locus is a short unit repeated a different number of times in each person, so the PCR products give a personal band pattern on the gel<br>The US Combined DNA Index System (CODIS) uses these 13 loci<br>Multiplex PCR amplifies several loci in one tube, as in screening Duchenne muscular dystrophy deletions"
  ],
  "sanger-auto": [
   "In <b>automated</b> Sanger sequencing, <u>one tube</u> is enough because each dideoxynucleotide (ddNTP) carries its own {{c1::fluorophore}}, so the last base of every fragment can be read in the same run",
@@ -28,16 +28,16 @@
   "These are the flanking sequences.<br>The polymerase then copies only the stretch between the two primers."
  ],
  "ciclo-temp": [
-  "<div data-nebli-organizacao=\"true\"><b>PCR cycle</b>, temperature in degrees Celsius:<br><br>Strands separate: {{c1::93 to 95}}<br>Primers pair: {{c1::37 to 65}}<br>Taq extends: {{c1::72}}</div>",
-  "Heat separates the strands, cooling lets the primers pair, and 72 °C is where Taq works best.<br>Pairing follows the primers' melting temperature, and the cycle runs 25 to 35 times.<br>Extension takes 1 minute plus 30 seconds per 500 base pairs.<br><br><img src=\"u2bm02-s20.png\" style=\"width:100%;max-width:700px;height:auto\">"
+  "<div data-nebli-organizacao=\"true\">Each cycle of the polymerase chain reaction (PCR), in degrees Celsius:<br><br>Strands <b>separate</b>: {{c1::93 to 95}}<br>Primers <b>pair</b>: {{c1::37 to 65}}<br>Taq <b>extends</b>: {{c1::72}}</div>",
+  "Taq polymerase comes from <i>Thermus aquaticus</i>, a hot-spring bacterium, so it survives the heating and works best at 72 °C<br>Primers are in large excess, so on cooling they find the template before the long strands re-pair<br><br><img src=\"u2bm02-s20.png\" style=\"width:100%;max-width:700px;height:auto\">"
  ],
  "dobra": [
-  "Because every new copy serves as a <b>template</b> in the next cycle, one target molecule becomes {{c1::2ⁿ}} copies after n cycles",
-  "About 10⁹ molecules after 30 cycles.<br>Copies bounded on both ends by the primers first appear in cycle 3 and are half of all copies after cycle 4.<br><br><img src=\"u2bm02-s25.png\" style=\"width:100%;max-width:700px;height:auto\">"
+  "In the polymerase chain reaction (PCR), one target molecule becomes {{c1::2ⁿ}} copies after <b>n cycles</b>",
+  "Every new copy is a template in the next cycle, so the number doubles each time, about 10⁹ after 30 cycles<br>Copies bounded on both ends by the primers first appear in cycle 3 and are half of all copies after cycle 4<br><br><img src=\"u2bm02-s25-tabela.png\" style=\"width:100%;max-width:700px;height:auto\">"
  ],
  "gel": [
-  "In <b>agarose gel electrophoresis</b> DNA runs toward the {{c1::positive}} pole because its phosphates are negative, and smaller fragments travel farther",
-  "DNA is loaded in the well at the negative pole.<br>The agarose mesh holds back large fragments more than small ones.<br><br><img src=\"u2bm02-s38.png\" style=\"width:100%;max-width:700px;height:auto\">"
+  "In <b>agarose gel electrophoresis</b> DNA runs toward the {{c1::positive}} pole, and smaller fragments travel farther",
+  "Phosphate groups make DNA negative<br>The agarose mesh holds back large fragments more than small ones<br><br><img src=\"u2bm02-s38.png\" style=\"width:100%;max-width:700px;height:auto\">"
  ],
  "brometo": [
   "<b>Ethidium bromide</b> slips between stacked bases and fluoresces under {{c1::UV}} light, which makes the DNA bands visible in the gel",
@@ -48,20 +48,20 @@
   "For insulin, the gene with EcoRI ends goes into a vector opened with EcoRI."
  ],
  "vetores": [
-  "<div data-nebli-organizacao=\"true\"><b>Cloning vectors</b>, by insert size:<br><br>Under 10 kb, circular DNA copied in bacteria: {{c1::plasmid}}<br>35 to 50 kb, vector packaged in a phage head: {{c1::cosmid}}<br>100 to 1,000 kb, carried in yeast: {{c1::YAC}}</div>",
-  "YAC is a yeast artificial chromosome, copied in yeast like its own chromosome.<br>Phage λ (inserts of 9 to 23 kb) and bacterial artificial chromosomes (BAC) are also used.<br>Libraries of many clones can hold a whole genome or its cDNA."
+  "<div data-nebli-organizacao=\"true\">Cloning vectors, by <b>insert size</b>:<br><br><u>Under 10 kb</u>, circular DNA copied in bacteria: {{c1::plasmid}}<br><u>35 to 50 kb</u>, packaged in a phage head: {{c1::cosmid}}<br><u>100 to 1,000 kb</u>, with centromere and telomeres: {{c1::YAC}}</div>",
+  "<b>Em português</b><br>plasmid = plasmídeo<br>cosmid = cosmídeo<br><br>YAC is a yeast artificial chromosome, copied in yeast like its own chromosome<br>Phage λ (inserts of 9 to 23 kb) and bacterial artificial chromosomes (BAC) are also used"
  ],
  "pbr322": [
-  "A plasmid vector such as <b>pBR322</b> needs an origin of replication, so it is copied, and an {{c1::antibiotic-resistance}} gene, so only cells carrying it grow in the drug",
-  "An insert goes at a site that spares the origin, as EcoRI does.<br>PstI lies inside AmpR and SalI inside TetR, so an insert there inactivates that one resistance gene.<br><br><img src=\"u2bm02-s47.png\" style=\"width:100%;max-width:700px;height:auto\">"
+  "A plasmid such as <b>pBR322</b> multiplies inside the bacterium because it carries an {{c1::origin of replication}}, and its <u>resistance genes</u> let only cells that took it up grow in the drug",
+  "<b>Em português</b><br>origin of replication = origem de replicação<br><br>An insert goes at a site that spares the origin, as EcoRI does<br><br><img src=\"u2bm02-s47.png\" style=\"width:100%;max-width:700px;height:auto\">"
  ],
  "selecao": [
   "After transformation, bacteria are plated on agar with <b>antibiotic</b>, so only cells that took up a {{c1::plasmid}}, with its resistance gene, grow into colonies",
   "An empty vector also confers resistance, so recombinants are told apart by a second marker or by checking the insert.<br>Each colony is a clone of one transformed cell.<br>Cells that took up no plasmid die on the antibiotic."
  ],
  "lambda-meio": [
-  "In a <b>nutrient-rich</b> medium, phage λ keeps its DNA as an independent molecule inside the bacterium, the {{c1::lytic}} state",
-  "In a poor medium, such as E. coli in soil, the DNA integrates into the bacterial chromosome as a prophage, the lysogenic state."
+  "<b>Phage λ</b> in E. coli prefers the <u>lytic</u> state in a {{c1::nutrient-rich}} medium",
+  "<b>Em português</b><br>nutrient-rich = rico em nutrientes<br><br>In a poor medium, such as soil, the DNA integrates into the bacterial chromosome as a prophage"
  ],
  "cos": [
   "<b>Phage λ</b> DNA is linear, about 48,500 bp, but its complementary 12-nucleotide single-stranded ends, the {{c1::cos}} sites, pair after injection and circularize it",
@@ -75,8 +75,24 @@
   "<div data-nebli-organizacao=\"true\">Getting <b>plasmid DNA</b> into bacteria, besides calcium chloride and heat shock:<br><br>Brief electric pulses open pores in the membrane: {{c1::electroporation}}<br>Gold particles coated with DNA are fired into cells: {{c1::biolistics}}</div>",
   "Both raise transformation yield above calcium chloride.<br>Biolistics is also called DNA shooting."
  ],
- "enzimas-celula": [
-  "DNA is easy to study: a <b>chosen region</b> can be isolated, obtained in large amounts and {{c1::sequenced}} at thousands of nucleotides per hour",
-  "A chosen region is isolated by cloning or PCR and then read by Sanger sequencing."
+ "ddntp": [
+  "In Sanger sequencing, the new strand <b>stops growing</b> wherever the polymerase adds a {{c1::dideoxynucleotide}}",
+  "<b>Em português</b><br>dideoxynucleotide (ddNTP) = didesoxinucleotídeo<br><br>It lacks the 3'-OH needed for the next phosphodiester bond<br>Every fragment starts at the primer, so reading them from short to long spells the new strand 5'→3'"
+ ],
+ "reto-coesivo": [
+  "<div data-nebli-organizacao=\"true\">Ends left by a restriction enzyme:<br><br>Both strands cut <b>on the axis</b> of symmetry, as by HaeIII: {{c1::blunt}}<br>Cut <b>off the axis</b>, as by EcoRI: {{c1::sticky}}</div>",
+  "<b>Em português</b><br>blunt = reto<br>sticky = coesivo<br><br>Sticky ends are short single-stranded overhangs that pair with any end cut by the same enzyme, which favors joining recombinant DNA<br>They pair by hydrogen bonds alone, and DNA ligase then joins them covalently<br><br><img src=\"u2bm02-s34.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "metilacao": [
+  "A bacterium cuts invading <b>phage DNA</b> with its restriction enzyme but spares its own, because the same sites in its own DNA carry a {{c1::methyl}} group",
+  "<b>Em português</b><br>methyl group = grupo metila<br><br>A matching methylase adds the group to those bases, so the enzyme no longer recognizes the site<br><br><img src=\"u2bm02-s29.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "tipo-ii": [
+  "The <b>restriction enzymes</b> used in cloning are {{c1::type II}}, which <u>cut within</u> their own palindromic recognition site, so every fragment end is predictable",
+  "Type I cuts at random points that can be over 1,000 base pairs away, and type III about 25 base pairs away, so neither leaves ends of a set sequence"
+ ],
+ "mapa": [
+  "To clone into pBR322 without <u>breaking its origin or its selection gene</u>, the <b>enzyme</b> is chosen from the vector's {{c1::restriction map}}",
+  "<b>Em português</b><br>restriction map = mapa de restrição<br><br>It shows where each enzyme cuts, as EcoRI, PstI and SalI on pBR322<br>An insert inside the origin stops the plasmid from multiplying"
  ]
 }

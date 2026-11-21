@@ -792,6 +792,50 @@
    "tipo": "T1",
    "fora": "",
    "porque": "cada vetor cabe num tamanho de inserto e num hospedeiro"
+  },
+  {
+   "id": "RP1",
+   "fonte": "exercicio",
+   "ref": "Ex.4 Q4",
+   "arquivo": "F25",
+   "bloco": "B1",
+   "tipo": "T1",
+   "saber": "Southern blot com sonda detecta a perda do sítio MstII na mutação falciforme (fragmento maior)",
+   "porque": "a mutação apaga o sítio de corte, então a sonda marca um fragmento mais longo",
+   "fora": ""
+  },
+  {
+   "id": "RP2",
+   "fonte": "exercicio",
+   "ref": "Ex.4 Q6",
+   "arquivo": "F25",
+   "bloco": "B1",
+   "tipo": "T1",
+   "saber": "Biblioteca de cDNA (mRNA copiado por transcriptase reversa, sem íntrons) × biblioteca genômica",
+   "porque": "bactéria não remove íntrons, então só o cDNA serve para expressar a proteína",
+   "fora": ""
+  },
+  {
+   "id": "RP3",
+   "fonte": "exercicio",
+   "ref": "Ex.4 Q5",
+   "arquivo": "F25",
+   "bloco": "B1",
+   "tipo": "T1",
+   "saber": "Verificação do inserto por inativação insercional de um gene de resistência ou da β-galactosidase",
+   "porque": "o inserto interrompe o gene marcador, e a colônia perde aquele fenótipo",
+   "fora": ""
+  },
+  {
+   "id": "RP4",
+   "fonte": "exercicio",
+   "ref": "Ex.5 Q4",
+   "arquivo": "F25",
+   "bloco": "B1",
+   "tipo": "T1",
+   "saber": "PCR multiplex amplifica vários segmentos numa reação (deleções na distrofia de Duchenne)",
+   "porque": "vários pares de primers dão bandas de tamanhos diferentes, e a ausência indica deleção",
+   "fora": ""
   }
  ],
  "laminas_sem_conteudo": {
