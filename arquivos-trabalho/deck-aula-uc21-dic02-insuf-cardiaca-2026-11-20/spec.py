@@ -280,6 +280,15 @@ for n in _RA["new"]:
                     extra=n["extra"], itens=n["itens"], lacuna=L("o revisor achou o item sem card que explique; o acervo só nomeia o achado")))
 REESCRITA_MOTIVOS = _json.loads((HERE / "reescrita-motivos.json").read_text()) if (HERE / "reescrita-motivos.json").exists() else {}
 
+import re as _re_ff
+_FF = _json.loads((HERE / "formatacao-aplicada.json").read_text())
+for c in CARDS:
+    if c["key"] in _FF:
+        t, x = _FF[c["key"]]
+        if t: c["text"] = t
+        if x == "__SEM_IMAGEM__": c["extra"] = _re_ff.sub(r'(<br>)*<img[^>]*>', '', c["extra"])
+        elif x: c["extra"] = x
+
 finalizar(CARDS, HERE, BUSCA)
 
 VERSO = {}

@@ -6,6 +6,8 @@ from pathlib import Path
 R = Path(__file__).parent
 # nid → (cod, bloco, lâmina, alvo, itens)
 AK = {
+ "1576690231792": ("A-aula", "B6", 2, "IC direita causa ascite por hipertensão portal pós-hepática", ["LV5"]),
+ "1486770898373": ("A-aula", "B6", 8, "varizes: atalho entre gástrica esquerda e ázigos", ["L8a", "F2p10"]),
  "1486522637384": ("V-pilar", "B3", 10, "cirrose = fibrose em faixas com nódulos de regeneração", ["L10a", "L1a"]),
  "1486522654540": ("V-pilar", "B3", 10, "a fibrose vem do TGF-β das células estreladas", ["LV4", "L10b"]),
  "1486522667060": ("A-aula", "B6", 2, "cirrose se complica com hipertensão portal", ["F2p8"]),
@@ -65,6 +67,8 @@ AK = {
 SH = {}
 FORA_TXT = "fora: detalhe além da visão geral do mecanismo do caso (Davi, 21/11)"
 MOTIVOS = {
+ "1546272011259": "fora: fonte com tag Only_Step_2; o corte 1,1 e o mecanismo vão no autoral gasa",
+ "1550761848902": "fora: fonte marcada só Step 2 (only_step2); a definição do GASA vai no autoral gasa",
  "1580917307640": "fora: lacuna longa do AnKing; a zona III do álcool entra pelo 1486776403243",
  "1486522543509": "fora: resposta visível na pergunta (não conjugada ou conjugada); a obstrutiva entra pelo organizador dos três tipos",
  "1486522395177": "fora: resposta visível na pergunta (não conjugada ou conjugada); a icterícia hemolítica entra pelo organizador dos três tipos e pelo card RN × cirrótico",

@@ -533,6 +533,30 @@ Depois:
 However, Mallory bodies are also found in steatohepatitis and many other hepatobiliary diseases<br><br>Enlarged hepatocyte (green overlay); Mallory body (orange overlay):<br><img src="2fa829d8f99494558ad36286a77e58a4.webp" style="width:100%;max-width:760px;height:auto"> <img src="eb39e4acef735830c81d52650ae3c79d.webp" style="width:100%;max-width:760px;height:auto"><img src="56c8509114e8570dc7eb5af86bd94238.webp" style="width:100%;max-width:760px;height:auto">
 ```
 
+## sh-1791141326819 — fonte 1576690231792
+
+**Text** — cópia NEBLI viva editada em aula anterior; este deck só associa
+
+Antes:
+```html
+<b>Right-sided heart failure</b> may present with {{c1::<i>ascites</i>}} in the abdomen/peritoneal cavity due to {{c2::<u>portal hypertension</u>}}
+```
+Depois:
+```html
+Right-sided heart failure may cause {{c1::<i>ascites</i>}} through systemic venous congestion
+```
+
+**Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
+
+Antes:
+```html
+Portal capillary <b>oncotic</b> pressure and portal capillary <b>permeability</b> are <u>normal</u>, but increased portal capillary <b>hydrostatic</b> pressure is present due to the <b>backup of blood<br></b><br><img src="e5b67fd5af3ec22cf94c813018181d41.webp" width="376"><br><i><span style="font-size: 10pt;">Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Hepaticfailure.jpg">James Heilman, MD</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons</span></i><br><br><img src="505d8e6340531b5069d6dafa2576fb4f.webp" width="700px">
+```
+Depois:
+```html
+Portal capillary <b>oncotic</b> pressure and portal capillary <b>permeability</b> are <u>normal</u>, but increased portal capillary <b>hydrostatic</b> pressure is present due to the <b>backup of blood<br></b><br><img src="e5b67fd5af3ec22cf94c813018181d41.webp" style="display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto"><img src="505d8e6340531b5069d6dafa2576fb4f.webp" style="display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto"><br><br>- Often follows cirrhosis (portal hypertension plus low albumin)<br><img src="nebli-pat05-refacao-s07.png" style="display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto">
+```
+
 ## sh-1791022174254 — fonte 1486522667060
 
 Sem alteração nos campos de conteúdo.
@@ -617,6 +641,30 @@ Cirrhosis = ↓ albumin production by liver = ↓ oncotic pressure = ↑ edema (
 Depois:
 ```html
 Cirrhosis = ↓ albumin production by liver = ↓ oncotic pressure = ↑ edema (fluid out)<br><br><img src="e239a93716e563b0144c7dc1dc6fbc5b.webp" width="805"><br><br>- Hepatic disease is mixed: portal hypertension plus low albumin<br><img src="nebli-pat05-refacao-s11.png">
+```
+
+## sh-1790981518578 — fonte 1486770898373
+
+**Text** — cópia NEBLI viva editada em aula anterior; este deck só associa
+
+Antes:
+```html
+{{c2::<b>Esophageal varices</b>}} result from <u>portosystemic shunting</u> between the {{c1::<b>left gastric</b>}} (portal) and {{c1::<b>esophageal branch of the azygos</b>}} (systemic)<b> veins</b><div></div>
+```
+Depois:
+```html
+At the <b>lower esophagus</b>, the portal system meets the systemic system through the {{c1::<b>left gastric</b>}} vein and the esophageal branches of the {{c1::<b>azygos</b>}} vein
+```
+
+**Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
+
+Antes:
+```html
+<div>- Esophageal branch of azygos → azygos → IVC / SVC</div><div>- Left gastric → portal vein</div><div> </div><div>- If ruptured, manifests as <b>painless bleeding</b>, can cause <b>massive hematemesis</b></div><div><b> </b></div><div><img src="87a5cdffcbd80d6e5cc390fe42ef308f.webp" width="581"><br></div><div><i><span style="font-size: 10pt;">Photo credit: <a href="https://www.cureus.com/articles/174245-purastat-as-an-adjunct-treatment-option-in-acute-esophageal-varices-bleeding-a-case-report#!/">Hassan et al.</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.en">CC BY 4.0</a>, via Cureus</span></i><br></div>
+```
+Depois:
+```html
+Left gastric vein drains to the portal system. Esophageal veins communicate with the azygos system, which drains into the superior vena cava. Portal hypertension can reverse flow through this junction and dilate esophageal veins. <br><br><img src="paste-35381940584451.jpg" style="width:100%;max-width:950px;height:auto;display:block;margin:18px auto">
 ```
 
 ## sh-1791022173774 — fonte 1486522684741

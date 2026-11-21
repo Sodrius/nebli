@@ -20,7 +20,7 @@ LESSON = "2026-uc21-dic-03-insuficiencia-renal"
 DECK = "NEBLI::UC21::Grandes insuficiências::03 Insuficiência renal"
 CRITERIOS = "MEMORY + MODELOS-AUTORAL + GUIA-4 + pipeline v20 + PLANO-UC21-DIC (visão geral e comparações), 21/11/2026"
 FIGS = ["dic03-face-eritema.png", "dic03-maos-raynaud.png", "dic03-if-glomerulo.png", "dic03-he-glomerulo.png", "dic03-nefron.png", "dic03-barreira.png",
-        "dic03-gnda-he.png", "dic03-humps.png", "dic03-hemacias-dismorficas.png", "dic03-acidez-titulavel.png", "dic03-creatinina-tfg.png"]
+        "dic03-gnda-he.png", "dic03-humps.png", "dic03-hemacias-dismorficas.png", "dic03-acidez-distal.png", "dic03-creatinina-tfg.png"]
 MEDIA = {n: f"img/{n}" for n in FIGS}
 BUSCA = ("Três caminhos (21/11/2026): 24 seções do AnKing do tema (167 HY decididos em busca/varredura-anking.json, detalhe numérico fora pelo pedido de Davi); "
          "palavra e significado para os itens sem HY (busca/semantica.jsonl); cópias NEBLI vivas entram associadas. ")
@@ -177,6 +177,16 @@ for n in _RA["new"]:
     CARDS.append(au(n["key"], n["text"], n["cod"], n["bloco"], n["alvo"], n["slide"], "falta apontada pelo revisor único: " + n["alvo"],
                     extra=n["extra"], itens=n["itens"], lacuna=L("o revisor achou o item sem card que explique; o acervo só nomeia")))
 
+import re as _re_ff
+_FF = _json.loads((HERE / "formatacao-aplicada.json").read_text())
+for c in CARDS:
+    if c["key"] in _FF:
+        t, x = _FF[c["key"]]
+        if t: c["text"] = t
+        if x == "__SEM_IMAGEM__": c["extra"] = _re_ff.sub(r'(<br>)*<img[^>]*>', '', c["extra"])
+        elif x == "__TROCA_IMAGEM__": c["extra"] = _re_ff.sub(r'<img[^>]*>', IMG("dic03-acidez-distal.png").replace("<br><br>", ""), c["extra"], count=1)
+        elif x: c["extra"] = x
+
 finalizar(CARDS, HERE, BUSCA)
 REESCRITA_MOTIVOS = _json.loads((HERE / "reescrita-motivos.json").read_text()) if (HERE / "reescrita-motivos.json").exists() else {}
 OV = _json.loads((HERE / "extra-override.json").read_text()) if (HERE / "extra-override.json").exists() else {}
@@ -188,6 +198,7 @@ DUPLICACAO = {"uv-imunocomplexo": "ganho: explica como o imunocomplexo se forma 
 for _k, _v in DUPLICACAO.items():
     next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v
 IMAGENS_VISTAS = {
+ "dic03-acidez-distal.png": "acidez titulável e amônio gerando bicarbonato novo (metade distal do esquema)",
  "dic03-face-eritema.png": "face da paciente com eritema malar (figura 2 do caso)",
  "dic03-maos-raynaud.png": "mãos da paciente com dedos cianóticos (figura 1 do caso)",
  "dic03-if-glomerulo.png": "imunofluorescência positiva do glomérulo da paciente",
@@ -197,7 +208,6 @@ IMAGENS_VISTAS = {
  "dic03-gnda-he.png": "glomerulonefrite difusa aguda × glomérulo normal",
  "dic03-humps.png": "humps subepiteliais na GN pós-estreptocócica",
  "dic03-hemacias-dismorficas.png": "hemácias dismórficas em microscopia eletrônica",
- "dic03-acidez-titulavel.png": "esquema da reabsorção de bicarbonato e da acidez titulável",
  "dic03-creatinina-tfg.png": "curva hiperbólica creatinina plasmática × RFG do caso",
 }
 REVISAO = {}

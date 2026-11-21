@@ -19,7 +19,7 @@ SHORT = "dic04"
 LESSON = "2026-uc21-dic-04-insuficiencia-hepatica"
 DECK = "NEBLI::UC21::Grandes insuficiências::04 Insuficiência hepática"
 CRITERIOS = "MEMORY + MODELOS-AUTORAL + GUIA-4 + pipeline v20 + PLANO-UC21-DIC (visão geral e comparações), 21/11/2026"
-FIGS = ["dic04-ictericia.png", "dic04-spiders.png", "dic04-ginecomastia-ascite.png", "dic04-colateral.png", "dic04-liquido-ascitico.png", "dic04-varizes.png", "dic04-cirrose-nodulos.png", "dic04-hepatite-alcoolica.png"]
+FIGS = ["dic04-ictericia.png", "dic04-spiders.png", "dic04-ginecomastia-ascite.png", "dic04-colateral.png", "dic04-liquido-ascitico.png", "dic04-varizes.png", "dic04-cirrose-nodulos.png", "dic04-hepatite-alcoolica.png", "dic04-us-figado.png", "dic04-eda-varizes.png"]
 MEDIA = {n: f"img/{n}" for n in FIGS}
 BUSCA = ("Três caminhos (21/11/2026): 22 seções do AnKing do tema (91 HY decididos em busca/varredura-anking.json; tratamento e detalhe laboratorial fora pelo pedido de Davi); "
          "palavra e significado para os itens sem HY (busca/semantica.jsonl); cópias NEBLI vivas entram associadas. ")
@@ -93,7 +93,7 @@ CARDS += [
  A("portal-consequencias", ORG("<b>Portal hypertension</b> leads to:<br><br>Fluid in the peritoneum: {{c1::ascites}}<br>Collaterals that can rupture and bleed: {{c1::varices}}<br>A congested, enlarged {{c1::spleen}}"),
    "V-pilar", "B6", "as consequências da hipertensão portal", 8, "Robbins p. 847 e pergunta 6a do caso",
    "Varices form in the distal esophagus, where portal and systemic veins meet" + IMG("dic04-varizes.png") + PT(("varices", "varizes"), ("spleen", "baço")),
-   ["LV3", "L2a", "L8a", "L8b", "F2p10"], "o AnKing tem as consequências soltas; nenhum organizador"),
+   ["LV3", "L2a", "L8a", "F2p10"], "o AnKing tem as consequências soltas; nenhum organizador"),
  A("melena", "Black, tarry, foul-smelling stool after <b>upper GI bleeding</b> is {{c1::melena}}: blood digested along the gut",
    "A-aula", "B6", "o que é melena", 8, "evolução 2 do caso", "Hematemesis is the same blood vomited before digestion" + PT(("melena", "melena")),
    ["L8c"], "nenhum card de melena no acervo"),
@@ -128,14 +128,11 @@ CARDS += [
  A("etanol-vias", ORG("<b>Ethanol</b> metabolism in the hepatocyte:<br><br>Ethanol to acetaldehyde, in the cytosol: {{c1::alcohol}} dehydrogenase<br>Acetaldehyde to acetate, in the mitochondrion: {{c1::aldehyde}} dehydrogenase<br>Heavy drinking adds the microsomal system: {{c2::MEOS}} (CYP2E1)"),
    "V-pilar", "B3", "as vias do etanol", 11, "pergunta 2b do caso",
    "MEOS = microsomal ethanol-oxidizing system; it uses NADPH and makes free radicals" + PT(("dehydrogenase", "desidrogenase")),
-   ["L11a", "F2p6"], "nenhum organizador das vias do etanol no acervo do tema"),
+   ["L11a", "F2p6", "F2p5"], "nenhum organizador das vias do etanol no acervo do tema"),
  A("nadh-lactato", "Excess <b>NADH</b> from ethanol diverts pyruvate to {{c1::lactate}} and blocks gluconeogenesis, so drinkers get lactic acidosis and fasting hypoglycemia",
    "V-pilar", "B3", "álcool → acidose e hipoglicemia", 12, "pergunta 8a do caso",
    "NADH also favors ketone bodies and fat synthesis (steatosis)" + PT(("lactate", "lactato")),
    ["L11b", "F2p14", "F2p15"], "o AnKing cita hipoglicemia de jejum, não o mecanismo pelo NADH"),
- A("dose-alcool", "A bottle of cachaça a day (700 mL at 40%) is about 224 g of <b>ethanol</b>, roughly {{c1::16}} standard drinks of 14 g",
-   "R-detalhe", "B3", "o tamanho do consumo", 11, "pergunta 2a do caso", "Moderate drinking is up to 2 standard drinks a day",
-   ["F2p5"], "nenhum card de dose-padrão"),
  A("broncoaspiracao", "Crackles and low saturation after <b>hematemesis</b> in a drowsy patient suggest {{c1::aspiration}} of blood into the lungs",
    "A-aula", "B1", "o pulmão depois da hemorragia", 12, "pergunta 7c do caso",
    "Lower consciousness removes airway protection" + PT(("aspiration", "broncoaspiração")),
@@ -158,6 +155,14 @@ CARDS += [
    ["L9c", "F2p20", "F2p21"], "nenhum card no acervo"),
 ]
 
+_RA = _json.loads((HERE / "revisor-aplicado.json").read_text())
+for c in CARDS:
+    if c["key"] in _RA["fix"]:
+        c["text"], c["extra"] = _RA["fix"][c["key"]]["text"], _RA["fix"][c["key"]]["extra"]
+for n in _RA["new"]:
+    CARDS.append(au(n["key"], n["text"], n["cod"], n["bloco"], n["alvo"], n["slide"], "falta apontada pelo revisor único: " + n["alvo"],
+                    extra=n["extra"], itens=n["itens"], lacuna=L("o revisor achou o item sem card que explique; o acervo só nomeia")))
+
 finalizar(CARDS, HERE, BUSCA)
 REESCRITA_MOTIVOS = _json.loads((HERE / "reescrita-motivos.json").read_text()) if (HERE / "reescrita-motivos.json").exists() else {}
 OV = _json.loads((HERE / "extra-override.json").read_text()) if (HERE / "extra-override.json").exists() else {}
@@ -169,6 +174,8 @@ DUPLICACAO = {"sangue-amonia": "ganho: o AnKing 1486522695665 diz que a amônia 
 for _k, _v in DUPLICACAO.items():
     next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v
 IMAGENS_VISTAS = {
+ "dic04-us-figado.png": "ultrassom do fígado pequeno de contorno irregular (figura 6 do caso)",
+ "dic04-eda-varizes.png": "varizes esofágicas na endoscopia (figura 8 do caso)",
  "dic04-ictericia.png": "esclera amarela do paciente (figura 1 do caso)",
  "dic04-spiders.png": "aranhas vasculares no tórax (figura 2 do caso)",
  "dic04-ginecomastia-ascite.png": "ginecomastia e ascite (figura 4 do caso)",
