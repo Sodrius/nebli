@@ -25,7 +25,7 @@
     '<u>M2 macrophage</u>: {{c2::cytokines}}<br>'
     '<u>Mast cell</u>: {{c2::PD-1}}'),
     'V-pilar', B5, 'o infiltrado que bloqueia a resposta efetora', 22, 'lâmina 22 e prova P4 2025 Q2.4, que pede três elementos com o papel de cada',
-    extra='<b>Em português</b><br>cytokines = citocinas<br><br>M2 release IL-10, TGF-β and VEGF; the block comes from the <b>set</b>, not one molecule' + IMG('pt81-infiltrado.png'),
+    extra='<b>Em português</b><br>cytokines = citocinas<br><br>M2 release IL-10, TGF-β and VEGF; the mast cell PD-1 comes from the IDO slide, not this figure' + IMG('pt81-infiltrado.png'),
     itens=['L22', 'P60q24'],
     lacuna=L('o acervo tem Treg, MDSC e M2 em seções separadas; a prova cobra os três como um ambiente só')),
  au('treg-ganha-apc', "The <b>regulatory T cell</b>'s CTLA-4 binds B7 with <u>higher affinity</u> than CD28, so it {{c1::outcompetes}} the cytotoxic cell for the same dendritic cell",
@@ -45,6 +45,6 @@
     lacuna=L('o acervo não liga composição do infiltrado a prognóstico, que é o fecho do bloco')),
  au('treg-beneficio', 'Mice unable to make regulatory T cells grow <u>smaller</u> tumors, which shows the neoplasm <b>takes advantage of</b> a {{c1::physiological}} brake it did not create',
     'A-aula', B5, 'o que o experimento das Treg mostra', 22, 'prova P3 2016 p. 12, com o gabarito comentado',
-    extra='<b>Em português</b><br>physiological = fisiológico<br><br>The tumor does not <b>activate</b> the regulatory cell against the response: it profits from restraint already there',
+    extra='<b>Em português</b><br>physiological = fisiológico<br><br>The tumor does not <b>activate</b> the regulatory cell: it profits from restraint already there',
     itens=['P49q12'],
     lacuna=L('o acervo tem Treg na autoimunidade; falta a leitura tumoral que a prova cobra')),

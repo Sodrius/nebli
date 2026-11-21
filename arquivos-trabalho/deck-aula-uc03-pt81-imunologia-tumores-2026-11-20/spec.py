@@ -81,9 +81,9 @@ CARDS = [
     itens=['F2p8'],
     lacuna=L('o AnKing trata CD8 como citotóxico por definição; a aula separa linhagem de função, que é o que o escape ataca')),
  # ──────────────── B2 · a vigilância imunológica (lâminas 6-13; transcrição p. 12-26) ────────────────
- au('burnet-vigilancia', "Burnet's <b>immune surveillance</b> proposed that recognition keeps the body's <u>chemical orthodoxy</u>, so eliminating a mutant cell would be part of {{c1::homeostasis}}",
+ au('burnet-vigilancia', "Burnet's <b>immune surveillance</b>: recognition keeps the body's <u>chemical orthodoxy</u>, so killing a mutant cell is part of {{c1::homeostasis}}",
     'V-pilar', B2, 'a hipótese que abre o tema', 6, 'lâmina 6: a formulação original',
-    extra='It began as an <b>observation</b>: more cancer in the immunodeficient, in children and in the old<br>If recognition guards what the body is made of, the mutant is a target',
+    extra='It began as an <b>observation</b>: more cancer in the immunodeficient, young and old<br>The mutant is a target of recognition',
     itens=['L6'],
     lacuna=L('o acervo cita vigilância como termo; nenhum card dá o raciocínio que a sustenta')),
  au('prehn-duvida', 'Prehn put <b>surveillance</b> in doubt: <u>most tumors do raise a response</u>, and that response seldom {{c1::limits}} their growth',
@@ -101,9 +101,9 @@ CARDS = [
     extra='<b>Em português</b><br>interferon gamma = interferon gama<br><br>The system <b>prevents</b> primary tumors; the ones that grow were also shaped by it' + IMG('pt81-shankaran.png', 500),
     itens=['L10'],
     lacuna=L('nenhum card do acervo traz o experimento; é a base da imunoedição que a prova cobra')),
- au('cd8-interferon', 'Against a tumor the <b>CD8</b> cell works mainly by secreting <u>cytokines</u>, not by killing, and the {{c1::CD4}} cell, which is not cytotoxic at all, is just as necessary',
+ au('cd8-interferon', 'Against a tumor the <b>CD8</b> cell works mainly by secreting <u>cytokines</u>, not by killing, and the {{c1::CD4}} cell, not cytotoxic at all, is just as necessary',
     'A-aula', B2, 'o que cada linfócito faz contra o tumor', 10, 'lâmina 10 e transcrição p. 20: os dois são necessários',
-    extra='Interferon gamma and TNF change the <b>whole microenvironment</b>, while killing works cell by cell<br>Both lineages were needed in the experiment',
+    extra='Interferon gamma and TNF change the <b>whole microenvironment</b>; killing works cell by cell',
     itens=['L10'],
     lacuna=L('o acervo tem CD8 como matador e CD4 como auxiliar; falta o que o experimento mostra nos tumores')),
  au('imunoedicao-fases', ORG('<b>Immunoediting</b>, phase by phase:<br><br>'
@@ -228,7 +228,7 @@ CARDS = [
     '<u>M2 macrophage</u>: {{c2::cytokines}}<br>'
     '<u>Mast cell</u>: {{c2::PD-1}}'),
     'V-pilar', B5, 'o infiltrado que bloqueia a resposta efetora', 22, 'lâmina 22 e prova P4 2025 Q2.4, que pede três elementos com o papel de cada',
-    extra='<b>Em português</b><br>cytokines = citocinas<br><br>M2 release IL-10, TGF-β and VEGF; the block comes from the <b>set</b>, not one molecule' + IMG('pt81-infiltrado.png'),
+    extra='<b>Em português</b><br>cytokines = citocinas<br><br>M2 release IL-10, TGF-β and VEGF; the mast cell PD-1 comes from the IDO slide, not this figure' + IMG('pt81-infiltrado.png'),
     itens=['L22', 'P60q24'],
     lacuna=L('o acervo tem Treg, MDSC e M2 em seções separadas; a prova cobra os três como um ambiente só')),
  au('treg-ganha-apc', "The <b>regulatory T cell</b>'s CTLA-4 binds B7 with <u>higher affinity</u> than CD28, so it {{c1::outcompetes}} the cytotoxic cell for the same dendritic cell",
@@ -248,7 +248,7 @@ CARDS = [
     lacuna=L('o acervo não liga composição do infiltrado a prognóstico, que é o fecho do bloco')),
  au('treg-beneficio', 'Mice unable to make regulatory T cells grow <u>smaller</u> tumors, which shows the neoplasm <b>takes advantage of</b> a {{c1::physiological}} brake it did not create',
     'A-aula', B5, 'o que o experimento das Treg mostra', 22, 'prova P3 2016 p. 12, com o gabarito comentado',
-    extra='<b>Em português</b><br>physiological = fisiológico<br><br>The tumor does not <b>activate</b> the regulatory cell against the response: it profits from restraint already there',
+    extra='<b>Em português</b><br>physiological = fisiológico<br><br>The tumor does not <b>activate</b> the regulatory cell: it profits from restraint already there',
     itens=['P49q12'],
     lacuna=L('o acervo tem Treg na autoimunidade; falta a leitura tumoral que a prova cobra')),
  # ──────────────── B6 · a virada terapêutica (lâminas 24-29; transcrição p. 52-58) ────────────────
@@ -272,29 +272,29 @@ CARDS = [
     itens=['L26'],
     lacuna=L('o acervo tem CD28 e CTLA-4 separados; falta o par receptor-ligante que a lâmina organiza')),
  au('coestimulo-x-coinibicao', ORG('On the <b>T cell</b>, by direction:<br><br>'
-    '<u>Activate</u>: CD28, ICOS, OX-40, {{c1::4-1BB}}<br>'
-    '<u>Inhibit</u>: CTLA-4, PD-1, LAG-3, {{c1::TIGIT}}'),
+    '<u>Activate</u>: CD28, ICOS, OX-40, GITR, {{c1::4-1BB}}<br>'
+    '<u>Inhibit</u>: CTLA-4, PD-1, LAG-3, TIM-3, VISTA, {{c1::TIGIT}}'),
     'A-aula', B6, 'os dois grupos de sinais da lâmina', 26, 'lâmina 26: onze receptores, divididos por efeito',
-    extra='The tumor <b>raises</b> the inhibitory side and <b>lowers</b> the stimulatory one<br>GITR, TIM-3 and VISTA complete the list',
+    extra='The tumor <b>raises</b> the inhibitory side and <b>lowers</b> the stimulatory one',
     itens=['L26'],
     lacuna=L('nenhum card do acervo reúne os coestimuladores e os coinibidores como dois grupos')),
  au('checkpoint-dois-pontos', 'Anti-<b>CTLA-4</b> acts where the T cell is <u>being activated</u> in the lymph node, while anti-<b>PD-1</b> acts where it already arrived, inside the {{c1::tumor}}',
     'A-aula', B6, 'por que há dois alvos e não um', 26, 'prova P4 2024 Q1.8, que compara os dois',
-    extra='Same principle, <b>different stage</b>: start the response or keep it working<br>Anti-CTLA-4 may also hit the Treg inside the tumor',
+    extra='Same principle, <b>different stage</b>: start the response or keep it working',
     itens=['P59q18'],
     lacuna=L('o acervo trata os dois como a mesma classe; a prova cobra o que os separa')),
  au('niveis-e-estrategias', ORG('<b>Escape level</b> and what is tried against it:<br><br>'
-    '<u>Presentation</u>: {{c1::vaccines}}<br>'
-    '<u>Expansion</u>: {{c1::monoclonal antibodies}}'),
+    '<u>Presentation</u>: {{c1::vaccines}}, TLR agonists<br>'
+    '<u>Expansion</u>: {{c1::monoclonal antibodies}}, cytokines'),
     'A-aula', B6, 'o mapa da terapia pelos dois primeiros níveis', 27, 'lâmina 27: as estratégias por nível do escape',
     extra='<b>Em português</b><br>monoclonal antibodies = anticorpos monoclonais<br><br>Each level of escape has <b>its own</b> point of attack' + IMG('pt81-niveis-escape.png'),
     itens=['L27'],
     lacuna=L('o acervo lista as terapias por classe de fármaco; a aula as organiza pelo mecanismo que corrigem')),
- au('niveis-baixos', ORG('<b>Lower levels</b> of escape and one attack each:<br><br>'
-    '<u>Trafficking</u>: {{c1::anti-VEGF}}<br>'
-    '<u>Effector block</u>: {{c1::CAR-T}}'),
+ au('niveis-baixos', ORG('<b>Lower levels</b> of escape and the attacks:<br><br>'
+    '<u>Trafficking</u>: cytokines, {{c1::anti-VEGF}}<br>'
+    '<u>Effector resistance</u>: enzyme blockade, Treg depletion, NK, {{c1::CAR-T}}'),
     'A-aula', B6, 'os dois níveis mais baixos do escape', 28, 'lâmina 28: cada seta no seu nível',
-    extra='<b>Em português</b><br>CAR-T = linfócito T com receptor de antígeno quimérico<br><br>Enzyme blockade and depleting regulatory cells sit at the <b>same level</b> as CAR-T' + IMG('pt81-recirculacao-terapia.png'),
+    extra='<b>Em português</b><br>CAR-T = linfócito T com receptor de antígeno quimérico<br><br>Anti-VEGF acts on <b>getting in</b>; CAR-T on the effector the tumor blocks' + IMG('pt81-recirculacao-terapia.png'),
     itens=['L28'],
     lacuna=L('o AnKing tem CAR-T como terapia; falta o nível do escape que ela ataca')),
  au('car-t-solido', 'CAR-T cured <u>B-cell lymphoma</u> by targeting {{c1::CD19}}, and has failed in solid tumors, perhaps because the cell cannot <b>find</b> them',
@@ -308,12 +308,12 @@ CARDS = [
     itens=['F2p52'],
     lacuna=L('nenhum card do acervo registra o impacto clínico nem a barreira de custo que o professor levanta')),
  au('quatro-estrategias', ORG('A tumor <b>escapes</b> by:<br><br>'
-    '<u>Recognition</u>: {{c1::evading}} it<br>'
-    '<u>Expansion</u>: {{c1::blocking}} it<br>'
-    '<u>Response</u>: {{c2::diverting}} it<br>'
-    '<u>Control</u>: {{c2::exploiting}} it'),
+    '<u>Evading</u>: {{c1::recognition}}<br>'
+    '<u>Blocking</u>: {{c1::expansion}}<br>'
+    '<u>Diverting</u>: {{c2::response}}<br>'
+    '<u>Exploiting</u>: {{c2::control}}'),
     'V-pilar', B6, 'o resumo final da aula', 29, 'lâmina 29 e transcrição p. 58: as quatro estratégias',
-    extra='<b>Em português</b><br>evading = evitando<br><br>Each one is also a <b>point of attack</b> for immunotherapy',
+    extra='Each one is also a <b>point of attack</b> for immunotherapy',
     itens=['L29'],
     lacuna=L('nenhum card do acervo reúne as quatro estratégias; é o fecho que a aula dá')),
  au('heterogeneidade-peso', 'Blocking PD-L1 does nothing where the tumor shows it <u>by chance</u> and {{c1::never induced}} a response: each mechanism carries its own <b>weight</b> in each tumor',
@@ -329,7 +329,7 @@ CARDS = [
     lacuna=L('o acervo tem apresentação em classe I; falta a leitura que a prova pede, de especificidade pelo peptídeo')),
  au('antigenos-tumorais', '<b>Alpha-fetoprotein and CEA</b> are normal embryo proteins that the tumor makes again in the adult: {{c1::oncofetal}} antigens',
     'A-aula', B4, 'de onde vem o antígeno tumoral', 17, 'palavras cruzadas da aula com gabarito, e Abbas',
-    extra='The antigen need not be <b>new</b>: other sources are mutated genes, overexpressed proteins and oncogenic viruses',
+    extra='<b>Em português</b><br>oncofetal = de origem embrionária<br><br>The antigen need not be <b>new</b>: other sources are mutated genes, overexpressed proteins and oncogenic viruses',
     itens=['CR1', 'CR2', 'CR0', 'F71im'],
     lacuna=L('o acervo tem marcadores tumorais como exame; falta a classificação por origem que a aula e as cruzadas cobram')),
  # ──────────────── AnKing a serviço da aula (14 notas; decisão card a card em busca/varredura-anking.json) ────────────────

@@ -1,7 +1,7 @@
  # ──────────────── B2 · a vigilância imunológica (lâminas 6-13; transcrição p. 12-26) ────────────────
- au('burnet-vigilancia', "Burnet's <b>immune surveillance</b> proposed that recognition keeps the body's <u>chemical orthodoxy</u>, so eliminating a mutant cell would be part of {{c1::homeostasis}}",
+ au('burnet-vigilancia', "Burnet's <b>immune surveillance</b>: recognition keeps the body's <u>chemical orthodoxy</u>, so killing a mutant cell is part of {{c1::homeostasis}}",
     'V-pilar', B2, 'a hipótese que abre o tema', 6, 'lâmina 6: a formulação original',
-    extra='It began as an <b>observation</b>: more cancer in the immunodeficient, in children and in the old<br>If recognition guards what the body is made of, the mutant is a target',
+    extra='It began as an <b>observation</b>: more cancer in the immunodeficient, young and old<br>The mutant is a target of recognition',
     itens=['L6'],
     lacuna=L('o acervo cita vigilância como termo; nenhum card dá o raciocínio que a sustenta')),
  au('prehn-duvida', 'Prehn put <b>surveillance</b> in doubt: <u>most tumors do raise a response</u>, and that response seldom {{c1::limits}} their growth',
@@ -19,9 +19,9 @@
     extra='<b>Em português</b><br>interferon gamma = interferon gama<br><br>The system <b>prevents</b> primary tumors; the ones that grow were also shaped by it' + IMG('pt81-shankaran.png', 500),
     itens=['L10'],
     lacuna=L('nenhum card do acervo traz o experimento; é a base da imunoedição que a prova cobra')),
- au('cd8-interferon', 'Against a tumor the <b>CD8</b> cell works mainly by secreting <u>cytokines</u>, not by killing, and the {{c1::CD4}} cell, which is not cytotoxic at all, is just as necessary',
+ au('cd8-interferon', 'Against a tumor the <b>CD8</b> cell works mainly by secreting <u>cytokines</u>, not by killing, and the {{c1::CD4}} cell, not cytotoxic at all, is just as necessary',
     'A-aula', B2, 'o que cada linfócito faz contra o tumor', 10, 'lâmina 10 e transcrição p. 20: os dois são necessários',
-    extra='Interferon gamma and TNF change the <b>whole microenvironment</b>, while killing works cell by cell<br>Both lineages were needed in the experiment',
+    extra='Interferon gamma and TNF change the <b>whole microenvironment</b>; killing works cell by cell',
     itens=['L10'],
     lacuna=L('o acervo tem CD8 como matador e CD4 como auxiliar; falta o que o experimento mostra nos tumores')),
  au('imunoedicao-fases', ORG('<b>Immunoediting</b>, phase by phase:<br><br>'
