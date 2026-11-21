@@ -247,8 +247,8 @@
    "local": "fontes/aula/Blástula e Gastrulação (TA).pdf",
    "texto": "fontes/aula/Blástula e Gastrulação (TA).txt",
    "paginas": 18,
-   "estado": "descartado",
-   "motivo": "aula da outra turma (TA), sobre zigoto e protaminas",
+   "estado": "lido",
+   "motivo": "aula da outra turma (TA), sobre zigoto e protaminas | reaberto na revisão profunda de 21/11: traz conteúdo cobrado (itens RP1-RP4)",
    "caracteres": 7159
   },
   {
@@ -273,8 +273,8 @@
    "local": "fontes/aula/Origami do Embrião.pdf",
    "texto": "fontes/aula/Origami do Embrião.txt",
    "paginas": 30,
-   "estado": "descartado",
-   "motivo": "origami do embrião da outra turma (mesmo texto do TA)",
+   "estado": "lido",
+   "motivo": "origami do embrião da outra turma (mesmo texto do TA) | reaberto na revisão profunda de 21/11: traz conteúdo cobrado (itens RP1-RP4)",
    "caracteres": 11020
   },
   {
@@ -326,7 +326,7 @@
    "texto": ".cache/fontes/UC02/0646d43f947f-Monitoria - Embriologia (B).txt",
    "paginas": 1,
    "estado": "descartado",
-   "motivo": "mapa mental escaneado ilegível no OCR",
+   "motivo": "mapa mental legível como imagem, mas o conteúdo é da Embriologia 24 (fertilização), não desta aula (revisão profunda 21/11)",
    "caracteres": 990
   },
   {
@@ -364,8 +364,8 @@
    "local": ".cache/fontes/UC02/79a190425c63-Resumo Embriologia 2026, parte I.pdf",
    "texto": ".cache/fontes/UC02/79a190425c63-Resumo Embriologia 2026, parte I.txt",
    "paginas": 7,
-   "estado": "descartado",
-   "motivo": "resumo parte I (Embriologia I), já usado lá",
+   "estado": "lido",
+   "motivo": "resumo parte I (Embriologia I), já usado lá | reaberto na revisão profunda de 21/11: traz conteúdo cobrado (itens RP1-RP4)",
    "caracteres": 10696
   },
   {
@@ -391,7 +391,7 @@
    "texto": null,
    "paginas": 0,
    "estado": "descartado",
-   "motivo": "Langman sem texto extraível"
+   "motivo": "Langman com camada de texto codificada (letras deslocadas); o revisor decodificou e leu as p. 84, 93-99, 105-114 e 117, citadas nos cards novos; extração automática pendente (revisão profunda 21/11)"
   },
   {
    "id": "F28",

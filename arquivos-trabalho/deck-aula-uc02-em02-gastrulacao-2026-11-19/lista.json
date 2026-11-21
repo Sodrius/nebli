@@ -360,6 +360,67 @@
    "tipo": "T1",
    "fora": "",
    "porque": "a receptividade depende da progesterona"
+  },
+  {
+   "id": "RP1",
+   "fonte": "lamina",
+   "ref": "Origami p. 10-11",
+   "arquivo": "F18",
+   "paginas": [
+    10,
+    11
+   ],
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "Adesão do blastocisto: mucina reduzida, selectinas (fraca) e depois integrinas (forte), pinopódios",
+   "porque": "a ligação fraca desacelera o blastocisto e a forte o fixa para a invasão",
+   "fora": ""
+  },
+  {
+   "id": "RP2",
+   "fonte": "lamina",
+   "ref": "aula TA p. 11-13",
+   "arquivo": "F16",
+   "paginas": [
+    11,
+    12,
+    13
+   ],
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "A massa celular interna se divide em epiblasto (colunar, voltado ao âmnio) e hipoblasto (cúbico, voltado à blastocele): disco bilaminar",
+   "porque": "a polaridade das duas camadas define as duas cavidades e o disco",
+   "fora": ""
+  },
+  {
+   "id": "RP3",
+   "fonte": "lamina",
+   "ref": "aula TA p. 16-17",
+   "arquivo": "F16",
+   "paginas": [
+    16,
+    17
+   ],
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "Na gastrulação as células do epiblasto perdem E-caderina (FGF8), sofrem EMT e migram pela linha primitiva",
+   "porque": "sem perder adesão as células não se soltam para formar mesoderma e endoderma",
+   "fora": ""
+  },
+  {
+   "id": "RP4",
+   "fonte": "apostila",
+   "ref": "resumo parte I p. 6-7",
+   "arquivo": "F25",
+   "paginas": [
+    6,
+    7
+   ],
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "Semana 2 dia a dia: sincício e lacunas, membrana de Heuser, mesoderma extraembrionário, vilosidades primárias e pedículo",
+   "porque": "cada passo prepara a circulação útero-placentária antes da gastrulação",
+   "fora": ""
   }
  ],
  "laminas_sem_conteudo": {
@@ -392,6 +453,51 @@
  "paginas_sem_conteudo": {
   "F20": {
    "41": "página em branco"
+  },
+  "F16": {
+   "1": "conteúdo da Embriologia 24 (zigoto, clivagem, blastocisto), já coberto lá",
+   "2": "conteúdo da Embriologia 24 (zigoto, clivagem, blastocisto), já coberto lá",
+   "3": "conteúdo da Embriologia 24 (zigoto, clivagem, blastocisto), já coberto lá",
+   "4": "conteúdo da Embriologia 24 (zigoto, clivagem, blastocisto), já coberto lá",
+   "5": "conteúdo da Embriologia 24 (zigoto, clivagem, blastocisto), já coberto lá",
+   "6": "conteúdo da Embriologia 24 (zigoto, clivagem, blastocisto), já coberto lá",
+   "7": "conteúdo da Embriologia 24 (zigoto, clivagem, blastocisto), já coberto lá",
+   "8": "conteúdo da Embriologia 24 (zigoto, clivagem, blastocisto), já coberto lá",
+   "9": "eclosão da zona pelúcida, coberta na Embriologia 24 (eclosao)",
+   "10": "eclosão da zona pelúcida, coberta na Embriologia 24 (eclosao)",
+   "14": "gastrulação, já coberta pelos itens L1-L9 da aula da Profa. Marilene",
+   "15": "gastrulação, já coberta pelos itens L1-L9 da aula da Profa. Marilene",
+   "18": "figura dos folhetos e derivados, coberta pelos itens L23 e L35"
+  },
+  "F18": {
+   "1": "conteúdo da Embriologia 24 (zigoto, clivagem, blastocisto), já coberto lá",
+   "2": "conteúdo da Embriologia 24 (zigoto, clivagem, blastocisto), já coberto lá",
+   "3": "conteúdo da Embriologia 24 (zigoto, clivagem, blastocisto), já coberto lá",
+   "4": "conteúdo da Embriologia 24 (zigoto, clivagem, blastocisto), já coberto lá",
+   "5": "conteúdo da Embriologia 24 (zigoto, clivagem, blastocisto), já coberto lá",
+   "6": "conteúdo da Embriologia 24 (zigoto, clivagem, blastocisto), já coberto lá",
+   "7": "conteúdo da Embriologia 24 (zigoto, clivagem, blastocisto), já coberto lá",
+   "8": "conteúdo da Embriologia 24 (zigoto, clivagem, blastocisto), já coberto lá",
+   "9": "eclosão da zona pelúcida, coberta na Embriologia 24 (eclosao)",
+   "12": "mesmo conteúdo da aula TA p. 11 (cavidade amniótica), coberto pelo item RP2",
+   "13": "mesmo conteúdo da aula TA p. 12, coberto pelo item RP2",
+   "14": "mesmo conteúdo da aula TA p. 13, coberto pelo item RP2",
+   "15": "gastrulação, já coberta pelos itens L1-L9 da aula da Profa. Marilene",
+   "16": "gastrulação, já coberta pelos itens L1-L9 da aula da Profa. Marilene",
+   "17": "mesmo conteúdo da aula TA p. 16, coberto pelo item RP3",
+   "18": "mesmo conteúdo da aula TA p. 17, coberto pelo item RP3",
+   "19": "neurulação e dobramento do corpo (Embriologia 27)",
+   "20": "neurulação e dobramento do corpo (Embriologia 27)",
+   "21": "neurulação e dobramento do corpo (Embriologia 27)",
+   "22": "neurulação e dobramento do corpo (Embriologia 27)",
+   "23": "neurulação e dobramento do corpo (Embriologia 27)",
+   "24": "neurulação e dobramento do corpo (Embriologia 27)",
+   "25": "neurulação e dobramento do corpo (Embriologia 27)",
+   "26": "neurulação e dobramento do corpo (Embriologia 27)",
+   "27": "neurulação e dobramento do corpo (Embriologia 27)",
+   "28": "neurulação e dobramento do corpo (Embriologia 27)",
+   "29": "neurulação e dobramento do corpo (Embriologia 27)",
+   "30": "link de vídeo, sem conteúdo"
   }
  },
  "trechos": {
@@ -400,6 +506,7 @@
   "F21": "1",
   "F26": "1",
   "F14": "1,2,9,13",
-  "F15": "3,10,12"
+  "F15": "3,10,12",
+  "F25": "6-7"
  }
 }

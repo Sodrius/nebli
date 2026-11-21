@@ -1,7 +1,7 @@
 {
  "wolpert": [
-  "<b>Gastrulation</b>, which Wolpert called the most important event of your life, turns the embryonic disc into a body plan with three {{c1::germ layers}} and defined axes",
-  "Without layers and axes the embryo has no map for building organs<br>Wolpert put it above birth, marriage and death"
+  "{{c1::Gastrulation}}, which Wolpert called the most important event of your life, turns the embryonic disc into a body plan with three <b>germ layers</b> and <u>defined axes</u>",
+  "<b>Em português</b><br>gastrulation = gastrulação<br><br>Cells change position and exchange signals, so each layer ends up where its organs will form"
  ],
  "dentro-fora": [
   "During gastrulation, the precursors of skin and nervous system stay on the <b>outer surface</b> and form the {{c1::ectoderm}}, while gut and muscle precursors are <u>carried inside</u>",
@@ -12,20 +12,20 @@
   "The notochord induces the ectoderm to form the neural plate, which starts neurulation<br>Body folding, closure of the endoderm tube and amnion expansion follow"
  ],
  "movimentos": [
-  "In gastrulation, epiblast cells passing through the <b>primitive streak</b> undergo an epithelial-to-{{c1::mesenchymal}} transition, which lets them <u>detach and migrate</u>",
-  "Cuboidal cells first turn flask-shaped (bottle cells) and then mesenchymal<br>Movements listed in the course: ingression, invagination, involution, epiboly, intercalation, convergent extension<br><br><img src=\"u2em02-s07b.png\" style=\"width:100%;max-width:700px;height:auto\">"
+  "In the epithelial-to-mesenchymal transition at the <b>primitive streak</b>, epiblast cells first change shape into {{c1::bottle}} cells, then <u>detach and migrate</u>",
+  "<b>Em português</b><br>bottle cells = células em garrafa<br><br>Losing junctions and polarity is what frees them from the epithelial sheet<br><br><img src=\"u2em02-s07b.png\" style=\"width:100%;max-width:700px;height:auto\">"
  ],
  "epiblasto": [
-  "In gastrulation the <b>epiblast</b> gives rise to all three germ layers, while the displaced <b>hypoblast</b> lines the cavity below the disc as the {{c1::yolk sac}}",
-  "Endoderm cells replace the hypoblast in the lower layer and push it aside<br>Only the epiblast contributes to the body of the embryo<br><br><img src=\"u2em02-s08a.png\" style=\"width:100%;max-width:700px;height:auto\">"
+  "In gastrulation the displaced <b>hypoblast</b> forms no germ layer and ends up lining the cavity below the disc as the {{c1::yolk sac}}",
+  "<b>Em português</b><br>yolk sac = saco vitelino<br><br>Endoderm cells replace the hypoblast in the lower layer and push it aside<br>Only the epiblast contributes to the body of the embryo"
  ],
  "linha-primitiva": [
   "Epiblast cells enter the embryo through a <b>groove</b> on its surface, the primitive {{c1::streak}}, whose <b>anterior end</b> is the primitive {{c1::node}}",
   "The streak marks the head-to-tail axis, with the node at the head end<br>The node later forms the notochord<br><br><img src=\"u2em02-s06b.png\" style=\"width:100%;max-width:700px;height:auto\">"
  ],
  "folhetos-posicao": [
-  "<div data-nebli-organizacao=\"true\"><b>Epiblast cells</b>, layer by where they end up:<br><br>Stay on the surface: {{c1::ectoderm}}<br>Settle in the space between the two layers: {{c1::mesoderm}}<br>Replace the hypoblast below: {{c1::endoderm}}</div>",
-  "The first cells to enter take over the hypoblast layer and become endoderm<br>Later cells fill the middle as mesoderm, and cells that never enter stay on top as ectoderm<br><br><img src=\"u2em02-s08a.png\" style=\"width:100%;max-width:700px;height:auto\">"
+  "<div data-nebli-organizacao=\"true\">Germ layer by <b>order</b> of passage through the primitive streak:<br><br><u>First</u> in: {{c1::endoderm}}<br><u>Next</u> in: {{c1::mesoderm}}<br><u>Never</u> in: {{c1::ectoderm}}</div>",
+  "<b>Em português</b><br>endoderm = endoderma<br>mesoderm = mesoderma<br>ectoderm = ectoderma<br><br>The first cells take the hypoblast's place below, the next settle in the middle, and cells that stay on top become ectoderm<br><br><img src=\"u2em02-s08a.png\" style=\"width:100%;max-width:700px;height:auto\">"
  ],
  "trofoblasto": [
   "After the blastocyst adheres, the <b>trophoblast</b> splits into a dividing inner layer and an outer <u>multinucleated, invasive</u> layer formed by cell fusion, the {{c1::syncytiotrophoblast}}",
@@ -38,5 +38,25 @@
  "mesoderma-faixas": [
   "<div data-nebli-organizacao=\"true\"><b>Mesoderm</b>, from the midline outward:<br><br>Somites, giving vertebrae, ribs, skeletal muscle and dermis: {{c1::paraxial}}<br>Kidneys and gonads: {{c1::intermediate}}<br>Vessels, blood, serous linings and extraembryonic membranes: {{c1::lateral plate}}</div>",
   "The notochord is the axial mesoderm in the very midline.<br>The lateral plate splits into a somatic and a visceral layer.<br><br><img src=\"u2em02-s23.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "derivados": [
+  "<div data-nebli-organizacao=\"true\">Germ layer by its main derivatives:<br><br>Epidermis and <b>neural crest</b>: {{c1::ectoderm}}<br><b>Notochord</b> and kidneys: {{c1::mesoderm}}<br><b>Gut</b> lining: {{c1::endoderm}}</div>",
+  "<b>Em português</b><br>ectoderm = ectoderma<br>mesoderm = mesoderma<br>endoderm = endoderma<br><br>The outer layer covers the body and forms the nervous system, the inner one lines the gut and airways<br><br><img src=\"u2em02-l04.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "decidua": [
+  "Under <b>progesterone</b> from the corpus luteum, endometrial <u>stromal fibroblasts</u> redifferentiate into {{c1::decidual}} cells",
+  "<b>Em português</b><br>decidual cells = células deciduais<br><br>They gain endocrine and immune roles<br>The endometrium accepts the embryo only in a short window that progesterone opens"
+ ],
+ "interviloso": [
+  "The <b>syncytiotrophoblast</b> erodes maternal capillaries, so maternal blood fills its lacunae, the future {{c1::intervillous}} space",
+  "<b>Em português</b><br>intervillous space = espaço interviloso<br><br>Villi later grow into this blood-filled space, so it lies between them<br>The syncytium also erodes uterine glands, whose secretions feed the early embryo"
+ ],
+ "epiblasto-folhetos": [
+  "Cells that <u>enter</u> the <b>primitive streak</b> become endoderm and mesoderm, and cells that stay become ectoderm, so all three layers come from the {{c1::epiblast}}",
+  "<b>Em português</b><br>epiblast = epiblasto<br><br>The hypoblast is pushed aside and lines the yolk sac."
+ ],
+ "intersticial": [
+  "Because the <b>syncytiotrophoblast</b> invades the stroma until the endometrium closes over it, the human embryo ends up <u>fully buried</u>, which is called {{c1::interstitial}} implantation",
+  "<b>Em português</b><br>interstitial implantation = implantação intersticial<br><br>The embryo lies inside the stroma, with no contact with the uterine lumen"
  ]
 }

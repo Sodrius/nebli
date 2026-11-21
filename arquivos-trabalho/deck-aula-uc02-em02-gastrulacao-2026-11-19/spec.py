@@ -16,7 +16,7 @@ SHORT = "u2em02"
 LESSON = "2026-uc02-embriologia-02-implantacao-gastrulacao"
 DECK = "NEBLI::UC02::P3::Embriologia::26 Implantação e gastrulação"
 CRITERIOS = "MEMORY + MODELOS-AUTORAL + GUIA-4 + pipeline v20, 19/11/2026"
-_FIG = ("s06b", "s07b", "s08a", "s09a", "s23", "s35", "liao37", "liao40")
+_FIG = ("l04", "s06b", "s07b", "s08a", "s09a", "s23", "s35", "liao37", "liao40")
 MEDIA = {f"u2em02-{k}.png": f"img/u2em02-{k}.png" for k in _FIG}
 IMG = lambda k: f'<br><br><img src="u2em02-{k}.png" style="width:100%;max-width:700px;height:auto">'
 BUSCA = ("Três caminhos (19/11/2026): seções do recurso do tema lidas inteiras (B&B Germ Layers e Embryogenesis; Bootcamp Germ Layers; First Aid Early fetal development e Placenta; busca/secoes); palavra no NEBLI vivo (germ layer, endoderm, mesoderm, ectoderm, trophoblast, implantation, primitive streak); significado. ")
@@ -41,7 +41,8 @@ CARDS = [
     'A-aula', A_, 'implantação intersticial', 9, "Liao p. 33-35; P4 histologia p. 3 (falta do Revisor Mestre)", extra='The receptive window is timed with the blastocyst hatching from the zona pellucida.', itens=['M5', 'M12'], lacuna=LAC_),
  au('citotrofoblasto', 'The inner trophoblast layer keeps <b>dividing</b> and feeds new cells into the syncytium, so it is called the {{c1::cytotrophoblast}}',
     'A-aula', A_, 'citotrofoblasto como fonte do sincício', 9, "Liao p. 37; P4 histologia p. 12 (falta do Revisor Mestre)", extra='Its cells fuse to form the syncytiotrophoblast, which cannot divide.', itens=['M6', 'M13'], lacuna=LAC_),
- ak('hcg-ak', 1462995864227, 'V-prova', A_, 'hCG mantém o corpo lúteo', 9, "Liao p. 39; P4 composta p. 9; P4 histologia p. 10", itens=['M7', 'M12', 'M13']),
+ ak('hcg-ak', 1462995864227, 'V-prova', A_, 'hCG mantém o corpo lúteo', 9, "Liao p. 39; P4 composta p. 9; P4 histologia p. 10", itens=['M7', 'M12', 'M13'],
+    fields_override={'Extra': 'It acts like LH, so the corpus luteum keeps making progesterone and menstruation does not start<br><br>Syncytiotrophoblasts are derived from trophoblasts<br><br>Placental implantation site (clusters of trophoblasts and syncytiotrophoblasts in superficial layers of myometrium)<br><img style="width:100%;max-width:700px;height:auto" src="189560e8218fc26664530db91eca1809.webp">'}),
  au('bilaminar', "<div data-nebli-organizacao=\"true\"><b>Bilaminar disc</b> and what lies around it:<br><br>Cavity that opens above the epiblast: {{c1::amniotic}}<br>Cavity lined by the hypoblast below the disc: {{c1::yolk sac}}<br>Trophoblast plus extraembryonic mesoderm: {{c1::chorion}}</div>",
     'A-aula', A_, 'disco bilaminar: âmnio, saco vitelino, cório', 9, "lâmina 17; Liao p. 38; monitoria (A); P4 histologia p. 10 (falta do revisor)", extra="The amnion lets the embryo grow in an aqueous medium<br>In mammals the yolk sac has no nutritive role because the mother feeds the embryo<br><br><img src=\"u2em02-s09a.png\" style=\"width:100%;max-width:700px;height:auto\">", itens=['L9', 'M6', 'M9', 'M13'], organizador=True, lacuna=LAC_),
  au('interviloso', "The <b>syncytiotrophoblast</b> erodes maternal capillaries, so maternal blood fills its lacunae, which become the {{c1::intervillous}} space",
@@ -90,10 +91,49 @@ CARDS = [
  ak('mesenquima', 1516246417073, 'R-detalhe', A_, 'mesênquima: conjuntivo embrionário', 23, "Liao p. 43", itens=['M8']),
  ak('ecto-glandulas', 1489112912399, 'A-aula', A_, 'ectoderma de superfície: glândulas', 22, "monitoria p. 1", itens=['M2']),
  ak('ecto-cristalino', 1489112908133, 'R-detalhe', A_, 'ectoderma de superfície: cristalino', 22, "resumo parte II", itens=['M2']),
- ak('endo-paratireoide', 1489112985969, 'R-detalhe', A_, 'endoderma: paratireoide', 22, "monitoria p. 2", itens=['M2']),
+ ak('endo-paratireoide', 1489112985969, 'R-detalhe', A_, 'endoderma: paratireoide', 22, "monitoria p. 2", itens=['M2'],
+    fields_override={'Text': '<div>What is the <u>embryonic origin</u> of the <b>parathyroid gland</b>? </div><br><div>{{c1::Endo::Endo/Meso/Ecto}}derm<br></div>', 'Extra': 'Parathyroids bud from the endoderm lining the <b>3rd and 4th pharyngeal pouches</b><br>Parafollicular C cells are classically listed as neural crest derivatives<br><div><u>Note</u>: embryonic origin of <b>parafollicular C cells</b> has come into question over last couple years; consensus is that it is most likely <u>endoderm</u> rather than neural crest</div>'}),
  ak('timo-linfocitos', 1486952569377, 'V-hy', A_, 'mesoderma: linfócitos do timo', 23, "lâmina 23", itens=['L23']),
  ak('endo-timo', 1489112989862, 'A-aula', A_, 'endoderma: timo', 22, "monitoria p. 2", itens=['M2']),
  ak('meso-traqueia', 1582230503797, 'A-aula', A_, 'mesoderma: cartilagem traqueal', 23, "lâmina 23", itens=['L23']),
+ # 21/11 — revisão profunda (F-20261120-CLAUDE-11): faltas da auditoria, AnKing primeiro
+ ak('rp-endometrio-razao', 1462995851227, 'R-detalhe', A_, 'janela: razão estrogênio/progesterona', 1, "Liao p. 33-35 (revisão profunda 21/11)", itens=['M5']),
+ ak('rp-fase-lutea', 1462992986086, 'R-detalhe', A_, 'implantação na fase lútea', 1, "Liao p. 33-35 (revisão profunda 21/11)", itens=['M5']),
+ ak('rp-progesterona-glandulas', 1462989781672, 'R-detalhe', A_, 'progesterona estimula as glândulas', 1, "Liao p. 33-35 (revisão profunda 21/11)", itens=['M5']),
+ ak('rp-implantacao-d6', 1462995840692, 'A-aula', A_, 'implantação no dia 6', 1, "resumo II p. 1; Liao p. 33 (revisão profunda 21/11)", itens=['M5', 'M10']),
+ au('rp-adesao-passos', 'To adhere to the uterine epithelium the blastocyst is caught <u>weakly</u> by {{c1::selectins}}, then held <u>firmly</u> by <b>integrins</b>',
+    'A-aula', A_, 'adesão: selectinas e integrinas', 1, "Origami p. 10; Langman p. 84 (revisão profunda 21/11)",
+    extra='<b>Em português</b><br>selectins = selectinas<br>integrins = integrinas<br><br>The blastocyst first lowers local mucin, and uterine pinopodes widen the contact surface', itens=['RP1'], lacuna=LAC_),
+ ak('rp-hcg-d8', 1405189647980, 'A-aula', A_, 'hCG detectável no dia 8', 3, "Liao p. 39 (revisão profunda 21/11)", itens=['M7']),
+ ak('rp-hcg-lh', 1462995967981, 'A-aula', A_, 'hCG age como LH no corpo lúteo', 3, "Liao p. 39; Junqueira p. 457 (revisão profunda 21/11)", itens=['M7']),
+ ak('rp-hcg-alfa', 1461871685256, 'R-detalhe', A_, 'hCG com a mesma cadeia alfa do LH', 3, "Liao p. 39 (revisão profunda 21/11)", itens=['M7'],
+    fields_override={'Text': 'The placental hormone that shares an identical <u>alpha</u> chain with <b>LH</b>, <b>FSH</b> and <b>TSH</b> is {{c1::hCG}}', 'Extra': '<b>Em português</b><br>hCG (human chorionic gonadotropin) = gonadotrofina coriônica humana<br><br>Pregnancy tests measure its beta chain, because the alpha chain is the same as in LH, FSH and TSH'}),
+ au('rp-ancoragem', 'Villi whose <b>cytotrophoblast</b> breaks through the syncytium and grows into the <u>decidua</u> are the {{c1::anchoring}} villi',
+    'R-detalhe', A_, 'vilosidades de ancoragem', 4, "Langman p. 117; Liao p. 40 (revisão profunda 21/11)",
+    extra='<b>Em português</b><br>anchoring villi = vilosidades de ancoragem<br><br>This cytotrophoblast fastens the chorion to the decidua, and free villi branching from them exchange nutrients', itens=['M7'], lacuna=LAC_),
+ ak('rp-bilaminar-s2', 1489112866359, 'A-aula', A_, 'disco bilaminar na semana 2', 6, "resumo parte I p. 6 (revisão profunda 21/11)", itens=['RP4', 'L6'],
+    fields_override={'Text': '<div>Within which <u>week of embryogenesis</u> does the <b>bilaminar disc</b> (epiblast, hypoblast) form? </div><br><div>{{c1::Week 2}}</div>'}),
+ au('rp-icm-camadas', 'The inner cell mass splits in two: <b>columnar</b> cells facing the amniotic cavity form the {{c1::epiblast}}, and <u>cuboidal</u> cells facing the blastocyst cavity form the {{c1::hypoblast}}',
+    'A-aula', A_, 'epiblasto e hipoblasto', 6, "aula TA p. 11-13; Langman p. 93 (revisão profunda 21/11)",
+    extra='<b>Em português</b><br>epiblast = epiblasto<br>hypoblast = hipoblasto<br><br>The amniotic cavity opens inside the epiblast around day 8', itens=['RP2', 'L6'], lacuna=LAC_),
+ ak('rp-alantoide', 1463526248482, 'R-detalhe', A_, 'alantoide', 7, "Langman p. 117 (revisão profunda 21/11)", itens=['RP4']),
+ ak('rp-trilaminar-s3', 1489112870762, 'A-aula', A_, 'disco trilaminar na semana 3', 8, "P4 composta (revisão profunda 21/11)", itens=['M11', 'L8'],
+    fields_override={'Text': '<div>Within which <u>week of embryogenesis</u> does the <b>trilaminar disc</b> (endoderm, mesoderm, ectoderm) form? </div><br><div>{{c1::Week 3}}</div>'}),
+ ak('rp-linha-s3', 1405189616150, 'A-aula', A_, 'linha primitiva na semana 3', 8, "Langman p. 105 (revisão profunda 21/11)", itens=['L8']),
+ sh(1792659584599, 'azul', A_, 'gastrulação na semana 3', 8, "NEBLI UC08 (revisão profunda 21/11)", itens=['L8']),
+ au('rp-emt-fgf8', 'Cells of the <b>primitive streak</b> secrete {{c1::FGF8}}, which lowers <u>E-cadherin</u> so epiblast cells <u>detach</u> and ingress',
+    'A-aula', A_, 'FGF8 e EMT na linha primitiva', 9, "aula TA p. 16-17; Langman p. 105 (revisão profunda 21/11)",
+    extra='<b>Em português</b><br>FGF8 (fibroblast growth factor 8) = fator de crescimento de fibroblastos 8<br><br>Epithelial-to-mesenchymal transition also needs proteases and a remodeled cytoskeleton', itens=['RP3', 'L9'], lacuna=LAC_),
+ sh(1794420133581, 'azul', A_, 'E-caderina e invasão', 9, "NEBLI UC03 Patologia (revisão profunda 21/11)", itens=['RP3']),
+ sh(1794420134078, 'azul', A_, 'metaloproteases e invasão', 9, "NEBLI UC03 Patologia (revisão profunda 21/11)", itens=['RP3']),
+ au('rp-nodal-cilios', '<b>Nodal</b> on the <u>left</u> side switches on the master gene {{c1::PITX2}}, which sets left-sided organ identity',
+    'A-aula', A_, 'cílios do nó e eixo esquerda-direita', 9, "Langman p. 112; resumo II p. 1 (revisão profunda 21/11)",
+    extra='PITX2 is paired-like homeodomain 2, a transcription factor<br>Cilia in the node beat fluid leftward, which helps concentrate Nodal on the left', itens=['L1', 'L3'], lacuna=LAC_),
+ ak('rp-dineina-dextro', 1472317574681, 'R-detalhe', A_, 'dineína e dextrocardia', 9, "Langman p. 112 (revisão profunda 21/11)", itens=['L3']),
+ ak('rp-kartagener', 1468250126050, 'R-detalhe', A_, 'Kartagener', 9, "Langman p. 112 (revisão profunda 21/11)", itens=['L3']),
+ au('rp-teratoma', 'Cells of the <b>primitive streak</b> that persist in the <u>sacral</u> region can give a tumor with tissues from all three layers, the sacrococcygeal {{c1::teratoma}}',
+    'R-detalhe', A_, 'teratoma sacrococcígeo', 9, "Langman p. 114; resumo II p. 1 (revisão profunda 21/11)",
+    extra='<b>Em português</b><br>sacrococcygeal teratoma = teratoma sacrococcígeo<br><br>The streak keeps supplying cells caudally until the end of week 4', itens=['L7'], lacuna=LAC_),
 ]
 
 for _k, (_f, _v) in _json.loads((HERE / "etapas" / "correcoes-revisor.json").read_text()).items():  # correções do revisor único, texto pronto
@@ -104,6 +144,7 @@ finalizar(CARDS, HERE, BUSCA)
 
 # sem figura repetida: cada figura do acervo num card só (preenchido após o build, se houver repetição)
 STRIP_IMG = {}
+REESCRITA_MOTIVOS_RP = {'hcg-ak': {'Extra': 'linha NEBLI acima do Extra original: hCG age como LH no corpo lúteo (revisão profunda 21/11)'}, 'rp-hcg-alfa': {'Text': 'frente refeita sem a expansão ao lado da sigla, que dava a resposta (revisão profunda 21/11)', 'Extra': 'verso com o nome por extenso e o porquê do teste de gravidez medir a cadeia beta (revisão profunda 21/11)'}, 'rp-bilaminar-s2': {'Text': 'lacuna reduzida à semana; o número de camadas sai da lacuna (revisão profunda 21/11)'}, 'rp-trilaminar-s3': {'Text': 'lacuna reduzida à semana; o número de camadas sai da lacuna (revisão profunda 21/11)'}, 'endo-paratireoide': {'Extra': 'linha NEBLI: a aula põe as células C na crista neural; original preservado abaixo (revisão profunda 21/11)'}}
 for c in CARDS:
     if c["kind"] == "autoral" and not c.get("busca"):
         c["busca"] = BUSCA + LAC_ + "."
@@ -112,11 +153,13 @@ REESCRITA_MOTIVOS = {c["key"]: {"Extra": "créditos de imagem tirados do fim, la
                      for c in CARDS if c["kind"] == "text"}
 _SH = {"Text": "nota NEBLI viva de outra aula; esta corrida não a altera", "Extra": "nota NEBLI viva de outra aula; esta corrida não a altera"}
 REESCRITA_MOTIVOS.update({c["key"]: dict(_SH) for c in CARDS if c["kind"] == "compartilhado"})
+for _k, _v in REESCRITA_MOTIVOS_RP.items():
+    REESCRITA_MOTIVOS[_k] = {**REESCRITA_MOTIVOS.get(_k, {}), **_v}
 VERSO = {}
-DUPLICACAO = {"meso-rim": "ganho: outro derivado do mesoderma (rins)", "meso-gonadas": "ganho: outro derivado do mesoderma (gônadas)", "meso-sangue": "ganho: outro derivado do mesoderma (sangue e linfáticos)", "meso-traqueia": "ganho: outro derivado do mesoderma (cartilagem traqueal), que confunde por ser do tubo respiratório", "derivados": "ganho: folheto pelo destino (derivados); folhetos-posicao cobra o folheto pela posição final da célula", "ecto-cristalino": "ganho: outro derivado (cristalino) do ectoderma de superfície; ecto-glandulas cobra glândulas", "endo-timo": "ganho: outro derivado (timo) do endoderma; endo-paratireoide cobra a paratireoide"}
+DUPLICACAO = {"rp-linha-s3": "ganho: a linha primitiva aparece na semana 3; rp-trilaminar-s3 cobra o disco de três camadas na mesma semana", "meso-rim": "ganho: outro derivado do mesoderma (rins)", "meso-gonadas": "ganho: outro derivado do mesoderma (gônadas)", "meso-sangue": "ganho: outro derivado do mesoderma (sangue e linfáticos)", "meso-traqueia": "ganho: outro derivado do mesoderma (cartilagem traqueal), que confunde por ser do tubo respiratório", "derivados": "ganho: folheto pelo destino (derivados); folhetos-posicao cobra o folheto pela posição final da célula", "ecto-cristalino": "ganho: outro derivado (cristalino) do ectoderma de superfície; ecto-glandulas cobra glândulas", "endo-timo": "ganho: outro derivado (timo) do endoderma; endo-paratireoide cobra a paratireoide"}
 for _k, _v in DUPLICACAO.items():
     next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v
-IMAGENS_VISTAS = {"u2em02-s06b.png": "lâmina 12: disco em 3D com linha e nó primitivos e células migrando", "u2em02-s07b.png": "lâmina 14: movimentos celulares e célula em garrafa na gastrulação", "u2em02-s08a.png": "lâminas 15: epiblasto e hipoblasto e, abaixo, ectoderma, mesoderma e endoderma em microscopia", "u2em02-s09a.png": "lâmina 17: disco bilaminar com âmnio acima do epiblasto e saco vitelino abaixo do hipoblasto", "u2em02-liao37.png": "Liao p. 37: adesão e invasão do trofoblasto com sinciciotrofoblasto, âmnio e cavidade amniótica", "u2em02-liao40.png": "Liao p. 40: vilosidades primária e secundária e histologia com espaço interviloso", "u2em02-s23.png": "lâmina 45: corte do embrião e esquema com mesoderma intermediário, paraxial, lateral e notocorda e seus derivados", "u2em02-s35.png": "lâmina 69: modelo de origami com ectoderma azul, mesoderma vermelho e endoderma amarelo"}
+IMAGENS_VISTAS = {"u2em02-l04.png": "lâmina 4: painel Folhetos embrionários com os derivados de ecto, meso e endoderma (recorte só do painel)", "u2em02-s06b.png": "lâmina 12: disco em 3D com linha e nó primitivos e células migrando", "u2em02-s07b.png": "lâmina 14: movimentos celulares e célula em garrafa na gastrulação", "u2em02-s08a.png": "lâminas 15: epiblasto e hipoblasto e, abaixo, ectoderma, mesoderma e endoderma em microscopia", "u2em02-s09a.png": "lâmina 17: disco bilaminar com âmnio acima do epiblasto e saco vitelino abaixo do hipoblasto", "u2em02-liao37.png": "Liao p. 37: adesão e invasão do trofoblasto com sinciciotrofoblasto, âmnio e cavidade amniótica", "u2em02-liao40.png": "Liao p. 40: vilosidades primária e secundária e histologia com espaço interviloso", "u2em02-s23.png": "lâmina 45: corte do embrião e esquema com mesoderma intermediário, paraxial, lateral e notocorda e seus derivados", "u2em02-s35.png": "lâmina 69: modelo de origami com ectoderma azul, mesoderma vermelho e endoderma amarelo"}
 REVISAO = {}
 _V = [c["key"] for c in CARDS if c["kind"] != "compartilhado" and str(c.get("motivo", "")).split(":")[0] in ("V-pilar", "V-prova", "V-hy")]
 ESCOPO = {"objetivo": "como o embrião implanta e como a gastrulação forma os três folhetos e seus derivados", "centrais": [["núcleo: implantação, trofoblasto, linha primitiva, folhetos, mesoderma"] + _V], "exemplos": [], "outras_aulas": ["Embriologia I", "Embriologia III (neurulação)", "histologia e anatomia dos órgãos"]}

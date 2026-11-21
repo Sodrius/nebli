@@ -78,8 +78,8 @@
  "cards": [
   {
    "key": "wolpert",
-   "veredito": "corrigir",
-   "profundidade": "explica",
+   "veredito": "ok",
+   "profundidade": "descreve",
    "gravidade": "leve",
    "problema": "A lacuna \"axes\" fecha uma lista (\"three germ layers and ___\"): \"organs\" ou \"symmetry\" também cabem (a monitoria diz que a gastrulação inicia a formação de órgãos), logo não é resposta única, e o que se decora de verdade (os três folhetos) está fora da lacuna. O verso só repete a citação, sem o porquê. A relação \"gastrulação cria folhetos e eixos\" já aparece em epiblasto, folhetos-posicao e eventos, então este card só vale se a lacuna cair nos folhetos e o verso der o porquê.",
    "padroes": [
@@ -87,29 +87,34 @@
     "duas-respostas",
     "verso"
    ],
-   "frente": "<b>Gastrulation</b>, which Wolpert called the most important event of your life, turns the embryonic disc into a body plan with three {{c1::germ layers}} and defined axes",
-   "verso": "Without layers and axes the embryo has no map for building organs<br>Wolpert put it above birth, marriage and death",
-   "resolucao": "aplicado: frente e verso do revisor",
+   "frente": "{{c1::Gastrulation}}, which Wolpert called the most important event of your life, turns the embryonic disc into a body plan with three <b>germ layers</b> and <u>defined axes</u>",
+   "verso": "<b>Em português</b><br>gastrulation = gastrulação<br><br>Cells change position and exchange signals, so each layer ends up where its organs will form",
+   "resolucao": "texto corrigido na pré-conferência independente e reavaliado pelo revisor-mestre (revisão profunda 21/11)",
    "revisao_feedback": {
-    "sha256": "7e523fcfd2e97aa0be248a38c8016759aa2a02ebd540db16957e83fbb98c8b58",
-    "clareza": "Agente (gastrulação), ação (transforma o disco embrionário) e alvo (plano do corpo com três camadas) concretos; a lacuna cai no nome que se decora e o verso dá o porquê.",
+    "clareza": "Agente oculto (a gastrulação), identificado pela citação de Wolpert, ação (transforma o disco em plano do corpo) e alvo (três camadas e eixos); a lacuna cai no nome do processo que o deck inteiro ensina.",
     "lacunas": [
      {
-      "resposta": "germ layers",
-      "pista": "a body plan with three",
-      "alternativa": "cell types",
-      "porque_nao": "O numeral \"three\" fixa o que vem depois: só as camadas germinativas são três nessa etapa; tipos celulares são dezenas e tecidos ainda não estão definidos na gastrulação."
+      "resposta": "Gastrulation",
+      "pista": "the most important event of your life",
+      "alternativa": "neurulation",
+      "porque_nao": "A frase fala de três camadas germinativas e de plano do corpo; a neurulação forma o tubo neural e a citação de Wolpert (lâmina 1) é sobre a gastrulação."
      }
     ],
     "destaques": {
      "Text": [
       {
-       "trecho": "Gastrulation",
-       "funcao": "Gastrulation nomeia o processo que o card explica e leva o olhar ao agente da frase, deixando a lacuna para o nome dos folhetos."
+       "trecho": "germ layers",
+       "funcao": "Marca o produto da gastrulação que o card ensina; o sublinhado em defined axes marca o segundo produto."
       }
      ],
-     "Extra": []
-    }
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Marca o bloco de tradução em português, que dá o termo-resposta ou a sigla por extenso."
+      }
+     ]
+    },
+    "sha256": "d14fc2adb8e46e26236f7aa9c97c4f793f52ebb0fa627cf263d6020e439a1695"
    },
    "revisao_feedback_se_aplicado": {
     "sha256": "7e523fcfd2e97aa0be248a38c8016759aa2a02ebd540db16957e83fbb98c8b58",
@@ -274,8 +279,8 @@
   },
   {
    "key": "movimentos",
-   "veredito": "corrigir",
-   "profundidade": "descreve",
+   "veredito": "ok",
+   "profundidade": "explica",
    "gravidade": "grave",
    "problema": "Card que só decora uma lista de nomes (ingression, invagination, convergent extension) sem dizer o que cada movimento faz ou por que importa: nome solto sem porquê, \"frase da lâmina com uma palavra apagada\". A monitoria (invaginação) e Liao (ingressão) nomeiam o mesmo evento de formas diferentes, então a lacuna não é única. Não há figura, embora a lâmina 14 (p. 7) mostre exatamente os movimentos. Reescrito com o mecanismo que a aula dá (células cúbicas viram em garrafa e depois mesenquimais, o que permite migrar; M8) e a lista de nomes no verso, com a figura.",
    "padroes": [
@@ -283,29 +288,34 @@
     "lacuna-ruim",
     "imagem"
    ],
-   "frente": "In gastrulation, epiblast cells passing through the <b>primitive streak</b> undergo an epithelial-to-{{c1::mesenchymal}} transition, which lets them <u>detach and migrate</u>",
-   "verso": "Cuboidal cells first turn flask-shaped (bottle cells) and then mesenchymal<br>Movements listed in the course: ingression, invagination, involution, epiboly, intercalation, convergent extension<br><br><img src=\"u2em02-s07b.png\" style=\"width:100%;max-width:700px;height:auto\">",
-   "resolucao": "aplicado: frente e verso do revisor",
+   "frente": "In the epithelial-to-mesenchymal transition at the <b>primitive streak</b>, epiblast cells first change shape into {{c1::bottle}} cells, then <u>detach and migrate</u>",
+   "verso": "<b>Em português</b><br>bottle cells = células em garrafa<br><br>Losing junctions and polarity is what frees them from the epithelial sheet<br><br><img src=\"u2em02-s07b.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "texto corrigido na pré-conferência independente e reavaliado pelo revisor-mestre (revisão profunda 21/11)",
    "revisao_feedback": {
-    "sha256": "e38daf3b729ba766405cb275a0313f7457efb888bcfb5643725b68001da427c7",
-    "clareza": "Contexto (gastrulação), agente (células do epiblasto que atravessam a linha primitiva), ação (transição epitélio-mesenquimal) e consequência (soltam-se e migram) concretos.",
+    "clareza": "Contexto (EMT na linha primitiva), ação (muda de forma, solta-se e migra) e alvo (célula em garrafa); o verso dá por que ela se solta.",
     "lacunas": [
      {
-      "resposta": "mesenchymal",
-      "pista": "epiblast cells passing through the primitive streak undergo an epithelial-to-",
-      "alternativa": "migratory",
-      "porque_nao": "O par epithelial-to-X é a transição nomeada (EMT) e só \"mesenchymal\" a completa; \"migratory\" descreve o resultado, não é o tipo celular que fecha a expressão."
+      "resposta": "bottle",
+      "pista": "epiblast cells first change shape into",
+      "alternativa": "flask",
+      "porque_nao": "'Flask' é o sinônimo da figura; a lâmina 14 e o Liao p.43 usam 'bottle cell', e a frase só deixa 'bottle' ou 'flask', ambos aceitáveis: ajuste opcional."
      }
     ],
     "destaques": {
      "Text": [
       {
        "trecho": "primitive streak",
-       "funcao": "primitive streak mostra por onde as células passam e situa a transição no processo, sem entrar na lacuna."
+       "funcao": "Nomeia o local da transição; sublinhado em detach and migrate marca o efeito."
       }
      ],
-     "Extra": []
-    }
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Marca o bloco de tradução em português, que dá o termo-resposta ou a sigla por extenso."
+      }
+     ]
+    },
+    "sha256": "1c077217b2a92c1e7990583f4388ffb9f948f68145f3a09dff805b9f9bb22bde"
    },
    "revisao_feedback_se_aplicado": {
     "sha256": "e38daf3b729ba766405cb275a0313f7457efb888bcfb5643725b68001da427c7",
@@ -331,8 +341,8 @@
   },
   {
    "key": "epiblasto",
-   "veredito": "corrigir",
-   "profundidade": "explica",
+   "veredito": "ok",
+   "profundidade": "descreve",
    "gravidade": "grave",
    "problema": "Resposta por oposição: o disco bilaminar tem duas camadas e a frente nomeia o hipoblasto, então a outra (\"epiblast\") sai sem saber o fato, e o par epi/hypo-blast é raiz visível. Sem figura, apesar de a lâmina 16 mostrar o hipoblasto sendo deslocado. Reescrito com a lacuna no destino do hipoblasto (saco vitelino), que só quem sabe responde; o epiblasto fica como contexto e a figura entra no verso.",
    "padroes": [
@@ -340,33 +350,34 @@
     "lacuna-ruim",
     "imagem"
    ],
-   "frente": "In gastrulation the <b>epiblast</b> gives rise to all three germ layers, while the displaced <b>hypoblast</b> lines the cavity below the disc as the {{c1::yolk sac}}",
-   "verso": "Endoderm cells replace the hypoblast in the lower layer and push it aside<br>Only the epiblast contributes to the body of the embryo<br><br><img src=\"u2em02-s08b.png\" style=\"width:100%;max-width:700px;height:auto\">",
-   "resolucao": "aplicado: frente e verso do revisor com a figura s09a no lugar da s08b (só legenda numerada)",
+   "frente": "In gastrulation the displaced <b>hypoblast</b> forms no germ layer and ends up lining the cavity below the disc as the {{c1::yolk sac}}",
+   "verso": "<b>Em português</b><br>yolk sac = saco vitelino<br><br>Endoderm cells replace the hypoblast in the lower layer and push it aside<br>Only the epiblast contributes to the body of the embryo",
+   "resolucao": "bloco Em português e figura repetida retirada pela formatação final; reavaliado (revisão profunda 21/11)",
    "revisao_feedback": {
-    "sha256": "7918006398dc832ac6211270a760998a0e4209551b28506f47960a9f509b8018",
-    "clareza": "Contexto (gastrulação), dois agentes contrastados (epiblasto forma os três folhetos, hipoblasto deslocado) e alvo (estrutura extraembrionária que o hipoblasto forma) concretos.",
+    "clareza": "Agente (hipoblasto deslocado), consequência (não forma folheto) e alvo (saco vitelino); a lacuna cai no derivado do hipoblasto, que a frase não deduz.",
     "lacunas": [
      {
       "resposta": "yolk sac",
-      "pista": "the displaced hypoblast lines the cavity below the disc as the",
-      "alternativa": "amnion",
-      "porque_nao": "O âmnio reveste a cavidade acima do disco e vem do epiblasto; só o saco vitelino reveste a cavidade abaixo, formado pelo hipoblasto deslocado (aula e monitoria)."
+      "pista": "lining the cavity below the disc",
+      "alternativa": "amniotic cavity",
+      "porque_nao": "A cavidade amniótica fica acima do epiblasto; abaixo do disco, forrada pelo hipoblasto, é o saco vitelino (lâmina 9; Langman p.93)."
      }
     ],
     "destaques": {
      "Text": [
       {
-       "trecho": "epiblast",
-       "funcao": "epiblast marca a camada que forma os folhetos, contraste de partida."
-      },
-      {
        "trecho": "hypoblast",
-       "funcao": "hypoblast marca a camada deslocada cujo destino é a lacuna; o negrito leva o olhar do sujeito ao nome que se decora."
+       "funcao": "Nomeia a camada cujo destino a lacuna cobra; é o termo que separa o saco vitelino do âmnio."
       }
      ],
-     "Extra": []
-    }
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Marca o bloco de tradução em português, que dá o termo-resposta (yolk sac = saco vitelino)."
+      }
+     ]
+    },
+    "sha256": "40d4cdcd3ddc04edcd3a0073f2334d8679f7aaf676e0fe1145222ee232a0fc04"
    },
    "revisao_feedback_se_aplicado": {
     "sha256": "ad234e7a7d79beb1c45aeebb8ec493c1095c204548285856526c31d9d48fc6de",
@@ -473,49 +484,54 @@
   },
   {
    "key": "folhetos-posicao",
-   "veredito": "corrigir",
-   "profundidade": "explica",
+   "veredito": "ok",
+   "profundidade": "descreve",
    "gravidade": "grave",
    "problema": "Frente boa (critério de posição por linha, lacuna no nome). Verso e figura falham: o verso acrescenta um fato vizinho (âmnio acima, saco vitelino abaixo) em vez do porquê, que a Liao dá (as primeiras células entram no hipoblasto, depois ocupam o meio; as que não entram ficam como ectoderma). Card de conteúdo espacial sem figura, embora a lâmina 15 (p. 8) mostre epiblasto/hipoblasto e os três folhetos. A frase do verso retirado vira o card novo de L9 (cavidades do disco).",
    "padroes": [
     "verso",
     "imagem"
    ],
-   "frente": "<div data-nebli-organizacao=\"true\"><b>Epiblast cells</b>, layer by where they end up:<br><br>Stay on the surface: {{c1::ectoderm}}<br>Settle in the space between the two layers: {{c1::mesoderm}}<br>Replace the hypoblast below: {{c1::endoderm}}</div>",
-   "verso": "The first cells to enter take over the hypoblast layer and become endoderm<br>Later cells fill the middle as mesoderm, and cells that never enter stay on top as ectoderm<br><br><img src=\"u2em02-s08a.png\" style=\"width:100%;max-width:700px;height:auto\">",
-   "resolucao": "aplicado: frente e verso do revisor",
+   "frente": "<div data-nebli-organizacao=\"true\">Germ layer by <b>order</b> of passage through the primitive streak:<br><br><u>First</u> in: {{c1::endoderm}}<br><u>Next</u> in: {{c1::mesoderm}}<br><u>Never</u> in: {{c1::ectoderm}}</div>",
+   "verso": "<b>Em português</b><br>endoderm = endoderma<br>mesoderm = mesoderma<br>ectoderm = ectoderma<br><br>The first cells take the hypoblast's place below, the next settle in the middle, and cells that stay on top become ectoderm<br><br><img src=\"u2em02-s08a.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "texto corrigido na pré-conferência independente e reavaliado pelo revisor-mestre (revisão profunda 21/11)",
    "revisao_feedback": {
-    "sha256": "b4a6057eafce81952e64e6f9756286925152d6399bb6775a4adc0acfb587e8d3",
-    "clareza": "Título com eixo (destino pela posição), uma linha por folheto com critério concreto de posição; alvo único por linha, e o verso explica a ordem em que as células chegam a cada posição.",
+    "clareza": "Título com o eixo (ordem de passagem pela linha) e uma linha por folheto; a pista é a ordem, não a posição, então não sai pelo prefixo.",
     "lacunas": [
      {
-      "resposta": "ectoderm",
-      "pista": "Stay on the surface",
-      "alternativa": "epidermis",
-      "porque_nao": "Epiderme é só um derivado do ectoderma; a linha pergunta o folheto que fica na superfície, que também gera o sistema nervoso e a crista neural."
+      "resposta": "endoderm",
+      "pista": "First in",
+      "alternativa": "mesoderm",
+      "porque_nao": "Langman p.105: as primeiras células a entrar deslocam o hipoblasto e formam o endoderma; o mesoderma vem depois."
      },
      {
       "resposta": "mesoderm",
-      "pista": "Settle in the space between the two layers",
-      "alternativa": "mesenchyme",
-      "porque_nao": "Mesênquima é um tecido derivado do mesoderma e não o folheto; o critério (espaço entre as duas camadas) descreve o folheto médio."
+      "pista": "Next in",
+      "alternativa": "ectoderm",
+      "porque_nao": "As células seguintes ficam entre o epiblasto e o endoderma novo (Langman p.105); as que nunca entram são o ectoderma."
      },
      {
-      "resposta": "endoderm",
-      "pista": "Replace the hypoblast below",
-      "alternativa": "hypoblast",
-      "porque_nao": "O hipoblasto é a camada que está sendo substituída, citada na própria linha; quem o substitui é o endoderma."
+      "resposta": "ectoderm",
+      "pista": "Never in",
+      "alternativa": "endoderm",
+      "porque_nao": "Quem nunca passa pela linha permanece no epiblasto e forma o ectoderma; o endoderma é de quem entra primeiro."
      }
     ],
     "destaques": {
      "Text": [
       {
-       "trecho": "Epiblast cells",
-       "funcao": "Epiblast cells nomeia o universo do organizador; as linhas seguintes ficam sem negrito para o olhar ir ao critério de posição."
+       "trecho": "order",
+       "funcao": "É palavra de estrutura do título; o olho deveria cair em First, Next e Never, que têm sublinhado. Ajuste opcional: tirar o negrito."
       }
      ],
-     "Extra": []
-    }
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Marca o bloco de tradução em português, que dá o termo-resposta ou a sigla por extenso."
+      }
+     ]
+    },
+    "sha256": "334229ba6e6b186b4f3907c0d94ecdc52d565927f83c859546d94bd9fb723a44"
    },
    "revisao_feedback_se_aplicado": {
     "sha256": "b4a6057eafce81952e64e6f9756286925152d6399bb6775a4adc0acfb587e8d3",
@@ -557,28 +573,35 @@
    "profundidade": "explica",
    "analise": "Cadeia curta (progesterona do corpo lúteo, células do estroma viram deciduais, endométrio receptivo por pouco tempo) com lacuna única no nome; o verso traz o que a P4 cobra (implantação intersticial; janela é estado do endométrio, não do embrião). Herda o Modelo de receptor → tropismo.",
    "padroes": [],
-   "resolucao": "ok",
+   "resolucao": "texto corrigido na pré-conferência independente e reavaliado pelo revisor-mestre (revisão profunda 21/11)",
    "revisao_feedback": {
-    "sha256": "619da79e4a226d68bde6c4498e8d21145306c8dc0294f0fec5b91577ff848278",
-    "clareza": "Contexto (progesterona do corpo lúteo), agente (células do estroma endometrial), ação (transformam-se) e alvo (tipo celular decidual) concretos; consequência (receptividade curta) visível.",
+    "clareza": "Agente (progesterona do corpo lúteo), ação (fibroblastos redifferenciam em células deciduais); o verso dá as funções e a janela como estado do endométrio.",
     "lacunas": [
      {
       "resposta": "decidual",
-      "pista": "endometrial stromal cells turn into",
-      "alternativa": "secretory",
-      "porque_nao": "A transformação secretora é das glândulas e do epitélio; as células do estroma que a progesterona rediferencia, com ação imune e endócrina, são as deciduais (Liao p. 34)."
+      "pista": "stromal fibroblasts redifferentiate into",
+      "alternativa": "luteal",
+      "porque_nao": "Células luteínicas são ovarianas; sob a progesterona os fibroblastos do estroma viram células deciduais (Liao p.34; Junqueira p.461)."
      }
     ],
     "destaques": {
      "Text": [
       {
        "trecho": "progesterone",
-       "funcao": "progesterone marca o agente que dispara a cadeia; a lacuna é a consequência (célula decidual), então o olhar vai da causa para a resposta."
+       "funcao": "Nomeia a causa; o sublinhado em stromal fibroblasts marca a célula de origem."
       }
      ],
-     "Extra": []
-    }
-   }
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Marca o bloco de tradução em português, que dá o termo-resposta ou a sigla por extenso."
+      }
+     ]
+    },
+    "sha256": "b73f9d58403ef5341ba6cb8afecfe6211af609a921221e1cd03aa52946fa8066"
+   },
+   "frente": "Under <b>progesterone</b> from the corpus luteum, endometrial <u>stromal fibroblasts</u> redifferentiate into {{c1::decidual}} cells",
+   "verso": "<b>Em português</b><br>decidual cells = células deciduais<br><br>They gain endocrine and immune roles<br>The endometrium accepts the embryo only in a short window that progesterone opens"
   },
   {
    "key": "fases-implantacao",
@@ -816,45 +839,60 @@
   {
    "key": "derivados",
    "veredito": "ok",
-   "profundidade": "explica",
+   "profundidade": "descreve",
    "analise": "Organizador de 3 lacunas, um índice, que reconstrói o gabarito da P4 (ectoderme crista neural, mesoderme músculo esquelético, endoderme intestino); o verso desfaz o erro típico (músculo esquelético vem do mesoderma, não do ectoderma), que é o que a questão q-0271 cobra. Convive com os avulsos AnKing sem repetir. Leve: a figura do origami mostra posição, não derivados, e traz o círculo de apontamento do diagrama; serve, mas uma figura que mostre derivados seria mais direcionada.",
    "padroes": [
     "imagem"
    ],
-   "resolucao": "ok",
+   "resolucao": "texto corrigido na pré-conferência independente e reavaliado pelo revisor-mestre (revisão profunda 21/11)",
    "revisao_feedback": {
-    "sha256": "74ad46b5b7ffd608847f60342d8fddb854fc5fdb6f442647ce571ddffcdaeb07",
-    "clareza": "Título (camada germinativa por derivados) e uma linha por camada com os derivados principais; alvo único por linha, e o verso explica o erro típico.",
+    "clareza": "Título com o eixo e uma linha por folheto com pistas curtas; os destaques estão nas pistas que a prova troca.",
     "lacunas": [
      {
       "resposta": "ectoderm",
-      "pista": "Epidermis, nervous system and neural crest",
-      "alternativa": "neuroectoderm",
-      "porque_nao": "Neuroectoderma cobre só o tecido nervoso; a lista inclui epiderme e crista neural, e o folheto que reúne os três é o ectoderma."
+      "pista": "Epidermis and neural crest",
+      "alternativa": "endoderm",
+      "porque_nao": "Epiderme e crista neural são ectoderma (lâmina 4); o revestimento do intestino é a linha do endoderma."
      },
      {
       "resposta": "mesoderm",
-      "pista": "Muscle, bone, kidneys, blood and vessels",
-      "alternativa": "paraxial mesoderm",
-      "porque_nao": "O mesoderma paraxial dá músculo e osso, mas rins vêm do intermediário e sangue e vasos do lateral; a lista inteira só cabe no mesoderma."
+      "pista": "Notochord and kidneys",
+      "alternativa": "ectoderm",
+      "porque_nao": "Notocorda e rim são mesoderma (lâmina 4; Liao p.44); ectoderma dá pele e sistema nervoso."
      },
      {
       "resposta": "endoderm",
-      "pista": "Lining of the gut and respiratory tubes",
-      "alternativa": "splanchnic mesoderm",
-      "porque_nao": "O mesoderma esplâncnico forma a parede (músculo e serosa) do tubo, não o epitélio de revestimento; o revestimento é do endoderma."
+      "pista": "Gut lining",
+      "alternativa": "mesoderm",
+      "porque_nao": "O revestimento epitelial do tubo digestório é endoderma; a parede muscular é mesoderma (Liao p.44)."
      }
     ],
     "destaques": {
      "Text": [
       {
-       "trecho": "Germ layer",
-       "funcao": "Germ layer em negrito dá o eixo do organizador; as linhas ficam sem negrito para o olhar ir às listas de derivados."
+       "trecho": "neural crest",
+       "funcao": "Separa a crista neural do mesoderma nas alternativas da q-0271."
+      },
+      {
+       "trecho": "Notochord",
+       "funcao": "Item que decide a alternativa 'epiderme, notocorda e intestino'."
+      },
+      {
+       "trecho": "Gut",
+       "funcao": "Aponta o revestimento do tubo digestório como o endoderma da prova."
       }
      ],
-     "Extra": []
-    }
-   }
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Marca o bloco de tradução em português, que dá o termo-resposta ou a sigla por extenso."
+      }
+     ]
+    },
+    "sha256": "82c049909af1aeea5fdc74d72c8fa2f40f51f64da8608f74005d0626371ad788"
+   },
+   "frente": "<div data-nebli-organizacao=\"true\">Germ layer by its main derivatives:<br><br>Epidermis and <b>neural crest</b>: {{c1::ectoderm}}<br><b>Notochord</b> and kidneys: {{c1::mesoderm}}<br><b>Gut</b> lining: {{c1::endoderm}}</div>",
+   "verso": "<b>Em português</b><br>ectoderm = ectoderma<br>mesoderm = mesoderma<br>endoderm = endoderma<br><br>The outer layer covers the body and forms the nervous system, the inner one lines the gut and airways<br><br><img src=\"u2em02-l04.png\" style=\"width:100%;max-width:700px;height:auto\">"
   },
   {
    "key": "mesoderma-faixas",
@@ -996,29 +1034,35 @@
    "profundidade": "explica",
    "gravidade": "",
    "problema": "card proposto pelo revisor na completude",
-   "resolucao": "ok",
+   "resolucao": "texto corrigido na pré-conferência independente e reavaliado pelo revisor-mestre (revisão profunda 21/11)",
    "revisao_feedback": {
-    "sha256": "c9931531050e98a8f0b5f2461b1377ee4fa0932c6ef949c4a4eec16ade081c1c",
-    "clareza": "Mecanismo (erosão dos capilares maternos) e consequência (sangue nas lacunas) concretos; lacuna no espaço que se forma.",
+    "clareza": "Agente, ação e consequência visíveis; o verso agora diz por que o espaço fica entre as vilosidades e traz a nutrição glandular inicial.",
     "lacunas": [
      {
       "resposta": "intervillous",
-      "pista": "so maternal blood fills its lacunae, which become the",
+      "pista": "maternal blood fills its lacunae",
       "alternativa": "chorionic",
-      "porque_nao": "a cavidade coriônica é extraembrionária e não recebe sangue materno"
+      "porque_nao": "A cavidade coriônica é o celoma extraembrionário, sem sangue materno (Langman p.96)."
      }
     ],
     "destaques": {
      "Text": [
       {
        "trecho": "syncytiotrophoblast",
-       "funcao": "agente invasivo que guia a recuperação para o espaço cheio de sangue materno"
+       "funcao": "Nomeia o agente que abre os capilares."
       }
      ],
-     "Extra": []
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Marca o bloco de tradução em português, que dá o termo-resposta ou a sigla por extenso."
+      }
+     ]
     },
-    "autor": "executor, card novo da falta do revisor"
-   }
+    "sha256": "dc19b8aa3c90ffc9c60442c3b4f9d9462d0e396451e07dbfe2b58e41e3b56c62"
+   },
+   "frente": "The <b>syncytiotrophoblast</b> erodes maternal capillaries, so maternal blood fills its lacunae, the future {{c1::intervillous}} space",
+   "verso": "<b>Em português</b><br>intervillous space = espaço interviloso<br><br>Villi later grow into this blood-filled space, so it lies between them<br>The syncytium also erodes uterine glands, whose secretions feed the early embryo"
   },
   {
    "key": "intersticial",
@@ -1026,29 +1070,35 @@
    "profundidade": "explica",
    "gravidade": "",
    "problema": "card proposto pelo Revisor Mestre",
-   "resolucao": "ok",
+   "resolucao": "texto corrigido na pré-conferência independente e reavaliado pelo revisor-mestre (revisão profunda 21/11)",
    "revisao_feedback": {
-    "sha256": "f85e31a23a7c53b7288fff237cf6cf5319b1f2239b053d39af4360c610f54cfd",
-    "clareza": "Mecanismo (invasão até o endométrio fechar) e consequência (embrião enterrado) concretos; lacuna no tipo de implantação.",
+    "clareza": "Causa (o sincício invade até o endométrio fechar) e consequência (embrião enterrado) antes do nome; verso diz que não há contato com a luz.",
     "lacunas": [
      {
       "resposta": "interstitial",
-      "pista": "the human embryo ends up fully buried, which is called",
+      "pista": "fully buried",
       "alternativa": "superficial",
-      "porque_nao": "na implantação superficial o embrião fica na luz do útero, o contrário de enterrado"
+      "porque_nao": "Superficial é a alternativa falsa da prova; o embrião fica totalmente dentro do estroma, sem contato com a luz uterina (Liao p.40)."
      }
     ],
     "destaques": {
      "Text": [
       {
-       "trecho": "implantation",
-       "funcao": "situa o processo e guia a recuperação para o tipo humano de implantação"
+       "trecho": "syncytiotrophoblast",
+       "funcao": "Nomeia o agente da invasão que a causa exige; sublinhado em fully buried marca a pista."
       }
      ],
-     "Extra": []
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Marca o bloco de tradução em português, que dá o termo-resposta ou a sigla por extenso."
+      }
+     ]
     },
-    "autor": "executor, card novo do Revisor Mestre"
-   }
+    "sha256": "fb9d134e7779023cbbebdef5c2d4dcdc10266b5f102badb90c7db0d7f0ae45c7"
+   },
+   "frente": "Because the <b>syncytiotrophoblast</b> invades the stroma until the endometrium closes over it, the human embryo ends up <u>fully buried</u>, which is called {{c1::interstitial}} implantation",
+   "verso": "<b>Em português</b><br>interstitial implantation = implantação intersticial<br><br>The embryo lies inside the stroma, with no contact with the uterine lumen"
   },
   {
    "key": "citotrofoblasto",
@@ -1086,29 +1136,240 @@
    "profundidade": "explica",
    "gravidade": "",
    "problema": "card proposto pelo Revisor Mestre",
-   "resolucao": "ok",
+   "resolucao": "texto corrigido na pré-conferência independente e reavaliado pelo revisor-mestre (revisão profunda 21/11)",
    "revisao_feedback": {
-    "sha256": "b47711755079b2e88d6818bb98f626a2cf04db6f6604c4041e7bd1d644aac496",
-    "clareza": "Causa (só o epiblasto passa pela linha primitiva) explica a origem dos três folhetos; lacuna na camada de origem.",
+    "clareza": "A causa verdadeira (entrar ou ficar na linha) vem antes do nome; sem hipoblasto escrito, a resposta não sai por oposição.",
     "lacunas": [
      {
       "resposta": "epiblast",
-      "pista": "All three germ layers of the embryo derive from the",
-      "alternativa": "trophoblast",
-      "porque_nao": "o trofoblasto forma a parte embrionária da placenta, não os folhetos"
+      "pista": "enter the primitive streak",
+      "alternativa": "hypoblast",
+      "porque_nao": "O hipoblasto é deslocado e forma tecidos extraembrionários, não entra pela linha (Langman p.105)."
      }
     ],
     "destaques": {
      "Text": [
       {
        "trecho": "primitive streak",
-       "funcao": "a porta de entrada guia a recuperação para a camada cujas células passam por ela"
+       "funcao": "Nomeia a porta de entrada que separa quem vira endoderma e mesoderma de quem fica ectoderma."
+      }
+     ],
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Marca o bloco de tradução em português, que dá o termo-resposta ou a sigla por extenso."
+      }
+     ]
+    },
+    "sha256": "59b2ccf5514297743ace8ef293b5342a1208e157321d4b0ec8011a2d4be0f269"
+   },
+   "frente": "Cells that <u>enter</u> the <b>primitive streak</b> become endoderm and mesoderm, and cells that stay become ectoderm, so all three layers come from the {{c1::epiblast}}",
+   "verso": "<b>Em português</b><br>epiblast = epiblasto<br><br>The hypoblast is pushed aside and lines the yolk sac."
+  },
+  {
+   "key": "rp-adesao-passos",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "revisao_feedback": {
+    "clareza": "Mesmo texto com o negrito movido para o parceiro visível (integrins) e sem negrito no verbo do tema; as duas pistas de força continuam sublinhadas.",
+    "lacunas": [
+     {
+      "resposta": "selectins",
+      "pista": "caught weakly by",
+      "alternativa": "mucins",
+      "porque_nao": "A selectina é a captura fraca (Langman p.84; Origami p.10); a mucina é reduzida pelo blastocisto antes (verso)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "integrins",
+       "funcao": "É o contraste visível que separa a captura fraca da fixação firme; guia o olho ao par que a lacuna pede."
+      }
+     ],
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Marca o bloco de tradução em português, que dá o nome do termo-resposta para quem estuda em inglês."
+      }
+     ]
+    },
+    "sha256": "8cb4c537b3fabe48d954ef1421868a1908e79b993043ea029b4a1e5601a9766e"
+   },
+   "resolucao": "texto final no plano após as passadas 1 e 2 do revisor-mestre (revisão profunda 21/11)",
+   "frente": "To adhere to the uterine epithelium the blastocyst is caught <u>weakly</u> by {{c1::selectins}}, then held <u>firmly</u> by <b>integrins</b>",
+   "verso": "<b>Em português</b><br>selectins = selectinas<br>integrins = integrinas<br><br>The blastocyst first lowers local mucin, and uterine pinopodes widen the contact surface"
+  },
+  {
+   "key": "rp-ancoragem",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "revisao_feedback": {
+    "clareza": "Contexto (vilosidades), agente (citotrofoblasto que atravessa o sincício) e alvo (nome da vilosidade de ancoragem); o verso nomeia a livre.",
+    "lacunas": [
+     {
+      "resposta": "anchoring",
+      "pista": "grows into the decidua",
+      "alternativa": "free",
+      "porque_nao": "As vilosidades livres saem das de ancoragem e fazem a troca; só a de ancoragem chega à decídua (Langman p.117)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "cytotrophoblast",
+       "funcao": "Nomeia a célula que rompe o sincício e chega à decídua."
+      }
+     ],
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Marca o bloco de tradução em português, que dá o termo-resposta ou a sigla por extenso."
+      }
+     ]
+    },
+    "sha256": "18e34aacaefe1e52d6dbd52839d01d9db21cf10b4eb9fa6f3dd3c508047de982"
+   },
+   "resolucao": "texto corrigido na pré-conferência independente e reavaliado pelo revisor-mestre (revisão profunda 21/11)",
+   "frente": "Villi whose <b>cytotrophoblast</b> breaks through the syncytium and grows into the <u>decidua</u> are the {{c1::anchoring}} villi",
+   "verso": "<b>Em português</b><br>anchoring villi = vilosidades de ancoragem<br><br>This cytotrophoblast fastens the chorion to the decidua, and free villi branching from them exchange nutrients"
+  },
+  {
+   "key": "rp-icm-camadas",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "revisao_feedback": {
+    "clareza": "Contexto (massa celular interna do disco bilaminar), critério visível (forma da célula e cavidade voltada) e alvo (os dois nomes) estão na frente; os dois nomes no mesmo índice porque um par que se opõe.",
+    "lacunas": [
+     {
+      "resposta": "epiblast",
+      "pista": "facing the amniotic cavity",
+      "alternativa": "hypoblast",
+      "porque_nao": "A troca é falsa: as células colunares ficam junto à cavidade amniótica e as cúbicas junto à cavidade do blastocisto (Langman p.93)."
+     },
+     {
+      "resposta": "hypoblast",
+      "pista": "facing the blastocyst cavity",
+      "alternativa": "epiblast",
+      "porque_nao": "As células cúbicas ficam junto à cavidade do blastocisto (hipoblasto) e não junto ao âmnio (Langman p.93)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "columnar",
+       "funcao": "Destaca só uma das duas pistas de forma; a outra (cuboidal) está sublinhada, então o olho vê dois destaques diferentes para a mesma função."
+      }
+     ],
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Marca o bloco de tradução em português, que dá o nome do termo-resposta para quem estuda em inglês."
+      }
+     ]
+    },
+    "sha256": "7e30d411f883bd9da620873057dd20c29ea6dd42da57019da786a7825eb03213"
+   },
+   "resolucao": "texto final no plano após as passadas 1 e 2 do revisor-mestre (revisão profunda 21/11)",
+   "frente": "The inner cell mass splits in two: <b>columnar</b> cells facing the amniotic cavity form the {{c1::epiblast}}, and <u>cuboidal</u> cells facing the blastocyst cavity form the {{c1::hypoblast}}",
+   "verso": "<b>Em português</b><br>epiblast = epiblasto<br>hypoblast = hipoblasto<br><br>The amniotic cavity opens inside the epiblast around day 8"
+  },
+  {
+   "key": "rp-emt-fgf8",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "revisao_feedback": {
+    "clareza": "Contexto (linha primitiva), agente (secreção de um fator) e consequência (queda da E-caderina, soltura e ingressão) estão visíveis; a lacuna cai no nome do fator que a frase não deduz.",
+    "lacunas": [
+     {
+      "resposta": "FGF8",
+      "pista": "Cells of the primitive streak secrete",
+      "alternativa": "TGF-β",
+      "porque_nao": "Langman p.105 diz que o FGF8 é sintetizado pelas próprias células da linha e infrarregula a caderina E; BMP4/TGF-β vem do disco inteiro e ventraliza o mesoderma, não solta a célula."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "primitive streak",
+       "funcao": "Nomeia o local da secreção do fator."
+      }
+     ],
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Marca o bloco de tradução em português, que dá o nome do termo-resposta para quem estuda em inglês."
+      }
+     ]
+    },
+    "sha256": "518a90cc36ef6cb14f8e0f3adccc9239cccef45246c2c46349619667e95681e0"
+   },
+   "resolucao": "texto final no plano após as passadas 1 e 2 do revisor-mestre (revisão profunda 21/11)",
+   "frente": "Cells of the <b>primitive streak</b> secrete {{c1::FGF8}}, which lowers <u>E-cadherin</u> so epiblast cells <u>detach</u> and ingress",
+   "verso": "<b>Em português</b><br>FGF8 (fibroblast growth factor 8) = fator de crescimento de fibroblastos 8<br><br>Epithelial-to-mesenchymal transition also needs proteases and a remodeled cytoskeleton"
+  },
+  {
+   "key": "rp-nodal-cilios",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "revisao_feedback": {
+    "clareza": "Agente (Nodal à esquerda), ação (liga o gene mestre) e efeito (identidade esquerda); a lacuna cai no gene que a frase não deduz.",
+    "lacunas": [
+     {
+      "resposta": "PITX2",
+      "pista": "switches on the master gene",
+      "alternativa": "LEFTY2",
+      "porque_nao": "LEFTY2 participa da cascata; o gene mestre da lateralidade esquerda é o PITX2 (Langman p.112)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Nodal",
+       "funcao": "Nomeia o sinal que inicia a cascata; sublinhado em left marca o lado."
       }
      ],
      "Extra": []
     },
-    "autor": "executor, card novo do Revisor Mestre"
-   }
+    "sha256": "e2a58286c203dd5aa6ee65d6c58e0ebbf66ac8d32095f31f399fdd48d60a1ef4"
+   },
+   "resolucao": "texto corrigido na pré-conferência independente e reavaliado pelo revisor-mestre (revisão profunda 21/11)",
+   "frente": "<b>Nodal</b> on the <u>left</u> side switches on the master gene {{c1::PITX2}}, which sets left-sided organ identity",
+   "verso": "PITX2 is paired-like homeodomain 2, a transcription factor<br>Cilia in the node beat fluid leftward, which helps concentrate Nodal on the left"
+  },
+  {
+   "key": "rp-teratoma",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "revisao_feedback": {
+    "clareza": "Contexto (linha primitiva que persiste na região sacral), consequência (tumor com tecidos dos três folhetos) e alvo (teratoma sacrococcígeo) claros; o verso dá por que o resíduo existe.",
+    "lacunas": [
+     {
+      "resposta": "teratoma",
+      "pista": "tumor with tissues from all three layers",
+      "alternativa": "chordoma",
+      "porque_nao": "O cordoma vem de restos da notocorda e tem um tipo de tecido; um tumor com tecidos dos três folhetos é o teratoma, que é o que o resumo 2026 parte II liga à linha primitiva."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "primitive streak",
+       "funcao": "Nomeia a estrutura cujo resíduo causa o tumor; é a causa da relação."
+      }
+     ],
+     "Extra": [
+      {
+       "trecho": "Em português",
+       "funcao": "Marca o bloco de tradução em português, que dá o nome do termo-resposta para quem estuda em inglês."
+      }
+     ]
+    },
+    "sha256": "b34490a3b32ad568c99489b05bcd36d316913809a3e41d6d8bcb71ce4d7a8ce3"
+   },
+   "resolucao": "texto final no plano após as passadas 1 e 2 do revisor-mestre (revisão profunda 21/11)",
+   "frente": "Cells of the <b>primitive streak</b> that persist in the <u>sacral</u> region can give a tumor with tissues from all three layers, the sacrococcygeal {{c1::teratoma}}",
+   "verso": "<b>Em português</b><br>sacrococcygeal teratoma = teratoma sacrococcígeo<br><br>The streak keeps supplying cells caudally until the end of week 4"
   }
  ],
  "risco_leech": [
@@ -1158,5 +1419,5 @@
   "Leve: 1462995864227 (B&B Embryogenesis Extra, hCG mantém o corpo lúteo, sem nota de HY) diz o mesmo que o autoral hcg, e o plano registrou \"nenhum card cobre esta relação\".",
   "Leve: 1405189607684 (gastrulação ocorre na semana 3) fica fora; a aula não dá a cronologia, aceito."
  ],
- "plan_hash_final": "3ba4bdee800650eb"
+ "plan_hash_final": "bddca785b79301ce"
 }
