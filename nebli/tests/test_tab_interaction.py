@@ -118,6 +118,21 @@ class TabInteractionTests(unittest.TestCase):
         self.assertTrue([p for p in lint_cards.check('cid', text) if p[0] == 'dura'])
         self.assertEqual(explicacoes.hidden_target({'Text': {'value': marked}}, 1), 'cicatriz; destruição tissular')
 
+    def test_acronyms_are_listed_small_at_the_end_with_context_meaning(self):
+        render = self.ns['_render_siglas']
+        self.assertEqual(render('PARP repara DNA'), '')  # sem glossário instalado, nada aparece
+        Path(self.ns['SIGLAS_FILE']).write_text(json.dumps({'siglas': {
+            'PARP': [{'significado': 'poli(ADP-ribose) polimerase', 'explicacao': 'conserta quebras de uma fita', 'contexto': []}],
+            'C3': [{'significado': 'componente 3 do complemento', 'explicacao': '', 'contexto': ['complemento']},
+                   {'significado': 'terceiro nervo espinal cervical', 'explicacao': '', 'contexto': ['cervical']}],
+            'RT': [{'significado': 'transcriptase reversa', 'contexto': ['retrovírus']},
+                   {'significado': 'radioterapia', 'contexto': ['radiação']}]}}), encoding='utf-8')
+        html_ = render('O C3 do complemento e a PARP; PARP de novo.', ['<b>RT</b> sem contexto'])
+        self.assertIn('Siglas · <b>C3</b>: componente 3 do complemento · <b>PARP</b>', html_)
+        self.assertEqual(html_.count('<b>PARP</b>'), 1)
+        self.assertNotIn('RT', html_)  # ambígua sem palavra de contexto fica fora
+        self.assertIn('terceiro nervo espinal cervical', render('Raiz C3 da medula cervical'))
+
     def test_references_follow_body_and_belong_to_the_exact_text(self):
         current = self.mw.reviewer.card
         db = explicacoes.open_store(self.ns['STORE'])

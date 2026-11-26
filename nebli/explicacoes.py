@@ -81,6 +81,9 @@ def install():
     shutil.copy2(source / "__init__.py", target / "__init__.py")
     if not (target / "meta.json").exists():
         shutil.copy2(source / "meta.json", target / "meta.json")
+    siglas = ROOT / "config" / "siglas-tab.json"  # glossário mostrado no fim de todo Tab (Davi, 25/11)
+    if siglas.exists():
+        shutil.copy2(siglas, target / "siglas-tab.json")
     old = anki_base() / "addons21" / Path(*OLD_STORE)
     if old.exists() and not store_path().exists():
         for suffix in ("", "-wal", "-shm"):

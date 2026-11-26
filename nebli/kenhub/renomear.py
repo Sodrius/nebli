@@ -44,7 +44,7 @@ def _compor(base: Image.Image, overlay_png: bytes) -> Image.Image:
     return out.convert("RGB")
 
 
-def renomear(campos: dict, nome: str, destino: Path, midia_dir: Path | None = None, alvo: dict | None = None):
+def renomear(campos: dict, nome: str, destino: Path, midia_dir: Path | None = None, alvo: dict | None = None, contexto: str | None = None):
     """campos: campos atuais da nota (valores HTML). destino: pasta local onde gravar as figuras novas."""
     from nebli.nomes_anatomicos import nome_minimo
     nome = nome_minimo(nome)
@@ -68,7 +68,7 @@ def renomear(campos: dict, nome: str, destino: Path, midia_dir: Path | None = No
     elif img("MascaraR"):  # IO da neuro
         base_arq = (midia_dir or Path()) / img("Imagem")[0]
         tam = Image.open(base_arq).size
-        q, r, _ = mascara.overlays(tam, mascara.regiao(str(base_arq)), nome, cobrir=False, **(alvo or {}))
+        q, r, _ = mascara.overlays(tam, mascara.regiao(str(base_arq)), nome, cobrir=False, contexto=contexto, **(alvo or {}))
         for campo, dado, lado in (("MascaraP", q, "Q"), ("MascaraR", r, "R")):
             arq = f"u7-{Path(base_arq).stem}-{lado}-{h}.png"
             (destino / arq).write_bytes(dado)

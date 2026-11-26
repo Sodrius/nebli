@@ -304,3 +304,18 @@ Regras novas no MODELOS-AUTORAL Parte G. Indicações por caso:
 - Card aberto por comando de imagem também passa pelo teste de tapar a lacuna; oração explicativa que repete a raiz da resposta sai da frente. Exemplo: limitada pelo sulco {{c1::hipotalâmico}}, que o separa do hipotálamo → limitada pelo sulco {{c1::hipotalâmico}} (1792345641471)
 - Linha de resumo do Kenhub que enumera funções vira uma relação estrutura → função (qual parte faz o quê) com lacuna na parte, nunca lista com lacuna no último item. Exemplo: participam do planejamento …, do processamento de recompensa e da {{c1::motivação}} → processam recompensa e motivação pelo estriado {{c1::ventral}}, onde fica o núcleo accumbens (1792347673417)
 - Linha de resumo do Kenhub que enumera funções vira uma relação estrutura → função (qual parte faz o quê) com lacuna na parte, nunca lista com lacuna no último item. Exemplo: O lobo límbico modula as emoções, …, o aprendizado e a {{c1::memória}} → Emoção, sobre o corpo caloso: giro do {{c1::cíngulo}} / Memória: giro {{c1::para-hipocampal}} (1792348018117)
+
+
+## Rodada de comentários 25/11 (F-20261125-CLAUDE-01) — indicações por família
+
+Regras novas no MODELOS-AUTORAL Parte H. Cada item da rodada aponta uma destas indicações (`arquivos-trabalho/comentarios-2026-11-25/RODADA.json`):
+- Comando de comentário só se cumpre quando o verso responde por quê/como da resposta da lacuna em 1–2 linhas, sem repetir a frente nem citar a aula
+- Comando de imagem: figura real (AnKing original, Kenhub, Robbins/Abbas/Moore em .cache/fontes) que mostra a metade da relação cobrada, aberta antes, legível a 390 px, não repetida no deck
+- Frente com o fato concreto da fonte (nomes reais de molécula, célula, via) e o porquê; nada de lógica abstrata nem experimento relatado: o princípio que ele provou
+- Organizador com título-frase, pista de 1–2 palavras e resposta de uma palavra, ≤3 lacunas por índice; "vai e volta" = discriminante em c2; "juntar tudo" = um card só com a lista inteira
+- Autoral com frente + verso ≤ 45 palavras: corta rótulo, parênteses e relato, mantém o elo do mecanismo
+- IO do Kenhub com nome completo: qualificador visível na frente (io_contexto), lacuna no núcleo, ponta da seta dentro da área verde, nervo craniano com número romano
+- Negrito no nome ou palavra que discrimina e sublinhado na pista, 1–2 por frase; nunca o tema do deck nem a linha inteira; zero destaque fora da lacuna é defeito
+- Tapar a lacuna e procurar raiz, sigla, oposição ou outra linha que entregue; lacuna no nome que o mecanismo induz, nunca em verbo ou palavra genérica
+- Bloco Em português só em card de anatomia ou de ensino de nomenclatura; nos demais sai
+- Proibido metatexto de aula ou prova nos cards (lecture, professor, slide, exam)

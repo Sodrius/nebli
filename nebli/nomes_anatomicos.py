@@ -37,8 +37,17 @@ EXATOS = {
 }
 
 
+def _completos():
+    from nebli.kenhub.io_contexto import nomes_completos
+    return nomes_completos()
+
+
 def nome_minimo(nome):
-    """Mapa fechado: qualificador necessário e nome genérico ficam para julgamento."""
+    """Mapa fechado: qualificador necessário e nome genérico ficam para julgamento.
+    F-20261125-CLAUDE-G12 (Davi 25/11: “tem que voltar … funículo anterior da medula espinal ao invés de só funículo anterior”):
+    nome completo registrado em nebli/kenhub/io_contexto.json (núcleo + contexto visível) não é encurtado."""
+    if re.sub(r'\s+', ' ', nome).strip().casefold() in _completos():
+        return re.sub(r'\s+', ' ', nome).strip()
     if nome == 'Camada profunda da fáscia superficial de revestimento (fáscia de Camper)':
         return 'Fáscia de Camper'
     if nome == 'Camada superficial da fáscia superficial de revestimento (fáscia de Scarpa)':

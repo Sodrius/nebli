@@ -2267,6 +2267,14 @@ Davi pediu que Shift sinalize “negrito e sublinhado nesse card está ruim, cor
 
 **A regra, em uma linha:** figura extraída por número de lâmina tem de ser aberta antes de entrar no card, e a lâmina de origem fica declarada.
 
+## F-20261120-CODEX-13 — cores das pastas de aula do primeiro ano no Drive
+
+Davi, em transcrição de voz:
+
+> Se não tiver nada, não tem deck ainda, deixa de vermelho. Se não tiver slide dentro da pasta, pode deixar vermelho também. E aí, quando a gente criar o deck, fica azul e depois de uma semana fica branco a pasta no Drive. Eu quero que sempre mude isso depois de rodar qualquer pipeline de gerar deck de forma automática, já você sabendo qual tá criado há mais de uma semana.
+
+Regra em MEMORY §8 e no passo 5 de EXECUCAO-DECK-AULA. `nebli.cores_drive` consulta as pastas reais e o Anki vivo, conta sete dias desde a primeira instalação e reconcilia as cores após instalação ou revisão. O resultado da API ou a falha de acesso fica registrado na corrida.
+
 ## F-20261120-CLAUDE-15 — UC21 (DIC): deck-guia por caso; preparar todos; AnKing sempre
 
 Davi, literal (20/11):
@@ -2282,6 +2290,16 @@ Depois da análise (formato em camadas, prova que junta as cinco insuficiências
 > prioriza anking sempre
 
 Aplicação: [PLANO-UC21-DIC](PLANO-UC21-DIC.md) (forma em seis camadas, como o pipeline v20 lê a UC21, casos, eixos de diferenciação, conferência própria); regra no MEMORY §2; `nebli/rotulos.py` com UC21 no primeiro semestre; `nebli/fontes.py` acha a pasta `Não compartilhar/Menores/UC21` e usa o texto oficial do caso como lâminas. Pasta da UC21 no Drive pessoal organizada por caso (`Caso 0N - …`, arquivos soltos renomeados; cópia idêntica do relatório do Caso 5 foi para a Lixeira do Mac). Caso 1 espera o texto oficial; fila 02 → 03 → 04 → 05. O deck de 15/10 do Caso 5 não existe mais no Anki (19 notas próprias ausentes), então entra na fila como deck novo. Deck de integração: proposto, sem resposta.
+
+## F-20261121-CLAUDE-01 — UC21: visão geral do mecanismo e comparações; rodar todos os casos
+
+Davi, literal (21/11, depois do Caso 02 entregue):
+
+> ótimo
+> lembra sempre que o mais importante é dar uma visão geral do mecanismo, não ficar focando em detalhes, por isso cards comparativos são também essenciais. comparar ICC e IC não congestiva, por exemplo
+> roda o próximo, vai rodando até terminar todas, depois revisaremos
+
+Aplicação: PLANO-UC21-DIC §2 (prioridade: visão geral do mecanismo; contraste entre formas de apresentação é camada obrigatória, com no mínimo um card comparativo por eixo da §4; detalhe numérico ou de Step do AnKing só entra se serve ao mecanismo); MEMORY §2 (linha da UC21). Caso 02: acrescentados cards comparativos (IC congestiva × não congestiva; anterógrada × retrógrada). Fila: 03 → 04 → 05 sem parar; revisão conjunta depois.
 
 
 ## F-20261121-CLAUDE-02 — UC21: fechar o Caso 01 e revisar todos os casos (completude, prova, ordem do mecanismo, organizador causa → desfecho)
@@ -2302,3 +2320,27 @@ Davi, literal (21/11, depois dos Casos 02–05 entregues):
 > faz a revisão de trás para frente, começando por metab
 
 Aplicação: PLANO-UC21-DIC §2 e §6. (1) Toda pergunta orientadora do caso tem card que dá a resposta (a lista já tem um item por pergunta; a revisão confere pergunta a pergunta). (2) A prova única da UC21 é modelo do tipo de conhecimento cobrado: a revisão lê as questões e acrescenta o que, no mesmo estilo, valeria para cada insuficiência. (3) AnKing de novo nas seções do órgão, com as seções Bootcamp/B&B/Pathoma do tema. (4) Ordem do deck = ordem de compreensão do mecanismo (normal → causa → mecanismo → achados → formas comparadas → complicações e desfecho → ética), não a ordem das páginas do caso. (5) Um organizador por caso, sucinto: causa → mecanismo → desfecho → tratamento (o tratamento entra aqui só como noção, uma linha; o resto da conduta segue fora). (6) Negrito e comparativos conferidos card a card. Ordem da revisão: 05 → 04 → 03 → 02 → 01.
+
+## F-20261122-CODEX-01 — Osler como deck de referência
+
+> guarda na memória que tem um novo deck de referência: do osler
+> esse é principalmente para clínica, depois te digo como ele vai entrar
+
+Registrado em MEMORY §4. A forma de consultar e usar o Osler fica a definir com Davi.
+
+## F-20261125-CLAUDE-01 — rodada de comentários 25/11: corrigir tudo, varredura ampla, regras gerais novas
+
+Davi, literal (25/11, no chat): “corrige os comentários todos do anki / já deixa anotado para não ocorrer de noov, de acordo com os parâmetros da skill / quando terminar aplica e dá sync em tudo / corrige todos os cards laterais que tem o mesmo probleam, de forma ampla / em especial do mesmo deck”.
+
+Falas gerais deixadas nos comentários do Anki (literais):
+- 1794420140579: “TIRA TRADUÇÃO DE TODOS QUE NÃO ANATO E NOMENCLATURAS”; 1794491894709: “tira as traduções dos cards que não são de anatomia ou ensino de nomenclatura”; 1795223742940: “tira a tradução de todos os cards que não são de anatomia ou sobre nomenclatura”.
+- 1794491895718: “ANOTAÇÃO PARA TODOS OS TABS QUE FOR GERAR: NÃO ADIANTA SÓ REPETIR, NO PRIMEIRO PARÁGRAFO, O QUE FALA O CARD. É ESSENCIAL EXPLICAR O QUE É O CLOZE COM INFORMAÇÕES NOVAS”.
+- 1795185242805: “nova regra para todo tab e para todos os que já tiveram até agora: colocar no fim do comentário, em letras pequenas, o significado e breve explicação de cada sigla. algo para eu reconhecer sempre que a vir novamente”; 1794491902517: “todas as siglas tem que ser especificadas sempre no fim do tab”.
+- 1794499370409: “quero que o shift apareça a mensagem com a bandeira amarela lá embaixo como comando também falando a sinalização do negrito”.
+- 1792572870679: “tem que voltar para todos os clozes do kenhub a ter tipo globo palido interno do putâmen / funículo anterior da medula espinal / ao invés de só funículo anterior”; 1792696998307: “TINHA QUE SER {{c1::plexo corioide}} do terceiro ventrículo / vamos mudar a arquitetura de elaboração dos IOs para permitir isso”.
+- 1795119230459: “"In the lecture's view" esse tipo de termo tem que ser proibido dos cards!!!”; 1795119151604: “NÃO FALAR DIRETAMENTE DO EXPERIMENTO, MAS SIM DO RESULTADO DELE”.
+- 1795119154454 (77): “AUTORAIS DESSE DECK FICARAM MT GRANDES DEIXAR MAIS SUCINTO”; 1794878304032 (78): “CARDS DO DECK FICARAM MT GRANDES REDUZIR TUDO”; 1794500231434 (Fisio 12): “cards autorais tem vindo mt grande”.
+- 1795223741879 (81): “o deck como um todo tem que ser mais direto e me dar mais diretamente card com conteúdo para eu levar para vida, fica me dando lógica abstrata inventada por IA”.
+- 1795185227182 (76): “ESSES QUE ESTOU MARCANDO PARA ESCREVER FICARAM POUCO EXPLICATIVOS, É BOM QUE ELES CONTINUEM APROFUNDADOS E ME AJUDEM A ENTENDER O MECANISMO”.
+
+Regras reescritas no lugar: MEMORY §5 (idioma/tradução, Tab), MODELOS-AUTORAL F5 e Parte H, `config/explicacao-tab.md` (primeiro parágrafo com informação nova; siglas no fim), complemento `nebli_explicacoes` (glossário de siglas `config/siglas-tab.json` mostrado em letras pequenas no fim de todo Tab, novo ou antigo), complemento `nebli_atalhos` (Shift marca e avisa como os comandos), gerador de máscaras do Kenhub com contexto visível (`nebli/kenhub/mascara.py`). Rodada: `arquivos-trabalho/comentarios-2026-11-25`.

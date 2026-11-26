@@ -67,6 +67,17 @@ class ShiftDestaquesTests(unittest.TestCase):
         self.assertEqual(self.tags, [])
         self.assertEqual(self.mw.col.update_note.call_count, 2)
 
+    def test_duplicate_press_delivery_still_marks_and_warns(self):
+        # O filtro da aplicação recebe o mesmo KeyPress do Shift duas vezes (janela e webview); antes isso desarmava.
+        self.event(self.kind.KeyPress)
+        self.event(self.kind.KeyPress)
+        self.event(self.kind.KeyRelease, modifiers=0)
+        self.event(self.kind.KeyRelease, modifiers=0)
+        self.finish()
+        self.assertEqual(self.tags, ["NEBLI::comando::destaques::101::303"])
+        aviso = sys.modules["aqt.utils"].tooltip.call_args[0][0]
+        self.assertIn("negrito e sublinhado", aviso)
+
     def test_chord_click_card_change_and_other_window_do_not_mark(self):
         for cancellation in ("chord", "click", "card change", "window"):
             with self.subTest(cancellation=cancellation):

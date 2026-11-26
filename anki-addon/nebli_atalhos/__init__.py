@@ -7,6 +7,7 @@ Durante a revisão:
                 rosa = detalhe, pode esquecer
     q w e r     COMANDO (tag na nota, para cumprir na revisão; não mexe na bandeira; tecla de novo
                 desfaz): imagem ruim ou faltando / comentário ruim / escrita ruim / dois ou mais problemas
+    Shift       toque sozinho: marca negrito e sublinhado ruins no card e pede revisão do deck de origem
     Caps Lock suspende o card atual; Caps Lock + 9 suspende HY (um só toque, mesmo no verde); Caps Lock sozinho no verde pede dois toques
     '           enterra o card atual (volta amanhã); F-20261003-CLAUDE-19: “coloca o enterrar pro botão de '”
     c           comentário (Enter salva, Shift+Enter quebra a linha): abre o campo NEBLI_Comentario da nota para escrever
@@ -56,6 +57,7 @@ COMMENT_KEY = "c"
 UNDO_KEY = "v"
 REDO_KEY = "z"  # F-20261013-CLAUDE-03: z refaz o que o v desfez (como Ctrl+Y)
 BURY_KEY = "'"  # F-20261003-CLAUDE-19 (era Shift sozinho)
+DESTAQUES_TAG = "NEBLI::comando::destaques"
 TAKEN = set("1234") | set(ANSWER) | set(COMMANDS) | {COMMENT_KEY, UNDO_KEY, REDO_KEY, BURY_KEY}
 FIELD = "NEBLI_Comentario"
 PENDING = "NEBLI_comentario::pendente"
@@ -195,12 +197,33 @@ def _command(key):
     if not reviewer:
         return
     tag, _icon, meaning = COMMANDS[key]
-    note = reviewer.card.note()
-    on = not any(t.lower() == tag.lower() for t in note.tags)
+    _toggle_command(reviewer.card.note(), tag, meaning)
+
+
+@_guarded
+def _command_destaques(card_id):
+    reviewer = _reviewer()
+    if QApplication.activeWindow() is not mw or not reviewer or reviewer.card.id != card_id:
+        return
+    card = reviewer.card
+    prefix = f"{DESTAQUES_TAG}::{card.id}::"
+    # Davi, 25/11 (1794499370409): “quero que o shift apareça a mensagem com a bandeira amarela lá embaixo como
+    # comando também falando a sinalização do negrito”: o mesmo aviso dos comandos q/w/e/r, dizendo o que foi marcado.
+    _toggle_command(card.note(), f"{prefix}{card.odid or card.did}",
+                    "negrito e sublinhado ruins (Shift): corrigir este card e conferir o deck inteiro", prefix)
+
+
+def _toggle_command(note, tag, meaning, prefix=None):
+    if prefix is None:
+        existing = [t for t in note.tags if t.casefold() == tag.casefold()]
+    else:
+        existing = [t for t in note.tags if t.casefold().startswith(prefix.casefold())]
+    on = not existing
     if on:
         note.add_tag(tag)
     else:
-        note.remove_tag(tag)
+        for old_tag in existing:
+            note.remove_tag(old_tag)
     try:
         from aqt.operations.note import update_note
         update_note(parent=mw, note=note).success(
@@ -377,7 +400,7 @@ def _on_state(new_state, _old_state):
 
 
 class _SoloKeys(QObject):
-    """Caps Lock suspende; 9 logo depois libera a suspensão de HY.
+    """Shift sozinho marca destaques. Caps Lock + 9 libera a suspensão de HY.
 
     No Mac, Caps Lock é uma tecla de alternância, não um modificador reconhecido pelo Qt.
     No HY, um toque em Caps Lock arma o 9 seguinte por um curto intervalo.
@@ -386,15 +409,38 @@ class _SoloKeys(QObject):
     last_caps = 0.0
     caps_armed_at = 0.0
     hy_card_id = None
+    shift_card_id = None
 
     def _active(self):
         return QApplication.activeWindow() is mw and _reviewer()
 
     def eventFilter(self, obj, event):
         kind = event.type()
+        if kind in (QEvent.Type.MouseButtonPress, QEvent.Type.WindowDeactivate):
+            self.shift_card_id = None
         if kind not in (QEvent.Type.KeyPress, QEvent.Type.KeyRelease) or event.isAutoRepeat():
             return False
         key, now = event.key(), time.monotonic()
+        if key == Qt.Key.Key_Shift:
+            if kind == QEvent.Type.KeyPress:
+                # O filtro da aplicação recebe o mesmo KeyPress mais de uma vez (janela, webview e proxy de foco).
+                # Antes, a segunda entrega desarmava o Shift e nada era marcado (25/11: zero tags de destaques).
+                reviewer = self._active()
+                uncombined = event.modifiers() in (
+                    Qt.KeyboardModifier.NoModifier, Qt.KeyboardModifier.ShiftModifier)
+                if reviewer and uncombined:
+                    if self.shift_card_id is None:
+                        self.shift_card_id = reviewer.card.id
+                else:
+                    self.shift_card_id = None
+            else:
+                card_id, self.shift_card_id = self.shift_card_id, None
+                reviewer = self._active()
+                if card_id is not None and reviewer and reviewer.card.id == card_id:
+                    QTimer.singleShot(0, lambda cid=card_id: _command_destaques(cid))
+            return False
+        if kind == QEvent.Type.KeyPress:
+            self.shift_card_id = None
         if key == Qt.Key.Key_9 and kind == QEvent.Type.KeyPress:
             reviewer = self._active()
             if (reviewer and reviewer.card.id == self.hy_card_id

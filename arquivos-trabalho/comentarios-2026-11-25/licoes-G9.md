@@ -1,0 +1,9 @@
+# Lições do G9 para o Revisor Mestre
+
+- Escape: Davi marcou de novo cards já “corrigidos” em 10/11 e 19/11 (fascículos, cerebelo medial) porque a correção anterior trocou palavras ou só o negrito, sem mudar a relação que a frente ensina; teste: reler a fala e perguntar se a frente agora diz o porquê. (profundidade; 1792697132505)
+- Escape: a resposta estava colada na própria frase por repetição de raiz (“expressão facial → {{facial}}”, “raiz posterior → corno {{posterior}}”, “cerebelo → {{cerebelares}}”) e passou pelo revisor em três cards; teste: tapar a lacuna e procurar a mesma palavra ou raiz em qualquer outro trecho da frente. (lacuna; 1792341816957)
+- Pedido de “edita essa imagem em todos os cards” exige findNotes pelo nome do arquivo antes de agir: a mesma figura estava em 26 cards e só 2 estavam marcados; trocar o arquivo em todos de uma vez evita que o aluno veja versões diferentes da figura. (imagem; 1792588686999)
+- Figura de card com vários alvos precisa mostrar todos: o card dos quatro núcleos do cerebelo e o dos dois primeiros nervos usavam figura de um só alvo; a figura de atlas rotulado do Kenhub (khatlas-29) resolve a série inteira. (imagem; 1792344941470)
+- Card que foi Modelo elogiado (X de Davi) pode ter sido reescrito depois pior; antes de reescrever, comparar com o MODELOS-AUTORAL e restaurar o texto dele, acrescentando só o destaque que faltava. (escrita; 1792697136054)
+- Uma frase com três fatos independentes (entrada no meato, saída do VII, VIII não sai) vira uma nota por fato; antes de criar, buscar no deck: um dos três já existia (1792339412365) e estava com redação imprecisa (“saem” em vez de “entram”). (completude; 1792697326995)
+- Tabela de verso em celular: quatro colunas curtas com 18 px e overflow-wrap anywhere; sem navegador headless nesta máquina a largura não foi renderizada, então o aplicador deve conferir a 390 px. (imagem; 1792588686999)

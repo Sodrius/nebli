@@ -296,12 +296,20 @@ def _seta_limpa(d, ponta, cauda, larg=8, cabeca=32, esc=1, cor=COR_SETA_ANKING, 
         d.polygon([(px + extra * np.cos(ang) * 0.7, py + extra * np.sin(ang) * 0.7), esq, dir_], fill=cor_camada)
 
 
-def overlays(tamanho, regiao_mascara, nome_pt, ponta=None, cauda=None, cobrir=True, seta=True, ancora=None, tema="anking"):
+def overlays(tamanho, regiao_mascara, nome_pt, ponta=None, cauda=None, cobrir=True, seta=True, ancora=None, tema="anking",
+             contexto=None):
     """Gera (frente, verso, meta) como PNGs RGBA do tamanho da figura — padrão AnKing (F-20261017-CLAUDE-05):
     frente = retângulo(s) vermelho(s) com borda cobrindo a estrutura + seta vermelha limpa até eles, SEM “?” e sem frase;
     verso = a mesma seta com o nome em português na ponta oposta (a estrutura volta a aparecer).
     `ancora` (x, y): sem seta própria (a figura já aponta, ex.: “ID” do AnKing) — o nome aparece ali no verso.
-    Se `ponta`/`cauda` vierem (linha-guia do atlas), a seta segue a linha."""
+    Se `ponta`/`cauda` vierem (linha-guia do atlas), a seta segue a linha.
+    `contexto` (F-20261125-CLAUDE-G12, Davi 25/11: “TINHA QUE SER {{c1::plexo corioide}} do terceiro ventrículo”): `nome_pt` é o nome
+    COMPLETO (“Plexo corioide do quarto ventrículo”) e `contexto` o qualificador que termina esse nome (“do quarto ventrículo”).
+    O verso mostra o nome completo; a FRENTE ganha, na caixa da seta, “_____ do quarto ventrículo” (lacuna + qualificador visível).
+    O esquema do modelo não muda: só as duas máscaras. A ponta fica onde estiver (dada ou planejada); se a caixa da frente ou do
+    verso não couber na `cauda` dada, a cauda é replanejada mantendo a ponta. `meta` traz `texto_frente`, `texto_verso`, `nucleo`."""
+    if contexto:
+        return _overlays_contexto(tamanho, regiao_mascara, nome_pt, contexto, ponta, cauda, cobrir, seta, tema)
     w, h = tamanho
     tam = max(22, int(w / 30))
     f, linhas, bw, bh, alt = _caixa_texto(nome_pt, tam, int(w * 0.36))
@@ -367,4 +375,136 @@ def overlays(tamanho, regiao_mascara, nome_pt, ponta=None, cauda=None, cobrir=Tr
     meta = {"ponta": [round(float(ponta[0]), 1), round(float(ponta[1]), 1)], "cauda": [round(float(cauda[0]), 1), round(float(cauda[1]), 1)],
             "comprimento_seta": float(((ponta[0] - cauda[0]) ** 2 + (ponta[1] - cauda[1]) ** 2) ** 0.5), "caixa": list(map(int, caixa)), "ponta_na_mascara": bool(viz.any()), "seta": seta, "estilo": tema,
             "retangulos": len(caixas_m), "formas": int(formas.sum()), "area_mascara": int(regiao.sum()), "ancora": None if ancora is None else [round(float(ancora[0]), 1), round(float(ancora[1]), 1)]}
+    return out[0], out[1], meta
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Nome completo com contexto visível (F-20261125-CLAUDE-G12). Davi, 25/11: “vamos mudar a arquitetura de elaboração dos IOs” e
+# “tem que voltar … a ter tipo globo pálido interno … funículo anterior da medula espinal ao invés de só funículo anterior”.
+# A regra de 09/11 (“nome mínimo”) tirava o qualificador; aqui o qualificador volta VISÍVEL na frente e a lacuna fica só no núcleo.
+LACUNA = "_____"
+
+
+def texto_frente(nome_completo: str, contexto: str) -> str:
+    """“Plexo corioide do quarto ventrículo” + “do quarto ventrículo” → “_____ do quarto ventrículo”."""
+    nome, ctx = " ".join(nome_completo.split()), " ".join(contexto.split())
+    if not ctx or not nome.endswith(ctx) or nome == ctx:
+        raise ValueError(f"o contexto {contexto!r} tem de terminar o nome completo {nome_completo!r} e deixar um núcleo")
+    return f"{LACUNA} {ctx}"
+
+
+def nucleo_de(nome_completo: str, contexto: str) -> str:
+    nome, ctx = " ".join(nome_completo.split()), " ".join(contexto.split())
+    texto_frente(nome, ctx)
+    return nome[: len(nome) - len(ctx)].strip()
+
+
+def _caixa_na_cauda(ponta, cauda, bw, bh):
+    dx, dy = cauda[0] - ponta[0], cauda[1] - ponta[1]
+    n = max(1e-6, (dx * dx + dy * dy) ** 0.5)
+    dx, dy = dx / n, dy / n
+    bx = cauda[0] - bw / 2 + dx * bw / 2
+    by = cauda[1] - bh / 2 + dy * bh / 2
+    return (int(bx), int(by), int(bx + bw), int(by + bh))
+
+
+def _caixa_cabe(caixa, m):
+    h, w = m.shape
+    if caixa[0] < 6 or caixa[1] < 6 or caixa[2] > w - 6 or caixa[3] > h - 6:
+        return False
+    if caixa[2] > int(MARCA_KENHUB[0] * w) and caixa[3] > int(MARCA_KENHUB[1] * h):
+        return False
+    return not m[caixa[1]:caixa[3], caixa[0]:caixa[2]].any()
+
+
+def _haste_livre(m, ponta, cauda):
+    h, w = m.shape
+    for s in np.linspace(0.12, 1.0, 40):
+        x, y = int(ponta[0] + (cauda[0] - ponta[0]) * s), int(ponta[1] + (cauda[1] - ponta[1]) * s)
+        if 0 <= x < w and 0 <= y < h and m[y, x]:
+            return False
+    return True
+
+
+def replanejar_mantendo_ponta(m, ponta, caixas_wh, cauda_preferida=None, comprimentos=None):
+    """Mantém a ponta; acha a cauda (direção e comprimento mais próximos da `cauda_preferida`) em que TODAS as caixas
+    (verso e frente) cabem na figura, longe da máscara e da marca do Kenhub. Devolve a cauda ou levanta ValueError."""
+    px, py = ponta
+    if cauda_preferida is not None:
+        ang0 = np.arctan2(cauda_preferida[1] - py, cauda_preferida[0] - px)
+        comp0 = float(((cauda_preferida[0] - px) ** 2 + (cauda_preferida[1] - py) ** 2) ** 0.5)
+    else:
+        ang0, comp0 = -np.pi / 2, 170.0
+    comps = comprimentos or [comp0, comp0 * 1.25, comp0 * 1.5, comp0 * 0.8, comp0 * 1.8]
+    for comp in comps:
+        for passo in range(0, 37):
+            for sinal in ((1,) if passo in (0, 36) else (1, -1)):
+                ang = ang0 + sinal * np.deg2rad(5 * passo)
+                cauda = (px + np.cos(ang) * comp, py + np.sin(ang) * comp)
+                if not _haste_livre(m, ponta, cauda):
+                    continue
+                if all(_caixa_cabe(_caixa_na_cauda(ponta, cauda, bw, bh), m) for bw, bh in caixas_wh):
+                    return cauda
+    raise ValueError("não há lugar para a seta e as duas caixas mantendo a ponta")
+
+
+def _overlays_contexto(tamanho, regiao_mascara, nome_pt, contexto, ponta, cauda, cobrir, seta, tema):
+    if not seta:
+        raise ValueError("contexto exige seta: a caixa da frente nasce na cauda")
+    w, h = tamanho
+    frente_txt = texto_frente(nome_pt, contexto)
+    nucleo = nucleo_de(nome_pt, contexto)
+    tam = max(22, int(w / 30))
+    larg = int(w * 0.44)
+    fv, lv, bwv, bhv, altv = _caixa_texto(nome_pt, tam, larg)
+    ff, lf, bwf, bhf, altf = _caixa_texto(frente_txt, tam, larg)
+    regiao, caixas_m, formas = retangulos(regiao_mascara) if cobrir else (regiao_mascara, [], np.zeros_like(regiao_mascara))
+    if ponta is None:
+        ponta, cauda, _ = planejar_seta(regiao, (max(bwv, bwf), max(bhv, bhf)))
+    if cauda is None or not (_haste_livre(regiao, ponta, cauda)
+                             and all(_caixa_cabe(_caixa_na_cauda(ponta, cauda, bw, bh), regiao) for bw, bh in ((bwv, bhv), (bwf, bhf)))):
+        cauda = replanejar_mantendo_ponta(regiao, ponta, [(bwv, bhv), (bwf, bhf)], cauda)
+    caixa_v, caixa_f = _caixa_na_cauda(ponta, cauda, bwv, bhv), _caixa_na_cauda(ponta, cauda, bwf, bhf)
+    S = ESCALA
+    estilo = TEMAS_REFERENCIA.get(tema)
+    cor_seta = estilo["seta"] if estilo else COR_SETA_ANKING
+    largura_seta, cabeca_seta, halo = (3, 17, 2) if estilo else (8, 32, 4)
+    fv2, lv2, bwv2, bhv2, altv2 = _caixa_texto(nome_pt, tam * S, larg * S, esc=S)
+    ff2, lf2, bwf2, bhf2, altf2 = _caixa_texto(frente_txt, tam * S, larg * S, esc=S)
+    formas2 = np.kron(formas, np.ones((S, S), dtype=bool)) if formas.any() else formas
+    out = []
+    for lado in ("frente", "verso"):
+        im = Image.new("RGBA", (w * S, h * S), (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        if lado == "frente" and cobrir:
+            if formas.any():
+                arr = np.array(im)
+                arr[formas2] = (*COR_PERGUNTA, 255)
+                arr[formas2 & ~_erodir(formas2, 3 * S)] = (*BORDA_MASCARA, 255)
+                im = Image.fromarray(arr)
+                d = ImageDraw.Draw(im)
+            for x0, y0, x1, y1 in caixas_m:
+                d.rectangle((x0 * S, y0 * S, (x1 + 1) * S - 1, (y1 + 1) * S - 1), fill=(*COR_PERGUNTA, 255), outline=BORDA_MASCARA, width=3 * S)
+        _seta_limpa(d, (ponta[0] * S, ponta[1] * S), (cauda[0] * S, cauda[1] * S), larg=largura_seta * S, cabeca=cabeca_seta * S,
+                    esc=S, cor=cor_seta, halo=halo, contorno=not bool(estilo))
+        fundo = (*estilo["caixa"], 246) if estilo else (255, 255, 255)
+        texto = estilo["texto"] if estilo else (0, 0, 0)
+        borda, lb = (cor_seta, 2) if estilo else ((0, 0, 0), 3)
+        if lado == "frente":
+            cx = tuple(c * S for c in caixa_f)
+            _rotulo(d, (cx[0], cx[1], cx[0] + bwf2, cx[1] + bhf2), lf2, ff2, altf2, fundo, texto, esc=S, borda=borda, largura_borda=lb)
+        else:
+            cx = tuple(c * S for c in caixa_v)
+            _rotulo(d, (cx[0], cx[1], cx[0] + bwv2, cx[1] + bhv2), lv2, fv2, altv2, fundo, texto, esc=S, borda=borda, largura_borda=lb)
+        buf = io.BytesIO()
+        im.save(buf, "PNG", optimize=True)
+        out.append(buf.getvalue())
+    py, px = int(round(ponta[1])), int(round(ponta[0]))
+    viz = regiao[max(0, py - 12):py + 13, max(0, px - 12):px + 13]
+    meta = {"ponta": [round(float(ponta[0]), 1), round(float(ponta[1]), 1)], "cauda": [round(float(cauda[0]), 1), round(float(cauda[1]), 1)],
+            "comprimento_seta": float(((ponta[0] - cauda[0]) ** 2 + (ponta[1] - cauda[1]) ** 2) ** 0.5),
+            "caixa": list(map(int, caixa_v)), "caixa_frente": list(map(int, caixa_f)), "ponta_na_mascara": bool(viz.any()),
+            "seta": True, "estilo": tema, "retangulos": len(caixas_m), "formas": int(formas.sum()), "area_mascara": int(regiao.sum()),
+            "ancora": None, "contexto": " ".join(contexto.split()), "nucleo": nucleo,
+            "texto_verso": " ".join(nome_pt.split()), "texto_frente": frente_txt}
     return out[0], out[1], meta

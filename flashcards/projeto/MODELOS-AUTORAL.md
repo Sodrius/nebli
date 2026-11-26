@@ -263,6 +263,8 @@ Regra prática: 1–2 destaques por frase (até 1 por linha no organizador); neg
 
 **17/11, dirigir o olhar (1794688986933).** Davi: “o negrito deve direcionar o meu olhar para aquilo que me ajuda a acertar o card mais fácil, que não é o que tem sido feito”; “esse deck todo de peritônio tá com negrito mal feito” (1794688546936). ✗ destacar apenas `colo transverso` e `mesocolo transverso`, deixando indistintas as origens das duas pregas. ✓ situar o colo transverso e discriminar `estômago` × `parede posterior` com sublinhado, cobrando os nomes das pregas. O revisor explica a função de **cada trecho efetivamente em negrito** na frente e no verso; não basta contar tags. `revisao_feedback.conferir` reprova trecho não analisado ou parecer de outra versão. `excesso_negrito` inclui a primeira linha e linhas em `<div>/<li>`, além de `<br>`.
 
+**Comando Shift.** Ao sinalizar negrito e sublinhado ruins, corrigir o card marcado e avaliar todos os cards do deck de origem. Usar o X/gostei para escolher exemplos reais e ler a frente com a lacuna tapada. O destaque deve levantar o critério que distingue a resposta. Conferir também o verso e os irmãos da nota.
+
 ## C2. Sublinhado e itálico: o atributo que induz
 
 Davi: “cards autorais poderiam ter negrito + sublinhado no padrão AnKing” (1791023355944). “faltando negrito e itálico em card autoral” (1791023303193). “negrito + sublinhado zuados; aprende como o AnKing faz profundamente e cria uma ideia para ter em todos os cards” (1791627547475). “FAZ UMA ANÁLISE PARA APRENDER COMO USAR NEGRITO E SUBLINHADO, ONDE FICA BOM” (1792788316281).
@@ -604,7 +606,7 @@ Davi (1794506377721): “cards autorais tão vindo mt grandes, adereça isso com
 ## F5. Verso: o porquê, e a tradução do termo
 
 “COLOCAR PQ NO COMENTÁRIO” (1794420121780) e 7 comandos de comentário na Pt75/Hi05: ✗ `Locally destructive, but rarely metastasize` → ✓ + `The brain lacks conventional lymphatic drainage and these tumors rarely enter systemic veins, so they spread through the CSF instead`. Comando de comentário só se cumpre quando o verso responde “por quê?”. “explica no comentário o processo, o porquê e como” (1794313585558): de onde vem o sinal → o que a célula faz → para que serve.
-“faltou tradução” (1794420131528): todo termo técnico em inglês que é resposta leva o bloco `<b>Em português</b>` (não só a nomenclatura; 16 cards da Pt75 estavam sem).
+**Tradução só em anatomia e nomenclatura** (Davi, 25/11, 1794420140579: “TIRA TRADUÇÃO DE TODOS QUE NÃO ANATO E NOMENCLATURAS”; substitui o pedido de 20/11 em 1794420131528): o bloco `<b>Em português</b>` (termo = tradução) fica só em card de anatomia e em card que ensina nomenclatura (nomes de tumores benigno/maligno, tabela de nomes); nos demais ele sai. Tabela de nomenclatura vai em duas versões, inglês e português (1794420112829).
 Cópia AnKing: a linha acrescentada pelo NEBLI entra sem hífen e **acima** das figuras (38 cópias do deck 70 estavam com hífen e embaixo).
 
 ## F6. Comentário de IO (UC07): fato novo, que aparece na figura
@@ -653,3 +655,39 @@ Comandos de imagem que sobreviveram a várias rodadas se resolveram com o livro 
 
 ## G8. Organizador pedido em comentário: dividir quando um nome entrega o outro
 Pedido de 1792572870740 (“troca esse IO por um organizador das meninges e espaços meningiais com tudo”): duas notas novas, membranas (dura, aracnoide, pia) e espaços (extradural, subdural; subaracnóideo, subpial), porque “subaracnóideo” entrega “aracnoide”. O IO antigo fica suspenso com etiqueta `NEBLI::retirado::comentario-20261120b`, não apagado.
+
+---
+
+# PARTE H — Rodada de comentários 25/11 (F-20261125-CLAUDE-01): regras gerais novas e modelos
+
+366 pendências (298 + 68 marcadas durante a rodada), `arquivos-trabalho/comentarios-2026-11-25`. O ✓ é correção do executor, não aprovação; os Modelos abaixo são elogios de Davi.
+
+## H1. Regras gerais que valem para todo deck daqui para a frente
+- **Tradução só em anatomia e nomenclatura** (“TIRA TRADUÇÃO DE TODOS QUE NÃO ANATO E NOMENCLATURAS”): ver F5. Tabela de nomenclatura em duas versões, inglês e português (1794420112829, “bela tabela!!”).
+- **Metatexto proibido** (1795119230459): ✗ `In the lecture's view, alcohol kills hepatocytes…` ✓ o fato direto. **Experimento → resultado** (1795119151604): ✗ `In the mouse-skin experiment, croton oil given before the hydrocarbon…` ✓ o princípio que ele provou (iniciação precede promoção).
+- **Autoral pequeno de verdade** (77, 78, Fisio 12: “MT GRANDES”): frente + verso ≤ 45 palavras; nos decks 77 e 78, 97 de 123 autorais passavam (máximo 80). Corta rótulo de abertura, parênteses com exemplos, expansão repetida de sigla e terceira linha de verso; **mantém o elo do mecanismo** (76: “É BOM QUE ELES CONTINUEM APROFUNDADOS”).
+- **Direto, para levar para a vida** (81: “fica me dando lógica abstrata inventada por IA”; “genérico” em 6 cards): ✗ `What decides between response and tolerance is not the antigen but the state of the {{c1::…}}` ✓ o fato da fonte com nomes reais (célula, molécula, sinal) e a lacuna no nome.
+- **Juntar quando o todo é o objetivo** (1794790685914: “coloca todos juntos as 4 partes do assoalho do hipotálamo. não precisava de 2 cards, tira minha visão do todo”): família de partes de uma mesma estrutura = um card só com a lista inteira (até 3 lacunas por índice, mais = c2 na mesma nota).
+- **Vai e volta = hide one guess one** (1794790684914): cada item tem seu índice; a palavra discriminante também vira lacuna (Modelo 1793784423639).
+- **Hide all guess all** (1794688533343): um índice só para a lista que se decora junta (órgãos intraperitoneais).
+- **IO do Kenhub com nome completo** (1792572870679, 1792696998307): o qualificador volta e fica visível na frente (`_____ do quarto ventrículo`), a lacuna é o núcleo; gerador `nebli/kenhub/io_contexto.py` e `overlays(..., contexto=)`. **Nervo craniano sempre com o número** (1792697327353: “NERVO VESTIBULOCOCLEAR (VIII)”). **Especificar sempre** (1794495633565: “qual núcleo da base? especificar sempre coisa assim”).
+- **Manter conteúdo, mudar escrita** (1792166987790): quando Davi pede só escrita, o fato e a lacuna ficam; muda a estrutura da frase.
+
+## H2. Modelos novos (elogios de 25/11)
+**Modelo 1792332212625** (§T5, “exemplo de bom card!!!! isso sim é uma boa imagem”). `Os nervos abducente, facial e vestibulococlear (<u>VI, VII e VIII</u>) emergem, do medial para o lateral, do sulco {{c1::<b>bulbo-pontino</b>}}` → figura da face do tronco que mostra os três saindo do sulco.
+**Modelo 1792343756253** (§T5, “boa imagem!”). `O <b>nervo hipoglosso</b> emerge do bulbo entre a <u>pirâmide</u> e a {{c1::oliva}}` → figura com pirâmide, oliva e radículas, não o trajeto periférico.
+**Modelo 1792345641471** (§T5, “GOSTEI DESSE TIPO DE IMAGEM”). `A face <u>ventral</u> do <b>tálamo</b> é limitada pelo sulco {{c1::hipotalâmico}}` → figura que mostra só a relação cobrada.
+**Modelo 1793986733089** (§T1, “BOA IMAGEM”). `Reflex <b>vasoconstriction</b> after vessel injury makes blood flow {{c1::turbulent}}, which pushes platelets from the center onto the exposed <b>matrix</b>`.
+**Modelo 1793986751415** (§T5, “GOSTEI DO CARD E DO TAB”). `What is the effect of <b>estrogen</b> on <u>production</u> of <b>coagulation factors</b>? {{c1::Increased production}}`.
+**Modelo 1794500221909** (§T6, “IMAGEM ÓTIMA!!!!!!”). `Which <u>second messenger</u> is released upon binding of <b>secretin</b> to its receptor? {{c1::cAMP}}` → figura da célula ductal com cAMP abrindo o CFTR.
+**Modelo 1794322622946** (§T1, “ESTOU GOSTANDO DE COMO O NEGRITO TÁ FICANDO TEM QUE JÁ SAIR ASSIM DO PIPELINE”). `An <b>imperforate anus</b> can result when the {{c1::anal membrane}} <u>persists</u> or when the <b>urorectal septum</b> divides the cloaca abnormally.`
+**Modelo 1794688536712** (§T5, “bom card como um todo!!!!!!!!!!!! boa ideia, bom cloze, comentário, imagem... tudo”). `Entre as lâminas do <b>mesocolo transverso</b> correm as artérias e veias {{c1::cólicas médias}}`.
+**Modelo 1795111511021** (§T4, “NEGRITO BOM CARD”). Organizador por fluxo: `Blood converging on one <u>central vein</u>: {{c1::classic lobule}}`.
+**Modelo 1794421452608** (§T4, “boa ideia de card!!!!”). `<b>Polígono de Willis</b>: <b>Une</b> os dois sistemas carotídeos: comunicante {{c1::anterior}}` → a pista é a função de cada artéria.
+**Modelo 1794495625017** (§T4, “belo card!!!”). `Artéria <u>meníngea média</u>: {{c1::<b>epidural</b>}}` → pista curta sublinhada, espaço em negrito na lacuna.
+
+## H3. Anti novos
+**Anti 1794878263996** (experimento no lugar do princípio): ✗ `In 1908 a <b>bacteria-proof filtrate</b> of blood from leukaemic birds already transmitted the disease…` ✓ o princípio (um vírus pode transmitir leucemia).
+**Anti 1794844465977** (raiz visível no organizador): ✗ `Keeping the infection alive: immune {{c1::evasion}}` ✓ pista que não contém a raiz.
+**Anti 1792697136054** (Modelo alterado depois): ✗ versão com “;” ✓ restaurar o texto que Davi aprovou e só acrescentar negrito.
+**Anti 1792328931894** (legenda do Kenhub como card): ✗ `é um sulco profundo que divide incompletamente a medula` ✓ o porquê (no fundo as metades seguem unidas pela {{comissura branca}}).

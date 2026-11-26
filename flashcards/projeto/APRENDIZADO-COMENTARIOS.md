@@ -44,3 +44,10 @@ O relatório final no chat inclui os principais aprendizados, a contagem de apro
 - **Validação posterior:** nenhum X/gostei novo sobre correção aplicada encontrado nesta abertura; as 11 remarcações são reprovações da correção da manhã.
 - **Para o Revisor Mestre:** parecer F01 em dois lotes (39 + 4 achados; decisões no parecer), 57 casos em `revisor-mestre-feedback.json` (4 reservados, UC08 Anatomia 13), seção da rodada no APRENDIZADO-REVISOR. Sem medição cega nova.
 - **Pendências:** imagem legível da secretina agindo no ducto (1792659602979); 3 comandos de imagem do Choque sem figura real legível; 17 pendências laterais em `RODADA.json › varredura_pendentes` (figura repetida do Kenhub no Diencéfalo, duplicatas para Davi decidir, 4 linhas de IO sem fato visível/duas fontes).
+
+## 25–26/11/2026 — rodada `arquivos-trabalho/comentarios-2026-11-25` (F-20261125-CLAUDE-01)
+
+- **Escopo e evidência:** 366 pendências (68 chegaram no meio e entraram na mesma rodada); 299 fechadas, 67 pendentes (quase todas de imagem); 683 vizinhos corrigidos; varredura de 300 notas. Busca de pós-correção: nenhum X/gostei novo sobre correção do executor; os 13 elogios são de cards já existentes (viraram Modelos na Parte H).
+- **Aprendido:** pedido de deck inteiro (tamanho, tradução, metatexto, número do nervo) se resolve por script ou lote do deck, não card a card; Davi reverteu a regra de 20/11 (tradução em todo termo) para “só anatomia e nomenclatura”; IO do Kenhub precisa do qualificador visível (nova arquitetura); “vai e volta” = hide one guess one, “juntar tudo” = um card; Modelo elogiado alterado depois (1792697136054) volta ao texto aprovado.
+- **Custo:** 12 grupos que reliam 115 KB cada estouraram o limite duas vezes; o modo econômico (cartilha de 5 KB, 6 lotes, imagens num passo só, varredura em um agente) fechou a rodada. Preço: registro por item (similares, exemplo, modelo) mais raso, declarado como pendência do gate.
+- **Para o Revisor Mestre:** lacuna que sai pela raiz traduzida; autoral > 45 palavras em série; metatexto; lógica abstrata no 81 (seção 25/11 no APRENDIZADO-REVISOR). Sem medição cega nova.

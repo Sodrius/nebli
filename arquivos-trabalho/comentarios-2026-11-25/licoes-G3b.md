@@ -1,0 +1,8 @@
+# Lições para o Revisor Mestre, G3b (UC03 P4, Patologia 78)
+
+- Autoral aprovado pelo gate pode ter 80 palavras: 52 dos autorais do deck 78 passavam de 45 palavras (Text+Extra) e só Davi pegou ("CARDS DO DECK FICARAM MT GRANDES"); o teste que pegaria é contar palavras em texto puro de cada autoral, não a média do deck (tamanho; 1794878304032).
+- Frente que narra o experimento histórico ("In 1908 a filtrate ... already transmitted") ensina uma data e não o princípio; o teste é perguntar "o que isso provou?" e escrever essa resposta na frente, deixando o relato no verso em uma linha (escrita; 1794878263996).
+- Organizador com raiz visível ao lado da lacuna ("chronic" antes de inflammation, "immune" antes de evasion) passou pelo revisor porque a pista é de outra palavra; o teste é tampar a lacuna e ver se alguma palavra da linha é o radical da resposta (lacuna; 1794844465977).
+- Comando de comentário em cópia AnKing curta ("This is a mechanism of how...") só se cumpre acrescentando a linha NEBLI com o elo causal (HBx liga p53 e bloqueia reparo e apoptose); repetir que "é um mecanismo" não responde por quê (verso; 1794844465725).
+- Card de dado geográfico ou comparativo (95% na África contra 20% nos EUA) sem figura é imagem ausente, e a lâmina da própria aula (mapa do painel A mosquitos e B linfoma) já tinha a figura; o teste é abrir as lâminas do bloco antes de declarar sem figura (imagem; 1794844468494).
+- Pendência real: não achei figura de NF-κB no hepatócito nas lâminas, no AnKing da corrida nem nos livros (não copiados); o executor não deve reaproveitar a curva da hepatite B, que é de outro card (imagem; 1794844466828).

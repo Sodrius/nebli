@@ -11,6 +11,16 @@ Entregar os pedidos corrigidos e conferidos no Anki e o aprendizado persistido, 
 
 Projeto: `/Users/davisousa/NEBLI`. Ler CLAUDE.md (ou AGENTS.md), ESTADO-ATUAL (Retomar aqui / Quem está com o quê: não regravar nids de outra rodada ativa) e as FEEDBACKS novas. Davi está no Anki: nunca tocar a nota em tela nem irmãos; escrita só por `nebli.decks.escrita()`.
 
+## Modo econômico (Davi, 25/11: “gastou uma quantidade excessiva de tokens, ajusta tudo até o fim, cria a skill e não torra tantos tokens”)
+
+O principal lê uma vez a leitura obrigatória; os executores **não** releem os 115 KB. Ordem que gasta pouco:
+1. `abrir`; dividir os itens em **4–6 lotes** de 40–60 notas por área (não 12 grupos). Cada lote recebe só `CARTILHA.md` (regras condensadas, ~5 KB; modelo em `arquivos-trabalho/comentarios-2026-11-25/CARTILHA.md`), o formato do BRIEF e um `lote-<L>.txt` com os campos da nota. Agentes em Sonnet, sem varredura de deck inteiro, sem dump de deck, figura aberta só quando é proposta (≤ 2 por card).
+2. Conferência mecânica antes de aceitar a entrega: `conferir_rf.py <L>` (pista literal, alternativa, função de cada negrito) e `aplicar.py --seco`.
+3. Pedido de deck inteiro (tamanho, tradução, metatexto, número do nervo) vira **script** sobre o vivo (como `traducao_fora.py`), não agente.
+4. Varredura lateral em um agente só, contra os critérios em lista curta, lendo frente/verso em texto puro (sem figuras), 300 notas.
+5. Comentários que chegam no meio entram na mesma rodada (reabrir em pasta temporária, juntar novos e reabertos ao RODADA.json), nunca rodada nova.
+6. Aplicar numa janela; sync; `verificar`; relatório curto.
+
 ## Passos (gate: `python3 -m nebli.rodada_comentarios abrir|verificar <pasta>`)
 
 0. **Ler antes de corrigir, nesta conversa, sem atalho** (F-20261112-CLAUDE-03, F-20261112-CODEX-01 "nos comentários, se atém bem aos exemplares"). `python3 -m nebli.leitura lista`; ler **inteiro** o `flashcards/projeto/MODELOS-AUTORAL.md` (Partes 0, A conteúdo, B indução, C formatação e D com os Modelos/Anti por tipo §T1–§T7) e o GUIA-1. Depois `python3 -m nebli.leitura registrar <pasta>` e escrever em `<pasta>/exemplares-lidos.json › leitura_aprendizados` ≥ 2 aprendizados próprios por arquivo (copiado de outra conversa reprova). Leitura de outra conversa não vale.
@@ -22,6 +32,12 @@ Projeto: `/Users/davisousa/NEBLI`. Ler CLAUDE.md (ou AGENTS.md), ESTADO-ATUAL (R
 6. **Corrigir tudo** fora do Anki. Cada card reescrito é **filho de um Modelo elogiado do seu tipo**: no RODADA.json `"reescrito": true` + `"modelo": {"tipo": "Tn", "nid": "<Modelo da §Tn>"}`; com a estrutura herdada (onde fica o contexto, a lacuna, o que o verso acrescenta, onde vai o negrito) e tapando a lacuna para conferir que não se acerta pelo contexto, oposição, sigla ou irmão. Edição só de imagem/tag: `"reescrito": false`. Mudança de conteúdo em nota AnKing vai para `RELATORIO-ANKING-CORRECOES.md/.json` (fonte, antes/depois, motivo; v18). Organizador pedido em comentário cria nota adicional (`qualidade_comentarios.organizador_adicional`) e preserva o anterior e os avulsos pedidos. Figura: conferir alvo e tamanho no CSS real a 390 px. Sem iniciais automáticas; preferir AnKing/Kenhub achados.
    - **Feedback de conteúdo.** Use a nota como entrada para delimitar o assunto. Liste cada etapa, distinção ou linha de tabela e mapeie a recuperação nas frentes vivas, inclusive associadas. Para as lacunas, procure AnKing primeiro e complemente com autorais quando precisar. Acrescente organizador se a sequência ou a comparação também precisar ser recuperada. Registre os nids das frentes que passaram a cobrar as relações pedidas.
 7. **Aplicar de volta**: backup, conteúdo vivo comparado antes da escrita, uma escrita curta por `escrita()`; preservar IDs, revisões, comentários, marcas e suspensões. Confira o card aplicado e os irmãos. Para escrita, tape a lacuna e confronte uma alternativa plausível. Para conteúdo, confira as frentes e a recuperação pedida. Para imagem, confirme no render o alvo e a legibilidade a 390 px. Guarde a evidência antes de encerrar cada marcação. `CORRIGIDO, DD, MM, YY.` só após correção real; `VISTO, DD, MM, YY.` no elogio aprendido; tag de comando retirada só depois de cumprida; bandeira devolvida só com histórico confiável. **Tab** dos cards reescritos: `python3 -m nebli.explicacoes gerar 'nid:…' --pendentes` e `"tab": "atual"` (o gate confere no vivo) ou `"tab": "pendente: motivo"`. Sincronizar com Davi ocioso, `"sync": true`, e `verificar <pasta>` 100%.
+
+## Shift — negrito e sublinhado
+
+- Um toque de Shift durante a revisão grava `NEBLI::comando::destaques::<cid>::<did>`. O ID do deck é o de origem quando o card está num filtrado. Na abertura, `RODADA.json › itens[].destaques` identifica cada card marcado, e `decks_destaques` lista todos os cards do deck, inclusive suspensos. A revisão é integral, inclusive para notas já prontas na varredura lateral.
+- Abra cards reais marcados com X/gostei e registre os IDs em `decks_destaques[did].exemplares`. Julgue os destaques na frente com a lacuna tapada, no verso e nos irmãos da nota. Use o negrito para situar o assunto ou mostrar a relação central e sublinhe o atributo que ajuda a recuperar a resposta. Em uma correção de formatação, preserve o conteúdo, as lacunas, as mídias e os destaques bons.
+- Em `decks_destaques[did].avaliados[cid]`, registre `{"veredito": "bom" | "corrigido", "evidencia": "destaque observado e a função que cumpre"}` para cada card. Corrija o marcado e os outros defeitos confirmados. No item que iniciou a revisão, explique a mudança em `comandos_evidencias.destaques.motivo`. Retire somente a tag Shift correspondente após conferir o card e o deck inteiro no vivo. Registre a pendência concreta se houver card em tela, revisão incompleta ou deck indisponível.
 
 ## Varredura lateral: cards próximos com o mesmo erro (Davi, 20/11, sempre)
 

@@ -516,3 +516,8 @@ Estado aprovado: O cerebelo recebe a propriocepção {{c3::ipsilateral}} da {{c1
 
 - 1794420124582 [comentario] “melhorei, aprende” — Elogio de Davi a uma edição dele: o organizador tinha critérios descritivos em cada linha, que ele cortou deixando só a sequência de nomes
 - 1795088287276 [comentario] “melhorei” — Elogio de Davi à própria edição: tirou a frase da regra e escondeu os dois nomes no mesmo índice com benign/malignant sublinhados
+
+
+## Rodada 25/11 — elogios de Davi (visto; modelos na Parte H do MODELOS-AUTORAL)
+
+- 1480391549216, 1792332212625, 1792343756253, 1792345641471, 1793986733089, 1793986751415, 1794322622946, 1794421452247, 1794421452608, 1794491895718, 1794491902517, 1794495625017, 1794500221909, 1795185236707, 1792166987790, 1792588687093, 1794245992290, 1794688536712, 1795111511021

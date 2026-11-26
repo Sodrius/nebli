@@ -13,10 +13,12 @@ Instalar/atualizar: python -m nebli.explicacoes instalar (reiniciar o Anki depoi
 import hashlib
 import html
 import json
+import re
 import sqlite3
 import time
 import traceback
 from pathlib import Path
+from urllib.parse import quote, urlsplit
 
 from aqt import gui_hooks, mw
 from aqt.qt import QApplication, QEvent, QObject, Qt, QTimer
@@ -25,6 +27,7 @@ USER = Path(__file__).resolve().parent / "user_files"
 STORE = USER / "explicacoes.sqlite"
 LABELS = ("Básico:", "Explicação:", "Na aula:", "Não confundir:",
           "Base:", "Por quê:", "Mais a fundo:", "Liga com:")
+BOLD = re.compile(r"\*\*([^*\r\n]+)\*\*")
 # Balão flutuante na parte de baixo da tela, por cima do card, fonte grande.
 POPUP_JS = """(function(body){
   var old = document.getElementById('nebli-tab'); if (old) old.remove();
@@ -37,6 +40,9 @@ POPUP_JS = """(function(body){
     + (night ? 'background:#26282c;color:#e8e8e8;border:1px solid #3a3d42;'
              : 'background:#fffdf7;color:#1f2328;border:1px solid #e3dccb;');
   d.setAttribute('role', 'note'); d.setAttribute('aria-label', 'Explicação do card');
+  d.querySelectorAll('.nebli-tab-figura img').forEach(function(img){
+    img.addEventListener('error', function(){ img.parentElement.hidden = true; });
+  });
   document.body.appendChild(d);
 })(__BODY__);"""
 _popup = {"open": False, "card": None, "nota": None, "deck": None,
@@ -67,31 +73,141 @@ def _card_hash(card):
 
 def _lookup(card):
     if not STORE.exists():
-        return None
-    db = sqlite3.connect(f"file:{STORE}?mode=ro", uri=True)
+        return None, (), ()
+    db = sqlite3.connect(STORE.as_uri() + "?mode=ro", uri=True)
     try:
-        return db.execute("select status, texto, motivo, hash from explicacoes where card_id=?",
-                          (card.id,)).fetchone()
+        row = db.execute("select status, texto, motivo, hash from explicacoes where card_id=?",
+                         (card.id,)).fetchone()
+        imagens = ()
+        fontes = ()
+        if row and row[0] == "ok" and db.execute(
+            "select 1 from sqlite_master where type='table' and name='explicacao_imagens'"
+        ).fetchone():
+            imagens = db.execute(
+                "select arquivo, alternativo, legenda from explicacao_imagens "
+                "where card_id=? and hash=? order by rowid", (card.id, row[3]),
+            ).fetchall()
+        if row and row[0] == "ok" and db.execute(
+            "select 1 from sqlite_master where type='table' and name='explicacao_fontes'"
+        ).fetchone():
+            texto_hash = hashlib.sha256((row[1] or "").encode("utf-8")).hexdigest()
+            fontes = db.execute(
+                "select titulo, url from explicacao_fontes "
+                "where card_id=? and texto_hash=? order by ordem", (card.id, texto_hash),
+            ).fetchall()
+        return row, imagens, fontes
     finally:
         db.close()
 
 
-def _render(row, card):
+def _render_fontes(fontes):
+    links = []
+    for titulo, url in fontes:
+        try:
+            parsed = urlsplit(url)
+        except ValueError:
+            continue
+        if (parsed.scheme not in ("http", "https") or not parsed.hostname
+                or parsed.username is not None or any(ch.isspace() for ch in url)):
+            continue
+        links.append(f'<a href="{html.escape(url)}" target="_blank" rel="noopener noreferrer">'
+                     f'{html.escape(titulo)}</a>')
+    if not links:
+        return ""
+    return ('<div class="nebli-tab-fontes" style="margin-top:14px;font-size:.58em;line-height:1.35" '
+            'aria-label="Referências">Referências · ' + " · ".join(links) + "</div>")
+
+
+# Davi, 25/11 (1795185242805, 1794491902517): “nova regra para todo tab e para todos os que já tiveram até agora:
+# colocar no fim do comentário, em letras pequenas, o significado e breve explicação de cada sigla”. O glossário
+# (config/siglas-tab.json, copiado para cá pelo instalador) vale para todo Tab, novo ou antigo, sem regenerar texto.
+SIGLAS_FILE = Path(__file__).resolve().parent / "siglas-tab.json"
+_siglas_cache = {"mtime": None, "dados": {}}
+_TOKEN = re.compile(r"[\w-]+")
+_TAG = re.compile(r"<[^>]+>")
+
+
+def _glossario():
+    try:
+        mtime = SIGLAS_FILE.stat().st_mtime
+    except OSError:
+        return {}
+    if _siglas_cache["mtime"] != mtime:
+        try:
+            _siglas_cache["dados"] = json.loads(SIGLAS_FILE.read_text(encoding="utf-8")).get("siglas", {})
+        except Exception:
+            _siglas_cache["dados"] = {}
+        _siglas_cache["mtime"] = mtime
+    return _siglas_cache["dados"]
+
+
+def _sentido(entradas, baixo):
+    """Entrada com mais palavras de contexto no texto; senão a que vale sempre; ambígua sem contexto fica fora."""
+    pontos = [sum(chave.lower() in baixo for chave in entrada.get("contexto") or ()) for entrada in entradas]
+    if pontos and max(pontos) > 0:
+        return entradas[pontos.index(max(pontos))]
+    for entrada in entradas:
+        if not entrada.get("contexto"):
+            return entrada
+    return None
+
+
+def _render_siglas(texto, campos=()):
+    glossario = _glossario()
+    if not glossario:
+        return ""
+    plano = (texto or "") + "\n" + _TAG.sub(" ", " ".join(campos))
+    baixo = plano.lower()
+    itens, vistos = [], set()
+    for token in _TOKEN.findall(plano):
+        token = token.strip("-")
+        if token in vistos or token not in glossario:
+            continue
+        vistos.add(token)
+        entrada = _sentido(glossario[token], baixo)
+        if entrada:
+            explicacao = f", {html.escape(entrada['explicacao'])}" if entrada.get("explicacao") else ""
+            itens.append(f"<b>{html.escape(token)}</b>: {html.escape(entrada['significado'])}{explicacao}")
+    if not itens:
+        return ""
+    return ('<div class="nebli-tab-siglas" style="margin-top:14px;font-size:.62em;line-height:1.4" '
+            'aria-label="Siglas">Siglas · ' + " · ".join(itens) + "</div>")
+
+
+def _render(row, card, imagens=(), fontes=()):
     if not row:
         return "<i>Ainda sem explicação para este card.</i>", False
     status, text, reason, digest = row
     if status != "ok":
         return f"<i>Card marcado para revisão:</i> {html.escape(reason or '')}", True
+    vigente = digest == _card_hash(card)
     lines = []
     for line in html.escape(text or "", quote=False).splitlines():
         for label in LABELS:
             if line.startswith(label):
                 line = f"<b>{label}</b>{line[len(label):]}"
-        lines.append(line)
+        lines.append(BOLD.sub(r"<strong>\1</strong>", line))
     body = "<br>".join(lines)
-    if digest != _card_hash(card):
+    if imagens and vigente:
+        abertura, _, restante = body.partition("<br><br>")
+        figuras = []
+        for arquivo, alternativo, legenda in imagens:
+            src = "/" + quote(arquivo, safe="")
+            caption = f"<figcaption>{html.escape(legenda)}</figcaption>" if legenda else ""
+            figuras.append(
+                '<figure class="nebli-tab-figura" style="margin:12px auto;text-align:center;font-size:.8em">'
+                f'<img src="{src}" alt="{html.escape(alternativo)}" '
+                'style="display:block;margin:0 auto;max-width:100%;max-height:55vh;width:auto;height:auto">'
+                f'{caption}</figure>'
+            )
+        body = abertura + "".join(figuras) + restante
+    if not vigente:
         body += "<div style='margin-top:6px;font-size:12px;opacity:.6'>O card mudou depois desta explicação.</div>"
-    return body, True
+    try:
+        campos = card.note().fields
+    except Exception:
+        campos = ()
+    return body + _render_siglas(text, campos) + _render_fontes(fontes), True
 
 
 def _close_popup(*_args):
@@ -176,8 +292,8 @@ def _toggle():
             _close_popup()
             return
         card = reviewer.card
-        row = _lookup(card)
-        body, found = _render(row, card)
+        row, imagens, fontes = _lookup(card)
+        body, found = _render(row, card, imagens, fontes)
         reviewer.web.eval(POPUP_JS.replace("__BODY__", json.dumps(body)))
         _popup["open"] = True
         _popup["card"] = card.id

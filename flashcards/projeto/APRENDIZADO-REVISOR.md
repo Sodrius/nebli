@@ -306,3 +306,16 @@ Passadas 1 e 2 do deck UC02 Biologia Celular 02 (Diferenciação celular); a pr�
 - Alarme falso evitado e raso: o gabarito oficioso da lista chama a célula-tronco do intestino de pluripotente (Q6) e o Junqueira p.254 chama a hematopoética de pluripotente, contra a lâmina 15, a prova P1 2022 Q1a e o Alberts p.1220 ('multipotent'); não copiei e deixei o aviso no verso proposto de tronco-org, e adiei a decisão sobre a Q6 para Davi. Quando fonte oficiosa e prova divergem, vale a prova e a lâmina. (verso; bc02-tronco-org)
 
 Promoção: nenhum padrão novo completou três decks. Os três já consolidados (livro citado fora do inventário, descarte por título, lacuna que sai da própria frase) ganharam mais uma ocorrência aqui; 'rótulo de pista inventado' (1), 'reescrita que repete associada' (1) e 'laço de correções do spec' (2, com Histologia 09) ficam em observação.
+
+## 25/11 — comentarios-2026-11-25
+
+Rodada de 366 pendências (298 + 68 marcadas durante a rodada), em modo econômico. Parecer F01: 19 graves (16 aceitos, 2 adiados por tirarem índice estudado, 1 rejeitado porque Davi pediu hide all guess all) e 15 leves adiados. Aplicado: 299 itens, 683 vizinhos, 11 notas novas.
+
+- Escape recorrente: a lacuna sai pela raiz ou pela tradução do radical visível na frente (activator → activation domain, between the cells → paracellular, platelets → PDGF, campo temporal → bitemporal, áreas da perna → inferiores); teste obrigatório é tapar a lacuna e procurar o radical em qualquer palavra da frente, inclusive em outra língua (lacuna; raiz-traduzida)
+- Escape em série: decks 77 e 78 tinham 97 de 123 autorais acima de 45 palavras (máximo 80), aprovados na montagem; o revisor do deck precisa contar frente + verso de cada autoral e reprovar como grave, não só a média do deck (tamanho; pt77-pt78)
+- Metatexto e relato: “In the lecture's view”, “the exam asks”, “In the mouse-skin experiment…” passaram em 42 notas fora do deck 77; o revisor deve buscar lecture/professor/slide/exam e experimento narrado e exigir o princípio que o experimento provou (metatexto; pt77-1795119230459)
+- Deck 81 aprovado com lógica abstrata (“state of the”, “molecular landscape”, “chemical orthodoxy”); Davi: “fica me dando lógica abstrata inventada por IA”; o revisor deve exigir na frente nomes reais da fonte (molécula, célula, sinal) e reprovar frase sem nenhum termo concreto (profundidade; im81-1795223741879)
+- Anatomia UC07: nervo craniano sem o número romano e IO do Kenhub com nome mínimo sem o qualificador que desambigua (plexo corioide de qual ventrículo, funículo anterior de onde) são defeito; conferir também que a ponta da seta cai dentro da área verde e não na fissura vizinha (io; uc07-1792697327353)
+- Acerto a preservar: os elogios de 25/11 (hipoglosso entre pirâmide e oliva, tálamo e sulco hipotalâmico, mesocolo transverso) são cards curtos com figura que mostra só a relação cobrada; o revisor não deve pedir mais texto nesses (imagem; uc07-1792343756253)
+
+**Padrão consolidado (visto em 75, 77, 78 e 81):** autoral acima de 45 palavras é o defeito mais frequente dos decks UC03 P4; contar card a card antes de aprovar.

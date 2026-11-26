@@ -4,7 +4,8 @@ from nebli.nomes_anatomicos import nome_minimo, problemas
 class NomesAnatomicosTests(unittest.TestCase):
     def test_nome_minimo_sem_perder_direcao(self):
         self.assertEqual(nome_minimo('Funículo posterior da medula espinal'), 'Funículo posterior')
-        self.assertEqual(nome_minimo('Sulco anterolateral da medula espinal'), 'Sulco anterolateral')
+        self.assertEqual(nome_minimo('Núcleo gracilis da medula espinal'), 'Núcleo gracilis da medula espinal')
+        self.assertEqual(nome_minimo('Sulco anterolateral da medula espinal'), 'Sulco anterolateral da medula espinal')  # registrado em io_contexto.json (G12)
         self.assertEqual(nome_minimo('Funículo anterior'), 'Funículo anterior')
 
     def test_qualificador_necessario_nao_e_removido(self):
