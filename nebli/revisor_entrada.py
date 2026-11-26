@@ -37,9 +37,11 @@ def lint(frente: str, verso: str = "") -> list[str]:
                 out.append(f'raiz da resposta aparece na frente: "{w}"'); break
     neg = re.findall(r"<(?:b|strong)\b[^>]*>(.*?)</(?:b|strong)>", fora_html, re.S)
     pal_neg = sum(len(txt(x).split()) for x in neg)
-    if not neg: out.append("sem negrito de contexto fora da lacuna")
+    # 26/11: padrão aprovado por Davi na rodada de 25/11 — resposta em negrito dentro da lacuna, assunto/pista sublinhado fora,
+    # negrito fora só no qualificador que discrimina (lint_cards.check_v21_destaques)
+    if not neg and not re.search(r"<u\b", fora_html): out.append("nenhum destaque fora da lacuna (sublinhar a pista/assunto)")
     elif pal_neg > 0.4 * max(1, len(fora.split())): out.append(f"negrito em {pal_neg} de {len(fora.split())} palavras da frente")
-    if re.search(r"\{\{c\d+::[^}]*<(b|strong)\b", frente): out.append("negrito dentro da lacuna")
+    if any(not re.search(r"<(b|strong)\b", c[1]) for c in cz): out.append("resposta da lacuna sem negrito")
     pv = len(txt(verso).split())
     if pv > 45: out.append(f"verso com {pv} palavras")
     if pv == 0: out.append("verso vazio")

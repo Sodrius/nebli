@@ -5,13 +5,15 @@ Durante a revisão:
     1 2 3 4     bandeira (guia do Davi sobre o card): vermelha = tem problema, conserta e volta a
                 bandeira de antes / verde = levar para a vida / azul = importante, ver se leva /
                 rosa = detalhe, pode esquecer
-    q w e r     COMANDO (tag na nota, para cumprir na revisão; não mexe na bandeira; tecla de novo
-                desfaz): imagem ruim ou faltando / comentário ruim / escrita ruim / dois ou mais problemas
-    Shift       toque sozinho: marca negrito e sublinhado ruins no card e pede revisão do deck de origem
+    q w e       COMANDO (tag na nota, para cumprir na revisão; não mexe na bandeira; tecla de novo
+                desfaz): imagem inadequada / comentário ruim / escrita ruim (no IO: o cloze pega o pedaço errado do nome)
+    r           formatação ruim (negrito, sublinhado, cloze, IO): marca o card e pede revisão do deck de origem
+                (Davi, 26/11: “ao invés do shift para marcar negrito ruim, podemos usar o r”; “dois ou mais problemas” saiu: usar c)
     Caps Lock suspende o card atual; Caps Lock + 9 suspende HY (um só toque, mesmo no verde); Caps Lock sozinho no verde pede dois toques
     '           enterra o card atual (volta amanhã); F-20261003-CLAUDE-19: “coloca o enterrar pro botão de '”
     c           comentário (Enter salva, Shift+Enter quebra a linha): abre o campo NEBLI_Comentario da nota para escrever
-    v           voltar: desfaz a última ação e volta ao card anterior (Cmd/Ctrl+Z também)
+    v           voltar, cumulativo como Ctrl+Z: desfaz a última ação SUA (resposta, suspensão, enterro, bandeira,
+                comando) e mostra o card dela de novo; comentário nunca é apagado: o V reabre o comentário
     Ctrl + / -  aumenta / reduz o zoom em todas as janelas (persistente entre sessões)
 
 A explicação com Tab é outro add-on (nebli_explicacoes), para quem quiser só ela.
@@ -41,11 +43,14 @@ ANSWER = {"a": 1, "s": 2, "d": 3, "f": 4}
 # Bandeira e comando são coisas diferentes: bandeira orienta o Davi sobre o card; comando é uma
 # ordem para cumprir quando ele pedir a revisão dos cards (como o x de "gostei").
 COMMANDS = {  # tecla -> (tag na nota, ícone, significado)
-    "q": ("NEBLI::comando::imagem", "", "faltou imagem ou imagem ruim (não é bandeira vermelha)"),
+    # Davi, 26/11: “Imagem inadequada (ausente, poderia ter duas, a imagem é inadequada ao card, qualidade ruim da imagem…).
+    # Daí o Claude lê com base no contexto e faz o ajuste que julgar necessário”.
+    "q": ("NEBLI::comando::imagem", "", "Imagem inadequada (ausente, poderia ter duas, inadequada ao card, "
+          "qualidade ruim…). O Claude lê o contexto e ajusta"),
     "w": ("NEBLI::comando::comentario", "", "comentário ruim"),
-    "e": ("NEBLI::comando::escrita", "", "escrita ruim"),
-    "r": ("NEBLI::comando::multiplos", "", "dois ou mais problemas / não sei dizer"),
+    "e": ("NEBLI::comando::escrita", "", "escrita ruim (no IO: o cloze pega o pedaço errado do nome)"),
 }
+FORMAT_KEY = "r"  # Davi, 26/11: r = formatação ruim (era Shift sozinho); vale para IO também
 NUMBER_FLAGS = {"1": 1, "2": 3, "3": 4, "4": 5}  # cores: vermelha, verde, azul, rosa
 FLAG_MEANINGS = {
     1: ("vermelha", "tem um problema: consertar e voltar a bandeira de antes"),
@@ -58,7 +63,7 @@ UNDO_KEY = "v"
 REDO_KEY = "z"  # F-20261013-CLAUDE-03: z refaz o que o v desfez (como Ctrl+Y)
 BURY_KEY = "'"  # F-20261003-CLAUDE-19 (era Shift sozinho)
 DESTAQUES_TAG = "NEBLI::comando::destaques"
-TAKEN = set("1234") | set(ANSWER) | set(COMMANDS) | {COMMENT_KEY, UNDO_KEY, REDO_KEY, BURY_KEY}
+TAKEN = set("1234") | set(ANSWER) | set(COMMANDS) | {COMMENT_KEY, UNDO_KEY, REDO_KEY, BURY_KEY, FORMAT_KEY}
 FIELD = "NEBLI_Comentario"
 PENDING = "NEBLI_comentario::pendente"
 USER = Path(__file__).resolve().parent / "user_files"
@@ -165,6 +170,7 @@ def _flag(flag, reason=""):
                                          "reason": reason, "at": time.strftime("%Y-%m-%d %H:%M:%S")},
                                         ensure_ascii=False) + "\n")
         reviewer.set_flag_on_current_card(flag)
+        _push("native", reviewer.card.id)
         QTimer.singleShot(50, _show_flag_status)
 
 
@@ -198,6 +204,7 @@ def _command(key):
         return
     tag, _icon, meaning = COMMANDS[key]
     _toggle_command(reviewer.card.note(), tag, meaning)
+    _push("native", reviewer.card.id)
 
 
 @_guarded
@@ -210,7 +217,15 @@ def _command_destaques(card_id):
     # Davi, 25/11 (1794499370409): “quero que o shift apareça a mensagem com a bandeira amarela lá embaixo como
     # comando também falando a sinalização do negrito”: o mesmo aviso dos comandos q/w/e/r, dizendo o que foi marcado.
     _toggle_command(card.note(), f"{prefix}{card.odid or card.did}",
-                    "negrito e sublinhado ruins (Shift): corrigir este card e conferir o deck inteiro", prefix)
+                    "formatação ruim (r): corrigir este card e conferir o deck inteiro", prefix)
+    _push("native", card.id)
+
+
+@_guarded
+def _format_bad():
+    reviewer = _reviewer()
+    if reviewer:
+        _command_destaques(reviewer.card.id)
 
 
 def _toggle_command(note, tag, meaning, prefix=None):
@@ -251,11 +266,13 @@ def _suspend(allow_hy=False, expected_card_id=None):
         now = time.monotonic()
         if _green_armed["cid"] == card.id and now - _green_armed["at"] <= DOUBLE:
             _green_armed["cid"] = None
+            _push("native", card.id)
             reviewer.suspend_current_card()
         else:
             _green_armed.update(cid=card.id, at=now)
             tooltip("Card verde: repita o mesmo atalho para suspender.")
         return
+    _push("native", card.id)
     reviewer.suspend_current_card()
 
 
@@ -263,13 +280,141 @@ def _suspend(allow_hy=False, expected_card_id=None):
 def _bury():
     reviewer = _reviewer()
     if reviewer:
+        _push("native", reviewer.card.id)
         reviewer.bury_current_card()
+
+
+# ── V: desfazer cumulativo das ações de Davi (26/11) ──────────────────────────────────────────────────────────
+# Davi, 26/11: “O V tem que desfazer minha última ação e me voltar para onde estava: se suspendi um card, volta ele e me
+# volta para a tela com ele, se estava escrevendo uma nota, me volta para isso”; “tem que ser cumulativo também, igual
+# ctrl z no word”; “quando suspendo uma nota e clico v ela não tem voltado, tem somente mudado o nome do deck”;
+# “quando respondo e clico V, quero voltar pro card que respondi”; “V nunca pode apagar uma nota que escrevi”.
+# Causa medida numa cópia da coleção: o complemento de decks renomeava o deck (contagem no nome) depois de cada
+# resposta/suspensão, e “Rename Deck”/“Update Deck” viravam o topo do desfazer nativo. Agora: (1) o complemento não
+# mexe em deck durante a revisão (nebli/anki_addon.tick); (2) o V descarta antes esse ruído, se houver; (3) cada ação
+# de Davi entra numa pilha própria, que diz qual card mostrar depois e protege o comentário.
+NOISE = {"Rename Deck", "Update Deck", "Update Deck Config", "Update Config", "Renomear baralho",
+         "Atualizar baralho", "Atualizar opções"}
+UNDO_MAX = 200
+_stack = []  # [{"kind": "native"|"comment", "cid", "nid", "text", "reopened"}]
+
+
+def _push(kind, cid, **extra):
+    _stack.append({"kind": kind, "cid": cid, **extra})
+    del _stack[:-UNDO_MAX]
+
+
+def _on_answer(_reviewer_obj, card, _ease):
+    _push("native", card.id)
+
+
+def _undo_label():
+    try:
+        return mw.col.undo_status().undo or ""
+    except Exception:
+        return ""
+
+
+def _peel_noise():
+    """Desfaz o ruído do complemento (renomear/atualizar deck) que esteja por cima da ação de Davi; ele é refeito
+    sozinho fora da revisão. Só nomes da lista NOISE: nunca desfaz algo que Davi fez."""
+    peeled = 0
+    while _undo_label() in NOISE and peeled < 50:
+        mw.col.undo()
+        peeled += 1
+    return peeled
+
+
+def _show_card(cid):
+    """Põe o card `cid` na tela da revisão (a resposta funciona: o agendador aceita card fora do topo da fila)."""
+    reviewer = _reviewer() or getattr(mw, "reviewer", None)
+    if mw.state != "review" or not reviewer or (reviewer.card and reviewer.card.id == cid):
+        return reviewer is not None and reviewer.card is not None and reviewer.card.id == cid
+    from anki.cards import Card
+    from aqt.reviewer import V3CardInfo
+    out = mw.col.sched.get_queued_cards(fetch_limit=1000)
+    cards = list(out.cards)
+    idx = next((i for i, c in enumerate(cards) if c.card.id == cid), None)
+    if idx is None:
+        return False
+    cards.insert(0, cards.pop(idx))
+    del out.cards[:]
+    out.cards.extend(cards)
+    reviewer._v3 = V3CardInfo.from_queue(out)
+    reviewer.card = Card(mw.col, backend_card=reviewer._v3.top_card().card)
+    reviewer.card.start_timer()
+    reviewer._showQuestion()
+    return True
+
+
+def _after_native_undo(cid):
+    def check():
+        try:
+            if cid is not None and not _show_card(cid):
+                card = mw.col.get_card(cid)
+                if card.queue >= 0:
+                    tooltip("Desfeito; o card voltou para a fila (não está entre os próximos).")
+        except Exception:
+            _log(traceback.format_exc())
+    QTimer.singleShot(250, check)
+
+
+def _native_undo(cid=None):
+    _peel_noise()
+    if not _undo_label():
+        tooltip("Nada para desfazer.")
+        return
+    try:
+        from aqt.operations.collection import undo as undo_op
+        undo_op(parent=mw)
+    except ImportError:
+        (getattr(mw, "undo", None) or mw.onUndo)()
+    _after_native_undo(cid)
+
+
+def _reapply_comment(entry):
+    note = mw.col.get_note(entry["nid"])
+    if FIELD in note.keys() and note[FIELD] != entry["text"]:
+        note[FIELD] = entry["text"]
+        if entry["text"]:
+            note.add_tag(PENDING)
+        mw.col.update_note(note)
 
 
 @_guarded
 def _undo():
-    if _reviewer():
-        (getattr(mw, "undo", None) or mw.onUndo)()
+    if not _reviewer():
+        return
+    if not _stack:
+        _native_undo()
+        return
+    entry = _stack.pop()
+    if entry["kind"] == "native":
+        _native_undo(entry["cid"])
+        return
+    # comentário: o 1º V volta para ele (reabre a caixa com o texto); o V seguinte passa por cima sem apagá-lo
+    if not entry.get("reopened"):
+        entry["reopened"] = True
+        _stack.append(entry)
+        _show_card(entry["cid"])
+        QTimer.singleShot(300, lambda: _comment(reopen=True))
+        return
+    older = _stack.pop() if _stack else None
+    if older is None:
+        _stack.append(entry)
+        tooltip("Nada antes do comentário para desfazer.")
+        return
+    _peel_noise()
+    mw.col.undo()          # o comentário (volta logo abaixo, intacto)
+    _peel_noise()
+    if _undo_label():
+        mw.col.undo()      # a ação de antes do comentário
+    _reapply_comment(entry)
+    _stack.append(entry)
+    mw.reviewer._refresh_needed = None
+    mw.reviewer.nextCard()
+    _after_native_undo(older.get("cid"))
+    tooltip("Desfeito (o comentário foi mantido).")
 
 
 @_guarded
@@ -309,7 +454,7 @@ class _CommentBox(QPlainTextEdit):
 
 
 @_guarded
-def _comment():
+def _comment(reopen=False):
     reviewer = _reviewer()
     if not reviewer:
         return
@@ -336,6 +481,10 @@ def _comment():
         return
     text = box.toPlainText().strip()
     note[FIELD] = html.escape(text, quote=False).replace("\n", "<br>")
+    if not reopen or not _stack or _stack[-1].get("nid") != note.id:
+        _push("comment", reviewer.card.id, nid=note.id, text=note[FIELD])
+    else:
+        _stack[-1].update(text=note[FIELD])  # continua “reaberto”: o próximo V passa por cima
     if text:
         note.add_tag(PENDING)
     else:
@@ -361,6 +510,7 @@ def _on_shortcuts(state, shortcuts):
     shortcuts.append((UNDO_KEY, _undo))
     shortcuts.append((REDO_KEY, _redo))
     shortcuts.append((BURY_KEY, _bury))
+    shortcuts.append((FORMAT_KEY, _format_bad))
 
 
 _parked = {}  # atalhos de menu/globais tirados durante a revisão -> atalho original
@@ -400,7 +550,7 @@ def _on_state(new_state, _old_state):
 
 
 class _SoloKeys(QObject):
-    """Shift sozinho marca destaques. Caps Lock + 9 libera a suspensão de HY.
+    """Caps Lock + 9 libera a suspensão de HY. (Shift sozinho marcava destaques até 26/11; agora é o r.)
 
     No Mac, Caps Lock é uma tecla de alternância, não um modificador reconhecido pelo Qt.
     No HY, um toque em Caps Lock arma o 9 seguinte por um curto intervalo.
@@ -436,8 +586,7 @@ class _SoloKeys(QObject):
             else:
                 card_id, self.shift_card_id = self.shift_card_id, None
                 reviewer = self._active()
-                if card_id is not None and reviewer and reviewer.card.id == card_id:
-                    QTimer.singleShot(0, lambda cid=card_id: _command_destaques(cid))
+                # 26/11: Shift sozinho não marca mais nada (a marcação de formatação foi para o r).
             return False
         if kind == QEvent.Type.KeyPress:
             self.shift_card_id = None
@@ -510,5 +659,6 @@ gui_hooks.state_shortcuts_will_change.append(_on_shortcuts)
 gui_hooks.state_did_change.append(_on_state)
 gui_hooks.reviewer_did_show_question.append(_show_flag_status)
 gui_hooks.reviewer_did_show_answer.append(_show_flag_status)
+gui_hooks.reviewer_did_answer_card.append(_on_answer)
 QTimer.singleShot(0, _apply_zoom)
 _log("carregado")

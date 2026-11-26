@@ -28,6 +28,7 @@ class ExplicacoesTests(unittest.TestCase):
                 "C3b pode se ligar covalentemente à superfície microbiana graças ao tioéster que a clivagem de C3 expõe.")
 
     TAB_FONTES = [{"titulo": "Referência de teste", "url": "https://example.org/complemento"}]
+    TAB_NOVA = ["conjunto de proteínas de defesa do plasma", "ativadas, marcam e destroem micróbios"]
 
     def test_list_missing_preserves_existing_and_reports_empty_sibling(self):
         cards = [
@@ -74,7 +75,7 @@ class ExplicacoesTests(unittest.TestCase):
                              {"titulo": "Outra fonte", "url": "https://example.net/nao-conferida"}]
             with patch.object(explicacoes, "collect", return_value=[current]), \
                     patch.object(explicacoes, "codex_cli", return_value=(
-                        {"1": {"status": "ok", "texto": self.TAB_TEXT, "fontes": model_sources}}, 0)):
+                        {"1": {"status": "ok", "abertura_nova": self.TAB_NOVA, "texto": self.TAB_TEXT, "fontes": model_sources}}, 0)):
                 db = explicacoes.open_store(stage)
                 try:
                     explicacoes.generate(call, "test", db=db, backend="codex", workers=1,
@@ -166,7 +167,7 @@ class ExplicacoesTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             db = explicacoes.open_store(Path(tmp) / "cache.sqlite")
             current = card("{{c1::C3b}} opsonizes microbes", 0)
-            answer = ({"1": {"status": "ok", "texto": self.TAB_TEXT, "fontes": self.TAB_FONTES}}, 0)
+            answer = ({"1": {"status": "ok", "abertura_nova": self.TAB_NOVA, "texto": self.TAB_TEXT, "fontes": self.TAB_FONTES}}, 0)
             with patch.object(explicacoes, "collect", return_value=[current]), \
                     patch.object(explicacoes, "studied_related", return_value=[]), \
                     patch.object(explicacoes, "claude", return_value=answer) as generate:
@@ -256,7 +257,7 @@ class ExplicacoesTests(unittest.TestCase):
             db = explicacoes.open_store(Path(tmp) / "cache.sqlite")
             with patch.object(explicacoes, "collect", return_value=[card("{{c1::C3b}} opsonizes microbes", 0)]), \
                     patch.object(explicacoes, "studied_related", return_value=[]), \
-                    patch.object(explicacoes, "codex_cli", return_value=({"1": {"status": "ok", "texto": self.TAB_TEXT, "fontes": self.TAB_FONTES}}, 0)):
+                    patch.object(explicacoes, "codex_cli", return_value=({"1": {"status": "ok", "abertura_nova": self.TAB_NOVA, "texto": self.TAB_TEXT, "fontes": self.TAB_FONTES}}, 0)):
                 explicacoes.generate(fake_anki, "test", db=db, backend="codex")
             self.assertEqual(db.execute("select modelo from explicacoes where card_id=1").fetchone()[0], "codex-cli")
             db.close()
@@ -265,7 +266,7 @@ class ExplicacoesTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             db = explicacoes.open_store(Path(tmp) / "cache.sqlite")
             current = card("{{c1::C3b}} opsonizes microbes", 0)
-            answer = {"1": {"status": "ok", "texto": self.TAB_TEXT, "fontes": self.TAB_FONTES}}
+            answer = {"1": {"status": "ok", "abertura_nova": self.TAB_NOVA, "texto": self.TAB_TEXT, "fontes": self.TAB_FONTES}}
             with patch.object(explicacoes, "collect", return_value=[current]), \
                     patch.object(explicacoes, "studied_related", return_value=[]), \
                     patch.object(explicacoes, "claude", side_effect=RuntimeError("quota")), \

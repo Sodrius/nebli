@@ -169,6 +169,23 @@ def check_v9(text_html):
     return probs
 
 
+def check_v21_destaques(text_html):
+    """26/11 (F-20261126-CLAUDE-01, “negrito tem vindo zuado nos decks como um todo”). Causa medida: check_v7 exigia negrito de contexto
+    fora do cloze e check_v9 reprovava negrito dentro dele, e Davi corrigia exatamente isso. Nos 26 cards que a rodada de 25/11
+    corrigiu por “negrito” e ele aprovou (“ESTOU GOSTANDO DE COMO O NEGRITO TÁ FICANDO TEM QUE JÁ SAIR ASSIM DO PIPELINE”,
+    1794322622946), o padrão foi: a RESPOSTA em negrito dentro do cloze, o assunto/pista SUBLINHADO fora, e negrito fora só no
+    qualificador que discrimina. Ex.: `<u>Parietal cell</u> secretion is stimulated by {{c1::<b>parasympathetic</b>}} innervation`;
+    `As artérias cerebrais <b>anteriores</b> são ramos terminais das artérias carótidas {{c1::<b>internas</b>}}`."""
+    probs = []
+    sem = [m.group(2) for m in CLOZE.finditer(text_html or "") if not re.search(r"<(?:b|strong)\b", m.group(2), re.I)]
+    if sem:
+        probs.append(("dura", f"resposta do cloze sem negrito: {{{{c1::<b>{plain(sem[0])[:30]}</b>}}}} (padrão aprovado por Davi em 25/11)"))
+    fora = CLOZE.sub(" ", text_html or "")
+    if not re.search(r"<(?:u|b|strong)\b", fora):
+        probs.append(("dura", "nenhum destaque fora do cloze: sublinhar o assunto/pista que puxa a resposta (ou negritar o qualificador que discrimina)"))
+    return probs
+
+
 def check_v10_feedback(text_html):
     """Regressões objetivas dos comentários de 31/10, para corridas v10+."""
     probs = []
@@ -215,14 +232,19 @@ def from_plan(path):
                                          "Referências Externas (MCAT, AnatoKing, Dope etc.) antes de autorar")])
     v7 = int(plan.get("pipeline_versao") or 1) >= 7
     v8 = int(plan.get("pipeline_versao") or 1) >= 8
+    v21 = int(plan.get("pipeline_versao") or 1) >= 21
     v9 = int(plan.get("pipeline_versao") or 1) >= 9
     v10 = int(plan.get("pipeline_versao") or 1) >= 10
     for entry in autorais:
         fields = entry["fields"]
-        yield entry["key"], fields.get("Text", ""), fields.get("Extra", ""), (justification(entry) + (check_v7(fields.get("Text", "")) if v7 else [])
-                                                                               + (check_v8(fields.get("Extra", "")) if v8 else [])
-                                                                               + (check_v9(fields.get("Text", "")) if v9 else [])
-                                                                               + (check_v10_feedback(fields.get("Text", "")) if v10 else []))
+        issues = (justification(entry) + (check_v7(fields.get("Text", "")) if v7 else [])
+                  + (check_v8(fields.get("Extra", "")) if v8 else [])
+                  + (check_v9(fields.get("Text", "")) if v9 else [])
+                  + (check_v10_feedback(fields.get("Text", "")) if v10 else []))
+        if v21:  # as duas regras antigas de negrito obrigavam o padrão que Davi corrigia; vale a regra aprovada em 25/11
+            issues = [x for x in issues if not x[1].startswith(("sem negrito de contexto fora do cloze", "negrito manual dentro do cloze"))]
+            issues += check_v21_destaques(fields.get("Text", ""))
+        yield entry["key"], fields.get("Text", ""), fields.get("Extra", ""), issues
 
 
 def from_anki(query):

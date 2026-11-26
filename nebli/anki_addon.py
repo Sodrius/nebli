@@ -770,12 +770,17 @@ def tick(mw, store, log):
     # 12/11 (Anki lento): relabel varre a tabela de cards; só roda quando a coleção mudou ou a cada 2 min.
     chave = (mw.col.mod, mw.col.db.scalar("select max(id) from revlog"), locked)
     agora = time.time()
-    if chave != _RELABEL.get("chave") or agora - _RELABEL.get("em", 0) > 120:
+    # 26/11 (V desfazia “Rename Deck” em vez da ação de Davi): na revisão, a contagem nos nomes espera; com a escrita
+    # travada o nome canônico continua obrigatório (changedeck-nome-canonico), então aí roda mesmo na revisão.
+    em_revisao = mw.state == "review" and not locked
+    if em_revisao:
+        changed = 0
+    elif chave != _RELABEL.get("chave") or agora - _RELABEL.get("em", 0) > 120:
         changed = relabel(mw.col, strip=locked, log=log)
         _RELABEL.update(chave=(mw.col.mod, mw.col.db.scalar("select max(id) from revlog"), locked), em=agora)
     else:
         changed = 0
-    if not locked:
+    if not locked and not em_revisao:
         changed += undo_deck_limits(mw.col, store, log)
         changed += release_new(mw.col, mw, store, log)
     if changed and mw.state == "deckBrowser":

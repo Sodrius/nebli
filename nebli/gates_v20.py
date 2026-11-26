@@ -186,6 +186,10 @@ def g3_lista(run):
     from nebli import lista
     run = Path(run)
     pend = lista.problemas(run)
+    if lista.exige_v3(run):  # 26/11 (F-20261126-CLAUDE-01): “planejamento pré deck (que deve ser um .md por pipeline, sempre, com gate)”
+        erro_md = lista.planejamento_ok(run)
+        if erro_md:
+            pend.append(erro_md)
     meta = _json(run / "etapas" / "lista-congelada.meta.json")
     cong = run / "etapas" / "lista-congelada.json"
     if not meta or not cong.exists() or _sha(cong) != meta.get("sha256"):
@@ -243,6 +247,24 @@ def g5_anking(run, plan):
 
 
 HY_PUXAR = ("1-HighYield", "2-RelativelyHighYield", "3-HighYield-temporary")
+
+
+def _anki_ou_nada():
+    """AnkiConnect, se o Anki estiver aberto (para conferir motivos que dependem de decks/tags); senão None (a trava reprova)."""
+    try:
+        from nebli.busca_acervos import call
+        call("version")
+        return call
+    except Exception:
+        return None
+
+
+# 13 ─ v21 (26/11): busca ampla por item, decisão verificada, porquê no card, organizador das listas
+def g13_busca_v21(run, plan):
+    from nebli import gates_v21
+    pend = gates_v21.montagem(run, plan, _anki_ou_nada()) if gates_v21.aplica(run) else []
+    return ("[13] busca ampla (todo item em AnKing + todos os acervos), toda decisão sustentada pelo texto, porquê da lista no autoral, "
+            "organizador das listas" + (f": {pend[:4]}" if pend else ""), not pend)
 
 
 def varredura_anking(run, plan):
@@ -417,6 +439,8 @@ def g11_revisao(run, plan):
                 erros = conferir(campos, cards.get(e['key'], {}).get('revisao_feedback'))
                 if erros:
                     pend.append(f"{e['key']}: " + '; '.join(erros[:2]))
+    from nebli import gates_v21
+    pend += gates_v21.revisao(run, plan)  # 26/11: “explica” só com o trecho literal do card que carrega o porquê
     return ("[11] um revisor (completude + qualidade), apontamentos resolvidos, ligado ao plano final" + (f": {pend[:4]}" if pend else ""), not pend)
 
 
@@ -426,7 +450,7 @@ ETAPAS = (  # F-20261116-CLAUDE-04: “planejamento e revisão sempre no pipelin
     ("3 planejamento", "lista completa página a página, com porquê, congelada", lambda run, plan: [g3_lista(run)]),
     ("4 montagem", "AnKing HY varrido, cards de todos os itens, forma, foco", lambda run, plan: [
         g4_cumprida(run, plan), g5_anking(run, plan), g6_modelo(run, plan), g7_forma(run, plan), g8_imagem(run, plan),
-        g9_duplicata(plan), g10_foco(run, plan)]),
+        g9_duplicata(plan), g10_foco(run, plan), g13_busca_v21(run, plan)]),
     ("5 revisão", "revisor único: completude conferida, profundidade de cada autoral", lambda run, plan: [g11_revisao(run, plan)]),
 )
 
@@ -466,7 +490,8 @@ def verificar(run, plan, fase="pre", com_anki=True):
     from nebli.gates import plan_checks_frentes, live_checks
     run = Path(run)
     out = [g1_leitura(run), g2_fontes(run), g3_lista(run), g4_cumprida(run, plan), g5_anking(run, plan), g6_modelo(run, plan),
-           g7_forma(run, plan), g8_imagem(run, plan), g9_duplicata(plan), g10_foco(run, plan), g11_revisao(run, plan)]
+           g7_forma(run, plan), g8_imagem(run, plan), g9_duplicata(plan), g10_foco(run, plan), g13_busca_v21(run, plan),
+           g11_revisao(run, plan)]
     out += plan_checks_frentes(run, plan)
     # F-20261116-CLAUDE-03: em aula de anatomia, toda estrutura do Kenhub citada nas fontes está no deck ou tem motivo (precisa do Anki aberto)
     from nebli import estruturas

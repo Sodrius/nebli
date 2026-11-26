@@ -12,7 +12,7 @@ class RevisaoFeedback(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             run=Path(d);(run/'lista.json').write_text(json.dumps({'revisao_feedback':1}))
             plan={'selection_hash':'h','entries':[{'key':'au','origin':'Autoral','fields':campos}]}
-            rev={'plan_hash_final':'h','revisor':{'identidade':'revisor','execucao':'teste'},'cards':[{'key':'au','veredito':'ok','profundidade':'explica'}]}
+            rev={'plan_hash_final':'h','revisor':{'identidade':'revisor','execucao':'teste'},'cards':[{'key':'au','veredito':'ok','profundidade':'explica','evidencia_porque':'IL-12 activates NK cells to release IFN-γ'}]}  # v21: “explica” com trecho literal
             def gravar(): (run/'revisao.json').write_text(json.dumps(rev))
             gravar();self.assertFalse(g11_revisao(run,plan)[1])
             rev['cards'][0]['revisao_feedback']=parecer

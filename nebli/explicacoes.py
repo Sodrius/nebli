@@ -457,6 +457,65 @@ def problema_estilo(text):
     return None
 
 
+# ── Abertura que não repete o card (Davi, 26/11) ──────────────────────────────────────────────────────────────
+# “os tabs tem repetido exatamente o que o card fala no primeiro parágrafo, ao invés de dar uma explicação real, sem
+# inventar lógica artificial, para a palavra específica do cloze”; “regra para o tab: não pode ficar repetindo o card.
+# não pode criar lógica falsa que não existe”. Calibrado em 26/11 em 80 Tabs de cards com gostei: os que passam de
+# 45% de palavras de conteúdo do card no 1º parágrafo ou copiam 7+ palavras seguidas abrem repetindo o card
+# (ex.: 1794688536712 “Entre as lâminas do mesocolo transverso correm as artérias e veias cólicas médias”).
+ABERTURA_PARTILHA_MAX = 0.45
+ABERTURA_SEQUENCIA_MAX = 7
+_STOP = set("""a o e é de da do das dos em no na nos nas um uma uns umas que se por para com como ao aos à às pela pelo
+pelas pelos mais menos ou não sua seu suas seus isso esse essa este esta ele ela eles elas entre sobre quando onde
+também já ser são está estão foi tem têm cada qual quais the of and to in is are by for on with from that this as an at""".split())
+
+
+def _tokens(texto):
+    import unicodedata
+    t = unicodedata.normalize("NFKD", (texto or "").lower())
+    return re.findall(r"[a-z0-9]+", "".join(c for c in t if not unicodedata.combining(c)))
+
+
+def _conteudo(tokens, fora=()):
+    return [w for w in tokens if len(w) > 3 and w not in _STOP and w not in fora]
+
+
+def problema_abertura(texto, payload, novos=None):
+    """Reprova o 1º parágrafo que repete o card e exige fatos novos declarados e presentes nele.
+    `payload`: frente, verso, extra e alvo_oculto do card; `novos`: a lista `abertura_nova` que o gerador devolve."""
+    if not texto:
+        return None
+    p1 = re.sub(r"\*\*", "", re.split(r"\n\s*\n", texto.strip())[0])
+    card = _tokens(" ".join(str(payload.get(k) or "") for k in ("frente", "verso", "extra")))
+    alvo = set(_tokens(payload.get("alvo_oculto") or ""))
+    conjunto = set(card)
+    cont = _conteudo(_tokens(p1), alvo)
+    if cont:
+        partilha = sum(w in conjunto for w in cont) / len(cont)
+        if partilha > ABERTURA_PARTILHA_MAX:
+            return f"1º parágrafo repete o card ({round(partilha * 100)}% das palavras vêm do card)"
+    a, b = _tokens(p1), " " + " ".join(card) + " "
+    for i in range(len(a)):
+        trecho = a[i:i + ABERTURA_SEQUENCIA_MAX]
+        if len(trecho) == ABERTURA_SEQUENCIA_MAX and " " + " ".join(trecho) + " " in b:
+            return f"1º parágrafo copia o card: “{' '.join(trecho)}…”"
+    if novos is None:
+        return None
+    novos = [n for n in (novos or []) if isinstance(n, str) and n.strip()]
+    if len(novos) < 2:
+        return "abertura_nova: declarar ≥ 2 fatos do 1º parágrafo que o card não traz"
+    p1_tokens = set(_tokens(p1))
+    for n in novos:
+        nt = _conteudo(_tokens(n), alvo)
+        if len(nt) < 3:
+            return f"abertura_nova curta demais: “{n[:60]}”"
+        if sum(w in p1_tokens for w in nt) / len(nt) < 0.8:
+            return f"abertura_nova não está no 1º parágrafo: “{n[:60]}”"
+        if sum(w not in conjunto for w in nt) < 2:
+            return f"abertura_nova já está no card: “{n[:60]}”"
+    return None
+
+
 def drop_empty_link(text):
     """O estilo manda omitir "Liga com" quando nada estudado serve; o modelo às vezes escreve "Liga com: nada da lista" (03/10)."""
     return EMPTY_LINK.sub("", text).strip() if text else text
@@ -606,7 +665,8 @@ def generate(call, query, limit=None, redo=False, simulate=False, db=None, backe
                 fontes = [(fontes_por_url[url], url) for _, url in fontes if url in fontes_por_url]
             falha = None
             if answer.get("status", "ok") == "ok":
-                falha = problema_estilo(answer["texto"])
+                falha = problema_estilo(answer["texto"]) or problema_abertura(
+                    answer["texto"], payload, answer.get("abertura_nova") or [])
                 if not falha and not fontes:
                     falha = "faltam referências com título e URL"
             if falha:  # não grava texto fora do estilo como atual; fica pendente para nova geração

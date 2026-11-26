@@ -17,7 +17,12 @@ class ShiftDestaquesTests(unittest.TestCase):
         self.tags = []
         note = NS(tags=self.tags, add_tag=self.tags.append, remove_tag=self.tags.remove)
         self.card = NS(id=101, did=202, odid=303, note=lambda: note)
-        self.mw = NS(state="review", reviewer=NS(card=self.card), col=NS(update_note=MagicMock()))
+        self.labels = []
+        self.note_obj = None
+        col = NS(update_note=MagicMock(), undo_status=lambda: NS(undo=self.labels[-1] if self.labels else ""),
+                 undo=MagicMock(side_effect=lambda: self.labels.pop()), get_note=lambda nid: self.note_obj,
+                 get_card=lambda cid: NS(queue=0))
+        self.mw = NS(state="review", reviewer=NS(card=self.card, _refresh_needed=None, nextCard=MagicMock()), col=col)
         self.window = self.mw
         self.pending = []
         app = NS(activeWindow=lambda: self.window, instance=lambda: MagicMock())
@@ -29,9 +34,11 @@ class ShiftDestaquesTests(unittest.TestCase):
         qt = NS(**dict.fromkeys(symbols, object), QApplication=app, Qt=NS(Key=key, KeyboardModifier=mod),
                 QEvent=NS(Type=self.kind), QTimer=NS(singleShot=lambda _, fn: self.pending.append(fn)))
         hooks = NS(state_shortcuts_will_change=[], state_did_change=[],
-                   reviewer_did_show_question=[], reviewer_did_show_answer=[])
+                   reviewer_did_show_question=[], reviewer_did_show_answer=[], reviewer_did_answer_card=[])
+        self.undo_op = MagicMock(side_effect=lambda parent: self.labels.pop())
         modules = {"aqt": NS(gui_hooks=hooks, mw=self.mw), "aqt.qt": qt,
-                   "aqt.utils": NS(tooltip=MagicMock()), "aqt.operations.note": None}
+                   "aqt.utils": NS(tooltip=MagicMock()), "aqt.operations.note": None,
+                   "aqt.operations.collection": NS(undo=self.undo_op)}
         self.patcher = patch.dict(sys.modules, modules)
         self.patcher.start()
         self.addCleanup(self.patcher.stop)
@@ -39,6 +46,7 @@ class ShiftDestaquesTests(unittest.TestCase):
         ns = {"__file__": str(Path(tmp.name) / "__init__.py")}
         exec(compile(source.read_text(), str(source), "exec"), ns)
         self.filter = ns["_solo"]
+        self.ns = ns
         self.pending.clear()
 
     def event(self, kind, key=16, modifiers=1, repeat=False):
@@ -53,47 +61,62 @@ class ShiftDestaquesTests(unittest.TestCase):
             callback()
         self.pending.clear()
 
-    def tap(self):
+    def test_r_marks_origin_of_filtered_card_and_repeated_r_unmarks(self):
+        # Davi, 26/11: “ao invés do shift para marcar negrito ruim, podemos usar o r” (vale para IO também)
+        self.ns["_format_bad"]()
+        self.assertEqual(self.tags, ["NEBLI::comando::destaques::101::303"])
+        self.assertIn("formatação ruim", sys.modules["aqt.utils"].tooltip.call_args[0][0])
+        self.card.did, self.card.odid = 303, 0
+        self.ns["_format_bad"]()
+        self.assertEqual(self.tags, [])
+
+    def test_shift_alone_no_longer_marks(self):
         self.event(self.kind.KeyPress)
         self.event(self.kind.KeyRelease, modifiers=0)
-
-    def test_tap_marks_origin_of_filtered_card_and_repeated_tap_unmarks(self):
-        self.tap()
-        self.finish()
-        self.assertEqual(self.tags, ["NEBLI::comando::destaques::101::303"])
-        self.card.did, self.card.odid = 303, 0
-        self.tap()
         self.finish()
         self.assertEqual(self.tags, [])
-        self.assertEqual(self.mw.col.update_note.call_count, 2)
 
-    def test_duplicate_press_delivery_still_marks_and_warns(self):
-        # O filtro da aplicação recebe o mesmo KeyPress do Shift duas vezes (janela e webview); antes isso desarmava.
-        self.event(self.kind.KeyPress)
-        self.event(self.kind.KeyPress)
-        self.event(self.kind.KeyRelease, modifiers=0)
-        self.event(self.kind.KeyRelease, modifiers=0)
-        self.finish()
-        self.assertEqual(self.tags, ["NEBLI::comando::destaques::101::303"])
-        aviso = sys.modules["aqt.utils"].tooltip.call_args[0][0]
-        self.assertIn("negrito e sublinhado", aviso)
+    def test_keys_r_is_format_and_multiplos_is_gone(self):
+        self.assertEqual(self.ns["FORMAT_KEY"], "r")
+        self.assertNotIn("r", self.ns["COMMANDS"])
+        self.assertIn("r", self.ns["TAKEN"])
+        self.assertIn("Imagem inadequada", self.ns["COMMANDS"]["q"][2])
 
-    def test_chord_click_card_change_and_other_window_do_not_mark(self):
-        for cancellation in ("chord", "click", "card change", "window"):
-            with self.subTest(cancellation=cancellation):
-                self.window, self.card.id = self.mw, 101
-                self.event(self.kind.KeyPress)
-                if cancellation == "chord":
-                    self.event(self.kind.KeyPress, 65)
-                elif cancellation == "click":
-                    self.event(self.kind.MouseButtonPress)
-                self.event(self.kind.KeyRelease, modifiers=0)
-                if cancellation == "card change":
-                    self.card.id = 102
-                elif cancellation == "window":
-                    self.window = None
-                self.finish()
-                self.assertEqual(self.tags, [])
+    def test_v_skips_deck_rename_noise_and_undoes_davis_action(self):
+        # medido numa cópia da coleção: depois de responder, o topo do desfazer era “Rename Deck”
+        self.labels[:] = ["Answer Card", "Rename Deck", "Update Deck"]
+        self.ns["_on_answer"](None, self.card, 3)
+        self.ns["_undo"]()
+        self.assertEqual(self.mw.col.undo.call_count, 2)   # só o ruído
+        self.undo_op.assert_called_once()                  # a resposta, pelo desfazer nativo
+        self.assertEqual(self.labels, [])
+
+    def test_v_is_cumulative(self):
+        self.labels[:] = ["Suspend", "Answer Card"]
+        self.ns["_push"]("native", 100)
+        self.ns["_on_answer"](None, self.card, 3)
+        self.ns["_undo"]()
+        self.ns["_undo"]()
+        self.assertEqual(self.undo_op.call_count, 2)
+        self.assertEqual(self.labels, [])
+
+    def test_v_never_deletes_a_comment(self):
+        # “V nunca pode apagar uma nota que escrevi”; “se estava escrevendo uma nota, me volta para isso”
+        class Nota(dict):
+            id = 7
+            def add_tag(self, t):
+                pass
+        self.note_obj = Nota({"NEBLI_Comentario": ""})
+        self.labels[:] = ["Answer Card", "Update Note"]
+        self.ns["_on_answer"](None, self.card, 3)
+        self.ns["_push"]("comment", 101, nid=7, text="meu comentário")
+        self.ns["_undo"]()                       # 1º V: volta para o comentário, nada desfeito
+        self.assertEqual(self.mw.col.undo.call_count, 0)
+        self.undo_op.assert_not_called()
+        self.ns["_undo"]()                       # 2º V: desfaz a resposta e mantém o comentário
+        self.assertEqual(self.labels, [])
+        self.assertEqual(self.note_obj["NEBLI_Comentario"], "meu comentário")
+        self.mw.col.update_note.assert_called()
 
 
 class ShiftNaRodadaTests(unittest.TestCase):

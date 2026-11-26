@@ -5,7 +5,7 @@ HERE = _pl.Path(__file__).parent
 _sys.path.insert(0, str(HERE.parents[1]))
 from nebli.spec_lib import ak, au, sh, ORG, finalizar  # todos os irmãos, cor pela rubrica, dica de 1ª letra, busca por autoral
 
-PIPELINE_VERSAO = 20  # reforma 12/11: 5 passos, 12 gates (nebli/gates_v20.py)
+PIPELINE_VERSAO = 21  # 26/11: v20 + planejamento .md, busca verificada, livro, porquê, organizador, negrito aprovado (nebli/gates_v21.py)
 REESCRITA_MOTIVOS = {}  # {chave: {campo: motivo concreto}}; inclusive tradução, Extra e limpeza de créditos
 SECOES_MOTIVO = ""  # v20: opcional; a seção do recurso só serve para achar candidatos
 SECOES_DA_AULA = []  # v20: opcional (o AnKing entra porque serve a um item da lista, não por estar na seção)

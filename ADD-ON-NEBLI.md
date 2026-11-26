@@ -15,6 +15,12 @@ Preferências canônicas: [MEMORY.md](MEMORY.md). Fila: [ESTADO-ATUAL.md](ESTADO
 
 Inventário instalado conferido em 08/10: **Review Heatmap (Glutanimate), Anki GoalBar (moritzvitt), Advanced Browser, VS Code For Anki e AnkiConnect são add-ons de terceiros e ficam separados**. Não renomeá-los nem empacotá-los como autoria NEBLI. Ajustes próprios de integração podem entrar como módulos NEBLI; dependências externas devem ser identificadas separadamente.
 
+## Revisão
+
+**r** (desde 26/11; antes era Shift sozinho) marca **formatação ruim** — negrito, sublinhado, cloze e IO — e pede a revisão dos destaques de todo o deck de origem (tag `NEBLI::comando::destaques::<cid>::<did>`). Outro r no mesmo card desmarca. O comando “dois ou mais problemas” saiu: Davi usa o **c**. Shift voltou a ser só modificador. O aviso do **q** diz: “Imagem inadequada (ausente, poderia ter duas, inadequada ao card, qualidade ruim…)” e o Claude decide o ajuste pelo contexto.
+
+**V (26/11)** desfaz, de forma cumulativa, a última ação de Davi (resposta, suspensão, enterro, bandeira, comando) e mostra o card dela de novo. Causa do defeito antigo, medida numa cópia da coleção: depois de cada resposta, o complemento renomeava o deck (contagem no nome) e o desfazer nativo pegava “Rename Deck”. Agora a contagem não muda durante a revisão (exceto com a escrita travada), o V descarta esse ruído se houver, e comentário nunca é apagado: o primeiro V reabre o comentário; o seguinte passa por cima mantendo o texto. Testes: `nebli/tests/test_shift_destaques.py`.
+
 ## Browse — já aplicado no Anki
 
 - **J** alterna a suspensão dos cards selecionados, substituindo Ctrl+J. Atua na tabela; a busca e o editor continuam recebendo texto normalmente. A ação e o desfazer são os nativos do Anki.

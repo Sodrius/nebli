@@ -6,8 +6,21 @@ import unittest
 import tempfile
 from pathlib import Path
 
+from unittest.mock import patch
+
 from nebli import gates_v20 as g
 from nebli import lista
+
+
+def setUpModule():
+    # Estes testes fixam as regras da lista versão 2; a versão 3 (26/11) tem os seus em test_gates_v21.py.
+    global _v2
+    _v2 = patch.object(lista, "exige_v3", lambda run, d=None: False)
+    _v2.start()
+
+
+def tearDownModule():
+    _v2.stop()
 
 
 def _run(tmp, lista_d=None, fontes_d=None, slides=None):
