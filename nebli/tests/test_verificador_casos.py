@@ -65,6 +65,12 @@ class FormaTests(unittest.TestCase):
         p = " ".join(v.forma_das_lacunas(ruim))
         for trecho in ("mais de 3 palavras", "dentro da lacuna", "rótulo", "esquema desenhado"):
             self.assertIn(trecho, p)
+        # v21 (26/11): resposta em negrito dentro da lacuna é o padrão aprovado; sublinhado dentro dela continua errado
+        bom = {"fields": {"Text": "<u>Parietal cell</u> secretion is stimulated by {{c1::<b>parasympathetic</b>}} innervation"}}
+        self.assertNotIn("dentro da lacuna", " ".join(v.forma_das_lacunas(bom, v21=True)))
+        self.assertIn("dentro da lacuna", " ".join(v.forma_das_lacunas(bom)))
+        sub = {"fields": {"Text": "Secretion is stimulated by {{c1::<u>parasympathetic</u>}} innervation"}}
+        self.assertIn("dentro da lacuna", " ".join(v.forma_das_lacunas(sub, v21=True)))
         tres = {"fields": {"Text": "{{c1::A}}, {{c1::B}} and {{c1::C}}"}}
         self.assertIn("3 respostas", " ".join(v.forma_das_lacunas(tres, autoral=True)))
         self.assertEqual(v.forma_das_lacunas(tres, autoral=False), [])

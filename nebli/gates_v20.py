@@ -331,7 +331,8 @@ def g7_forma(run, plan):
         for key, _t, _x, issues in lint_cards.from_plan(Path(run) / "plan.json"):
             pend += [f"{key}: {m[:60]}" for nivel, m in issues if nivel == "dura"]
     for e in plan.get("entries", []):
-        pend += [f"{e['key']}: {p[:60]}" for p in (forma_das_lacunas(e, e.get("origin") == "Autoral") or [])]
+        v21 = int(plan.get("pipeline_versao") or 1) >= 21  # 26/11: resposta em negrito dentro da lacuna é o padrão aprovado
+        pend += [f"{e['key']}: {p[:60]}" for p in (forma_das_lacunas(e, e.get("origin") == "Autoral", v21=v21) or [])]
     pend += [lab for lab, ok in inducao_clozes(plan) + cores_rubrica(plan) if ok is not True]
     from nebli.qualidade_comentarios import verso_com_hifen  # F-20261116-CLAUDE-01
     for e in plan.get("entries", []):

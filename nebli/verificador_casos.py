@@ -89,9 +89,12 @@ def preparar(run, plan=None):
 
 _ROTULO = re.compile(r"(?i)<b>\s*(aplicação|decodificação|application|example)\s*:\s*</b>|^(aplicação|decodificação)\s*:")
 _FORMAT_NO_CLOZE = re.compile(r"\{\{c\d+::\s*<(b|u|i)>", re.I)
+# 26/11 (F-20261126-CLAUDE-01): a partir do pipeline v21 a resposta vai em negrito DENTRO da lacuna (padrão que Davi aprovou em 25/11,
+# lint_cards.check_v21_destaques); só sublinhado/itálico dentro dela continuam errados.
+_FORMAT_NO_CLOZE_V21 = re.compile(r"\{\{c\d+::\s*<(u|i)>", re.I)
 
 
-def forma_das_lacunas(e, autoral=None):
+def forma_das_lacunas(e, autoral=None, v21=False):
     """Rodada 01/11 (F-20261101-CLAUDE-04): os erros de escrita que mais voltaram, conferidos em todo card (AnKing também).
     Devolve a lista de problemas do card."""
     from nebli.qualidade_comentarios import preferencia_sem_iniciais, sigla_curta, excesso_negrito
@@ -126,8 +129,8 @@ def forma_das_lacunas(e, autoral=None):
             probs.append(f"linha de organizador com mais de 14 palavras ({longas[0][:40]})")
         if len(por_indice) >= 3 and all(len(v) == 1 for v in por_indice.values()):
             probs.append("organizador com uma lacuna por cartão: agrupar no mesmo índice")
-    if _FORMAT_NO_CLOZE.search(texto):
-        probs.append("negrito/itálico/sublinhado dentro da lacuna")
+    if (_FORMAT_NO_CLOZE_V21 if v21 else _FORMAT_NO_CLOZE).search(texto):
+        probs.append("sublinhado/itálico dentro da lacuna" if v21 else "negrito/itálico/sublinhado dentro da lacuna")
     fora = _txt(_CLOZE.sub(" ", texto), False).lower()
     for rs in por_indice.values():
         for r in rs:

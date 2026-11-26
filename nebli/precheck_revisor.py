@@ -35,7 +35,7 @@ def problemas(run: Path):
         probs += [f"lint {key}: {m}" for m in duros]
     respostas = defaultdict(list)
     for e in plan.get("entries", []):
-        for m in verificador_casos.forma_das_lacunas(e) or []:
+        for m in verificador_casos.forma_das_lacunas(e, v21=v >= 21) or []:
             probs.append(f"forma {e['key']}: {m}")
         txt = (e.get("fields") or {}).get("Text", "")
         alvo = tuple(sorted({_norm(a.split("::")[0]) for a in re.findall(r"\{\{c\d+::(.*?)\}\}", txt, re.S)}))
