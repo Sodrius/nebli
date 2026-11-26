@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gerar Tabs do NEBLI"
+  short_description: "Escrever e revisar explicações dos cards NEBLI"
+  default_prompt: "Use $gerar-tabs para preparar ou gerar os Tabs do NEBLI com o padrão aprovado."
