@@ -118,6 +118,7 @@ class BuscaV21Tests(unittest.TestCase):
         v._META = {"111": {"frente": "VEGF binds VEGFR2 on endothelial cells to drive angiogenesis", "extra": ""},
                    "222": {"frente": "Bevacizumab treatment of patients with colorectal cancer", "extra": ""},
                    "333": {"frente": "Tuberous sclerosis presents with ash leaf spots", "extra": ""},
+                   "444": {"frente": "Pheochromocytoma secretes catecholamines episodically", "extra": ""},
                    "555": {"frente": "Endothelial cells line capillaries", "extra": ""}}
         self.addCleanup(setattr, v, "_META", None)
         self.plan = {"entries": [{"key": "ak111", "src": "111", "origin": "AnKing", "itens": ["L1"],
@@ -134,11 +135,12 @@ class BuscaV21Tests(unittest.TestCase):
         self.assertTrue(v.b1_busca_por_item(self.run_))
 
     def test_b2_exige_top3_anking_e_externo_acima_do_limiar(self):
-        self.assertEqual(set(v.exigidos(self.run_)), {"111", "222", "333", "555"})  # 444 é o 4º; BlueLink abaixo; NEBLI-vivo é sh()
+        # 27/11: top-5 AnKing (444 é o 4º e entra), todo externo ≥ 0,68; BlueLink abaixo; NEBLI-vivo é sh()
+        self.assertEqual(set(v.exigidos(self.run_)), {"111", "222", "333", "444", "555"})
         self.assertTrue(any("sem decisão" in p for p in self._dec({"111": "entra"})))
 
     def test_b2_motivo_conferido_no_texto(self):
-        ok = {"111": "entra", "222": "clinica", "333": "nao-relacionado", "555": "repete:ak111"}
+        ok = {"111": "entra", "222": "clinica", "333": "nao-relacionado", "444": "nao-relacionado", "555": "repete:ak111"}
         self.assertEqual(self._dec(ok), [])
         # “clinica” num card de mecanismo, “nao-relacionado” num card cujas palavras estão na aula, motivo livre: reprovam
         for ruim in ({"111": "clinica"}, {"555": "nao-relacionado"}, {"333": "fora: detalhe de sítio, epidemiologia"},
@@ -150,13 +152,37 @@ class BuscaV21Tests(unittest.TestCase):
         self.assertTrue(self._dec({"111": "entra", "222": "entra", "333": "nao-relacionado", "555": "repete:ak111"}))
         self.plan["entries"].append({"key": "au1", "origin": "Autoral", "itens": ["L1"],
                                      "fields": {"Text": "Endothelial cells line capillaries {{c1::x}}"}})
-        self.assertTrue(self._dec({"111": "entra", "222": "clinica", "333": "nao-relacionado", "555": "repete:au1"}))
+        self.assertTrue(self._dec({"111": "entra", "222": "clinica", "333": "nao-relacionado", "444": "nao-relacionado", "555": "repete:au1"}))
 
     def test_b2_outra_aula_so_com_deck_que_existe(self):
         anki = lambda acao, **p: ["NEBLI::UC03::P2::Patologia::83 Imunologia dos tumores"]
         self.assertIsNone(v.conferir_motivo("333", "outra-aula: imunologia dos tumores", self.plan, self.run_, {}, anki))
         self.assertTrue(v.conferir_motivo("333", "outra-aula: cardiologia avançada", self.plan, self.run_, {}, anki))
         self.assertTrue(v.conferir_motivo("333", "outra-aula: imunologia dos tumores", self.plan, self.run_, {}, None))
+
+    def test_b2_outra_aula_nao_vale_para_achado_forte_de_item_desta_aula(self):
+        anki = lambda acao, **p: ["NEBLI::UC03::P2::Patologia::83 Imunologia dos tumores"]
+        erro = v.conferir_motivo("111", "outra-aula: imunologia dos tumores", self.plan, self.run_, {}, anki)  # sim 0,80 no item L1
+        self.assertIn("é desta aula", erro)
+
+    def test_b2_externos_todos_acima_do_limiar_e_secao_inteira(self):
+        top = [{"acervo": "Histology", "nid": 901, "sim": 0.75}, {"acervo": "Histology", "nid": 902, "sim": 0.70}]
+        (self.run_ / "busca" / "semantica.jsonl").write_text(json.dumps({"chave": "L1", "consulta": "x", "top": top}) + "\n")
+        (self.run_ / "busca" / "secoes").mkdir()
+        (self.run_ / "busca" / "secoes" / "s.txt").write_text("# t\n903 - card sem HY\n904 1-HighYield card HY\n")
+        (self.run_ / "busca" / "secoes.jsonl").write_text(json.dumps({"tag": "T", "arquivo": "busca/secoes/s.txt"}) + "\n")
+        (self.run_ / "busca" / "varredura-anking.json").write_text(json.dumps({"secoes": ["T"]}))
+        self.assertEqual(set(v.exigidos(self.run_)), {"901", "902", "903", "904"})
+
+    def test_s1_secao_do_ranking_obrigatoria_na_varredura(self):
+        self.assertTrue(v.s1_secoes_sugeridas(self.run_))  # sem o arquivo de sugeridas
+        (self.run_ / "busca" / "secoes-sugeridas.json").write_text(json.dumps({"secoes": {"T": 3, "U": 1}}))
+        (self.run_ / "busca" / "varredura-anking.json").write_text(json.dumps({"secoes": []}))
+        self.assertTrue(any("fora da varredura" in p for p in v.s1_secoes_sugeridas(self.run_)))
+        (self.run_ / "busca" / "varredura-anking.json").write_text(json.dumps({"secoes": ["T"]}))
+        self.assertTrue(any("sem leitura" in p for p in v.s1_secoes_sugeridas(self.run_)))
+        (self.run_ / "busca" / "secoes.jsonl").write_text(json.dumps({"tag": "T"}) + "\n")
+        self.assertEqual(v.s1_secoes_sugeridas(self.run_), [])  # U tem só 1: não obriga
 
     def test_b2_clinica_em_portugues_do_osler(self):
         v._META = {"666": {"frente": "Câncer de Mama. São indicações de radioterapia adjuvante: cirurgia conservadora", "extra": ""},

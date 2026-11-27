@@ -4,6 +4,10 @@ Regras: [MEMORY](MEMORY.md). Como fazer deck: [pipeline v20](flashcards/projeto/
 
 ## Retomar aqui
 
+- **27/11 — Com Claude: 85 Telômeros e reparo do DNA — COMPLEMENTO pela busca ampliada** (Davi: “não está buscando todos os ankings daquele conteúdo […] busca muito completa”). Busca nova em `nebli.semantica` (30 AnKing + 10 por acervo; `sugerir` seções do ranking) e travas novas em `gates_v21` (top-5 + todo AnKing ≥ 0,75, todo externo ≥ 0,68, seção inteira, “outra-aula” proibida para achado ≥ 0,78 de item da aula, gate s1 de seções). Não mexer na corrida da 85 enquanto isto estiver aqui.
+
+- **27/11 — Claude: decks do Drive que faltavam, RESERVADOS por esta sessão** (pedido de Davi “roda os que faltam do Drive”). Auditoria Drive × Anki: todas as aulas com material têm deck, exceto UC03 P3 **63 Resposta imune a vírus e fungos**, **55 Prática de micologia**, **53 Grand Round 4** (instaladas em outubro, notas próprias sumiram do Anki fora deste Mac; Davi mandou refazer) e UC07 **Neuroimagem integrada** (aula de 25/11). Ordem: 63 → 55 → GR4 → Neuroimagem. Não mexer nelas em outra conversa.
+
 - **27/11 — Codex: Tabs faltantes CONCLUÍDOS** ([resultado](arquivos-trabalho/tabs-2026-11-27/RESULTADO.md)): 616 publicados no padrão novo; 16.832 cards auditados, zero pendências geráveis e 25 irmãos sem cloze. 30 pares lidos + 72 textos conceituais escritos diretamente; 2 figuras conferidas, 378 definições de siglas adicionadas. Leitura de volta sem divergências; Tabs anteriores preservados.
 
 - **26/11 — Claude: Docs de estudo, leva de 25/11 auditada + pedidos novos INSTALADOS, sync feito** (`arquivos-trabalho/avulsos-doc-estudo-2026-11-26`, [RESULTADO](arquivos-trabalho/avulsos-doc-estudo-2026-11-26/RESULTADO.md)): 26 notas corrigidas (negrito v21, 5 figuras reais, 3 reescritas) e 4 novas (fases do choque, Cori na caquexia, IARC 1/2A/2B, Prehn). Pendentes: figuras do lóbulo hepático (notas na rodada do Codex), figura de pregas × fossas, reescrita do deck 81. Skills `correcao-de-comentarios` (por família, mais barata) e `complementar-deck` atualizadas.

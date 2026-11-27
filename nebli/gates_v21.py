@@ -13,10 +13,12 @@ próprio executor. Cada trava abaixo confere o conteúdo contra o texto (do card
 
   b1 busca por item     todo item que vira card tem consulta própria em `nebli.semantica buscar` (chave = id do item), que roda
                         no AnKing e em TODOS os acervos de referência a cada consulta.
-  b2 decisão verificada os 3 primeiros AnKing de cada consulta e o 1º de cada acervo externo com similaridade ≥ SIM_EXTERNO têm decisão
-                        em busca/decisoes.json, e todo HY das seções da varredura também; “fora” só com motivo de lista fechada,
+  s1 seções do ranking  toda seção de recurso com ≥ SECAO_MIN AnKing do ranking da aula está na varredura e foi lida (27/11).
+  b2 decisão verificada os 5 primeiros AnKing de cada consulta, todo AnKing ≥ SIM_ANKING e todo externo ≥ SIM_EXTERNO têm decisão
+                        em busca/decisoes.json, e todo card das seções da varredura também (27/11: HY ou não); “fora” só com motivo de lista fechada,
                         e o motivo é CONFERIDO: repete → outro card de referência do plano com as mesmas palavras; clinica → o texto
-                        do card é clínico; outra-aula → deck NEBLI que existe; only-step2 → a tag está na nota; nao-relacionado → as
+                        do card é clínico; outra-aula → deck NEBLI que existe e o card
+                        não foi achado por item desta aula com similaridade ≥ SIM_PROPRIO; only-step2 → a tag está na nota; nao-relacionado → as
                         palavras do card não aparecem no material da aula.
   p1 porquê no card     autoral de item de mecanismo (T1–T4, T7) aponta em `porque_no_card` o trecho literal do card que traz o
                         porquê, com ligação causal (comparar palavras PT×EN reprovava card bom: medido em 26/11).
@@ -34,8 +36,15 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[1]
 IDX = RAIZ / ".cache" / "indice-anking"
-TOP_ANKING = 3
-SIM_EXTERNO = 0.68         # 26/11: p90 dos acervos externos nas consultas da 82 fica entre 0,63 e 0,72
+# 27/11 (Davi, depois da 85): “não está buscando todos os ankings daquele conteúdo […] busque dos outros decks o que tiver, deixe o
+# deck completo. Prioridade sempre para os de referência e que essa seja uma busca muito completa.” Medido na 85: só os 3 primeiros
+# AnKing e o 1º de cada acervo externo pediam decisão; seção só nos HY 1–3; e 172 AnKing saíram como “outra-aula”, que passava
+# com qualquer deck NEBLI existente — inclusive “UV → NER” e “deficiência de MMR → Lynch”, centro da aula.
+TOP_ANKING = 5             # os 5 primeiros AnKing de cada consulta, sempre…
+SIM_ANKING = 0.75          # …e todo AnKing do ranking com similaridade ≥ 0,75 (85: mediana dos “entra” = 0,80)
+SIM_EXTERNO = 0.68         # 26/11: p90 dos acervos externos nas consultas da 82 fica entre 0,63 e 0,72; desde 27/11, TODOS acima
+SIM_PROPRIO = 0.78         # achado por um item DESTA aula com essa similaridade é desta aula: “outra-aula” não vale (vira associada)
+SECAO_MIN = 2              # seção de recurso com ≥ 2 AnKing do ranking (≥ SIM_ANKING) tem de estar na varredura
 SEM_DECISAO = ("NEBLI-vivo", "Kenhub")   # NEBLI-vivo vira associada pelo sh(); Kenhub tem rota própria (nebli.estruturas)
 MOTIVOS = ("repete:", "clinica", "outra-aula:", "only-step2", "nao-relacionado")
 # 26/11 (UC03 84): o Osler, acervo de referência clínico, é em português; a conferência de “clinica” lia só o vocabulário em inglês.
@@ -109,21 +118,20 @@ def b1_busca_por_item(run):
 
 # b2 ─ decisão verificada sobre o que a busca achou ──────────────────────────────────────────────────────────────────────────
 def exigidos(run):
-    """{nid: (acervo, consulta)} que precisam de decisão: top-3 AnKing por consulta, 1º externo ≥ SIM_EXTERNO, e todo HY das seções."""
+    """{nid: (acervo, consulta)} que precisam de decisão: top-5 AnKing por consulta e todo AnKing ≥ SIM_ANKING, todo externo
+    ≥ SIM_EXTERNO, e TODO card das seções da varredura (HY ou não; 27/11)."""
     req = {}
     for c in consultas(run):
         ak = [t for t in c.get("top", []) if t.get("acervo") == "AnKing"]
-        for t in ak[:TOP_ANKING]:
-            req.setdefault(str(t["nid"]), ("AnKing", c.get("chave")))
-        vistos = set()
+        for i, t in enumerate(ak):
+            if i < TOP_ANKING or float(t.get("sim") or 0) >= SIM_ANKING:
+                req.setdefault(str(t["nid"]), ("AnKing", c.get("chave")))
         for t in c.get("top", []):
             a = t.get("acervo")
-            if a in ("AnKing",) + SEM_DECISAO or a in vistos:
+            if a in ("AnKing",) + SEM_DECISAO:
                 continue
-            vistos.add(a)
             if float(t.get("sim") or 0) >= SIM_EXTERNO:
                 req.setdefault(str(t["nid"]), (a, c.get("chave")))
-    from nebli.gates_v20 import HY_PUXAR
     v = _json(Path(run) / "busca" / "varredura-anking.json") or {}
     log = Path(run) / "busca" / "secoes.jsonl"
     arquivos = {}
@@ -139,7 +147,7 @@ def exigidos(run):
         if arq and (Path(run) / arq).exists():
             for linha in (Path(run) / arq).read_text(encoding="utf-8").splitlines()[1:]:
                 partes = linha.split(" ", 2)
-                if len(partes) >= 2 and partes[0].isdigit() and partes[1] in HY_PUXAR:
+                if len(partes) >= 2 and partes[0].isdigit():
                     req.setdefault(partes[0], ("AnKing", f"seção {tag[-40:]}"))
     return req
 
@@ -219,6 +227,10 @@ def conferir_motivo(nid, motivo, plan, run, d, anki=None):
             return "outra-aula sem o nome da aula"
         if anki is None:
             return "outra-aula: conferir com o Anki aberto (o nome tem de ser de um deck NEBLI)"
+        s, chave = melhor_sim(run).get(str(nid), (0.0, ""))
+        if s >= SIM_PROPRIO:
+            return (f"outra-aula, mas a busca do item {chave} desta aula achou o card com similaridade {s:.2f} (≥ {SIM_PROPRIO}): "
+                    "é desta aula; entra (cópia, ou associada puxada se já existe cópia NEBLI)")
         decks = [_norm(n) for n in anki("deckNames") if n.startswith("NEBLI")]
         return None if any(nome in n for n in decks) else f"outra-aula “{nome}”: nenhum deck NEBLI com esse nome"
     if xl.startswith("only-step2"):
@@ -233,6 +245,43 @@ def conferir_motivo(nid, motivo, plan, run, d, anki=None):
             return f"nao-relacionado, mas o card fala de {sorted(comuns)[:5]}, que está no material da aula"
         return None
     return "motivo inválido"
+
+
+def melhor_sim(run):
+    """{nid: (maior similaridade, chave do item)} em todas as consultas desta corrida."""
+    best = {}
+    for c in consultas(run):
+        for t in c.get("top", []):
+            s = float(t.get("sim") or 0)
+            if s > best.get(str(t.get("nid")), (0.0,))[0]:
+                best[str(t.get("nid"))] = (s, c.get("chave"))
+    return best
+
+
+def s1_secoes_sugeridas(run):
+    """Seções de recurso onde caiu o ranking AnKing da aula (busca/secoes-sugeridas.json, `nebli.semantica sugerir`) estão todas na
+    varredura e foram lidas inteiras (`nebli.semantica secoes`): é assim que entra o resto do conteúdo que a consulta por item não pega."""
+    sug = _json(Path(run) / "busca" / "secoes-sugeridas.json")
+    if sug is None:
+        return ["busca/secoes-sugeridas.json ausente: rodar `python3 -m nebli.semantica sugerir <corrida>` depois das buscas por item"]
+    v = _json(Path(run) / "busca" / "varredura-anking.json") or {}
+    declaradas = set(v.get("secoes") or [])
+    faltam = [t for t, n in (sug.get("secoes") or {}).items() if n >= SECAO_MIN and t not in declaradas]
+    lidas = set()
+    log = Path(run) / "busca" / "secoes.jsonl"
+    if log.exists():
+        for linha in log.read_text(encoding="utf-8").splitlines():
+            try:
+                lidas.add(json.loads(linha).get("tag"))
+            except ValueError:
+                pass
+    sem_leitura = [t for t in declaradas if t not in lidas]
+    pend = []
+    if faltam:
+        pend.append(f"{len(faltam)} seção(ões) onde caiu o ranking AnKing da aula fora da varredura: {[t.split('::', 1)[-1] for t in faltam[:5]]}")
+    if sem_leitura:
+        pend.append(f"{len(sem_leitura)} seção(ões) da varredura sem leitura em busca/secoes/ (`nebli.semantica secoes`): {sem_leitura[:3]}")
+    return pend
 
 
 def b2_decisoes(run, plan, anki=None):
@@ -352,7 +401,7 @@ def montagem(run, plan, anki=None):
     """Pendências v21 da etapa 4 (lista vazia = verde)."""
     if not aplica(run):
         return []
-    return (b1_busca_por_item(run) + b2_decisoes(run, plan, anki) + p1_porque_no_card(run, plan) + o1_organizadores(run, plan)
+    return (b1_busca_por_item(run) + s1_secoes_sugeridas(run) + b2_decisoes(run, plan, anki) + p1_porque_no_card(run, plan) + o1_organizadores(run, plan)
             + a1_proporcao_autoral(run, plan))
 
 

@@ -2388,3 +2388,16 @@ Davi, literal (27/11, no chat, sobre UC03 BM85 Telômeros e reparo do DNA): “a
 Causa medida: 50 de 54 HY da varredura saíram como “fora”, a maioria “outra aula (12 DNA mutação, lesão e reparo)” ou “(09 Lesão celular)”, numa aula que é justamente de reparo e apoptose; 21 não-HY das mesmas seções nem foram decididos; 9 seções do tema não foram abertas (B&B Apoptosis, Physeo/Sketchy/Pixorize DNA repair, p53, Bcl-2, follicular lymphoma, chromatin). No lugar, 48 autorais (56 de 75 cards, 75%; deck-modelo 70: 49%), vários repetindo AnKing (BAX/BAK, glicosilase e sítio AP, NHEJ propenso a erro, MSH2/MLH1). As associadas suspensas não aparecem no estudo do deck.
 
 Regra reescrita: MEMORY §2 (cada assunto mora na aula mais nova que o usa) e §4 (associada puxada). Travas: `gates_v21.a1_proporcao_autoral` (autoral ≤ 50% dos cards do deck, associadas contam) e, depois de instalar, `puxar_suspensos.fora_do_deck` no gate 12; instalação e delta movem e dessuspendem toda associada (`puxar_para_aula`); deck já instalado: `python3 -m nebli.puxar_suspensos puxar <corrida>`. Testes em `test_gates_v21.ProporcaoAutoralTests` e `AssociadaNoDeckTests`.
+
+## F-20261127-CLAUDE-02 — busca ampla: todo AnKing do conteúdo e todos os decks de referência
+
+Davi, literal (27/11, depois da refação da 85): “ajustar para a busca nos decks de referência ficar maior. Está tendo um problema que não está buscando todos os rankings [AnKing] daquele conteúdo. Quero que busque os rankings, busque dos outros decks o que tiver, deixe o deck completo. Prioridade sempre para os de referência e que essa seja uma busca muito completa.”
+
+Causa medida na 85: só os 3 primeiros AnKing de cada consulta e o 1º de cada acervo externo exigiam decisão; nas seções, só HY 1–3; e 241 decisões “outra aula” passavam com qualquer deck NEBLI existente. 39 delas tinham sido achadas por um item da própria aula com similaridade ≥ 0,78, como deficiência de MMR → Lynch, UV → NER, BCL-2 no linfoma folicular, E6/E7 → p53/Rb e acetilação de histona.
+
+Regra reescrita: pipeline §4 (tabela e passo 0). Busca com 30 AnKing e 10 por acervo externo. `nebli.semantica sugerir` lista as seções onde caiu o ranking. Travas em `gates_v21`:
+- `exigidos`: top-5 AnKing, todo AnKing ≥ 0,75, todo externo ≥ 0,68 e toda a seção;
+- `conferir_motivo`: “outra-aula” proibida para achado ≥ 0,78;
+- `s1_secoes_sugeridas`.
+
+Testes em `test_gates_v21`.

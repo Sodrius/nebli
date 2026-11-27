@@ -8,6 +8,7 @@ Rotas de busca obrigatórias antes de qualquer autoral (MEMORY §5, gate `cobert
 
     /usr/bin/python3 -m nebli.semantica indexar                       # uma vez (e quando o AnKing atualizar)
     /usr/bin/python3 -m nebli.semantica buscar <corrida> "chave=frase em inglês" ["chave=..." ...] [--k 12]
+    /usr/bin/python3 -m nebli.semantica sugerir <corrida>             # seções onde caiu o ranking AnKing da aula (gate s1)
     /usr/bin/python3 -m nebli.semantica secoes <corrida> "termo da tag" [...]   # lista seções e grava as notas de cada uma
 
 Saídas na corrida (evidência lida pelo gate): busca/semantica.jsonl (uma linha por consulta) e busca/secoes/<tag>.txt +
@@ -42,7 +43,9 @@ ACERVOS = {
     "Dorian 100": '"deck:Referências::Referências Externas::100 Concepts (Dorian)*"',
     "Lab Values": '"deck:Referências::Referências Externas::USMLE Lab Values*"',
 }
-K_EXTERNO = 4  # melhores de cada acervo externo, além dos k do AnKing
+# 27/11 (Davi): “busca muito completa […] prioridade sempre para os de referência”. Antes 12 AnKing e 4 por acervo externo.
+K_ANKING = 30
+K_EXTERNO = 10  # melhores de cada acervo externo, além dos k do AnKing
 RECURSOS = ("#FirstAid", "#Pathoma", "#B&B", "#SketchyMicro", "#SketchyPath", "#SketchyPharm", "#SketchyBiochem",
             "#SketchyPhysiology", "#NinjaNerd", "#DirtyMedicine", "#Costanzo", "#Bootcamp", "#Physeo", "#Pixorize", "#OME", "#AMBOSS")
 
@@ -171,7 +174,7 @@ class Indice:
         top = self.np.argsort(-sims)[:n_top]
         return [int(i) for i in top], sims
 
-    def buscar(self, q, k=12):
+    def buscar(self, q, k=K_ANKING):
         """k melhores do AnKing + K_EXTERNO de cada acervo externo (cada acervo é buscado em toda consulta)."""
         # Rankings completos: truncar globalmente antes do filtro excluía acervos pequenos.
         # O limite de 100 só é aplicado DEPOIS de isolar cada acervo.
@@ -191,7 +194,7 @@ class Indice:
         return out
 
 
-def buscar(run: Path, pares, k=12):
+def buscar(run: Path, pares, k=K_ANKING):
     plan = run / "plan.json"
     lesson = json.loads(plan.read_text()).get("lesson_id", "") if plan.exists() else ""
     if not lesson and (run / "spec.py").exists():
@@ -212,6 +215,8 @@ def buscar(run: Path, pares, k=12):
                   "top": [{x: r[x] for x in ("acervo", "nid", "sim", "rank_sem", "rank_kw", "hy", "frente")} for r in res]})
         print(f"### {chave} | {q}")
         for r in res:
+            if r["acervo"] != "AnKing" and r["sim"] < 0.6:
+                continue  # gravado no recibo; só não polui a tela
             print(f"  {r['acervo'][:9]:9s} {r['nid']} {r['sim']:.2f} {r['hy'] or '-'} {r['frente'][:150]}")
 
 
@@ -241,8 +246,43 @@ def secoes(run: Path, termos):
                 print(f"  {len(nids):3d}  {t.split('::', 1)[1]}")
 
 
+def sugerir(run: Path, sim_min=0.75):
+    """27/11: as seções de recurso (#FirstAid/#B&B/#Pathoma/#Sketchy…) onde caíram os AnKing do ranking da aula (sim ≥ sim_min),
+    contadas pela tag mais específica de cada nota. Seção com ≥ 2 vira obrigatória na varredura (gates_v21.s1) e é lida inteira
+    com `secoes`, para que entre o resto do conteúdo do tema que a consulta por item não alcançou."""
+    nids = set()
+    for linha in (run / "busca" / "semantica.jsonl").read_text(encoding="utf-8").splitlines():
+        if linha.strip():
+            for t in json.loads(linha).get("top", []):
+                if t.get("acervo") == "AnKing" and float(t.get("sim") or 0) >= sim_min:
+                    nids.add(int(t["nid"]))
+    cont = Counter()
+    lst = sorted(nids)
+    for i in range(0, len(lst), 200):
+        for n in call("notesInfo", notes=lst[i:i + 200]):
+            tags = [t for t in n["tags"] if t.startswith("#AK_Step1_v12::#") and t.split("::")[1] in RECURSOS]
+            folhas = {t for t in tags if not any(o != t and o.startswith(t + "::") for o in tags)}
+            cont.update(folhas)
+    # Calibrado na 85 (27/11): ≥ 2 do ranking E ≥ 30% da seção no ranking separa as seções do tema (reparo, Lynch, apoptose,
+    # telomerase, BCL-2, p53, HDAC: 85 seções, ~1.000 notas com sobreposição) das gerais onde o tema só esbarra. Tags utilitárias
+    # (^…) e a marcação alternativa duplicada do Pathoma não são seção.
+    fortes, todas = {}, {}
+    for t, c in cont.most_common():
+        if "::^" in t or "Alt_Tagging" in t:
+            continue
+        total = len(call("findNotes", query=f'{DECK} "tag:{t}"')) or 1
+        todas[t] = {"no_ranking": c, "total": total}
+        if c >= 2 and c / total >= 0.3:
+            fortes[t] = c
+    out = {"sim_min": sim_min, "notas": len(nids), "criterio": ">= 2 do ranking e >= 30% da secao", "secoes": fortes, "todas": todas}
+    (run / "busca" / "secoes-sugeridas.json").write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"{len(nids)} AnKing do ranking (sim ≥ {sim_min}); {len(fortes)} seções do tema — ler todas com `secoes` e pôr na varredura:")
+    for t, c in fortes.items():
+        print(f"  {c:3d}/{todas[t]['total']:<3d} {t}")
+
+
 def main(argv):
-    if not argv or argv[0] not in ("indexar", "buscar", "secoes"):
+    if not argv or argv[0] not in ("indexar", "buscar", "secoes", "sugerir"):
         print(__doc__); return 2
     if argv[0] == "indexar":
         indexar(); return 0
@@ -253,6 +293,8 @@ def main(argv):
     exigir_planejamento(run, "a busca nos acervos")  # F-20261023-CLAUDE-02
     if argv[0] == "buscar":
         buscar(run, [a for a in args if "=" in a], k)
+    elif argv[0] == "sugerir":
+        sugerir(run)
     else:
         secoes(run, args)
     return 0
