@@ -73,3 +73,10 @@ class FamiliasTests(unittest.TestCase):
             self.assertEqual(r[2]["modelo"]["nid"], "1793784423639")
             self.assertEqual(sem, [3])
             self.assertEqual(n, 3)
+
+
+class FamiliasVaziasTests(unittest.TestCase):
+    def test_dict_em_branco_conta_como_vazio(self):
+        from nebli.rodada_comentarios import _vazio
+        self.assertTrue(_vazio({"busca": "", "nids": []}))
+        self.assertFalse(_vazio({"busca": "x", "nids": []}))

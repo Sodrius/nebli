@@ -319,3 +319,10 @@ Rodada de 366 pendências (298 + 68 marcadas durante a rodada), em modo econômi
 - Acerto a preservar: os elogios de 25/11 (hipoglosso entre pirâmide e oliva, tálamo e sulco hipotalâmico, mesocolo transverso) são cards curtos com figura que mostra só a relação cobrada; o revisor não deve pedir mais texto nesses (imagem; uc07-1792343756253)
 
 **Padrão consolidado (visto em 75, 77, 78 e 81):** autoral acima de 45 palavras é o defeito mais frequente dos decks UC03 P4; contar card a card antes de aprovar.
+
+## 2026-11-26 — comentarios-2026-11-26-codex
+
+- (imagem; alvo-da-lacuna) Figura escolhida pelo tema da aula passou pelo revisor em 61 cards: o teste que pega é abrir a figura e perguntar se ela mostra a palavra da lacuna, não o assunto; kh-chiasma-opticum num card de hemianopsia bitemporal não mostra os campos visuais.
+- (escrita; porque-perdido) Reescrita que cumpre o comando de escrita mas tira o elo causal da frente (Ras + Myc, NF-κB, PD-1) é escape: comparar antes e depois e reprovar quando a versão nova tem menos porquê, mesmo que fique mais “correta” com can/may.
+- (negrito; resposta-no-cloze) 181 autorais anteriores a 26/11 estavam sem a resposta em negrito dentro do cloze; o revisor deve aplicar check_v21_destaques em todo autoral, e não aceitar negrito só no tema do deck.
+- (comentario; verso-repete) Verso que repete a frente (“The recipient cells were mouse fibroblasts”) ou que vira metatexto de figura (“visible in the steep fall in tumor-free mice”) não cumpre comando de comentário: o verso tem de responder por que a resposta é aquela.

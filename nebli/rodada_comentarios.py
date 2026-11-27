@@ -314,7 +314,16 @@ def _leitura(pasta, r):
     return (rot + ("" if ok else ": versão lida ≠ vigente ou aprendizados < 2"), ok)
 
 
-CAMPOS_FAMILIA = ("causa", "prevencao", "criterio_lateral", "modelo", "anti")
+def _vazio(v):
+    """Campo ausente ou só com valores vazios (o Codex abre a rodada com dicts em branco)."""
+    if isinstance(v, dict):
+        return all(_vazio(x) for x in v.values())
+    if isinstance(v, list):
+        return not v
+    return not str(v or "").strip()
+
+
+CAMPOS_FAMILIA = ("causa", "prevencao", "criterio_lateral", "modelo", "anti", "similares")
 
 
 def familias(pasta):
@@ -335,7 +344,7 @@ def familias(pasta):
             sem.discard(int(nid))
             it["familia"] = nome
             for k in CAMPOS_FAMILIA:
-                if f.get(k) and not it.get(k):
+                if f.get(k) and _vazio(it.get(k)):
                     it[k] = f[k]; n += 1
     (pasta / "RODADA.json").write_text(json.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8")
     return n, sorted(sem)

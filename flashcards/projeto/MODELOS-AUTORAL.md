@@ -699,3 +699,39 @@ Pedido de 1792572870740 (“troca esse IO por um organizador das meninges e espa
 **Anti 1794844465977** (raiz visível no organizador): ✗ `Keeping the infection alive: immune {{c1::evasion}}` ✓ pista que não contém a raiz.
 **Anti 1792697136054** (Modelo alterado depois): ✗ versão com “;” ✓ restaurar o texto que Davi aprovou e só acrescentar negrito.
 **Anti 1792328931894** (legenda do Kenhub como card): ✗ `é um sulco profundo que divide incompletamente a medula` ✓ o porquê (no fundo as metades seguem unidas pela {{comissura branca}}).
+
+---
+
+# PARTE I — Rodada de comentários 26/11 (aberta pelo Codex, fechada pelo Claude): famílias
+
+`arquivos-trabalho/comentarios-2026-11-26-codex` (+ `claude/`). O ✓ é correção do executor, não aprovação de Davi.
+
+## I1. Reescrita que perde o porquê (família “ficou pouco explicativo”)
+Davi: “ESSES QUE ESTOU MARCANDO PARA ESCREVER FICARAM POUCO EXPLICATIVOS, É BOM QUE ELES CONTINUEM APROFUNDADOS E ME AJUDEM A ENTENDER O MECANISMO” (1795185227182). Ao cumprir um comando de escrita, a primeira proposta deixou a frase mais “correta” e tirou o elo causal.
+**Anti 1795185226179.** ✗ `When Ras and Myc are expressed in the same tissue, tumors appear earlier than with either oncogene alone, illustrating {{c1::oncogene cooperation}}` (fato do gráfico, sem o porquê; verso “visible in the steep fall in tumor-free mice”, metatexto de figura) → ✓ `Ras alone pushes cells into <u>senescence</u> and Myc alone lacks a growth signal, so tumors appear far earlier when both act: {{c1::<b>oncogene cooperation</b>}}`. Modelo da família: HDAC 1791631347467 (a cadeia fica na frente).
+Mesma família (rodada comentarios-2026-11-26-codex): 1794844466828 (NF-κB: “in liver tumor models … can protect” → mecanismo direto na hepatite crônica), 1795223752442 (PD-1/PD-L1: “restore effector function” sem dizer que só solta um freio de resposta já existente).
+Indicação: comando de escrita muda a estrutura da frase, nunca tira o elo causal que já estava na frente; reescrita com “can/may” e “in models” é sinal de que o porquê saiu.
+
+## I2. Experimento no lugar do princípio, de novo
+**Anti 1795185229251.** ✗ `An activating mutation in {{c1::Ras}} from a human bladder tumor can transform mouse fibroblasts after DNA transfer` · verso `The recipient cells were mouse fibroblasts` (repete a frente) → ✓ `A single <u>point-mutated</u> proto-oncogene is enough to transform a cell, and the first human oncogene shown this way was {{c1::<b>Ras</b>}}` · verso com o experimento numa linha e o porquê (Ras preso em GTP). Mesma família de H3 (1794878263996).
+
+## I3. Elogios novos
+**Modelo 1794790684914** (§T4, Davi: “melhorei, aprende”). `<u>Inervação</u> do 1/3 <b>posterior da língua</b>: - {{c2::sensibilidade}}: {{c1::glossofaríngeo (IX)}} - {{c2::motricidade}}: {{c1::hipoglosso (XII)}}` → vai e volta: a função também é lacuna (c2), o nervo é c1.
+Elogios confirmados de Modelos já listados: 1793986751415 (“GOSTEI DO CARD E DO TAB”), 1794495625017 (“belo card!!!!!!!!!”), 1794421452608 (“boa ideia de card!!!!”).
+
+## I4. Famílias da rodada e onde cada card está (rodada comentarios-2026-11-26-codex)
+
+**imagem** · Modelo 1790981521328 · Anti 1791023364492. Indicação: Imagem: abrir cada candidata e só aceitar a que mostra o alvo da lacuna, legível a 390 px.
+Mesma família (rodada comentarios-2026-11-26-codex): 1784308068109, 1791023360920, 1791625423808, 1791625425478, 1791630906367, 1791630910843, 1792170504179, 1792330093160, 1792340185788, 1792347662168, 1792350103411, 1792588686964, 1792588686967, 1792588687093, 1792659587805, 1792659592302, 1792659600805, 1792695031916, 1792753634202, 1793875228027, 1793986733589, 1793986748414, 1794245992290, 1794420134078, 1794421452247, 1794491888167, 1794491888736, 1794491889244, 1794491889492, 1794491889743, 1794491900919, 1794508491884, 1794520560593, 1794688532663, 1794688544613, 1794688547763, 1794790684864, 1794790684914, 1794791911225, 1794791911427, 1794791911606, 1794791912794, 1794844464646, 1794850942873, 1795111511372, 1795119156028, 1795119232505, 1795185236953, 1795185241131, 1795185243627, 1795205209976, 1795205212979, 1795205216876, 1795223740291, 1795223751841, 1795688937759, 1795688938011, 1795688939381, 1795688939886, 1795688941758, 1795688944885
+
+**escrita** · Modelo 1791631347467 · Anti 1795185226179. Indicação: Comando de escrita muda a estrutura da frase, nunca tira o elo causal que já estava na frente.
+Mesma família (rodada comentarios-2026-11-26-codex): 1790980915172, 1792347669041, 1792347676817, 1792447781790, 1792447783666, 1792697322628, 1792697326126, 1794420125627, 1794421452478, 1794421452608, 1794500225484, 1794534418256, 1794561712460, 1794688531431, 1794688539811, 1794688545113, 1794688986933, 1794790687989, 1794790688039, 1794790688713, 1794791913690, 1794828454272, 1794830719216, 1794844464398, 1794844466828, 1794850943318, 1795119228854, 1795119229353, 1795185225930, 1795185226179, 1795185227182, 1795185228252, 1795185229251, 1795185230325, 1795185231278, 1795185231599, 1795185235706, 1795185236202, 1795185238280, 1795185241703, 1795185242303, 1795185242805, 1795185243304, 1795205204777, 1795223736564, 1795223743893, 1795223747894, 1795655512361, 1795688931881, 1795688932633, 1795688933249, 1795688939634, 1795688941510
+
+**comentario** · Modelo 1791625434983 · Anti 1791628676074. Indicação: Comentário responde o porquê da resposta da lacuna em 1 a 3 linhas, sem repetir a frente.
+Mesma família (rodada comentarios-2026-11-26-codex): 1790981523773, 1791625431007, 1791983683760, 1792350101581, 1792697132305, 1792697328803, 1793986751415, 1793986756890, 1794420112829, 1794420139578, 1794421451974, 1794422069981, 1794495625017, 1794500226533, 1794790684614, 1794790685863, 1794828458427, 1795111511722, 1795223742940, 1795688932384, 1795688942008
+
+**negrito** · Modelo 1793784423639 · Anti 1792756972610. Indicação: Negrito na resposta dentro do cloze e pista sublinhada fora dela.
+Mesma família (rodada comentarios-2026-11-26-codex): 1791014714399, 1792329948440, 1792347662469, 1792588686981, 1792659607326, 1792695035712, 1792696997757, 1794421452178, 1794491899516, 1794495633565, 1794499368835, 1795119151604, 1795119231504, 1795119237606, 1795223741879, 1795223752442, 1795688931635, 1795688940382
+
+**organizador** · Modelo 1793875228525 · Anti 1792175889534. Indicação: Lista que se decora junta vai num organizador só, com um índice para todas as lacunas.
+Mesma família (rodada comentarios-2026-11-26-codex): 1795655492262, 1795655492562
