@@ -4,7 +4,7 @@ Regras: [MEMORY](MEMORY.md). Como fazer deck: [pipeline v20](flashcards/projeto/
 
 ## Retomar aqui
 
-- **27/11 — Com Claude: 85 Telômeros e reparo do DNA — COMPLEMENTO pela busca ampliada** (Davi: “não está buscando todos os ankings daquele conteúdo […] busca muito completa”). Busca nova em `nebli.semantica` (30 AnKing + 10 por acervo; `sugerir` seções do ranking) e travas novas em `gates_v21` (top-5 + todo AnKing ≥ 0,75, todo externo ≥ 0,68, seção inteira, “outra-aula” proibida para achado ≥ 0,78 de item da aula, gate s1 de seções). Não mexer na corrida da 85 enquanto isto estiver aqui.
+- **27/11 — Com Claude: 85 Telômeros e reparo do DNA — COMPLEMENTO pela busca ampliada, PARADO antes de instalar** (Davi fechou o computador). Busca, seções (91) e 800 decisões feitas; 77 achados novos no spec (cópias + associadas); falta fechar gates 7/8/9, revisor passada 6 e `apply.py`. Retomar por `arquivos-trabalho/deck-aula-uc03-bm85-telomeros-reparo-2026-11-26/RETOMAR-CLAUDE.md`. Não mexer na corrida da 85 enquanto isto estiver aqui.
 
 - **27/11 — Claude: decks do Drive que faltavam, RESERVADOS por esta sessão** (pedido de Davi “roda os que faltam do Drive”). Auditoria Drive × Anki: todas as aulas com material têm deck, exceto UC03 P3 **63 Resposta imune a vírus e fungos**, **55 Prática de micologia**, **53 Grand Round 4** (instaladas em outubro, notas próprias sumiram do Anki fora deste Mac; Davi mandou refazer) e UC07 **Neuroimagem integrada** (aula de 25/11). Ordem: 63 → 55 → GR4 → Neuroimagem. Não mexer nelas em outra conversa.
 

@@ -69,6 +69,155 @@ Depois:
 <div>- BCL-2 translocation to IgH locus prevents apoptosis</div><br>- Lymph node germinal centers accumulate faulty B cells, leading to lymphomas<br><br><img src="a3dc8a0faf0e8579777a4a733eac0bbf.webp" width="1350px">
 ```
 
+## ak-amp-1481335348264 — fonte 1481335348264
+
+**Extra** — crédito da figura retirado de baixo da imagem (MODELOS-AUTORAL C5) e largura fixa da figura trocada por largura responsiva (legível a 390 px); conteúdo preservado
+
+Antes:
+```html
+<img src="a3dc8a0faf0e8579777a4a733eac0bbf.webp" width="1350px"><br><br><img src="bf0c5001dbc1ccda470a18610dd48fae.webp" width="983">
+```
+Depois:
+```html
+<img src="a3dc8a0faf0e8579777a4a733eac0bbf.webp" style="width:100%;max-width:760px;height:auto"><br><br><img src="bf0c5001dbc1ccda470a18610dd48fae.webp" style="width:100%;max-width:760px;height:auto">
+```
+
+## ak-amp-1481335362225 — fonte 1481335362225
+
+**Extra** — crédito da figura retirado de baixo da imagem (MODELOS-AUTORAL C5) e largura fixa da figura trocada por largura responsiva (legível a 390 px); conteúdo preservado
+
+Antes:
+```html
+<div>- Tingible body macrophages are present in <b>follicular hyperplasia</b> (white spaces in first photo) to<b> clean up apoptotic B-cells<br></b><br>- In contrast, cells in <b>follicular lymphoma</b> have <b>BCL-2</b> and are <b>immortal</b> (second photo) <br><br><img src="b960f537326d6c57ade46d0a1c353517.webp" width="700px"><br><div><img src="a3dc8a0faf0e8579777a4a733eac0bbf.webp" width="1350px"><span style="font-size: 10pt;"><br></span></div></div>
+```
+Depois:
+```html
+<div>- Tingible body macrophages are present in <b>follicular hyperplasia</b> (white spaces in first photo) to<b> clean up apoptotic B-cells<br></b><br>- In contrast, cells in <b>follicular lymphoma</b> have <b>BCL-2</b> and are <b>immortal</b> (second photo) <br><br><img src="b960f537326d6c57ade46d0a1c353517.webp" style="width:100%;max-width:760px;height:auto"><br><div><img src="a3dc8a0faf0e8579777a4a733eac0bbf.webp" style="width:100%;max-width:760px;height:auto"><span style="font-size: 10pt;"><br></span></div></div>
+```
+
+## ak-amp-1481335391975 — fonte 1481335391975
+
+**Extra** — crédito da figura retirado de baixo da imagem (MODELOS-AUTORAL C5) e largura fixa da figura trocada por largura responsiva (legível a 390 px); conteúdo preservado
+
+Antes:
+```html
+BCL-2 is not expressed in follicular hyperplasia, allowing for apoptosis during somatic hypermutation<br><br><img src="b960f537326d6c57ade46d0a1c353517.webp" width="700px"><br><br><img src="a3dc8a0faf0e8579777a4a733eac0bbf.webp" width="1350px">
+```
+Depois:
+```html
+BCL-2 is not expressed in follicular hyperplasia, allowing for apoptosis during somatic hypermutation<br><br><img src="b960f537326d6c57ade46d0a1c353517.webp" style="width:100%;max-width:760px;height:auto"><br><br><img src="a3dc8a0faf0e8579777a4a733eac0bbf.webp" style="width:100%;max-width:760px;height:auto">
+```
+
+## ak-amp-1481335465309 — fonte 1481335465309
+
+**Extra** — crédito da figura retirado de baixo da imagem (MODELOS-AUTORAL C5) e largura fixa da figura trocada por largura responsiva (legível a 390 px); conteúdo preservado
+
+Antes:
+```html
+- <b>Cyclin D1</b> (CCND1) on <u>chromosome 11</u> <b>translocates</b> to the<b> Ig heavy chain</b> locus on <u>chromosome 14</u><br><br>- Thus cyclin D1 becomes constitutively expressed when translocated<br><br><div><div>- Note: this is NOT producing a fusion protein like with the Philadelphia chromosome; instead just swapping positions</div></div><br><div><img src="a3dc8a0faf0e8579777a4a733eac0bbf.webp" width="1350px"><br></div>
+```
+Depois:
+```html
+- <b>Cyclin D1</b> (CCND1) on <u>chromosome 11</u> <b>translocates</b> to the<b> Ig heavy chain</b> locus on <u>chromosome 14</u><br><br>- Thus cyclin D1 becomes constitutively expressed when translocated<br><br><div><div>- Note: this is NOT producing a fusion protein like with the Philadelphia chromosome; instead just swapping positions</div></div><br><div><img src="a3dc8a0faf0e8579777a4a733eac0bbf.webp" style="width:100%;max-width:760px;height:auto"><br></div>
+```
+
+## ak-amp-1481335541845 — fonte 1481335541845
+
+**Extra** — crédito da figura retirado de baixo da imagem (MODELOS-AUTORAL C5) e largura fixa da figura trocada por largura responsiva (legível a 390 px); conteúdo preservado
+
+Antes:
+```html
+<u style="font-weight: bold;">C</u>-myc (Bur<u style="font-weight: bold;">C</u>itt) on chromosome 8 translocates to the Ig heavy chain locus on chromosome 14<br><br><img src="a3dc8a0faf0e8579777a4a733eac0bbf.webp" width="1350px">
+```
+Depois:
+```html
+<u style="font-weight: bold;">C</u>-myc (Bur<u style="font-weight: bold;">C</u>itt) on chromosome 8 translocates to the Ig heavy chain locus on chromosome 14<br><br><img src="a3dc8a0faf0e8579777a4a733eac0bbf.webp" style="width:100%;max-width:760px;height:auto">
+```
+
+## ak-amp-1496162832611 — fonte 1496162832611
+
+**Extra** — crédito da figura retirado de baixo da imagem (MODELOS-AUTORAL C5) e largura fixa da figura trocada por largura responsiva (legível a 390 px); conteúdo preservado
+
+Antes:
+```html
+Translocation t(14;18) moves the <b>BCL-2 gene</b> from <b>chromosome 18</b> to the <b>immunoglobulin heavy chain locus</b> on <b>chromosome 14</b> → constitutively active BCL-2 → proliferation of defective B cells<br><br>DLBCL in the spleen:<br>
+
+<img src="aadddf5ff663dd8bbfa2498072bc9074.webp" width="450"><br>
+<i><span style="font-size: 10pt;">Photo credit: <a href="https://www.flickr.com/photos/euthman/9187421536/in/pool-labmed/">Ed Uthman</a>, <a href="https://creativecommons.org/licenses/by/2.0/deed.en">CC BY 2.0</a>, via Flickr<br></span></i><br><img src="a3dc8a0faf0e8579777a4a733eac0bbf.webp" width="1350">
+```
+Depois:
+```html
+Translocation t(14;18) moves the <b>BCL-2 gene</b> from <b>chromosome 18</b> to the <b>immunoglobulin heavy chain locus</b> on <b>chromosome 14</b> → constitutively active BCL-2 → proliferation of defective B cells<br><br>DLBCL in the spleen:<br>
+
+<img src="aadddf5ff663dd8bbfa2498072bc9074.webp" style="width:100%;max-width:760px;height:auto"><img src="a3dc8a0faf0e8579777a4a733eac0bbf.webp" style="width:100%;max-width:760px;height:auto">
+```
+
+## ak-amp-1519267330463 — fonte 1519267330463
+
+**Text** — lacuna longa encurtada para a palavra que se decora ou negrito de expressão inteira reduzido ao discriminante (MODELOS-AUTORAL B4/C1; gate 7); conteúdo preservado
+
+Antes:
+```html
+<b>Diffuse large B-cell lymphoma </b>(DLBCL) is most commonly caused by alterations in {{c1::<u>BCL-2</u>}} or {{c1::<u>BCL-6</u>}}
+```
+Depois:
+```html
+<u>Diffuse large B-cell lymphoma</u> (DLBCL) is most commonly caused by alterations in {{c1::<b>BCL-2</b>}} or {{c1::<b>BCL-6</b>}}
+```
+
+**Extra** — crédito da figura retirado de baixo da imagem (MODELOS-AUTORAL C5) e largura fixa da figura trocada por largura responsiva (legível a 390 px); conteúdo preservado
+
+Antes:
+```html
+- BCL-2 helps stabilize the outer mitochondrial membrane, preventing efflux of pro-apoptotic proteins<br><br><div>- BCL-6 is a repressor of transcription that helps regulate the IL-4 responses of B-cells, and helps lead the differentiation of naive helper T cells in follicular helper T cells</div><br><div>DLBCL in the spleen:<br><img src="aadddf5ff663dd8bbfa2498072bc9074.webp" width="603"><br><i><span style="font-size: 10pt;"><i>Photo credit: <a href="https://www.flickr.com/photos/euthman/9187421536/in/pool-labmed/">Ed Uthman</a>, <a href="https://creativecommons.org/licenses/by/2.0/deed.en">CC BY 2.0</a>, via Flickr</i></span></i><br></div><div><i><span style="font-size: 10pt;"><br></span></i></div><div><img src="a3dc8a0faf0e8579777a4a733eac0bbf.webp" width="1350px"><i><span style="font-size: 10pt;"><br></span></i></div>
+```
+Depois:
+```html
+- BCL-2 helps stabilize the outer mitochondrial membrane, preventing efflux of pro-apoptotic proteins<br><br><div>- BCL-6 is a repressor of transcription that helps regulate the IL-4 responses of B-cells, and helps lead the differentiation of naive helper T cells in follicular helper T cells</div><br><div>DLBCL in the spleen:<br><img src="aadddf5ff663dd8bbfa2498072bc9074.webp" style="width:100%;max-width:760px;height:auto"><img src="a3dc8a0faf0e8579777a4a733eac0bbf.webp" style="width:100%;max-width:760px;height:auto"><i><span style="font-size: 10pt;"><br></span></i></div>
+```
+
+## ak-amp-1582491321467 — fonte 1582491321467
+
+Sem alteração nos campos de conteúdo.
+
+## ak-amp-1554353457143 — fonte 1554353457143
+
+**Text** — lacuna longa encurtada para a palavra que se decora ou negrito de expressão inteira reduzido ao discriminante (MODELOS-AUTORAL B4/C1; gate 7); conteúdo preservado
+
+Antes:
+```html
+{{c1::Telomeres}} are at the {{c4::ends}}&nbsp;<i>of chromosomes</i> and contain high {{c2::GC}}-content to prevent&nbsp;{{c3::unraveling of the DNA}}.
+```
+Depois:
+```html
+{{c1::Telomeres}} are at the {{c4::ends}}&nbsp;<i>of chromosomes</i> and contain high {{c2::GC}}-content to prevent&nbsp;{{c3::unraveling}} of the DNA.
+```
+
+**Extra** — crédito da figura retirado de baixo da imagem (MODELOS-AUTORAL C5) e largura fixa da figura trocada por largura responsiva (legível a 390 px); conteúdo preservado
+
+Antes:
+```html
+<div><b>During replication, telomeres are&nbsp;shortened</b>, but this can be partially reversed by <i>telomerase</i></div><br><div>Like centromeres, telomeres are composed of heterochromatin</div><br><div><img src="b4af968e22169fab7cfdaf1988668f49.png" width="396"></div><span style="font-size: 10pt;"><i>Photo Credit: <a href="https://commons.wikimedia.org/wiki/File:Chromosome_structure.png">Ultrabem</a>, CC0, via Wikimedia Commons<br></i></span>
+<br><div><a href="https://www.khanacademy.org/test-prep/mcat/cells/cellular-development/v/telomeres-and-cell-senescence">Khan Academy Link</a><br></div>
+```
+Depois:
+```html
+<div><b>During replication, telomeres are&nbsp;shortened</b>, but this can be partially reversed by <i>telomerase</i></div><br><div>Like centromeres, telomeres are composed of heterochromatin</div><br><div><img src="b4af968e22169fab7cfdaf1988668f49.png" style="width:100%;max-width:760px;height:auto"></div>
+```
+
+## ak-amp-1467771917029 — fonte 1467771917029
+
+**Extra** — crédito da figura retirado de baixo da imagem (MODELOS-AUTORAL C5) e largura fixa da figura trocada por largura responsiva (legível a 390 px); conteúdo preservado
+
+Antes:
+```html
+This is found in <b>eukaryotes only<br></b><br><div><img alt="Diagram of telomerase. The top image shows a long strand of DNA with 5’ on the left and 3’ on the right. The complementary strand is much shorter and shows 3’ on the left and 5’ on the right. A circle labeled telomerase contains a complementary strand that matches the 3’ end of the upper strand and also extends past the 3’ end of the top strand. Caption: Telomerase has an associated RNA that complements the 3’ overhang at the end of the chromosome. Next, the top strand of DNA replicates using the overhang of the strand within the telomerase. Caption: The RNA template is used to synthesize the complementary strand. Next, the telomerase moves to the new 3’ end of the top strand. Caption: Telomerase shifts and the process repeats. Finally, The top DNA strand has multiple extensions. RNA primer binds near the 3’ end and builds a new strand of DNA towards the left until it meets up with the existing strand. Caption: Primase and DNA polymerase synthesize the complementary strand." src="eec9a2f7be2a7a4f15f134b82eddba31.webp"></div><div><i><span style="font-size: 10pt;">Photo credit: <a href="https://openstax.org/books/microbiology/pages/11-2-dna-replication">OpenStax</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></i><br></div>
+```
+Depois:
+```html
+This is found in <b>eukaryotes only<br></b><br><div><img alt="Diagram of telomerase. The top image shows a long strand of DNA with 5’ on the left and 3’ on the right. The complementary strand is much shorter and shows 3’ on the left and 5’ on the right. A circle labeled telomerase contains a complementary strand that matches the 3’ end of the upper strand and also extends past the 3’ end of the top strand. Caption: Telomerase has an associated RNA that complements the 3’ overhang at the end of the chromosome. Next, the top strand of DNA replicates using the overhang of the strand within the telomerase. Caption: The RNA template is used to synthesize the complementary strand. Next, the telomerase moves to the new 3’ end of the top strand. Caption: Telomerase shifts and the process repeats. Finally, The top DNA strand has multiple extensions. RNA primer binds near the 3’ end and builds a new strand of DNA towards the left until it meets up with the existing strand. Caption: Primase and DNA polymerase synthesize the complementary strand." src="eec9a2f7be2a7a4f15f134b82eddba31.webp" style="width:100%;max-width:760px;height:auto"></div>
+```
+
 ## ak-p53-cdk4 — fonte 1496161812272
 
 **Extra** — duas figuras lado a lado em largura fixa (321 px) ficavam pequenas no celular; ficou a ilustração AnKing p53 → p21 ⊣ CDK4 → Rb/E2F em largura responsiva; a da OpenStax repete o card associado do E2F; crédito retirado
@@ -80,6 +229,119 @@ Antes:
 Depois:
 ```html
 <b>CDK4-Cyclin D1 activation</b>: <div>When stimulated, CDK4 binds <b>Cyclin D1</b></div><div>This leads to <b>hyperphosphorylation of Rb</b>, causing it to release E2F</div><div>E2F acts as a transcription factor for genes required for the S phase</div><br><img src="edd4ce28ec93c49d2939c863f8c6bef0.webp" style="width:100%;max-width:520px;height:auto">
+```
+
+## ak-amp-1496161494571 — fonte 1496161494571
+
+**Extra** — crédito da figura retirado de baixo da imagem (MODELOS-AUTORAL C5) e largura fixa da figura trocada por largura responsiva (legível a 390 px); conteúdo preservado
+
+Antes:
+```html
+This is mutated in <b>mantle cell lymphoma</b><div><br><img src="63c140f5dbc0f9737c3144831a3d27ac.jpg" alt="File:0332 Cell Cycle With Cyclins and Checkpoints.jpg" width="381"><br><span style="font-size: 10pt;"><em>Photo credit: <a href="https://commons.wikimedia.org/wiki/File:0332_Cell_Cycle_With_Cyclins_and_Checkpoints.jpg">OpenStax</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>, via Wikimedia Commons</em></span></div>
+```
+Depois:
+```html
+This is mutated in <b>mantle cell lymphoma</b><div><br><img src="63c140f5dbc0f9737c3144831a3d27ac.jpg" alt="File:0332 Cell Cycle With Cyclins and Checkpoints.jpg" style="width:100%;max-width:760px;height:auto">
+```
+
+## ak-amp-1496161581366 — fonte 1496161581366
+
+**Extra** — crédito da figura retirado de baixo da imagem (MODELOS-AUTORAL C5) e largura fixa da figura trocada por largura responsiva (legível a 390 px); conteúdo preservado
+
+Antes:
+```html
+Mutations lead to development of <b>melanoma<br></b><br><div><img src="8a6a0355c0c1aaeda35022dcd576d8f5.png" height="350"> <img alt="File:0332 Cell Cycle With Cyclins and Checkpoints.jpg" src="63c140f5dbc0f9737c3144831a3d27ac.jpg" height="350"><br><span style="font-size: 10pt;"><em>Photo credit: <a href="https://commons.wikimedia.org/wiki/File:0332_Cell_Cycle_With_Cyclins_and_Checkpoints.jpg">OpenStax</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>, via Wikimedia Commons</em></span></div>
+```
+Depois:
+```html
+Mutations lead to development of <b>melanoma<br></b><br><div><img src="8a6a0355c0c1aaeda35022dcd576d8f5.png" style="width:100%;max-width:760px;height:auto"> <img alt="File:0332 Cell Cycle With Cyclins and Checkpoints.jpg" src="63c140f5dbc0f9737c3144831a3d27ac.jpg" style="width:100%;max-width:760px;height:auto">
+```
+
+## ak-amp-1518966791812 — fonte 1518966791812
+
+**Extra** — crédito da figura retirado de baixo da imagem (MODELOS-AUTORAL C5) e largura fixa da figura trocada por largura responsiva (legível a 390 px); conteúdo preservado
+
+Antes:
+```html
+AKA <b>restriction point</b><br><br><img src="a3163f1abc744e4c698514e7c013ed3e.webp" width="800">
+```
+Depois:
+```html
+AKA <b>restriction point</b><br><br><img src="a3163f1abc744e4c698514e7c013ed3e.webp" style="width:100%;max-width:760px;height:auto">
+```
+
+## ak-amp-1554046202726 — fonte 1554046202726
+
+**Text** — lacuna longa encurtada para a palavra que se decora ou negrito de expressão inteira reduzido ao discriminante (MODELOS-AUTORAL B4/C1; gate 7); conteúdo preservado
+
+Antes:
+```html
+In {{c1::telophase::mitosis phase}}, {{c2::<b>chromosomes decondense</b>, the nuclear membrane forms, and <u>cytokinesis</u>&nbsp;continues::3 events}}.
+```
+Depois:
+```html
+In {{c1::telophase::mitosis phase}}, {{c2::chromosomes <b>decondense</b>::event}}, the nuclear membrane forms, and <u>cytokinesis</u>&nbsp;continues.
+```
+
+**Extra** — crédito da figura retirado de baixo da imagem (MODELOS-AUTORAL C5) e largura fixa da figura trocada por largura responsiva (legível a 390 px); conteúdo preservado
+
+Antes:
+```html
+<div><br><div><img src="0fe3cebb40244528e0a1611b08a72b82.jpg"><br></div><div><div><span style="font-size: 10pt;"><i>Photo credit:&nbsp;<a href="https://commons.wikimedia.org/wiki/File:Mitosis_Stages.svg">Ali Zifan</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons</i></span></div></div></div><br><div><a href="https://youtu.be/1cVZBV9tD-A">YouTube Link</a></div>
+```
+Depois:
+```html
+<div><br><div><img src="0fe3cebb40244528e0a1611b08a72b82.jpg" style="width:100%;max-width:760px;height:auto"><br></div>
+```
+
+## ak-amp-1554048098955 — fonte 1554048098955
+
+**Text** — lacuna longa encurtada para a palavra que se decora, negrito de expressão inteira reduzido ao discriminante ou sublinhado saído da lacuna (MODELOS-AUTORAL B4/C1; gate 7); conteúdo preservado
+
+Antes:
+```html
+{{c1::Nondisjunction}} is when {{c2::sister chromatids or homologous chromosomes&nbsp;<b>don’t separate&nbsp;</b>properly::this happens}}&nbsp;during {{c2::<b>anaphase of mitosis, meiosis I, or meiosis II</b>::these phases}}.
+```
+Depois:
+```html
+{{c1::<b>Nondisjunction</b>}} is when sister chromatids or homologous chromosomes <u>don’t separate</u> properly during {{c2::<b>anaphase</b>::phase}} of mitosis, meiosis I, or meiosis II.
+```
+
+**Extra** — crédito da figura retirado de baixo da imagem (MODELOS-AUTORAL C5) e largura fixa da figura trocada por largura responsiva (legível a 390 px); conteúdo preservado
+
+Antes:
+```html
+<div>Results in <i><b>aneuploidy</b>.</i></div><div><br><img src="4d1e89c8ee508634b74697ddc084f2c6.jpg"></div><div><span style="font-size: 10pt;"><i>Photo credit:&nbsp;<a href="https://commons.wikimedia.org/wiki/File:Nondisjunction_in_Mitosis.jpg">Alex Federspiel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons</i></span></div>
+```
+Depois:
+```html
+<div>Results in <i><b>aneuploidy</b>.</i></div><div><br><img src="4d1e89c8ee508634b74697ddc084f2c6.jpg" style="width:100%;max-width:760px;height:auto"></div>
+```
+
+## ak-amp-1467683757507 — fonte 1467683757507
+
+**Extra** — crédito da figura retirado de baixo da imagem (MODELOS-AUTORAL C5) e largura fixa da figura trocada por largura responsiva (legível a 390 px); conteúdo preservado
+
+Antes:
+```html
+<img src="1cc6206d3554ac3f3bd40820f4a2b01e.webp"><br><i><span style="font-size: 10pt;">Photo credit: <a href="https://openstax.org/books/concepts-biology/pages/9-1-the-structure-of-dna">OpenStax</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></i>
+```
+Depois:
+```html
+<img src="1cc6206d3554ac3f3bd40820f4a2b01e.webp" style="width:100%;max-width:760px;height:auto">
+```
+
+## ak-amp-1554351670584 — fonte 1554351670584
+
+**Extra** — crédito da figura retirado de baixo da imagem (MODELOS-AUTORAL C5) e largura fixa da figura trocada por largura responsiva (legível a 390 px); conteúdo preservado
+
+Antes:
+```html
+<div>The daughter strand is&nbsp;identified by its lack of methylation and corrected&nbsp;accordingly</div><img src="c1e7fa827d4b6e60a51c6b2d75cd930e.jpeg" width="450"><br><span style="font-size: 10pt;"><i>Photo Credit: <a href="https://commons.wikimedia.org/wiki/File:DNA_polymerase.svg">I, Madprime</a>, CC0, via Wikimedia Commons<br></i></span><br><div><a href="https://www.khanacademy.org/test-prep/mcat/biomolecules/dna/v/dna-repair-1">Khan Academy Link</a><br></div>
+```
+Depois:
+```html
+<div>The daughter strand is&nbsp;identified by its lack of methylation and corrected&nbsp;accordingly</div><img src="c1e7fa827d4b6e60a51c6b2d75cd930e.jpeg" style="width:100%;max-width:760px;height:auto">
 ```
 
 ## ak-polb-ligase — fonte 1467819815746
@@ -108,6 +370,19 @@ NER occurs in G<sub>1</sub> and mismatch occurs predominantly in S<br><br><img a
 Depois:
 ```html
 NER occurs in G<sub>1</sub> and mismatch occurs predominantly in S<br><br><img alt="Like a clock, the cell cycles from interphase to the mitotic phase and back to interphase. Most of the cell cycle is spent in interphase, which is subdivided into G subscript 1 baseline, S, and G subscript 2 baseline phases. Cell growth occurs during G subscript 1 baseline, D N A synthesis occurs during S, and more growth occurs during G subscript 2 baseline. The mitotic phase consists of mitosis, in which the nuclear chromatin is divided, and cytokinesis, in which the cytoplasm is divided, resulting in two daughter cells." src="21fe288ccc885e5cf9825bdc4ec5b847.webp" width="639">
+```
+
+## ak-amp-1554351126753 — fonte 1554351126753
+
+**Extra** — crédito da figura retirado de baixo da imagem (MODELOS-AUTORAL C5) e largura fixa da figura trocada por largura responsiva (legível a 390 px); conteúdo preservado
+
+Antes:
+```html
+<div><img src="3a0ada66aff83f8b64d6c25f301d0181.png" width="749"></div><span style="font-size: 10pt;"><i>Photo Credit: <a href="https://commons.wikimedia.org/wiki/File:DNA_replication_en.svg">LadyofHats</a>, Public domain, via Wikimedia Commons</i></span><br><br><div><a href="https://www.khanacademy.org/science/high-school-biology/hs-molecular-genetics/hs-rna-and-protein-synthesis/v/rna-transcription-and-translation">Khan Academy Link</a><br></div>
+```
+Depois:
+```html
+<div><img src="3a0ada66aff83f8b64d6c25f301d0181.png" style="width:100%;max-width:760px;height:auto"></div>
 ```
 
 ## ak-ner-g1 — fonte 1467819713749
@@ -162,6 +437,47 @@ Depois:
 <div><img src="bm85-mmr-ressintese.png" style="width:100%;max-width:520px;height:auto"></div>
 ```
 
+## ak-amp-1554351860178 — fonte 1554351860178
+
+**Extra** — crédito da figura retirado de baixo da imagem (MODELOS-AUTORAL C5) e largura fixa da figura trocada por largura responsiva (legível a 390 px); conteúdo preservado
+
+Antes:
+```html
+<div><img src="03aded2ea37428c3969cac824d951437.png" width="337"></div><span style="font-size: 10pt;"><i>Photo Credit: <a href="https://commons.wikimedia.org/wiki/File:DNA_Repair_Mechanisms.png">Eunice Laurent</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons<br></i></span><br><div><a href="https://www.khanacademy.org/test-prep/mcat/biomolecules/dna/v/dna-repair-1">Khan Academy Link</a></div>
+```
+Depois:
+```html
+<div><img src="03aded2ea37428c3969cac824d951437.png" style="width:100%;max-width:760px;height:auto"></div>
+```
+
+## ak-amp-1516939735510 — fonte 1516939735510
+
+**Text** — lacuna longa encurtada para a palavra que se decora, negrito de expressão inteira reduzido ao discriminante ou sublinhado saído da lacuna (MODELOS-AUTORAL B4/C1; gate 7); conteúdo preservado
+
+Antes:
+```html
+<b>Nonhomologous end joining</b> (NHEJ) is defective in {{c2::<b>ataxia telangiectasia</b>}} and might be defective in {{c1::<b>severe combined immunodeficiency </b>(SCID)}}
+```
+Depois:
+```html
+<u>Nonhomologous end joining</u> (NHEJ) is defective in {{c2::<b>ataxia telangiectasia</b>}} and might be defective in {{c1::<b>SCID</b>}} (severe combined immunodeficiency)
+```
+
+**Extra** — crédito da figura retirado de baixo da imagem (MODELOS-AUTORAL C5) e largura fixa da figura trocada por largura responsiva (legível a 390 px); conteúdo preservado
+
+Antes:
+```html
+e.g., defect in the <u>Artemis</u> protein or <u>ATM</u><br><br>
+
+<img src="70a5984927d318aa18d17404f9f8e194.jpg" width="550"><br><span style="font-size: 10pt;"><em>Photo credit: <a href="https://commons.wikimedia.org/wiki/File:1756-8935-5-4-3-l.jpg">Hannes Lans, Jurgen A Marteijn and Wim Vermeulen</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons</em></span>
+```
+Depois:
+```html
+e.g., defect in the <u>Artemis</u> protein or <u>ATM</u><br><br>
+
+<img src="70a5984927d318aa18d17404f9f8e194.jpg" style="width:100%;max-width:760px;height:auto">
+```
+
 ## ak-hr-atm-fa — fonte 1516937404658
 
 **Text** — sublinhado dentro das lacunas trocado por negrito na resposta (padrão aprovado por Davi em 25/11)
@@ -185,6 +501,47 @@ Depois:
 ```html
 Thus patients with BRCA1/2, FANC, ATM mutations are susceptible to damage by ionizing radiation<br><br><div><div> </div></div><img src="70a5984927d318aa18d17404f9f8e194.jpg" width="550"><span style="font-size: 10pt;"><br></span></div>
 ```
+
+## ak-amp-1554010329182 — fonte 1554010329182
+
+**Extra** — crédito da figura retirado de baixo da imagem (MODELOS-AUTORAL C5) e largura fixa da figura trocada por largura responsiva (legível a 390 px); conteúdo preservado
+
+Antes:
+```html
+<b><b>P53</b>&nbsp;is in charge<br><div></div><div><img src="34a9cd0e4766d301f1af487796fee77c-330682381d9bdfff6c76359a2332d9b4bc6ad5f0.jpg"><br></div><span style="font-size: 10pt;"><em>Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Cell_cycle_simple.png">Simon Caulton</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons</em></span></b><br>
+```
+Depois:
+```html
+<b><b>P53</b>&nbsp;is in charge<br><div></div><div><img src="34a9cd0e4766d301f1af487796fee77c-330682381d9bdfff6c76359a2332d9b4bc6ad5f0.jpg" style="width:100%;max-width:760px;height:auto"><br></div>
+```
+
+## ak-amp-1554010453996 — fonte 1554010453996
+
+**Text** — lacuna longa encurtada para a palavra que se decora, negrito de expressão inteira reduzido ao discriminante ou sublinhado saído da lacuna (MODELOS-AUTORAL B4/C1; gate 7); conteúdo preservado
+
+Antes:
+```html
+At the&nbsp;{{c1::G<sub>2</sub>}}&nbsp;checkpoint, the cell will check {{c2::that the DNA has <b>replicated correctly</b>}}.
+```
+Depois:
+```html
+At the&nbsp;{{c1::<b>G<sub>2</sub></b>}}&nbsp;checkpoint, the cell checks that the DNA has {{c2::<b>replicated</b>}} correctly.
+```
+
+**Extra** — crédito da figura retirado de baixo da imagem (MODELOS-AUTORAL C5) e largura fixa da figura trocada por largura responsiva (legível a 390 px); conteúdo preservado
+
+Antes:
+```html
+<div><div><img src="34a9cd0e4766d301f1af487796fee77c-330682381d9bdfff6c76359a2332d9b4bc6ad5f0.jpg"><br></div><span style="font-size: 10pt;"><em>Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Cell_cycle_simple.png">Simon Caulton</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons</em></span></div><br><div><a href="https://www.khanacademy.org/science/biology/cellular-molecular-biology/stem-cells-and-cancer/a/cell-cycle-checkpoints-article">Khan Academy Link</a></div>
+```
+Depois:
+```html
+<div><div><img src="34a9cd0e4766d301f1af487796fee77c-330682381d9bdfff6c76359a2332d9b4bc6ad5f0.jpg" style="width:100%;max-width:760px;height:auto"><br></div>
+```
+
+## ak-amp-1585400293499 — fonte 1585400293499
+
+Sem alteração nos campos de conteúdo.
 
 ## ak-lynch-tumores — fonte 1482959713090
 
@@ -246,6 +603,177 @@ Antes:
 Depois:
 ```html
 Bloom syndrome cells break chromosomes easily, so cancers of many types start early
+```
+
+## ak-amp-1463172506951 — fonte 1463172506951
+
+Sem alteração nos campos de conteúdo.
+
+## ak-amp-1463443100523 — fonte 1463443100523
+
+**Text** — lacuna longa encurtada para a palavra que se decora, negrito de expressão inteira reduzido ao discriminante ou sublinhado saído da lacuna (MODELOS-AUTORAL B4/C1; gate 7); conteúdo preservado
+
+Antes:
+```html
+<b>Male breast cancer</b> is associated with {{c1::<i>BRCA</i>}} mutations and {{c1::Klinefelter}} syndrome
+```
+Depois:
+```html
+<u>Male breast cancer</u> is associated with {{c1::<b>BRCA</b>}} mutations and {{c1::<b>Klinefelter</b>}} syndrome
+```
+
+**Extra** — crédito da figura retirado de baixo da imagem (MODELOS-AUTORAL C5) e largura fixa da figura trocada por largura responsiva (legível a 390 px); conteúdo preservado
+
+Antes:
+```html
+BRCA1 <u>or</u> BRCA2<br><br><img src="c2daa80f0c50018454a823aba1927c54.webp" width="700">
+```
+Depois:
+```html
+BRCA1 <u>or</u> BRCA2<br><br><img src="c2daa80f0c50018454a823aba1927c54.webp" style="width:100%;max-width:760px;height:auto">
+```
+
+## ak-amp-1467819753003 — fonte 1467819753003
+
+Sem alteração nos campos de conteúdo.
+
+## ak-amp-1478995524469 — fonte 1478995524469
+
+**Text** — lacuna longa encurtada para a palavra que se decora, negrito de expressão inteira reduzido ao discriminante ou sublinhado saído da lacuna (MODELOS-AUTORAL B4/C1; gate 7); conteúdo preservado
+
+Antes:
+```html
+<div><b>Fanconi anemia</b> is associated with an <u>increased risk</u> of developing {{c1::cancer (e.g., tumors, leukemia)}}</div>
+```
+Depois:
+```html
+<div><b>Fanconi anemia</b> is associated with an <u>increased risk</u> of developing {{c1::<b>cancer</b>}} (e.g., tumors, leukemia)</div>
+```
+
+## ak-amp-1482959698585 — fonte 1482959698585
+
+**Text** — lacuna longa encurtada para a palavra que se decora, negrito de expressão inteira reduzido ao discriminante ou sublinhado saído da lacuna (MODELOS-AUTORAL B4/C1; gate 7); conteúdo preservado
+
+Antes:
+```html
+<div><b>Lynch syndrome</b> was previously known as {{c1::hereditary nonpolyposis colorectal cancer (HNPCC)}}</div>
+```
+Depois:
+```html
+<div><b>Lynch syndrome</b> was previously known as hereditary {{c1::<b>nonpolyposis</b>}} colorectal cancer (HNPCC)</div>
+```
+
+## ak-amp-1505252664327 — fonte 1505252664327
+
+Sem alteração nos campos de conteúdo.
+
+## ak-amp-1521223909886 — fonte 1521223909886
+
+Sem alteração nos campos de conteúdo.
+
+## ak-amp-1554351594137 — fonte 1554351594137
+
+**Extra** — crédito da figura retirado de baixo da imagem (MODELOS-AUTORAL C5); conteúdo preservado
+
+Antes:
+```html
+<div><div>Imagine as following:</div><div>Proto-oncogenes = Gas</div><div>Tumor suppressor gene = Brakes</div><br><div>Mutations could be in either of these:</div><div>Proto-oncogenes →&nbsp; Oncogene = Stepping on gas pedal.</div><div>Tumor suppressor gene inactive = No Brake.</div></div><br><div><a href="https://www.khanacademy.org/test-prep/mcat/biomolecules/gene-control/v/tumor-suppressors">Khan Academy Link</a><br></div>
+```
+Depois:
+```html
+<div><div>Imagine as following:</div><div>Proto-oncogenes = Gas</div><div>Tumor suppressor gene = Brakes</div><br><div>Mutations could be in either of these:</div><div>Proto-oncogenes →&nbsp; Oncogene = Stepping on gas pedal.</div><div>Tumor suppressor gene inactive = No Brake.</div></div>
+```
+
+## ak-amp-1582845073230 — fonte 1582845073230
+
+Sem alteração nos campos de conteúdo.
+
+## ak-amp-1582845183586 — fonte 1582845183586
+
+Sem alteração nos campos de conteúdo.
+
+## ak-amp-1789584196101 — fonte 1789584196101
+
+Sem alteração nos campos de conteúdo.
+
+## ak-amp-1789584209084 — fonte 1789584209084
+
+Sem alteração nos campos de conteúdo.
+
+## ak-amp-1554352696311 — fonte 1554352696311
+
+**Text** — lacuna longa encurtada para a palavra que se decora, negrito de expressão inteira reduzido ao discriminante ou sublinhado saído da lacuna (MODELOS-AUTORAL B4/C1; gate 7); conteúdo preservado
+
+Antes:
+```html
+<b>Complex DNA and protein (mainly histones)</b>&nbsp;structures that allows DNA to be <b>efficiently packed inside the nucleus</b> while still being accessible for <b>replication and transcription </b>are called<b>&nbsp;</b>{{c1::Chromatin}}&nbsp;
+```
+Depois:
+```html
+<u>Complex DNA and protein</u> (mainly histones) structures that pack DNA inside the nucleus while keeping it accessible for replication and transcription are called {{c1::<b>chromatin</b>}}
+```
+
+**Extra** — crédito da figura retirado de baixo da imagem (MODELOS-AUTORAL C5) e largura fixa da figura trocada por largura responsiva (legível a 390 px); conteúdo preservado
+
+Antes:
+```html
+<div><i>Heterochromatin</i>: Dark, dense, and silent<br></div><div><div><u>Euchromatin</u>: Light, uncondensed, and expressed</div></div><br><img src="ddf125f1115207b891a568c4bda5aabc.jpg" width="454"><br><span style="font-size: 10pt;"><i>Photo Credit: <a href="https://commons.wikimedia.org/wiki/File:The_basic_unit_of_chromatin_organization_is_the_nucleosome,_which_comprises_147_bp_of_DNA_wrapped_ar.jpg">Sha, K. and Boyer, L. A. The Stem Cell Research Community, StemBook.</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons<br></i></span><i>
+<div><a href="https://www.khanacademy.org/science/high-school-biology/hs-reproduction-and-cell-division/hs-chromosome-structure-and-numbers/v/chromosomes-chromatids-chromatin-etc">Khan Academy Link</a><br></div></i>
+```
+Depois:
+```html
+<div><i>Heterochromatin</i>: Dark, dense, and silent<br></div><div><div><u>Euchromatin</u>: Light, uncondensed, and expressed</div></div><br><img src="ddf125f1115207b891a568c4bda5aabc.jpg" style="width:100%;max-width:760px;height:auto">
+```
+
+## ak-amp-1561073770623 — fonte 1561073770623
+
+**Extra** — crédito da figura retirado de baixo da imagem (MODELOS-AUTORAL C5) e largura fixa da figura trocada por largura responsiva (legível a 390 px); conteúdo preservado
+
+Antes:
+```html
+<div>For example, enviromental factors that may affect our DNA.</div><div><br>Epigenetics: how environmental influences affect the expression of genes; ie. nature + nurture<br>- Epigenome: collection of chemical marks that determine how much or little the genes are expressed; can be rearranged by environmental factors<br><br><img src="da682ca856193a12580bb0f79f13c1da.jpeg" width="800"><br><span style="font-size: 10pt;"><i>Photo Credit:&nbsp;<a href="https://commons.wikimedia.org/wiki/File:Epigenetic_mechanisms.png">National Institutes of Health</a>, Public domain, via Wikimedia Commons</i></span><br><div><a href="https://www.youtube.com/watch?v=i9a-ru2ES6Y">YouTube Link</a></div></div>
+```
+Depois:
+```html
+<div>For example, enviromental factors that may affect our DNA.</div><div><br>Epigenetics: how environmental influences affect the expression of genes; ie. nature + nurture<br>- Epigenome: collection of chemical marks that determine how much or little the genes are expressed; can be rearranged by environmental factors<br><br><img src="da682ca856193a12580bb0f79f13c1da.jpeg" style="width:100%;max-width:760px;height:auto">
+```
+
+## ak-amp-1495600999571 — fonte 1495600999571
+
+**Extra** — crédito da figura retirado de baixo da imagem (MODELOS-AUTORAL C5) e largura fixa da figura trocada por largura responsiva (legível a 390 px); conteúdo preservado
+
+Antes:
+```html
+<img src="f7b88acf43bbf4ff7ea95b9b66dbb714.jpg"><br><span style="font-size: 10pt;"><em>Photo credit: frontiers [<a href="https://www.frontiersin.org/articles/10.3389/fcell.2020.00425/full">https://www.frontiersin.org/articles/10.3389/fcell.2020.00425/full</a>]</em></span>
+```
+Depois:
+```html
+<img src="f7b88acf43bbf4ff7ea95b9b66dbb714.jpg" style="width:100%;max-width:760px;height:auto">
+```
+
+## ak-amp-1554573240374 — fonte 1554573240374
+
+**Text** — lacuna longa encurtada para a palavra que se decora, negrito de expressão inteira reduzido ao discriminante ou sublinhado saído da lacuna (MODELOS-AUTORAL B4/C1; gate 7); conteúdo preservado
+
+Antes:
+```html
+{{c1::Histone acetylation}} {{c2::increases::increases/decreases}}&nbsp;<i>the accessibility of&nbsp;chromatin&nbsp;</i>and allows {{c3::transcription factors to bind to DNA}}.
+```
+Depois:
+```html
+{{c1::<b>Histone acetylation</b>}} {{c2::increases::increases/decreases}}&nbsp;<i>the accessibility of&nbsp;chromatin&nbsp;</i>and allows {{c3::<b>transcription factors</b>}} to bind to DNA.
+```
+
+**Extra** — crédito da figura retirado de baixo da imagem (MODELOS-AUTORAL C5) e largura fixa da figura trocada por largura responsiva (legível a 390 px); conteúdo preservado
+
+Antes:
+```html
+<div><b>This activates transcription<br></b><br></div><div><img src="59af314d430b6c3c62c4298299a07667.png"></div><span style="font-size: 10pt;"><i>Photo Credit: <a href="https://commons.wikimedia.org/wiki/File:Figure_16_03_02.png">CNX OpenStax</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>, via Wikimedia Commons</i></span>
+<br><div><br><div><a href="https://www.khanacademy.org/science/ap-biology/gene-expression-and-regulation/regulation-of-gene-expression-and-cell-specialization/v/dna-and-chromatin-regulation">Khan Academy Link</a></div></div>
+```
+Depois:
+```html
+<div><b>This activates transcription<br></b><br></div><div><img src="59af314d430b6c3c62c4298299a07667.png" style="width:100%;max-width:760px;height:auto"></div>
 ```
 
 ## ak-vorinostat-ctcl — fonte 1495601490444
@@ -363,6 +891,190 @@ Depois:
 <div>- i.e., binding of Fas (<b>CD95</b>) and TNF-α receptors result in <b>caspase activation</b> </div><br><div>- Fas–FasL also removes activated lymphocytes at the end of a response (activation-induced cell death); thymic negative selection relies mainly on the mitochondrial (BIM) pathway</div>
 ```
 
+## sh-1792117384397 — fonte 1487470164855
+
+**Extra** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+<div>Thus, inactivation (apoptosis) allows release of cytochrome c, which then <b>activates</b> <b>caspases</b></div><br><div><div><img src="960480b81ac40d202919e31f20468c23.webp" width="819"></div><i><span style="font-size: 10pt;"><div><i>Photo credit: <a href="https://www.explorationpub.com/Journals/etat/Article/100217">OpenExploration</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></i></div></span></i></div>
+```
+Depois:
+```html
+<div>Thus, inactivation (apoptosis) allows release of cytochrome c, which then <b>activates</b> <b>caspases</b></div><br><div><div><img src="960480b81ac40d202919e31f20468c23.webp" width="819"></div></div>
+```
+
+## sh-1792117384997 — fonte 1487470208377
+
+Sem alteração nos campos de conteúdo.
+
+## sh-1792117387647 — fonte 1496161914384
+
+**Extra** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+<img src="0b0189b1f5388a010e24133eb7e50763.webp"><br><i><span style="font-size: 10pt;">Photo credit: <a href="https://openstax.org/books/biology-ap-courses/pages/10-4-cancer-and-the-cell-cycle">OpenStax</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></i>
+```
+Depois:
+```html
+<img src="0b0189b1f5388a010e24133eb7e50763.webp"><br><br>- This keeps mutated cells from dividing, protecting against cancer
+```
+
+## sh-1792117371171 — fonte 1496161956265
+
+**Extra** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+Initiator caspases activate executioner caspases which mediate apoptosis<br><br><div><img src="960480b81ac40d202919e31f20468c23.webp" width="819"></div><div><i><span style="font-size: 10pt;">Photo credit: <a href="https://www.explorationpub.com/Journals/etat/Article/100217">OpenExploration</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></i><br></div>
+```
+Depois:
+```html
+Initiator caspases activate executioner caspases which mediate apoptosis<br><br><div><img src="960480b81ac40d202919e31f20468c23.webp" width="819"></div><br><br>- If the mitochondrion instead loses its membrane potential (permeability transition), ATP production stops and the cell dies by necrosis
+```
+
+## sh-1794544523419 — fonte 1496162073167
+
+**Extra** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+e.g., in sporadic endometrial carcinoma, <b>Li-Fraumeni syndrome, etc.</b><br><br><img src="0b0189b1f5388a010e24133eb7e50763.webp" width="661"><br><i><span style="font-size: 10pt;">Photo credit: <a href="https://openstax.org/books/biology-ap-courses/pages/10-4-cancer-and-the-cell-cycle">OpenStax</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></i>
+```
+Depois:
+```html
+
+```
+
+## sh-1794420130280 — fonte 1496163225363
+
+**Text** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+Tumor cells can <u>evade apoptosis / immune surveillance</u> by <i>downregulating expression</i> of {{c1::<b>MHC class I</b>}} or <u>alternative splicing</u><i> </i>of the {{c2::<b>Fas</b>}} <b>receptor</b>
+```
+Depois:
+```html
+Tumor cells can <u>evade apoptosis / immune surveillance</u> by <i>downregulating expression</i> of {{c1::MHC class I}} or <u>alternative splicing</u><i> </i>of the {{c2::Fas}} <b>receptor</b>
+```
+
+**Extra** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+<div>- Thus immunodeficiency (both primary and secondary) increases risk for cancer; alternative splicing of the Fas receptor splices out <b>transmembrane domain</b> converting it to a soluble form not expressed on cell surface</div><br><div>- This is an example of the cancer hallmark: <u>evasion of apoptosis</u></div>
+```
+Depois:
+```html
+<div>Thus immunodeficiency (both primary and secondary) increases risk for cancer; alternative splicing of the Fas receptor splices out <b>transmembrane domain</b> converting it to a soluble form not expressed on cell surface</div><br><div>This is an example of the cancer hallmark: <u>evasion of apoptosis</u></div>
+```
+
+## sh-1792695029189 — fonte 1463105909117
+
+**Extra** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+<div>- Conveniently, E6 inhibits p53; E7 inhibits Rb</div><br><div>- 6 before 7; P before R</div>
+```
+Depois:
+```html
+<div>- Conveniently, E6 inhibits p53; E7 inhibits Rb</div><br><div>- 6 before 7; P before R</div><br><br>- Without p53 the cell neither arrests nor dies when DNA is copied out of program
+```
+
+## sh-1792695028840 — fonte 1463105915437
+
+**Extra** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+- Rb and p53 are tumor suppressors that inhibit the G1-S transition in the cell cycle<br><br><div>- Conveniently, E6 inhibits p53; E7 inhibits Rb</div><div>- 6 before 7; P before R</div>
+```
+Depois:
+```html
+- Rb and p53 are tumor suppressors that inhibit the G1-S transition in the cell cycle<br><br><div>- Conveniently, E6 inhibits p53; E7 inhibits Rb</div><div>- 6 before 7; P before R</div><br><br>- Freed E2F starts S phase, so the differentiated cell copies DNA again
+```
+
+## sh-1795185230825 — fonte 1481335477349
+
+**Text** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+<div>The <b>t(</b>{{c3::<b>11</b>}}<b>;</b>{{c3::<b>14</b>}}<b>) translocation</b> results in <u>overexpression</u> of {{c1::<b>cyclin D1</b>}}, which <i>promotes</i> the {{c2::<b>G<sub>1</sub>/S</b>}} <b>transition</b> in the cell cycle, facilitating neoplastic proliferation</div>
+```
+Depois:
+```html
+<div>The <b>t(</b>{{c3::11}}<b>;</b>{{c3::14}}<b>) translocation</b> results in <u>overexpression</u> of {{c1::cyclin D1}}, which <i>promotes</i> the {{c2::G<sub>1</sub>/S}} <b>transition</b> in the cell cycle, facilitating neoplastic proliferation</div>
+```
+
+## sh-1794844468849 — fonte 1481335552189
+
+**Text** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+<div><div>The <b>t(</b>{{c2::<b>8</b>}}<b>;</b>{{c2::<b>14</b>}}<b>) translocation</b> results in <u>overexpression</u> of {{c1::<b><i>c-myc</i></b>}}, which <b>promotes growth</b>  </div></div>
+```
+Depois:
+```html
+The <b>t(</b>{{c2::8}}<b>;</b>{{c2::14}}<b>) translocation</b> results in <u>overexpression</u> of <i>{{c1::c-myc}}</i>, which promotes growth
+```
+
+## sh-1794844463397 — fonte 1494087380814
+
+**Text** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+What type(s) of HPV encode for the proteins E6 and E7?<br><br><div>{{c1::High-risk HPVs (16, 18, 31, 33)}}</div>
+```
+Depois:
+```html
+The HPV types that encode <b>E6 and E7</b> are the high-risk ones, led by {{c1::16}} and {{c1::18}}
+```
+
+## sh-1794420135127 — fonte 1496162245188
+
+**Extra** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+<div>E2F upregulates:</div><div>- <b>Cyclin A</b> and <b>cyclin E</b> → helps <u>push through the cell cycle</u></div><div>- <b>PCNA</b> → speeds <u>DNA replication</u> and <u>repair</u> by helping attach DNA pol to template DNA</div><div>- <b>Nucleotide synthesis enzymes</b> (thymidine kinase, DHFR, thymidylate synthase)</div><div>- <b>DNA polymerase alpha</b> / <b>delta</b></div><br><img src="8a6a0355c0c1aaeda35022dcd576d8f5.png" width="270"><div><br><em><img alt="File:0332 Cell Cycle With Cyclins and Checkpoints.jpg" src="63c140f5dbc0f9737c3144831a3d27ac.jpg" width="600"></em></div><div><i><span style="font-size: 10pt;">Photo credit: <a href="https://commons.wikimedia.org/wiki/File:0332_Cell_Cycle_With_Cyclins_and_Checkpoints.jpg">OpenStax</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>, via Wikimedia Commons</span></i><br></div>
+```
+Depois:
+```html
+<div>E2F upregulates:</div><div><b>Cyclin A</b> and <b>cyclin E</b> → helps <u>push through the cell cycle</u></div><div><b>PCNA</b> → speeds <u>DNA replication</u> and <u>repair</u> by helping attach DNA pol to template DNA</div><div><b>Nucleotide synthesis enzymes</b> (thymidine kinase, DHFR, thymidylate synthase)</div><div><b>DNA polymerase alpha</b> / <b>delta</b></div><br><img style="width:100%;max-width:850px;height:auto" src="8a6a0355c0c1aaeda35022dcd576d8f5.png"><div><br><em><img style="width:100%;max-width:850px;height:auto" alt="File:0332 Cell Cycle With Cyclins and Checkpoints.jpg" src="63c140f5dbc0f9737c3144831a3d27ac.jpg"></em></div>
+```
+
+## sh-1792240993615 — fonte 1467771922095
+
+**Extra** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+&gt;90% of cancer cells contain increased telomerase activity, allowing for continued proliferation without apoptosis
+```
+Depois:
+```html
+&gt;90% of cancer cells contain increased telomerase activity, allowing for continued proliferation without apoptosis<br><br>- It lets cancer cells escape replicative senescence
+```
+
+## sh-1792240994442 — fonte 1467771924957
+
+**Extra** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+
+```
+Depois:
+```html
+- Werner syndrome, the lesson's example, is a DNA helicase defect
+```
+
 ## sh-1792240993017 — fonte 1467771904154
 
 **Extra** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula e não muda o campo
@@ -428,6 +1140,43 @@ Depois:
 This means cells will grow in an uncontrolled fashion<br><br><img src="76d3addf7edc90802635e45e20878225.webp" width="672"><div><br><em><img alt="File:0332 Cell Cycle With Cyclins and Checkpoints.jpg" src="63c140f5dbc0f9737c3144831a3d27ac.jpg"></em></div>
 ```
 
+## sh-1794420134830 — fonte 1496162192905
+
+**Extra** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+- <b>Cyclin D</b> / <b>CDK4</b> monophosphorylate <b>Rb</b>, which is followed by hyperphosphorylation by <b>Cyclin E</b> / <b>CDK2</b><br><br><div>- This causes a <u>conformational change</u> that <u>releases</u> sequestered <b>E2F</b> from Rb</div><div><br><div> <img src="8a6a0355c0c1aaeda35022dcd576d8f5.png" width="258"><em><img src="63c140f5dbc0f9737c3144831a3d27ac.jpg" alt="File:0332 Cell Cycle With Cyclins and Checkpoints.jpg" width="422"></em></div><div><div><span style="font-size: 10pt;"><em>Photo credit: <a href="https://commons.wikimedia.org/wiki/File:0332_Cell_Cycle_With_Cyclins_and_Checkpoints.jpg">OpenStax</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>, via Wikimedia Commons</em></span></div></div></div>
+```
+Depois:
+```html
+<b>Cyclin D</b> / <b>CDK4</b> monophosphorylate <b>Rb</b>, which is followed by hyperphosphorylation by <b>Cyclin E</b> / <b>CDK2</b><br><br><div>This causes a <u>conformational change</u> that <u>releases</u> sequestered <b>E2F</b> from Rb</div><div><br><div> <img style="width:100%;max-width:850px;height:auto" src="8a6a0355c0c1aaeda35022dcd576d8f5.png"><em><img style="width:100%;max-width:850px;height:auto" src="63c140f5dbc0f9737c3144831a3d27ac.jpg" alt="File:0332 Cell Cycle With Cyclins and Checkpoints.jpg"></em></div></div>
+```
+
+## sh-1794544517667 — fonte 1517958608575
+
+**Text** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+The <u>tumor suppressor</u> <i>proteins </i>encoded by the <b>CDKN2A</b> <i>gene</i> enforce the<b> G1 → S</b> checkpoint (restriction point) by:<br><br>(1) - Inhibiting <b>CDK</b>{{c1::<b>4</b>::#}}/{{c1::<b>6</b>::#}}<br><br>(2) - Relieving inhibition of {{c2::<b>p53</b>}}
+```
+Depois:
+```html
+The <u>tumor suppressor</u> <i>proteins </i>encoded by the <b>CDKN2A</b> <i>gene</i> enforce the<b> G1 → S</b> checkpoint (restriction point) by:<br><br>(1) - Inhibiting <b>CDK</b>{{c1::4::#}}/{{c1::6::#}}<br><br>(2) - Relieving inhibition of {{c2::p53}}
+```
+
+**Extra** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+(1) The <b>p16 </b>protein encoded by CDKN2A inhibits <b>CDK4</b>/<b>6</b><br><br>(2) CDKN2A also encodes the <b>p14arf </b>protein, which inhibits <b>MDM2 </b>(the regulator of p53), allowing for <b>p53 </b>to become active<br><br>CDKN2A gene mutations are implicated in <b>melanoma</b>, <b>dysplastic nevus syndrome</b>, and <b>pancreatic cancer<br><br><img src="edd4ce28ec93c49d2939c863f8c6bef0.webp" height="400"> <img src="63c140f5dbc0f9737c3144831a3d27ac.webp" height="400"></b> <br><i><span style="font-size: 10pt;">Photo credit: <a href="https://commons.wikimedia.org/wiki/File:0332_Cell_Cycle_With_Cyclins_and_Checkpoints.jpg">OpenStax</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>, via Wikimedia Commons</span></i>
+```
+Depois:
+```html
+(1) The <b>p16 </b>protein encoded by CDKN2A inhibits <b>CDK4</b>/<b>6</b><br><br>(2) CDKN2A also encodes the <b>p14arf </b>protein, which inhibits <b>MDM2 </b>(the regulator of p53), allowing for <b>p53 </b>to become active<br><br>CDKN2A gene mutations are implicated in <b>melanoma</b>, <b>dysplastic nevus syndrome</b>, and <b>pancreatic cancer<br><br> <img src="63c140f5dbc0f9737c3144831a3d27ac.webp" height="400"></b>
+```
+
 ## sh-1792240993866 — fonte 1496163026982
 
 **Extra** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
@@ -465,6 +1214,41 @@ Antes:
 Depois:
 ```html
 - AID does this on purpose in the variable regions of activated B cells
+```
+
+## sh-1795231897501 — fonte 1547940805273
+
+Sem alteração nos campos de conteúdo.
+
+## sh-1795231897805 — fonte 1548203728170
+
+**Extra** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+While <u>deamination</u> of <b>cytosine</b> makes <b>uracil</b>
+
+<br><br><img src="1cc6206d3554ac3f3bd40820f4a2b01e.webp"><br><i><span style="font-size: 10pt;">Photo credit: <a href="https://openstax.org/books/concepts-biology/pages/9-1-the-structure-of-dna">OpenStax</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></i>
+```
+Depois:
+```html
+While <u>deamination</u> of <b>cytosine</b> makes <b>uracil</b>
+
+<br><br><img style="width:100%;max-width:700px;height:auto" src="1cc6206d3554ac3f3bd40820f4a2b01e.webp">
+```
+
+## sh-1794532896710 — fonte 1554350082068
+
+**Extra** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+<div>Note: RNA has U instead of T</div><div><br><div><img src="e26907efd48a2787890e543f52908bdb.png" width="450"><br></div>
+<span style="font-size: 10pt;"><i>Photo Credit: <a href="https://commons.wikimedia.org/wiki/File:DNA_chemical_structure.svg">Madprime (talk&nbsp;· contribs)</a>, CC0, via Wikimedia Commons</i></span></div><br><div><a href="https://www.youtube.com/watch?v=4ILWTGC8KHM">YouTube Link</a><br></div>
+```
+Depois:
+```html
+<div>Note: RNA has U instead of T</div><div><br><div><img style="width:100%;max-width:700px;height:auto" src="e26907efd48a2787890e543f52908bdb.png"><br></div><br><br><img src="bm20-s29.png" style="width:100%;max-width:700px;height:auto"></div>
 ```
 
 ## sh-1792241903896 — fonte 1467819823153
@@ -524,6 +1308,23 @@ Depois:
 
 Sem alteração nos campos de conteúdo.
 
+## sh-1792241905921 — fonte 1467819790375
+
+**Extra** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+i.e., deamination, oxidation, etc.
+```
+Depois:
+```html
+i.e., deamination, oxidation, etc.<br><br>- In hypermutation, error-prone repair of the uracil adds mutations
+```
+
+## sh-1795231898702 — fonte 1467819810778
+
+Sem alteração nos campos de conteúdo.
+
 ## sh-1795231899007 — fonte 1554351978294
 
 **Text** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula e não muda o campo
@@ -575,6 +1376,19 @@ Depois:
 <div><img style="width:100%;max-width:700px;height:auto" alt="Illustration shows a D N A strand in which a thymine dimer has formed. Excision repair enzyme cut out the section of D N A that contains the dimer so it can be replaced with normal base pairs.  Nuclease cuts the D N A on each side of the dimer, and removes the single strand of D N A containing the dimer.  DNA Polymerase synthesizes new D N A to repair the hole.  D N A ligase forms the final phosphidiester bond between the new D N A and old D N A." src="77dcb585cdcb660562acd4075b866252.webp"></div>
 ```
 
+## sh-1791730470233 — fonte 1467819685605
+
+**Extra** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+<div><img alt="Illustration shows a D N A strand in which a thymine dimer has formed. Excision repair enzyme cut out the section of D N A that contains the dimer so it can be replaced with normal base pairs.  Nuclease cuts the D N A on each side of the dimer, and removes the single strand of D N A containing the dimer.  DNA Polymerase synthesizes new D N A to repair the hole.  D N A ligase forms the final phosphidiester bond between the new D N A and old D N A." src="77dcb585cdcb660562acd4075b866252.webp" width="511"></div><div><i><span style="font-size: 10pt;">Photo credit: <a href="https://openstax.org/books/biology-2e/pages/14-6-dna-repair">OpenStax</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></i></div>
+```
+Depois:
+```html
+<div><img alt="Illustration shows a D N A strand in which a thymine dimer has formed. Excision repair enzyme cut out the section of D N A that contains the dimer so it can be replaced with normal base pairs.  Nuclease cuts the D N A on each side of the dimer, and removes the single strand of D N A containing the dimer.  DNA Polymerase synthesizes new D N A to repair the hole.  D N A ligase forms the final phosphidiester bond between the new D N A and old D N A." src="77dcb585cdcb660562acd4075b866252.webp" width="511"></div><br><br>- Photolyase repairs the same lesion only in the presence of visible light
+```
+
 ## sh-1795087768370 — fonte 1467819733331
 
 Sem alteração nos campos de conteúdo.
@@ -602,6 +1416,40 @@ Depois:
 ```html
 <b>MutS</b> recognizes the mismatch on the newly-created daughter strand (distinguished from parent strand by occasional nicks in the daughter strand phosphodiester bonds)<br><br><b>MutL</b> is then recruited and slides along the DNA until MutL encounters a nick in the daughter strand<br><br><b>Exonuclease 1 </b>is then loaded onto the repair complex and activated to excises the mismatch<br><br>Mutations in these genes account for 90% of cases of <b><u>Lynch syndrome</u></b>
 ```
+
+## sh-1795231900153 — fonte 1467682225986
+
+**Extra** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+Template strand <b>cytosine</b> and <b>adenine</b> are methylated for this very purpose
+```
+Depois:
+```html
+In E. coli the methylated base is adenine in GATC sites, and right after the fork passes only the template strand is methylated<br><br>Template strand <b>cytosine</b> and <b>adenine</b> are methylated for this very purpose
+```
+
+## sh-1791730466835 — fonte 1467771793359
+
+**Extra** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+Or degradation by endonucleases during replication<br><br><i> </i><div><img alt="Topoisomerase binds to D N A to relieve additional coiling. Helicase separates or unzips the two strands. Single-strand binding proteins attach to each D N A strand, and stablize S S D N A and keeps the strands open.  While the strands are separates, Primase makes R N A Primer, which is five to ten nucleotides long." src="85e5ed956a3e155b1450005e9c296f26.webp" width="788"></div><i><span style="font-size: 10pt;">Photo credit: <a href="https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/General_Biology_2e_%28OpenStax%29/03%3A_Unit_III-_Genetics/3.04%3A_DNA_Structure_and_Function/3.4.05%3A_DNA_Replication_in_Prokaryotes">OpenStax</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></i><br>
+```
+Depois:
+```html
+Or degradation by endonucleases during replication<br><br><i> </i><div><img alt="Topoisomerase binds to D N A to relieve additional coiling. Helicase separates or unzips the two strands. Single-strand binding proteins attach to each D N A strand, and stablize S S D N A and keeps the strands open.  While the strands are separates, Primase makes R N A Primer, which is five to ten nucleotides long." src="85e5ed956a3e155b1450005e9c296f26.webp" width="788"></div>
+```
+
+## sh-1795231897078 — fonte 1547940439819
+
+Sem alteração nos campos de conteúdo.
+
+## sh-1795231896778 — fonte 1547940537506
+
+Sem alteração nos campos de conteúdo.
 
 ## sh-1792241903545 — fonte 1516938209170
 
@@ -709,6 +1557,30 @@ Depois:
 <div>AKA <b>restriction point</b></div><br><div>This allows the cell to verify:</div><div>Should I be going into S phase?</div><div>Would I be carrying any mutations into S phase?</div><br><div><img style="width:100%;max-width:850px;height:auto" alt="File:0332 Cell Cycle With Cyclins and Checkpoints.jpg" src="63c140f5dbc0f9737c3144831a3d27ac.jpg"></div>
 ```
 
+## sh-1794544522568 — fonte 1496161844947
+
+**Text** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+In response to <b>DNA damage</b>, p53 initially attempts to {{c1::<u>halt</u>}}<u> the cell cycle</u> and <u>facilitates the activity of </u>{{c2::<u>DNA repair</u>}}<u> enzymes</u><br><br><div><i>*Bonus: what does it <u>induce</u> that inhibits the cell cycle?</i></div>
+```
+Depois:
+```html
+In response to <b>DNA damage</b>, p53 initially attempts to {{c1::halt}}<u> the cell cycle</u> and <u>facilitates the activity of </u>{{c2::DNA repair}}<u> enzymes</u><br><br><div><i>*Bonus: what does it <u>induce</u> that inhibits the cell cycle?</i></div>
+```
+
+**Extra** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+- *<u>Induces p21</u>, which inhibits CDK complexes important for release of E2F from RB<br><br>- Facilitates NER, BER, mismatch repair, dsDNA repair pathways<br><br><img src="edd4ce28ec93c49d2939c863f8c6bef0.png" width="509"><br><img src="0b0189b1f5388a010e24133eb7e50763.webp"><i><span style="font-size: 10pt;">Photo credit: <a href="https://openstax.org/books/biology-ap-courses/pages/10-4-cancer-and-the-cell-cycle">OpenStax</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></i>
+```
+Depois:
+```html
+- *<u>Induces p21</u>, which inhibits CDK complexes important for release of E2F from RB<br><br>- Facilitates NER, BER, mismatch repair, dsDNA repair pathways<br><br><img src="edd4ce28ec93c49d2939c863f8c6bef0.png" width="509">
+```
+
 ## sh-1795205213229 — fonte 1482959684979
 
 **Text** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
@@ -798,6 +1670,131 @@ Depois:
 Due to defects in the ATM protein, FANC enzymes, and Artemis enzyme respectively<br><br>- Defects in V(D)J joining enzymes (RAG, Artemis) block B and T development
 ```
 
+## sh-1791730470611 — fonte 1467819717437
+
+**Extra** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+- This is inherited in an <b>autosomal recessive </b>manner <br><br>- Can diagnose by measurement of repair mechanisms in WBCs<br><br><div>Corneal scarring/ulceration, hyperkeratotic lesions, freckles, etc.:<br></div><div><img alt="File:Xeroderma pigmentosum 01.jpg" class="blur" src="a5d5727749730253e068d1a59c39f78c.jpg" width="500"></div><div><i><span style="font-size: 10pt;">Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Xeroderma_pigmentosum_01.jpg">James Halpern, Bryan Hopping and Joshua M Brostoff</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons</span></i></div>
+```
+Depois:
+```html
+- This is inherited in an <b>autosomal recessive </b>manner <br><br>- Can diagnose by measurement of repair mechanisms in WBCs<br><br><div>Corneal scarring/ulceration, hyperkeratotic lesions, freckles, etc.:<br></div><div><img alt="File:Xeroderma pigmentosum 01.jpg" class="blur" src="a5d5727749730253e068d1a59c39f78c.jpg" width="500"></div>
+```
+
+## sh-1795205214502 — fonte 1482886861200
+
+**Text** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+<b>Serrated colonic polyps</b> may develop into <u>CRC</u> via {{c1::<b>CpG island</b>}} <b>hypermethylation</b> with microsatellite instability and mutations in {{c2::<i><b>BRAF</b></i>}}
+```
+Depois:
+```html
+<b>Serrated colonic polyps</b> may develop into <u>CRC</u> via {{c1::CpG island}} <b>hypermethylation</b> with microsatellite instability and mutations in {{c2::BRAF}}
+```
+
+**Extra** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+- These colorectal cancers are known as having a <b>CIMP phenotype</b> (CpG island methylator phenotype)<br><br>- <u>Hypermethylation</u> of the <b><i>MLH1</i> gene promoter</b> leads to <b>transcriptional silencing</b> (loss of expression) of the <u>mismatch repair protein</u><br><br>- This mechanism accounts for <b>up to 20%</b> of <u>sporadic</u> CRCs<br><br>- Note: <b>Lynch Syndrome</b>/<b>HNPCC</b> also involves <u>MMR defects</u>/<u>MSI</u>, but is caused by <b>germline mutations</b> rather than epigenetic silencing<br><br><img src="36a9c329b6690410edeb6d09ccc0ff15.webp" width="1000px">
+```
+Depois:
+```html
+These colorectal cancers are known as having a <b>CIMP phenotype</b> (CpG island methylator phenotype)<br><br><u>Hypermethylation</u> of the <b><i>MLH1</i> gene promoter</b> leads to <b>transcriptional silencing</b> (loss of expression) of the <u>mismatch repair protein</u><br><br>This mechanism accounts for <b>up to 20%</b> of <u>sporadic</u> CRCs<br><br>Note: <b>Lynch Syndrome</b>/<b>HNPCC</b> also involves <u>MMR defects</u>/<u>MSI</u>, but is caused by <b>germline mutations</b> rather than epigenetic silencing<br><br><img src="36a9c329b6690410edeb6d09ccc0ff15.webp" width="1000px">
+```
+
+## sh-1795205207446 — fonte 1482959670270
+
+Sem alteração nos campos de conteúdo.
+
+## sh-1795205209304 — fonte 1482959678760
+
+Sem alteração nos campos de conteúdo.
+
+## sh-1794420126352 — fonte 1496158482771
+
+**Text** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+During <u>carcinogenesis</u>, DNA mutations eventually <i>disrupt</i> key regulatory systems, allowing for tumor {{c1::<b>promotion</b>}} and {{c2::<b>progression</b>}}
+```
+Depois:
+```html
+During <u>carcinogenesis</u>, DNA mutations eventually <i>disrupt</i> key regulatory systems, allowing for tumor {{c1::promotion}} and {{c2::progression}}
+```
+
+**Extra** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+
+```
+Depois:
+```html
+<b>Em português</b><br>promotion = promoção<br>progression = progressão<br><br>Initiation (mutation) → promotion (proliferation) → progression (new mutations, subclones)
+```
+
+## sh-1795205214851 — fonte 1582227682279
+
+Sem alteração nos campos de conteúdo.
+
+## sh-1791631345492 — fonte 1467682160443
+
+**Extra** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+<img alt="File:Sha-Boyer-Fig1-CCBy3.0.jpg" src="a60b5487dea31cac5f8f71147d2bb913.webp"><br><i><span style="font-size: 10pt;"><em>Photo credit: </em><a href="https://en.wikipedia.org/wiki/File:Sha-Boyer-Fig1-CCBy3.0.jpg#file">Sha, K. and Boyer, L. A</a><em>, No restrictions, via Wikimedia Commons</em></span></i>
+```
+Depois:
+```html
+<img alt="File:Sha-Boyer-Fig1-CCBy3.0.jpg" src="a60b5487dea31cac5f8f71147d2bb913.webp"><br><br>- It is the highest order of chromosome packaging
+```
+
+## sh-1791627547178 — fonte 1467682184880
+
+**Extra** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+<div><img src="26ca0f558b9842f6854a70d709172177.webp" width="584"><br></div><div><i><span style="font-size: 10pt;">Photo credit: <a href="https://openstax.org/books/biology-2e/pages/10-1-cell-division">OpenStax</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></i><br></div>
+
+<br><img alt="File:Sha-Boyer-Fig1-CCBy3.0.jpg" src="a60b5487dea31cac5f8f71147d2bb913.webp"><br><i><span style="font-size: 10pt;"><em>Photo credit: </em><a href="https://en.wikipedia.org/wiki/File:Sha-Boyer-Fig1-CCBy3.0.jpg#file">Sha, K. and Boyer, L. A</a><em>, No restrictions, via Wikimedia Commons</em></span></i>
+```
+Depois:
+```html
+<div><img src="26ca0f558b9842f6854a70d709172177.webp" width="584"><br></div><img alt="File:Sha-Boyer-Fig1-CCBy3.0.jpg" src="a60b5487dea31cac5f8f71147d2bb913.webp"><br><br>- Chromatin packing limits access of the transcription machinery
+```
+
+## sh-1795151222881 — fonte 1467682236755
+
+**Text** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+<div><b>Histone</b> {{c1::<b>methylation</b>}} <i>usually</i> reversibly {{c2::<u>represses</u>}} DNA transcription</div>
+```
+Depois:
+```html
+<div><b>Histone</b> {{c1::methylation}} <i>usually</i> reversibly {{c2::represses}} DNA transcription</div>
+```
+
+**Extra** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+- Can activate it in some cases depending on methylation location<br><div><div>- Histone <b>M</b>ethylation <b>M</b>ostly <b>M</b>akes DNA <b>M</b>ute</div></div><br><div><div><img src="7b63cdf8766489b68cf7ce938179e94b.webp"><br></div><i><span style="font-size: 10pt;">Photo credit: <a href="https://openstax.org/books/biology-ap-courses/pages/16-3-eukaryotic-epigenetic-gene-regulation">OpenStax</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></i><br></div>
+```
+Depois:
+```html
+- Can activate it in some cases depending on methylation location<br><div><div>- Histone <b>M</b>ethylation <b>M</b>ostly <b>M</b>akes DNA <b>M</b>ute</div></div><br><div><div><img src="7b63cdf8766489b68cf7ce938179e94b.webp"><br></div>
+```
+
 ## sh-1791631346617 — fonte 1467682230375
 
 **Extra** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
@@ -835,6 +1832,43 @@ Antes:
 Depois:
 ```html
 <u>DEAC</u>tylation <u>DEAC</u>tivates DNA<br><br><img src="a4794dc612338ff62357e1a81d0dea71.jpg" width="714" style="width: 714px;"><span style="font-size: 10pt;"><em><div><span style="font-size: 10pt;"><br></span></div></em></span>
+```
+
+## sh-1791631343467 — fonte 1467682100570
+
+**Extra** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+
+```
+Depois:
+```html
+Lysine and arginine side chains are positively charged at physiological pH and interact with the negatively charged DNA phosphate backbone. This helps explain sequence-independent DNA packaging.
+```
+
+## sh-1795151222455 — fonte 1554573463064
+
+**Text** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+{{c2::DNA methylation}}&nbsp;{{c1::decreases::increases or decreases}}&nbsp;the <u>accessibility of&nbsp;chromatin</u>&nbsp;by {{c1::stopping DNA binding proteins from interacting}}.
+```
+Depois:
+```html
+{{c2::DNA methylation}}&nbsp;{{c1::decreases::increases or decreases}}&nbsp;the <u>accessibility of&nbsp;chromatin</u>&nbsp;by stopping DNA binding proteins from interacting.
+```
+
+**Extra** — cópia NEBLI viva associada, alterada antes na corrida da aula de origem (crédito retirado, negrito e verso corrigidos em rodadas de comentários); esta corrida só acrescenta a tag da aula, puxa a nota para o deck (F-20261127-CLAUDE-01) e não muda o campo
+
+Antes:
+```html
+<div><i>This inhibits&nbsp;transcription</i>.<br></div><div><img src="796234d1370b8692b59b41ecf12598c5.png" width="540"></div><div><i style="font-size: 10pt;">Photo Credit: <a href="https://commons.wikimedia.org/wiki/File:DNA_methylation.svg">Mariuswalter</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons</i></div><div><br><div><a href="https://www.khanacademy.org/science/ap-biology/gene-expression-and-regulation/regulation-of-gene-expression-and-cell-specialization/v/dna-and-chromatin-regulation">Khan Academy Link</a></div></div>
+```
+Depois:
+```html
+<div><i>This inhibits&nbsp;transcription</i>.<br></div><div><img src="796234d1370b8692b59b41ecf12598c5.png" width="540"></div>
 ```
 
 ## sh-1791631347467 — fonte 1495601288347

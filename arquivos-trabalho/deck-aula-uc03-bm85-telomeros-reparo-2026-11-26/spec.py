@@ -463,6 +463,103 @@ for _c in CARDS:
     _c["porque_no_card"] = _f["porque"]
     _c["key"] = _NOVA_CHAVE.get(_c["key"], _c["key"])
 
+# ── Busca ampla de 27/11 (F-20261127-CLAUDE-02): achados exigidos pela trava nova que entram ──────────────────────────────
+# “forçado pela trava ≥0,78” = achado por item desta aula com similaridade ≥ 0,78 (gates_v21.SIM_PROPRIO); não há motivo fechado
+# que o deixe fora, então entra como rosa e vai no relato como falso positivo para Davi decidir.
+AMPLIAR = [
+ sh(1792117384397, 'verde', 'A-B1', 'BCL-2 mantém a membrana externa impermeável', 2, 'busca ampla 27/11: achado por L2a (sim 0.79), AnKing; cópia NEBLI viva puxada para esta aula', itens=['L2a']),
+ sh(1792117384997, 'rosa', 'A-B1', 'via extrínseca também pela célula T CD8', 2, 'busca ampla 27/11: achado por L2d (sim 0.82), AnKing; cópia NEBLI viva puxada para esta aula', itens=['L2d']),
+ sh(1792117387647, 'verde', 'A-B1', 'sem reparo possível, p53 induz apoptose', 2, 'busca ampla 27/11: achado por L2c (sim 0.81), AnKing; cópia NEBLI viva puxada para esta aula', itens=['L2c']),
+ sh(1792117371171, 'verde', 'A-B1', 'membrana permeável solta citocromo c, que ativa caspases iniciadoras', 2, 'busca ampla 27/11: achado por L2b (sim 0.83), AnKing; cópia NEBLI viva puxada para esta aula', itens=['L2b']),
+ sh(1794544523419, 'azul', 'A-B1', 'perda de p53 em mais de metade dos cânceres', 2, 'busca ampla 27/11: achado por L3b (sim 0.74), AnKing; cópia NEBLI viva puxada para esta aula', itens=['F50p7-Q2.3']),
+ sh(1794420130280, 'azul', 'A-B1', 'célula tumoral foge da apoptose por splicing do Fas (e MHC I)', 2, 'busca ampla 27/11: achado por L2 (sim 0.82), AnKing; cópia NEBLI viva puxada para esta aula', itens=['L2']),
+ sh(1792695029189, 'verde', 'A-B2', 'E6 do HPV destrói p53', 3, 'busca ampla 27/11: achado por L3a (sim 0.87), AnKing; cópia NEBLI viva puxada para esta aula', itens=['L3a']),
+ sh(1792695028840, 'verde', 'A-B2', 'E7 do HPV destrói Rb', 3, 'busca ampla 27/11: achado por L3b (sim 0.86), AnKing; cópia NEBLI viva puxada para esta aula', itens=['L3b']),
+ ak('ak-amp-1481335348264', 1481335348264, 'R-detalhe', 'A-B2', 'linfoma folicular pode progredir para DLBCL (forçado pela trava ≥0,78)', 3, 'busca ampla 27/11: achado por L3 (sim 0.78), AnKing', itens=['L3']),
+ ak('ak-amp-1481335362225', 1481335362225, 'R-detalhe', 'A-B2', 'linfoma folicular sem macrófagos de corpos tingíveis (forçado pela trava ≥0,78)', 3, 'busca ampla 27/11: achado por L3 (sim 0.79), AnKing', itens=['L3']),
+ ak('ak-amp-1481335391975', 1481335391975, 'R-detalhe', 'A-B2', 'BCL-2 nos folículos separa linfoma folicular de hiperplasia reativa', 3, 'busca ampla 27/11: achado por L3 (sim 0.86), AnKing', itens=['L3']),
+ ak('ak-amp-1481335465309', 1481335465309, 'R-detalhe', 'A-B2', 'manto = t(11;14)', 3, 'busca ampla 27/11: achado por L3 (sim 0.78), AnKing', itens=['L3']),
+ sh(1795185230825, 'rosa', 'A-B2', 't(11;14) superexpressa ciclina D1 e empurra G1/S', 3, 'busca ampla 27/11: achado por L3 (sim 0.77), AnKing; cópia NEBLI viva puxada para esta aula', itens=['L3']),
+ ak('ak-amp-1481335541845', 1481335541845, 'R-detalhe', 'A-B2', 'Burkitt = t(8;14)', 3, 'busca ampla 27/11: achado por L3 (sim 0.80), AnKing', itens=['L3']),
+ sh(1794844468849, 'rosa', 'A-B2', 't(8;14) superexpressa c-myc', 3, 'busca ampla 27/11: achado por L3 (sim 0.77), AnKing; cópia NEBLI viva puxada para esta aula', itens=['L3']),
+ sh(1794844463397, 'rosa', 'A-B2', 'HPV de alto risco codificam E6 e E7', 3, 'busca ampla 27/11: achado por L3b (sim 0.83), AnKing; cópia NEBLI viva puxada para esta aula', itens=['L3a']),
+ sh(1794420135127, 'azul', 'A-B2', 'Rb hiperfosforilado libera E2F e a fase S começa', 3, 'busca ampla 27/11: achado por L3b (sim 0.78), AnKing; cópia NEBLI viva puxada para esta aula', itens=['L3b']),
+ ak('ak-amp-1496162832611', 1496162832611, 'A-aula', 'A-B2', 'BCL-2 ativado de forma constitutiva no linfoma folicular e no DLBCL', 3, 'busca ampla 27/11: achado por L3 (sim 0.88), AnKing', itens=['L3']),
+ ak('ak-amp-1519267330463', 1519267330463, 'R-detalhe', 'A-B2', 'DLBCL por alteração de BCL-2 ou BCL-6', 3, 'busca ampla 27/11: achado por L3 (sim 0.81), AnKing', itens=['L3']),
+ ak('ak-amp-1582491321467', 1582491321467, 'R-detalhe', 'A-B2', 'BCL-2 alto também na LLC', 3, 'busca ampla 27/11: achado por L2 (sim 0.79), AnKing', itens=['L3']),
+ sh(1792240993615, 'azul', 'A-B3', 'telomerase aumentada no câncer', 4, 'busca ampla 27/11: achado por L4b (sim 0.79), AnKing; cópia NEBLI viva puxada para esta aula', itens=['L4b']),
+ sh(1792240994442, 'rosa', 'A-B3', 'telomerase diminuída na progeria', 4, 'busca ampla 27/11: achado por L4b (sim 0.79), AnKing; cópia NEBLI viva puxada para esta aula', itens=['L4b']),
+ ak('ak-amp-1554353457143', 1554353457143, 'R-detalhe', 'A-B3', 'telômeros na ponta dos cromossomos, ricos em GC', 4, 'busca ampla 27/11: achado por L4 (sim 0.84), AnKing-MCAT', itens=['L4']),
+ ak('ak-amp-1467771917029', 1467771917029, 'A-aula', 'A-B3', 'telomerase = transcriptase reversa endógena', 5, 'busca ampla 27/11: achado por L5b (sim 0.81), AnKing', itens=['L5b']),
+ ak('ak-amp-1496161494571', 1496161494571, 'R-detalhe', 'A-B3', 'CCND1 codifica ciclina D1, que empurra o ciclo', 7, 'busca ampla 27/11: achado por L21 (sim 0.78), AnKing', itens=['L7b']),
+ ak('ak-amp-1496161581366', 1496161581366, 'A-aula', 'A-B3', 'CDK4 é proto-oncogene que empurra o ciclo', 7, 'busca ampla 27/11: achado por L21 (sim 0.76), AnKing', itens=['L7b']),
+ sh(1794420134830, 'azul', 'A-B3', 'ciclinas + CDKs hiperfosforilam Rb', 7, 'busca ampla 27/11: achado por L3b (sim 0.70), AnKing; cópia NEBLI viva puxada para esta aula', itens=['L7a']),
+ sh(1794544517667, 'azul', 'A-B3', 'p16 (CDKN2A) inibe CDK4/6 e mantém o ponto de restrição', 7, 'busca ampla 27/11: achado por L21a (sim 0.76), AnKing; cópia NEBLI viva puxada para esta aula', itens=['L7a']),
+ ak('ak-amp-1518966791812', 1518966791812, 'R-detalhe', 'A-B3', 'palbociclibe (inibidor de CDK4/6) segura em G1/S', 7, 'busca ampla 27/11: achado por L21a (sim 0.78), AnKing', itens=['L7a']),
+ ak('ak-amp-1554046202726', 1554046202726, 'R-detalhe', 'A-B3', 'telófase (forçado pela trava ≥0,78)', 9, 'busca ampla 27/11: achado por L9 (sim 0.81), AnKing-MCAT', itens=['L9']),
+ ak('ak-amp-1554048098955', 1554048098955, 'R-detalhe', 'A-B3', 'não disjunção na anáfase gera aneuploidia', 9, 'busca ampla 27/11: achado por L9a (sim 0.78), AnKing-MCAT', itens=['L9a']),
+ ak('ak-amp-1467683757507', 1467683757507, 'A-aula', 'A-B6', 'desaminação da citosina dá uracila', 12, 'busca ampla 27/11: achado por L12a (sim 0.73), AnKing', itens=['L12a']),
+ sh(1795231897501, 'rosa', 'A-B6', 'depurinação perde a base púrica', 12, 'busca ampla 27/11: achado por seção (sim 0.00), AnKing; cópia NEBLI viva puxada para esta aula', itens=['L12a']),
+ sh(1795231897805, 'azul', 'A-B6', 'desaminação da 5-metilcitosina dá timina', 12, 'busca ampla 27/11: achado por L12b (sim 0.76), AnKing; cópia NEBLI viva puxada para esta aula', itens=['L12a']),
+ sh(1794532896710, 'rosa', 'A-B6', 'A-T 2 pontes de H, G-C 3 (forçado pela trava ≥0,78)', 12, 'busca ampla 27/11: achado por L12b (sim 0.79), AnKing-MCAT; cópia NEBLI viva puxada para esta aula', itens=['L12b']),
+ ak('ak-amp-1554351670584', 1554351670584, 'R-detalhe', 'A-B6', 'DNA polimerase revisa e retira bases mal pareadas', 12, 'busca ampla 27/11: achado por L17 (sim 0.75), AnKing-MCAT', itens=['L12a']),
+ sh(1792241905921, 'verde', 'A-B6', 'desaminação → reparo por excisão de base', 15, 'busca ampla 27/11: achado por L12 (sim 0.79), AnKing; cópia NEBLI viva puxada para esta aula', itens=['L15']),
+ sh(1795231898702, 'rosa', 'A-B6', 'liase no BER', 15, 'busca ampla 27/11: achado por L15 (sim 0.81), AnKing; cópia NEBLI viva puxada para esta aula', itens=['L15']),
+ ak('ak-amp-1554351126753', 1554351126753, 'R-detalhe', 'A-B6', 'DNA ligase sela a fita', 15, 'busca ampla 27/11: achado por L18 (sim 0.73), AnKing-MCAT', itens=['L15']),
+ sh(1791730470233, 'verde', 'A-B6', 'UV → reparo por excisão de nucleotídeo', 16, 'busca ampla 27/11: achado por L22g (sim 0.80), AnKing; cópia NEBLI viva puxada para esta aula', itens=['L16']),
+ sh(1795231900153, 'rosa', 'A-B6', 'metilação marca a fita velha no MMR de procariotos', 17, 'busca ampla 27/11: achado por L12 (sim 0.78), AnKing; cópia NEBLI viva puxada para esta aula', itens=['L17']),
+ sh(1791730466835, 'rosa', 'A-B6', 'SSB evita reanelamento (forçado pela trava ≥0,78)', 17, 'busca ampla 27/11: achado por L17 (sim 0.81), AnKing; cópia NEBLI viva puxada para esta aula', itens=['L17']),
+ sh(1795231897078, 'azul', 'A-B6', 'deslizamento na fita molde → deleção', 17, 'busca ampla 27/11: achado por L17 (sim 0.78), AnKing; cópia NEBLI viva puxada para esta aula', itens=['L17']),
+ sh(1795231896778, 'azul', 'A-B6', 'deslizamento na fita nova → inserção', 17, 'busca ampla 27/11: achado por L17 (sim 0.79), AnKing; cópia NEBLI viva puxada para esta aula', itens=['L17']),
+ ak('ak-amp-1554351860178', 1554351860178, 'A-aula', 'A-B6', 'MMR com MSH2 e MLH1', 17, 'busca ampla 27/11: achado por L17 (sim 0.80), AnKing-MCAT', itens=['L17']),
+ ak('ak-amp-1516939735510', 1516939735510, 'A-aula', 'A-B6', 'NHEJ defeituoso na ataxia-telangiectasia e na SCID', 18, 'busca ampla 27/11: achado por L18 (sim 0.81), AnKing', itens=['L18']),
+ sh(1794544522568, 'verde', 'A-B7', 'p53 primeiro para o ciclo e ajuda o reparo', 21, 'busca ampla 27/11: achado por L21 (sim 0.78), AnKing; cópia NEBLI viva puxada para esta aula', itens=['L21']),
+ ak('ak-amp-1554010329182', 1554010329182, 'R-detalhe', 'A-B7', 'no checkpoint G1/S a célula decide se divide', 21, 'busca ampla 27/11: achado por L21b (sim 0.79), AnKing-MCAT', itens=['L21b']),
+ ak('ak-amp-1554010453996', 1554010453996, 'R-detalhe', 'A-B7', 'checkpoint G2 confere a replicação', 21, 'busca ampla 27/11: achado por L21 (sim 0.75), AnKing-MCAT', itens=['L21a']),
+ ak('ak-amp-1585400293499', 1585400293499, 'R-detalhe', 'A-B7', 'carcinoma anaplásico de tireoide perde o checkpoint p53 (forçado pela trava ≥0,78)', 21, 'busca ampla 27/11: achado por L21a (sim 0.81), AnKing', itens=['L21a']),
+ ak('ak-amp-1463172506951', 1463172506951, 'R-detalhe', 'A-B7', 'p53 mutado no carcinoma de endométrio esporádico (forçado pela trava ≥0,78)', 22, 'busca ampla 27/11: achado por L22d (sim 0.78), AnKing', itens=['L8a']),
+ ak('ak-amp-1463443100523', 1463443100523, 'R-detalhe', 'A-B7', 'câncer de mama masculino e BRCA (forçado pela trava ≥0,78)', 22, 'busca ampla 27/11: achado por L22e (sim 0.81), AnKing', itens=['L22e']),
+ sh(1791730470611, 'verde', 'A-B7', 'xeroderma = NER defeituoso', 22, 'busca ampla 27/11: achado por L22g (sim 0.83), AnKing; cópia NEBLI viva puxada para esta aula', itens=['L22g']),
+ ak('ak-amp-1467819753003', 1467819753003, 'V-pilar', 'A-B7', 'deficiência de MMR = Lynch', 22, 'busca ampla 27/11: achado por L22a (sim 0.90), AnKing', itens=['L22a']),
+ ak('ak-amp-1478995524469', 1478995524469, 'R-detalhe', 'A-B7', 'anemia de Fanconi aumenta o risco de câncer', 22, 'busca ampla 27/11: achado por L22a (sim 0.71), AnKing', itens=['L22c']),
+ sh(1795205214502, 'azul', 'A-B7', 'pólipo serrilhado: hipermetilação de CpG com MSI', 22, 'busca ampla 27/11: achado por L25 (sim 0.80), AnKing; cópia NEBLI viva puxada para esta aula', itens=['L25']),
+ sh(1795205207446, 'rosa', 'A-B7', 'FAP pela via de instabilidade cromossômica (contraste com MSI)', 22, 'busca ampla 27/11: achado por L22a (sim 0.79), AnKing; cópia NEBLI viva puxada para esta aula', itens=['L22a']),
+ sh(1795205209304, 'verde', 'A-B7', 'Lynch e parte dos esporádicos pela via da instabilidade de microssatélites', 22, 'busca ampla 27/11: achado por L22a (sim 0.88), AnKing; cópia NEBLI viva puxada para esta aula', itens=['L22a']),
+ ak('ak-amp-1482959698585', 1482959698585, 'R-detalhe', 'A-B7', 'Lynch = HNPCC', 22, 'busca ampla 27/11: achado por L22d (sim 0.85), AnKing', itens=['L22d']),
+ sh(1794420126352, 'verde', 'A-B7', 'mutações rompem os sistemas reguladores e levam à progressão', 22, 'busca ampla 27/11: achado por L22 (sim 0.83), AnKing; cópia NEBLI viva puxada para esta aula', itens=['L22']),
+ ak('ak-amp-1505252664327', 1505252664327, 'R-detalhe', 'A-B7', 'xeroderma é autossômico recessivo', 22, 'busca ampla 27/11: achado por L22g (sim 0.79), AnKing', itens=['L22g']),
+ ak('ak-amp-1521223909886', 1521223909886, 'R-detalhe', 'A-B7', 'Bloom: helicase BLM defeituosa → câncer', 22, 'busca ampla 27/11: achado por L22e (sim 0.73), AnKing', itens=['L22c']),
+ ak('ak-amp-1554351594137', 1554351594137, 'A-aula', 'A-B7', 'supressores freiam o ciclo ou promovem reparo', 22, 'busca ampla 27/11: achado por L25 (sim 0.75), AnKing-MCAT', itens=['F61p10-Q2.3']),
+ sh(1795205214851, 'azul', 'A-B7', 'MMR silenciado por metilação de CpG → MSI', 22, 'busca ampla 27/11: achado por L22a (sim 0.74), AnKing; cópia NEBLI viva puxada para esta aula', itens=['L25']),
+ ak('ak-amp-1582845073230', 1582845073230, 'R-detalhe', 'A-B7', 'BRCA1 no cromossomo 17 (forçado pela trava ≥0,78)', 22, 'busca ampla 27/11: achado por L22e (sim 0.81), AnKing', itens=['L22e']),
+ ak('ak-amp-1582845183586', 1582845183586, 'R-detalhe', 'A-B7', 'BRCA2 no cromossomo 13 (forçado pela trava ≥0,78)', 22, 'busca ampla 27/11: achado por L22e (sim 0.81), AnKing', itens=['L22e']),
+ ak('ak-amp-1789584196101', 1789584196101, 'R-detalhe', 'A-B7', 'Lynch e câncer colorretal hereditário (Osler; forçado pela trava ≥0,78)', 22, 'busca ampla 27/11: achado por L22c (sim 0.80), Osler 2024 (com irmãos)', itens=['L22c']),
+ ak('ak-amp-1789584209084', 1789584209084, 'R-detalhe', 'A-B7', 'BRCA1/2 autossômico dominante (Osler; forçado pela trava ≥0,78)', 22, 'busca ampla 27/11: achado por L22e (sim 0.78), Osler 2024 (com irmãos)', itens=['L22e']),
+ sh(1791631345492, 'azul', 'A-B8', 'heterocromatina é a mais condensada', 23, 'busca ampla 27/11: achado por L23 (sim 0.84), AnKing; cópia NEBLI viva puxada para esta aula', itens=['L23']),
+ sh(1791627547178, 'azul', 'A-B8', 'heterocromatina é inativa e inacessível', 23, 'busca ampla 27/11: achado por L23 (sim 0.81), AnKing; cópia NEBLI viva puxada para esta aula', itens=['L23']),
+ sh(1795151222881, 'azul', 'A-B8', 'metilação de histona costuma reprimir', 23, 'busca ampla 27/11: achado por L23a (sim 0.80), AnKing; cópia NEBLI viva puxada para esta aula', itens=['L23a']),
+ ak('ak-amp-1554352696311', 1554352696311, 'R-detalhe', 'A-B8', 'cromatina compacta e ainda acessível', 23, 'busca ampla 27/11: achado por L23 (sim 0.80), AnKing-MCAT', itens=['L23']),
+ ak('ak-amp-1561073770623', 1561073770623, 'V-pilar', 'A-B8', 'epigenética = herança sem mudar a sequência', 24, 'busca ampla 27/11: achado por L24 (sim 0.76), AnKing-MCAT', itens=['L24']),
+ sh(1791631343467, 'rosa', 'A-B8', 'histonas ricas em lisina e arginina (é a lisina que se acetila)', 25, 'busca ampla 27/11: achado por L23a (sim 0.74), AnKing; cópia NEBLI viva puxada para esta aula', itens=['L25b']),
+ ak('ak-amp-1495600999571', 1495600999571, 'V-pilar', 'A-B8', 'histona acetilada solta o DNA para transcrição', 25, 'busca ampla 27/11: achado por L25b (sim 0.80), AnKing', itens=['L25b']),
+ ak('ak-amp-1554573240374', 1554573240374, 'A-aula', 'A-B8', 'acetilação de histona aumenta a acessibilidade', 25, 'busca ampla 27/11: achado por L25b (sim 0.87), AnKing-MCAT', itens=['L25b']),
+ sh(1795151222455, 'azul', 'A-B8', 'metilação do DNA reduz a acessibilidade', 25, 'busca ampla 27/11: achado por L24 (sim 0.77), AnKing-MCAT; cópia NEBLI viva puxada para esta aula', itens=['L25']),
+]
+CARDS += AMPLIAR
+_AJ = _json.loads((HERE / "ampliar-ajustes.json").read_text())
+for _c in AMPLIAR:
+    if _c["key"] in _AJ["fields_override"]:
+        _c.setdefault("fields_override", {}).update(_AJ["fields_override"][_c["key"]])
+REESCRITA_MOTIVOS.update(_AJ["motivos"])
+DUPLICACAO_AMPLIAR = {
+    "ak-amp-1582491321467": "mesma resposta (BCL-2) em outra neoplasia B: a LLC mostra que BCL-2 alto não é só do linfoma folicular",
+    "ak-amp-1585400293499": "mesma resposta (p53) que au-p53-competente, mas aqui é a perda do checkpoint num tumor; entrou forçado pela trava ≥0,78",
+}
+for _c in AMPLIAR:
+    if _c["key"] in DUPLICACAO_AMPLIAR:
+        _c["duplicacao_ok"] = DUPLICACAO_AMPLIAR[_c["key"]]
+
+
 # Evidências da lista (fala, livro, prova, apostila) entram no card da relação-base que reconstroem (`mesma_relacao`).
 _L = _json.loads((HERE / "lista.json").read_text())
 _ev = {}
@@ -477,6 +574,7 @@ for _c in CARDS:
         _c["itens"] = list(dict.fromkeys(_c["itens"] + _ev.get(_b, [])))
 
 finalizar(CARDS, HERE, BUSCA)
+
 
 VERSO = {"ak-bloom-blm": "Bloom syndrome cells break chromosomes easily, so cancers of many types start early",
          "ak-fl-indolente": "BCL2 lets the B cells pile up by escaping apoptosis, not by dividing faster",
