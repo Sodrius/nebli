@@ -171,6 +171,14 @@ CARDS += [
    ["PRp8b"], "o AnKing dá o lado, não a causa"),
 ]
 
+_RA = _json.loads((HERE / "revisor-aplicado.json").read_text())
+for c in CARDS:
+    if c["key"] in _RA["fix"]:
+        c["text"], c["extra"] = _RA["fix"][c["key"]]["text"], _RA["fix"][c["key"]]["extra"]
+for n in _RA["new"]:
+    CARDS.append(au(n["key"], n["text"], n["cod"], n["bloco"], n["alvo"], n["slide"], "falta apontada pelo revisor único: " + n["alvo"],
+                    extra=n["extra"], itens=n["itens"], lacuna=L("o revisor achou o item sem card que explique; o acervo só nomeia")))
+
 finalizar(CARDS, HERE, BUSCA)
 REESCRITA_MOTIVOS = _json.loads((HERE / "reescrita-motivos.json").read_text()) if (HERE / "reescrita-motivos.json").exists() else {}
 OV = _json.loads((HERE / "extra-override.json").read_text()) if (HERE / "extra-override.json").exists() else {}
@@ -194,3 +202,7 @@ ESCOPO = {"objetivo": "pneumonia pneumocócica que evolui para insuficiência re
 _verdes = [c["key"] for c in CARDS if _re.match(r"\s*V-(pilar|prova)", str(c.get("motivo", "")))]
 ESCOPO["centrais"] = [["núcleo do caso: pulmão normal, física da troca, pneumonia, ácido-base e insuficiência respiratória"] + _verdes]
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))
+# ordem pela compreensão do mecanismo (revisão geral, F-20261121-CLAUDE-02): ordem.json lista as chaves; as que faltarem vão ao fim na ordem dos slides
+if (HERE / "ordem.json").exists():
+    _ORD = {k: i for i, k in enumerate(_json.loads((HERE / "ordem.json").read_text()))}
+    CARDS.sort(key=lambda c: (_ORD.get(c["key"], 10**6), int(_re.search(r"\d+", c["evid"]).group())))

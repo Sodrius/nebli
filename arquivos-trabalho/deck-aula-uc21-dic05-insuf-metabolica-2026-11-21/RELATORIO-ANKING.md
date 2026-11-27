@@ -2,96 +2,22 @@
 
 Comparação com a fonte capturada no build. IDs de origem preservados.
 
-## ak-1524165085062 — fonte 1524165085062
+## ak-1462809636467 — fonte 1462809636467
+
+**Text** — formatação: sem negrito dentro da lacuna (B4); conteúdo mantido
+
+Antes:
+```html
+<div>Tissues that are <u>not</u> dependent on insulin for <b>glucose uptake</b> may be remembered with the mnemonic "<b>BRICK LIPS</b>":</div><div><div class="mnemonics"><br><div>{{c1::<u>B</u>rain::<b>B</b>}}</div><div>{{c1::<u>R</u>BCs::<b>R</b>}}</div><div>{{c1::<u>I</u>ntestine::<b>I</b>}}</div><div>{{c1::<u>C</u>ornea::<b>C</b>}}</div><div>{{c1::<u>K</u>idney::<b>K</b>}}</div><br><div>{{c1::<u>L</u>iver::<b>L</b>}}</div><div><div>{{c1::<u>I</u>slet (β) cells::<b>I</b>}}</div><div>{{c1::<u>P</u>lacenta::<b>P</b>}}</div><div>{{c1::<u>S</u>permatocytes::<b>S</b>}}</div></div></div></div>
+```
+Depois:
+```html
+<div>Tissues that are <u>not</u> dependent on insulin for <b>glucose uptake</b> may be remembered with the mnemonic "<b>BRICK LIPS</b>":</div><div><div class="mnemonics"><br><div>{{c1::Brain::<b>B</b>}}</div><div>{{c1::RBCs::<b>R</b>}}</div><div>{{c1::Intestine::<b>I</b>}}</div><div>{{c1::Cornea::<b>C</b>}}</div><div>{{c1::Kidney::<b>K</b>}}</div><br><div>{{c1::Liver::<b>L</b>}}</div><div><div>{{c1::Islet (β) cells::<b>I</b>}}</div><div>{{c1::Placenta::<b>P</b>}}</div><div>{{c1::Spermatocytes::<b>S</b>}}</div></div></div></div>
+```
+
+## ak-1462809460228 — fonte 1462809460228
 
 Sem alteração nos campos de conteúdo.
-
-## ak-1570740458445 — fonte 1570740458445
-
-**Text** — formatação: lacuna curta e sem negrito dentro (B4, C1); conteúdo mantido
-
-Antes:
-```html
-<b>Uncontrolled diabetes</b> (HHS, DKA) will cause a(n) {{c1::hyper}}osmotic volume {{c1::<u>contraction</u>::contraction/expansion}}
-```
-Depois:
-```html
-<b>Uncontrolled diabetes</b> (HHS, DKA) will cause a(n) {{c1::hyper}}osmotic volume {{c1::contraction::contraction/expansion}}
-```
-
-**Extra** — siglas DKA e HHS por extenso numa linha acima da figura (revisor); largura responsiva
-
-Antes:
-```html
-<img src="2ae72a995cc6a24a59d2cddb14d2504f.webp" width="950px">
-```
-Depois:
-```html
-DKA = diabetic ketoacidosis<br>HHS = hyperosmolar hyperglycemic state<br><br><img src="2ae72a995cc6a24a59d2cddb14d2504f.webp" style="width:100%;max-width:760px;height:auto">
-```
-
-## ak-1462128449086 — fonte 1462128449086
-
-**Text** — formatação: lacuna curta e sem negrito dentro (B4, C1); conteúdo mantido
-
-Antes:
-```html
-<div>What is the cause of <b>metabolic acidosis</b> in a patient with <b>diabetes mellitus</b>?</div><br><div>{{c1::Increased production of ketoacids}}</div>
-```
-Depois:
-```html
-<div>What is the cause of <b>metabolic acidosis</b> in a patient with <b>diabetes mellitus</b>?</div><br><div>Increased production of {{c1::ketoacids}}</div>
-```
-
-## ak-1462128459898 — fonte 1462128459898
-
-**Text** — formatação: lacuna curta e sem negrito dentro (B4, C1); conteúdo mantido
-
-Antes:
-```html
-<div>What is the <i>blood</i> concentration of <b>K<sup>+</sup></b> in a patient with<b> diabetes mellitus</b>?</div><br><div>{{c1::Increased (<b>hyperkalemia</b>) due to decreased K<sup>+</sup> uptake into cells}}</div>
-```
-Depois:
-```html
-<div>What is the <i>blood</i> concentration of potassium (K<sup>+</sup>) in a patient with<b> diabetes mellitus</b>?</div><br><div>{{c1::Increased}} (hyperkalemia), due to decreased uptake into cells</div>
-```
-
-## ak-1475028554589 — fonte 1475028554589
-
-**Text** — formatação: sem negrito dentro da lacuna (B4); conteúdo mantido
-
-Antes:
-```html
-<div><b>Insulin deficiency</b> (e.g., type 1 DM) causes <b>K<sup style="">+</sup></b> to shift {{c1::<u>out of</u>}} cells, causing {{c1::<u>hyperkalemia</u>}}</div>
-```
-Depois:
-```html
-<div><b>Insulin deficiency</b> (e.g., type 1 DM) causes <b>K<sup style="">+</sup></b> to shift {{c1::out of}} cells, causing {{c1::hyperkalemia}}</div>
-```
-
-## ak-1475028611617 — fonte 1475028611617
-
-**Text** — formatação: sem negrito dentro da lacuna (B4); conteúdo mantido
-
-Antes:
-```html
-<div>{{c2::<b>Hyper</b>}}<b>osmolarity</b> may cause <b>K<sup>+</sup></b> to shift {{c1::<u>out of</u>}} cells, causing {{c1::<u>hyperkalemia</u>}}</div>
-```
-Depois:
-```html
-<div>{{c2::Hyper}}<b>osmolarity</b> may cause <b>K<sup>+</sup></b> to shift {{c1::out of}} cells, causing {{c1::hyperkalemia}}</div>
-```
-
-**Extra** — largura fixa trocada por responsiva (gate 8)
-
-Antes:
-```html
-<div>- Hyperosmolarity causes water to flow out of the cell, some K<sup>+</sup> flows with it</div><br><div>- ECF → ICF (insulin, β-agonists)</div><div><br>- ICF → ECF (hyperosmolarity, exercise, cell lysis)<br></div><br><div><img src="6ad9391bea3f632a863a170763033ada.png" width="598"><br></div>
-```
-Depois:
-```html
-<div>- Hyperosmolarity causes water to flow out of the cell, some K<sup>+</sup> flows with it</div><br><div>- ECF → ICF (insulin, β-agonists)</div><div><br>- ICF → ECF (hyperosmolarity, exercise, cell lysis)<br></div><br><div><img src="6ad9391bea3f632a863a170763033ada.png" style="width:100%;max-width:760px;height:auto"><br></div>
-```
 
 ## ak-1462326105448 — fonte 1462326105448
 
@@ -141,21 +67,119 @@ Depois:
 Whereas <b>type 1 diabetes mellitus</b> is characterized by <u>insulin deficiency</u><br><br><img src="22993d36835f411dc6956c53337acb76.webp" style="width:100%;max-width:760px;height:auto">
 ```
 
-## ak-1462809460228 — fonte 1462809460228
+## ak-1462327309654 — fonte 1462327309654
 
 Sem alteração nos campos de conteúdo.
 
-## ak-1462809636467 — fonte 1462809636467
+## ak-1462128449086 — fonte 1462128449086
+
+**Text** — formatação: lacuna curta e sem negrito dentro (B4, C1); conteúdo mantido
+
+Antes:
+```html
+<div>What is the cause of <b>metabolic acidosis</b> in a patient with <b>diabetes mellitus</b>?</div><br><div>{{c1::Increased production of ketoacids}}</div>
+```
+Depois:
+```html
+<div>What is the cause of <b>metabolic acidosis</b> in a patient with <b>diabetes mellitus</b>?</div><br><div>Increased production of {{c1::ketoacids}}</div>
+```
+
+## ak-1570740458445 — fonte 1570740458445
+
+**Text** — formatação: lacuna curta e sem negrito dentro (B4, C1); conteúdo mantido
+
+Antes:
+```html
+<b>Uncontrolled diabetes</b> (HHS, DKA) will cause a(n) {{c1::hyper}}osmotic volume {{c1::<u>contraction</u>::contraction/expansion}}
+```
+Depois:
+```html
+<b>Uncontrolled diabetes</b> (HHS, DKA) will cause a(n) {{c1::hyper}}osmotic volume {{c1::contraction::contraction/expansion}}
+```
+
+**Extra** — siglas DKA e HHS por extenso numa linha acima da figura (revisor); largura responsiva
+
+Antes:
+```html
+<img src="2ae72a995cc6a24a59d2cddb14d2504f.webp" width="950px">
+```
+Depois:
+```html
+DKA = diabetic ketoacidosis<br>HHS = hyperosmolar hyperglycemic state<br><br><img src="2ae72a995cc6a24a59d2cddb14d2504f.webp" style="width:100%;max-width:760px;height:auto">
+```
+
+## ak-1475028554589 — fonte 1475028554589
 
 **Text** — formatação: sem negrito dentro da lacuna (B4); conteúdo mantido
 
 Antes:
 ```html
-<div>Tissues that are <u>not</u> dependent on insulin for <b>glucose uptake</b> may be remembered with the mnemonic "<b>BRICK LIPS</b>":</div><div><div class="mnemonics"><br><div>{{c1::<u>B</u>rain::<b>B</b>}}</div><div>{{c1::<u>R</u>BCs::<b>R</b>}}</div><div>{{c1::<u>I</u>ntestine::<b>I</b>}}</div><div>{{c1::<u>C</u>ornea::<b>C</b>}}</div><div>{{c1::<u>K</u>idney::<b>K</b>}}</div><br><div>{{c1::<u>L</u>iver::<b>L</b>}}</div><div><div>{{c1::<u>I</u>slet (β) cells::<b>I</b>}}</div><div>{{c1::<u>P</u>lacenta::<b>P</b>}}</div><div>{{c1::<u>S</u>permatocytes::<b>S</b>}}</div></div></div></div>
+<div><b>Insulin deficiency</b> (e.g., type 1 DM) causes <b>K<sup style="">+</sup></b> to shift {{c1::<u>out of</u>}} cells, causing {{c1::<u>hyperkalemia</u>}}</div>
 ```
 Depois:
 ```html
-<div>Tissues that are <u>not</u> dependent on insulin for <b>glucose uptake</b> may be remembered with the mnemonic "<b>BRICK LIPS</b>":</div><div><div class="mnemonics"><br><div>{{c1::Brain::<b>B</b>}}</div><div>{{c1::RBCs::<b>R</b>}}</div><div>{{c1::Intestine::<b>I</b>}}</div><div>{{c1::Cornea::<b>C</b>}}</div><div>{{c1::Kidney::<b>K</b>}}</div><br><div>{{c1::Liver::<b>L</b>}}</div><div><div>{{c1::Islet (β) cells::<b>I</b>}}</div><div>{{c1::Placenta::<b>P</b>}}</div><div>{{c1::Spermatocytes::<b>S</b>}}</div></div></div></div>
+<div><b>Insulin deficiency</b> (e.g., type 1 DM) causes <b>K<sup style="">+</sup></b> to shift {{c1::out of}} cells, causing {{c1::hyperkalemia}}</div>
+```
+
+## ak-1475028611617 — fonte 1475028611617
+
+**Text** — formatação: sem negrito dentro da lacuna (B4); conteúdo mantido
+
+Antes:
+```html
+<div>{{c2::<b>Hyper</b>}}<b>osmolarity</b> may cause <b>K<sup>+</sup></b> to shift {{c1::<u>out of</u>}} cells, causing {{c1::<u>hyperkalemia</u>}}</div>
+```
+Depois:
+```html
+<div>{{c2::Hyper}}<b>osmolarity</b> may cause <b>K<sup>+</sup></b> to shift {{c1::out of}} cells, causing {{c1::hyperkalemia}}</div>
+```
+
+**Extra** — largura fixa trocada por responsiva (gate 8)
+
+Antes:
+```html
+<div>- Hyperosmolarity causes water to flow out of the cell, some K<sup>+</sup> flows with it</div><br><div>- ECF → ICF (insulin, β-agonists)</div><div><br>- ICF → ECF (hyperosmolarity, exercise, cell lysis)<br></div><br><div><img src="6ad9391bea3f632a863a170763033ada.png" width="598"><br></div>
+```
+Depois:
+```html
+<div>- Hyperosmolarity causes water to flow out of the cell, some K<sup>+</sup> flows with it</div><br><div>- ECF → ICF (insulin, β-agonists)</div><div><br>- ICF → ECF (hyperosmolarity, exercise, cell lysis)<br></div><br><div><img src="6ad9391bea3f632a863a170763033ada.png" style="width:100%;max-width:760px;height:auto"><br></div>
+```
+
+## ak-1462128459898 — fonte 1462128459898
+
+**Text** — formatação: lacuna curta e sem negrito dentro (B4, C1); conteúdo mantido
+
+Antes:
+```html
+<div>What is the <i>blood</i> concentration of <b>K<sup>+</sup></b> in a patient with<b> diabetes mellitus</b>?</div><br><div>{{c1::Increased (<b>hyperkalemia</b>) due to decreased K<sup>+</sup> uptake into cells}}</div>
+```
+Depois:
+```html
+<div>What is the <i>blood</i> concentration of potassium (K<sup>+</sup>) in a patient with<b> diabetes mellitus</b>?</div><br><div>{{c1::Increased}} (hyperkalemia), due to decreased uptake into cells</div>
+```
+
+## ak-1573310478617 — fonte 1573310478617
+
+**Text** — formatação: lacuna curta, valor fora da lacuna, sem negrito dentro (B4); conteúdo mantido
+
+Antes:
+```html
+<b>Absent P waves</b> and <b><i>sine wave pattern</i></b> on ECG is consistent with {{c1::<b>hyperkalemic</b> <b>emergency (&gt; 6.5 mEq/L)</b>}}
+```
+Depois:
+```html
+<b>Absent P waves</b> and <i>sine wave pattern</i> on ECG is consistent with {{c1::hyperkalemic emergency}} (&gt; 6.5 mEq/L)
+```
+
+**Extra** — formatação: lacuna curta, sem negrito dentro (B4)
+
+Antes:
+```html
+Immediate next step is <b>calcium gluconate</b> to stabilize the cardiac membrane and <b>insulin plus glucose</b> to drive potassium into cells<br><br><div>Associated ECG changes to look out for:</div><img src="22f848b0d9099f850b51d78bf70ae5b4.png" width="500"><br><br><img src="3658a7c0104bd34a983b1cbe7384379a.webp"><br><i><span style="font-size: 10pt;">Photo credit: <a href="https://www.emdocs.net/ecg-pointers-hyperkalemia-great-imitator/">Singh et al.</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.en">CC BY 4.0</a>, via EMDocs.net<br></span></i><br>Sine-wave:<br><img src="6f419fc93f7535a795db3097231e6e00.webp"><br><i><span style="font-size: 10pt;">Photo credit: <a href="https://casesjournal.biomedcentral.com/articles/10.1186/1757-1626-1-232">Jayawardena et al.</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via BMC Cases Journal</span></i><br>
+```
+Depois:
+```html
+Immediate next step is <b>calcium gluconate</b> to stabilize the cardiac membrane and <b>insulin plus glucose</b> to drive potassium into cells<br><br><div>Associated ECG changes to look out for:</div><img src="22f848b0d9099f850b51d78bf70ae5b4.png" width="500"><br><br><img src="3658a7c0104bd34a983b1cbe7384379a.webp"><img src="6f419fc93f7535a795db3097231e6e00.webp">
 ```
 
 ## ak-1584133908547 — fonte 1584133908547
@@ -171,45 +195,186 @@ Depois:
 - Less important than β cell dysfunction<br><br>- Leads to a relative insulin deficiency<br><br>- Type I DM is associated with autoimmune <u>destruction</u> of β cells<br><br><img src="22993d36835f411dc6956c53337acb76.webp" style="width:100%;max-width:760px;height:auto">
 ```
 
-## ak-1462327309654 — fonte 1462327309654
+## ak-1462327441833 — fonte 1462327441833
 
 Sem alteração nos campos de conteúdo.
 
-## sh-1791054011545 — fonte 1462327073683
+## ak-1524165085062 — fonte 1524165085062
+
+Sem alteração nos campos de conteúdo.
+
+## sh-1791647354170 — fonte 1462123239655
+
+Sem alteração nos campos de conteúdo.
+
+## sh-1791647354296 — fonte 1462127745460
+
+**Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
+
+Antes:
+```html
+<div>- Facilitated diffusion</div><br><div>- This is <b>low affinity, high capacity</b></div><br><div><img src="c42266087b95151f8ab60a10fd25b641.jpg"><br></div><div><i><span style="font-size: 10pt;">Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Glucose_Insulin_Release_Pancreas.svg">Aydintay</a>, Public domain, via Wikimedia Commons</span></i></div>
+```
+Depois:
+```html
+<div>- Facilitated diffusion</div><br><div>- This is <b>low affinity, high capacity</b></div><br><div><img src="c42266087b95151f8ab60a10fd25b641.jpg"><br></div>
+```
+
+## sh-1791729317165 — fonte 1462127805913
+
+**Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
+
+Antes:
+```html
+Also allows increased Ca<sup>2+</sup> influx<div><br><div><div><img src="c42266087b95151f8ab60a10fd25b641.jpg" style="width: 839px;"><br></div><div><em><span style="font-size: 10pt;">Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Glucose_Insulin_Release_Pancreas.svg">Aydintay</a>, Public domain, via Wikimedia Commons</span></em></div><br><div>- Certain patients with neonatal diabetes mellitus have mutations in this channel in which elevated glucose levels do not lead to appropriate depolarization and insulin release (treat these patients with sulfonylureas)</div><br><div>- Conversely, mutations causing increased affinity for ATP and inappropriate closure of K<sub>ATP</sub> channels would lead to excessive insulin release and frequent hypoglycemia</div></div></div>
+```
+Depois:
+```html
+Also allows increased Ca<sup>2+</sup> influx<div><br><div><div><img src="c42266087b95151f8ab60a10fd25b641.jpg" style="width: 839px;"><br></div></div></div>
+```
+
+## sh-1791731883157 — fonte 1462127846011
 
 **Text** — cópia NEBLI viva editada em aula anterior; este deck só associa
 
 Antes:
 ```html
-<div>Why does <b>type 1 diabetes mellitus</b> present with <b>weight loss</b> and <b>decreased muscle mass?</b></div><br><div>Increased {{c1::<u>lipolysis</u> and <u>proteolysis</u>::2}} due to unopposed {{c1::glucagon from lack of insulin}}</div>
+<div><b>Depolarization</b> of the pancreatic <b>β</b><b> cell</b> causes <i>voltage-sensitive</i> {{c1::<b>Ca<sup>2+</sup></b>}}<b> channels</b> to {{c2::<b>open</b>}}, causing a(n) {{c2::increase}} in intracellular {{c1::Ca<sup>2+</sup>}}</div>
 ```
 Depois:
 ```html
-In type 1 diabetes, insulin deficiency permits unopposed {{c1::<b>glucagon</b>}} action and promotes breakdown of stored fuels.
+Depolarization of the <b>β cell</b> opens voltage-gated {{c1::Ca²⁺}} channels, and the Ca²⁺ influx triggers <b>insulin</b> release
 ```
 
 **Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
 
 Antes:
 ```html
-<img src="22993d36835f411dc6956c53337acb76.webp" width="850px">
+<div><img src="c42266087b95151f8ab60a10fd25b641.jpg"><br></div><div><em><span style="font-size: 10pt;">Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Glucose_Insulin_Release_Pancreas.svg">Aydintay</a>, Public domain, via Wikimedia Commons</span></em></div>
 ```
 Depois:
 ```html
-<img src="22993d36835f411dc6956c53337acb76.webp" width="850px"><br><br>Weight loss despite polyphagia should raise suspicion of diabetes<br><br><img src="nebli-robbins-fig-24-39.png">
+- The Ca²⁺ rise is the trigger for insulin granule release
 ```
 
-## sh-1791054012320 — fonte 1462327089156
+## sh-1791729317515 — fonte 1462127869624
+
+**Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
+
+Antes:
+```html
+Granules also contain C-peptide, which is excreted in the urine<br><br><img src="c42266087b95151f8ab60a10fd25b641.jpg"><br><em><span style="font-size: 10pt;">Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Glucose_Insulin_Release_Pancreas.svg">Aydintay</a>, Public domain, via Wikimedia Commons</span></em>
+```
+Depois:
+```html
+Granules also contain C-peptide, which is excreted in the urine<br><br><img src="c42266087b95151f8ab60a10fd25b641.jpg">
+```
+
+## sh-1792240370519 — fonte 1472435618038
+
+**Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
+
+Antes:
+```html
+1. Insulin binds to the insulin receptor tyrosine kinase<br>2. Insulin binding induces a conformational change to trigger autophosphorylation by tyrosine kinases<br>3. IRS binds the insulin receptor and IRS's tyrosine residues are phosphorylated by the activated receptor kinase<br>4. SH2-domain proteins bind phosphotyrosine residues on IRS<br><br><img src="7cecb64d21a754547ad5174b6320f1cd.jpg" width="468"><br><span style="font-size: 10pt;"><em>Image licensed by <a href="http://127.0.0.1:50057/f4b2a711661d45c29f181d64afe04719">Physeo</a> and used with permission. Purchase full textbook <a href="https://physeo.com/textbooks/">here</a>.</em></span>
+```
+Depois:
+```html
+1. Insulin binds to the insulin receptor tyrosine kinase<br>2. Insulin binding induces a conformational change to trigger autophosphorylation by tyrosine kinases<br>3. IRS binds the insulin receptor and IRS's tyrosine residues are phosphorylated by the activated receptor kinase<br>4. SH2-domain proteins bind phosphotyrosine residues on IRS<br><br><img src="7cecb64d21a754547ad5174b6320f1cd.jpg" style="display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto">
+```
+
+## sh-1792240371369 — fonte 1472435639812
+
+**Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
+
+Antes:
+```html
+1. Insulin binds to the insulin receptor tyrosine kinase<br>2. Insulin binding induces a conformational change to trigger autophosphorylation by tyrosine kinases<br>3. IRS binds the insulin receptor and IRS's tyrosine residues are phosphorylated by the activated receptor kinase<br>4. SH2-domain proteins bind phosphotyrosine residues on IRS<br><br><img src="7cecb64d21a754547ad5174b6320f1cd.jpg" width="468"><br><span style="font-size: 10pt;"><em>Image licensed by <a href="http://127.0.0.1:50057/f4b2a711661d45c29f181d64afe04719">Physeo</a> and used with permission. Purchase full textbook <a href="https://physeo.com/textbooks/">here</a>.</em></span>
+```
+Depois:
+```html
+1. Insulin binds to the insulin receptor tyrosine kinase<br>2. Insulin binding induces a conformational change to trigger autophosphorylation by tyrosine kinases<br>3. IRS binds the insulin receptor and IRS's tyrosine residues are phosphorylated by the activated receptor kinase<br>4. SH2-domain proteins bind phosphotyrosine residues on IRS<br><br><img src="7cecb64d21a754547ad5174b6320f1cd.jpg" style="display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto">
+```
+
+## sh-1791054011372 — fonte 1462128186045
+
+**Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
+
+Antes:
+```html
+<b>Exercise</b> can also <u>increase</u> <b>GLUT-4</b> expression (muscle tissue only); end result is <u>decreased</u> <b>blood glucose </b>concentration
+```
+Depois:
+```html
+<b>Exercise</b> can also <u>increase</u> <b>GLUT-4</b> expression (muscle tissue only); end result is <u>decreased</u> <b>blood glucose </b>concentration<br><br>Brain, liver and β cells take up glucose without insulin
+```
+
+## sh-1791647346120 — fonte 1462809621604
+
+Sem alteração nos campos de conteúdo.
+
+## sh-1791729316389 — fonte 1462128205014
+
+**Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
+
+Antes:
+```html
+<img src="8fd327716f84d568f7181ae0c50d4a9a.jpg" width="463"><br><i><span style="font-size: 10pt;">Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Glycogen_phosphorylase_kinase_control.png">C. Muessig</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons</span></i>
+```
+Depois:
+```html
+- Insulin is the hormone of storage<br>- It also stimulates fat and protein synthesis
+```
+
+## sh-1791729320214 — fonte 1462128243453
+
+Sem alteração nos campos de conteúdo.
+
+## sh-1791729320088 — fonte 1462128277353
+
+Sem alteração nos campos de conteúdo.
+
+## sh-1791647354044 — fonte 1462131726115
+
+Sem alteração nos campos de conteúdo.
+
+## sh-1791054011119 — fonte 1462131783153
+
+**Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
+
+Antes:
+```html
+<div>Also <u>decreased</u> by <b><u>hyper</u>glycemia</b> and <b>somatostatin</b></div><div><br><table border="1" class="one" style="border-collapse: collapse; width: 70%; border-color: #000000; border-style: solid; margin-left: auto; margin-right: auto; height: 313.594px;"><tbody><tr style="height: 33.5938px;"><td colspan="2" style="width: 99.944%; text-align: center; height: 33.5938px;"><span style="font-size: 18pt;"><strong>Factors Affecting Glucagon Secretion</strong></span></td></tr><tr style="height: 28px;"><td style="text-align: center; width: 49.972%; height: 28px;"><strong>Stimulatory Factors</strong></td><td style="text-align: center; width: 49.972%; height: 28px;"><b>Inhibitory Factors</b></td></tr><tr style="height: 28px;"><td style="width: 49.972%; height: 28px;">Fasting</td><td style="width: 49.972%; height: 28px;">Somatostatin</td></tr><tr style="height: 28px;"><td style="width: 49.972%; height: 28px;">↓ Glucose</td><td style="width: 49.972%; height: 28px;">Insulin</td></tr><tr style="height: 28px;"><td style="width: 49.972%; height: 28px;">↑ amino-acids</td><td style="width: 49.972%; height: 28px;">↑ fatty acids</td></tr><tr style="height: 28px;"><td style="width: 49.972%; height: 28px;">CCK</td><td style="width: 49.972%; height: 28px;">↑ keto-acids</td></tr><tr style="height: 28px;"><td style="width: 49.972%; height: 28px;"><span dir="ltr">β-agonist</span></td><td style="width: 49.972%; height: 28px;"> </td></tr><tr style="height: 28px;"><td style="width: 49.972%; height: 28px;">Acetylcholine</td><td style="width: 49.972%; height: 28px;"> </td></tr></tbody></table></div>
+```
+Depois:
+```html
+<div>Also <u>decreased</u> by <b><u>hyper</u>glycemia</b> and <b>somatostatin</b></div><div><br><table border="1" class="one" style="border-collapse: collapse; width: 70%; border-color: #000000; border-style: solid; margin-left: auto; margin-right: auto; height: 313.594px;"><tbody><tr style="height: 33.5938px;"><td colspan="2" style="width: 99.944%; text-align: center; height: 33.5938px;"><span style="font-size: 18pt;"><strong>Factors Affecting Glucagon Secretion</strong></span></td></tr><tr style="height: 28px;"><td style="text-align: center; width: 49.972%; height: 28px;"><strong>Stimulatory Factors</strong></td><td style="text-align: center; width: 49.972%; height: 28px;"><b>Inhibitory Factors</b></td></tr><tr style="height: 28px;"><td style="width: 49.972%; height: 28px;">Fasting</td><td style="width: 49.972%; height: 28px;">Somatostatin</td></tr><tr style="height: 28px;"><td style="width: 49.972%; height: 28px;">↓ Glucose</td><td style="width: 49.972%; height: 28px;">Insulin</td></tr><tr style="height: 28px;"><td style="width: 49.972%; height: 28px;">↑ amino-acids</td><td style="width: 49.972%; height: 28px;">↑ fatty acids</td></tr><tr style="height: 28px;"><td style="width: 49.972%; height: 28px;">CCK</td><td style="width: 49.972%; height: 28px;">↑ keto-acids</td></tr><tr style="height: 28px;"><td style="width: 49.972%; height: 28px;"><span dir="ltr">β-agonist</span></td><td style="width: 49.972%; height: 28px;"> </td></tr><tr style="height: 28px;"><td style="width: 49.972%; height: 28px;">Acetylcholine</td><td style="width: 49.972%; height: 28px;"> </td></tr></tbody></table></div><br><br>Without insulin, glucagon is unopposed, as in prolonged fasting
+```
+
+## sh-1791054011246 — fonte 1462131802276
+
+**Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
+
+Antes:
+```html
+
+```
+Depois:
+```html
+In diabetes, unopposed glucagon keeps the liver releasing glucose despite hyperglycemia
+```
+
+## sh-1791729320636 — fonte 1462131831506
 
 **Text** — cópia NEBLI viva editada em aula anterior; este deck só associa
 
 Antes:
 ```html
-<div>Why do patients with <b>diabetes mellitus</b> present with <b>polyuria</b> and <b>polydipsia</b>? </div><br><div>{{c1::Excess glucose is filtered into the urine and pulls water with it}}</div>
+<div><b>Glucagon</b> causes {{c1::decreased}} <b>fatty</b> <b>acid</b> <b>synthesis</b> and {{c1::increased}} <b>lipolysis</b>, which shunts substrates towards gluconeogenesis</div>
 ```
 Depois:
 ```html
-In diabetes, glucose above the renal threshold stays in the tubular fluid and causes {{c1::<b>osmotic diuresis</b>}}, producing polyuria and thirst.
+Glucagon {{c1::decreases}} hepatic <b>fatty acid synthesis</b> and {{c1::increases}} adipose <b>lipolysis</b>, so fatty acids replace glucose as fuel
 ```
 
 **Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
@@ -220,21 +385,10 @@ Antes:
 ```
 Depois:
 ```html
-Glucose above the renal threshold causes osmotic diuresis; dehydration then triggers thirst<br><br><img src="nebli-robbins-fig-24-39.png">
+- Only the glycerol from lipolysis is a gluconeogenic substrate
 ```
 
-## sh-1791054012018 — fonte 1462327329868
-
-**Text** — cópia NEBLI viva editada em aula anterior; este deck só associa
-
-Antes:
-```html
-<div><b>Diabetic ketoacidosis</b> (DKA) is associated with<b> </b>{{c1::<b>Kussmaul</b>}} breathing, which is rapid/deep breathing to compensate for <b>metabolic</b> {{c2::<b>acidosis</b>}} </div>
-```
-Depois:
-```html
-In uncontrolled <b>diabetes mellitus</b>, {{c1::<b>Kussmaul</b>}} breathing compensates for the metabolic {{c2::<b>acidosis</b>}} caused by ketone accumulation.
-```
+## sh-1792240373443 — fonte 1462809734046
 
 **Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
 
@@ -244,92 +398,20 @@ Antes:
 ```
 Depois:
 ```html
-- Deep breathing lowers CO₂ and partially compensates for the pH fall.<br>- Ketone accumulation produces the metabolic disorder; ventilation does not remove its cause.
+- It breaks down glycogen, fat and protein to keep glucose for the brain
 ```
 
-## sh-1791054008019 — fonte 1462327346466
-
-**Text** — cópia NEBLI viva editada em aula anterior; este deck só associa
-
-Antes:
-```html
-<div>What is the <b>intracellular</b> <b>potassium</b> level in a patient with <b>T1DM</b>?</div><br><div>{{c1::Decreased::Increased or Decreased}}</div>
-```
-Depois:
-```html
-<div>What is the <b>intracellular</b> <b>potassium</b> level in a patient with <b>T1DM</b> in diabetic ketoacidosis?</div><br><div>{{c1::Decreased::Increased or Decreased}}</div>
-```
+## sh-1792240368598 — fonte 1462127759504
 
 **Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
 
 Antes:
 ```html
-Due to less uptake, secondary to lack of insulin
+Producing glucose-6-phosphate<br><br><img src="c42266087b95151f8ab60a10fd25b641.jpg"><br><div><em><span style="font-size: 10pt;">Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Glucose_Insulin_Release_Pancreas.svg">Aydintay</a>, Public domain, via Wikimedia Commons</span></em></div>
 ```
 Depois:
 ```html
-Due to less uptake, secondary to lack of insulin<br><br>Total body K+ is low, so insulin can unmask hypokalemia
-```
-
-## sh-1791054012198 — fonte 1462327363797
-
-**Text** — cópia NEBLI viva editada em aula anterior; este deck só associa
-
-Antes:
-```html
-<div>What type of <b>acidosis</b> will a patient with <b>diabetic ketoacidosis</b> (DKA) experience?</div><br><div>{{c1::High anion gap metabolic acidosis}}</div>
-```
-Depois:
-```html
-Diabetic ketoacidosis causes metabolic acidosis with an {{c1::<b>increased</b>}} anion gap.
-```
-
-**Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
-
-Antes:
-```html
-- "MU<u>D</u>PILES"<br><br>- Due to accumulation of ketones (organic acids)<br><br><img src="8f017a222d5e2a1517be7eb8fccc9de0.webp" width="1000px">
-```
-Depois:
-```html
-- "MU<u>D</u>PILES"<br><br>- Due to accumulation of ketones (organic acids)<br><br><img src="8f017a222d5e2a1517be7eb8fccc9de0.webp" width="1000px"><br><br>Ketoacids add unmeasured anions
-```
-
-## sh-1791054008148 — fonte 1475028551112
-
-**Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
-
-Antes:
-```html
-<img src="6ad9391bea3f632a863a170763033ada.png" width="598">
-```
-Depois:
-```html
-<img src="6ad9391bea3f632a863a170763033ada.png" width="598"><br><br>That is why serum K+ is checked before starting insulin
-```
-
-## sh-1791054009046 — fonte 1462326961450
-
-**Text** — cópia NEBLI viva editada em aula anterior; este deck só associa
-
-Antes:
-```html
-<div><b>Type 1 diabetes mellitus</b> is due to {{c1::autoimmune destruction}} of <u>pancreatic </u>{{c2::<u>β</u>}}<u> cells</u> by <b>CD8+ T cells</b>, leading to production of {{c3::<b>anti-glutamic acid decarboxylase</b> (anti-GAD)}} <b>antibodies</b></div>
-```
-Depois:
-```html
-An autoimmune marker of <b>type 1 diabetes</b> is the presence of {{c3::<b>anti-GAD</b>}} antibodies.
-```
-
-**Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
-
-Antes:
-```html
-- <b>Anti-GAD antibodies</b> are seen in ~60-80% of patients during onset of T1DM but are <b><u>not</u></b> the cause<br><br>- Also associated with anti islet-cell cytoplasmic antibodies<br><br>- Autoantibodies against insulin may be present in blood (sign of damage); may be seen before disease develops<br><br><img src="22993d36835f411dc6956c53337acb76.webp" width="850px">
-```
-Depois:
-```html
-- <b>Anti-GAD antibodies</b> are seen in ~60-80% of patients during onset of T1DM but are <b><u>not</u></b> the cause<br><br>- Also associated with anti islet-cell cytoplasmic antibodies<br><br>- Autoantibodies against insulin may be present in blood (sign of damage); may be seen before disease develops<br><br><img src="22993d36835f411dc6956c53337acb76.webp" width="850px"><br><br>GAD65 is a β-cell enzyme; the antibody marks autoimmunity, the T cells do the killing
+Producing glucose-6-phosphate<br><br><img src="c42266087b95151f8ab60a10fd25b641.jpg">
 ```
 
 ## sh-1791054016595 — fonte 1462327031605
@@ -419,185 +501,41 @@ Depois:
 - Also called <b>"A1c"</b><br>- HbA<sub>1c</sub> is the glycated form of hemoglobin<br>- RBCs have a lifespan of 2-3 months, so HbA<sub>1c</sub> is a good estimate of average blood glucose level<br><br>Red cells live about 120 days, so HbA1c averages the last 2–3 months
 ```
 
-## sh-1791647354170 — fonte 1462123239655
-
-Sem alteração nos campos de conteúdo.
-
-## sh-1791647354296 — fonte 1462127745460
+## sh-1791054008921 — fonte 1462122701249
 
 **Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
 
 Antes:
 ```html
-<div>- Facilitated diffusion</div><br><div>- This is <b>low affinity, high capacity</b></div><br><div><img src="c42266087b95151f8ab60a10fd25b641.jpg"><br></div><div><i><span style="font-size: 10pt;">Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Glucose_Insulin_Release_Pancreas.svg">Aydintay</a>, Public domain, via Wikimedia Commons</span></i></div>
+Via urine levels
 ```
 Depois:
 ```html
-<div>- Facilitated diffusion</div><br><div>- This is <b>low affinity, high capacity</b></div><br><div><img src="c42266087b95151f8ab60a10fd25b641.jpg"><br></div>
+Via urine levels<br><br>Insulin and C-peptide are secreted in equal amounts, and drug insulin has no C-peptide
 ```
 
-## sh-1791729317165 — fonte 1462127805913
-
-**Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
-
-Antes:
-```html
-Also allows increased Ca<sup>2+</sup> influx<div><br><div><div><img src="c42266087b95151f8ab60a10fd25b641.jpg" style="width: 839px;"><br></div><div><em><span style="font-size: 10pt;">Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Glucose_Insulin_Release_Pancreas.svg">Aydintay</a>, Public domain, via Wikimedia Commons</span></em></div><br><div>- Certain patients with neonatal diabetes mellitus have mutations in this channel in which elevated glucose levels do not lead to appropriate depolarization and insulin release (treat these patients with sulfonylureas)</div><br><div>- Conversely, mutations causing increased affinity for ATP and inappropriate closure of K<sub>ATP</sub> channels would lead to excessive insulin release and frequent hypoglycemia</div></div></div>
-```
-Depois:
-```html
-Also allows increased Ca<sup>2+</sup> influx<div><br><div><div><img src="c42266087b95151f8ab60a10fd25b641.jpg" style="width: 839px;"><br></div></div></div>
-```
-
-## sh-1791731883157 — fonte 1462127846011
+## sh-1791054011545 — fonte 1462327073683
 
 **Text** — cópia NEBLI viva editada em aula anterior; este deck só associa
 
 Antes:
 ```html
-<div><b>Depolarization</b> of the pancreatic <b>β</b><b> cell</b> causes <i>voltage-sensitive</i> {{c1::<b>Ca<sup>2+</sup></b>}}<b> channels</b> to {{c2::<b>open</b>}}, causing a(n) {{c2::increase}} in intracellular {{c1::Ca<sup>2+</sup>}}</div>
+<div>Why does <b>type 1 diabetes mellitus</b> present with <b>weight loss</b> and <b>decreased muscle mass?</b></div><br><div>Increased {{c1::<u>lipolysis</u> and <u>proteolysis</u>::2}} due to unopposed {{c1::glucagon from lack of insulin}}</div>
 ```
 Depois:
 ```html
-Depolarization of the <b>β cell</b> opens voltage-gated {{c1::Ca²⁺}} channels, and the Ca²⁺ influx triggers <b>insulin</b> release
+In type 1 diabetes, insulin deficiency permits unopposed {{c1::<b>glucagon</b>}} action and promotes breakdown of stored fuels.
 ```
 
 **Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
 
 Antes:
 ```html
-<div><img src="c42266087b95151f8ab60a10fd25b641.jpg"><br></div><div><em><span style="font-size: 10pt;">Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Glucose_Insulin_Release_Pancreas.svg">Aydintay</a>, Public domain, via Wikimedia Commons</span></em></div>
+<img src="22993d36835f411dc6956c53337acb76.webp" width="850px">
 ```
 Depois:
 ```html
-- The Ca²⁺ rise is the trigger for insulin granule release
-```
-
-## sh-1791729317515 — fonte 1462127869624
-
-**Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
-
-Antes:
-```html
-Granules also contain C-peptide, which is excreted in the urine<br><br><img src="c42266087b95151f8ab60a10fd25b641.jpg"><br><em><span style="font-size: 10pt;">Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Glucose_Insulin_Release_Pancreas.svg">Aydintay</a>, Public domain, via Wikimedia Commons</span></em>
-```
-Depois:
-```html
-Granules also contain C-peptide, which is excreted in the urine<br><br><img src="c42266087b95151f8ab60a10fd25b641.jpg">
-```
-
-## sh-1791729316389 — fonte 1462128205014
-
-**Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
-
-Antes:
-```html
-<img src="8fd327716f84d568f7181ae0c50d4a9a.jpg" width="463"><br><i><span style="font-size: 10pt;">Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Glycogen_phosphorylase_kinase_control.png">C. Muessig</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons</span></i>
-```
-Depois:
-```html
-- Insulin is the hormone of storage<br>- It also stimulates fat and protein synthesis
-```
-
-## sh-1791729320214 — fonte 1462128243453
-
-Sem alteração nos campos de conteúdo.
-
-## sh-1791729320088 — fonte 1462128277353
-
-Sem alteração nos campos de conteúdo.
-
-## sh-1792240370519 — fonte 1472435618038
-
-**Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
-
-Antes:
-```html
-1. Insulin binds to the insulin receptor tyrosine kinase<br>2. Insulin binding induces a conformational change to trigger autophosphorylation by tyrosine kinases<br>3. IRS binds the insulin receptor and IRS's tyrosine residues are phosphorylated by the activated receptor kinase<br>4. SH2-domain proteins bind phosphotyrosine residues on IRS<br><br><img src="7cecb64d21a754547ad5174b6320f1cd.jpg" width="468"><br><span style="font-size: 10pt;"><em>Image licensed by <a href="http://127.0.0.1:50057/f4b2a711661d45c29f181d64afe04719">Physeo</a> and used with permission. Purchase full textbook <a href="https://physeo.com/textbooks/">here</a>.</em></span>
-```
-Depois:
-```html
-1. Insulin binds to the insulin receptor tyrosine kinase<br>2. Insulin binding induces a conformational change to trigger autophosphorylation by tyrosine kinases<br>3. IRS binds the insulin receptor and IRS's tyrosine residues are phosphorylated by the activated receptor kinase<br>4. SH2-domain proteins bind phosphotyrosine residues on IRS<br><br><img src="7cecb64d21a754547ad5174b6320f1cd.jpg" style="display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto">
-```
-
-## sh-1792240371369 — fonte 1472435639812
-
-**Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
-
-Antes:
-```html
-1. Insulin binds to the insulin receptor tyrosine kinase<br>2. Insulin binding induces a conformational change to trigger autophosphorylation by tyrosine kinases<br>3. IRS binds the insulin receptor and IRS's tyrosine residues are phosphorylated by the activated receptor kinase<br>4. SH2-domain proteins bind phosphotyrosine residues on IRS<br><br><img src="7cecb64d21a754547ad5174b6320f1cd.jpg" width="468"><br><span style="font-size: 10pt;"><em>Image licensed by <a href="http://127.0.0.1:50057/f4b2a711661d45c29f181d64afe04719">Physeo</a> and used with permission. Purchase full textbook <a href="https://physeo.com/textbooks/">here</a>.</em></span>
-```
-Depois:
-```html
-1. Insulin binds to the insulin receptor tyrosine kinase<br>2. Insulin binding induces a conformational change to trigger autophosphorylation by tyrosine kinases<br>3. IRS binds the insulin receptor and IRS's tyrosine residues are phosphorylated by the activated receptor kinase<br>4. SH2-domain proteins bind phosphotyrosine residues on IRS<br><br><img src="7cecb64d21a754547ad5174b6320f1cd.jpg" style="display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto">
-```
-
-## sh-1791647354044 — fonte 1462131726115
-
-Sem alteração nos campos de conteúdo.
-
-## sh-1791054011119 — fonte 1462131783153
-
-**Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
-
-Antes:
-```html
-<div>Also <u>decreased</u> by <b><u>hyper</u>glycemia</b> and <b>somatostatin</b></div><div><br><table border="1" class="one" style="border-collapse: collapse; width: 70%; border-color: #000000; border-style: solid; margin-left: auto; margin-right: auto; height: 313.594px;"><tbody><tr style="height: 33.5938px;"><td colspan="2" style="width: 99.944%; text-align: center; height: 33.5938px;"><span style="font-size: 18pt;"><strong>Factors Affecting Glucagon Secretion</strong></span></td></tr><tr style="height: 28px;"><td style="text-align: center; width: 49.972%; height: 28px;"><strong>Stimulatory Factors</strong></td><td style="text-align: center; width: 49.972%; height: 28px;"><b>Inhibitory Factors</b></td></tr><tr style="height: 28px;"><td style="width: 49.972%; height: 28px;">Fasting</td><td style="width: 49.972%; height: 28px;">Somatostatin</td></tr><tr style="height: 28px;"><td style="width: 49.972%; height: 28px;">↓ Glucose</td><td style="width: 49.972%; height: 28px;">Insulin</td></tr><tr style="height: 28px;"><td style="width: 49.972%; height: 28px;">↑ amino-acids</td><td style="width: 49.972%; height: 28px;">↑ fatty acids</td></tr><tr style="height: 28px;"><td style="width: 49.972%; height: 28px;">CCK</td><td style="width: 49.972%; height: 28px;">↑ keto-acids</td></tr><tr style="height: 28px;"><td style="width: 49.972%; height: 28px;"><span dir="ltr">β-agonist</span></td><td style="width: 49.972%; height: 28px;"> </td></tr><tr style="height: 28px;"><td style="width: 49.972%; height: 28px;">Acetylcholine</td><td style="width: 49.972%; height: 28px;"> </td></tr></tbody></table></div>
-```
-Depois:
-```html
-<div>Also <u>decreased</u> by <b><u>hyper</u>glycemia</b> and <b>somatostatin</b></div><div><br><table border="1" class="one" style="border-collapse: collapse; width: 70%; border-color: #000000; border-style: solid; margin-left: auto; margin-right: auto; height: 313.594px;"><tbody><tr style="height: 33.5938px;"><td colspan="2" style="width: 99.944%; text-align: center; height: 33.5938px;"><span style="font-size: 18pt;"><strong>Factors Affecting Glucagon Secretion</strong></span></td></tr><tr style="height: 28px;"><td style="text-align: center; width: 49.972%; height: 28px;"><strong>Stimulatory Factors</strong></td><td style="text-align: center; width: 49.972%; height: 28px;"><b>Inhibitory Factors</b></td></tr><tr style="height: 28px;"><td style="width: 49.972%; height: 28px;">Fasting</td><td style="width: 49.972%; height: 28px;">Somatostatin</td></tr><tr style="height: 28px;"><td style="width: 49.972%; height: 28px;">↓ Glucose</td><td style="width: 49.972%; height: 28px;">Insulin</td></tr><tr style="height: 28px;"><td style="width: 49.972%; height: 28px;">↑ amino-acids</td><td style="width: 49.972%; height: 28px;">↑ fatty acids</td></tr><tr style="height: 28px;"><td style="width: 49.972%; height: 28px;">CCK</td><td style="width: 49.972%; height: 28px;">↑ keto-acids</td></tr><tr style="height: 28px;"><td style="width: 49.972%; height: 28px;"><span dir="ltr">β-agonist</span></td><td style="width: 49.972%; height: 28px;"> </td></tr><tr style="height: 28px;"><td style="width: 49.972%; height: 28px;">Acetylcholine</td><td style="width: 49.972%; height: 28px;"> </td></tr></tbody></table></div><br><br>Without insulin, glucagon is unopposed, as in prolonged fasting
-```
-
-## sh-1791054011246 — fonte 1462131802276
-
-**Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
-
-Antes:
-```html
-
-```
-Depois:
-```html
-In diabetes, unopposed glucagon keeps the liver releasing glucose despite hyperglycemia
-```
-
-## sh-1791729320636 — fonte 1462131831506
-
-**Text** — cópia NEBLI viva editada em aula anterior; este deck só associa
-
-Antes:
-```html
-<div><b>Glucagon</b> causes {{c1::decreased}} <b>fatty</b> <b>acid</b> <b>synthesis</b> and {{c1::increased}} <b>lipolysis</b>, which shunts substrates towards gluconeogenesis</div>
-```
-Depois:
-```html
-Glucagon {{c1::decreases}} hepatic <b>fatty acid synthesis</b> and {{c1::increases}} adipose <b>lipolysis</b>, so fatty acids replace glucose as fuel
-```
-
-**Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
-
-Antes:
-```html
-
-```
-Depois:
-```html
-- Only the glycerol from lipolysis is a gluconeogenic substrate
-```
-
-## sh-1791054011372 — fonte 1462128186045
-
-**Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
-
-Antes:
-```html
-<b>Exercise</b> can also <u>increase</u> <b>GLUT-4</b> expression (muscle tissue only); end result is <u>decreased</u> <b>blood glucose </b>concentration
-```
-Depois:
-```html
-<b>Exercise</b> can also <u>increase</u> <b>GLUT-4</b> expression (muscle tissue only); end result is <u>decreased</u> <b>blood glucose </b>concentration<br><br>Brain, liver and β cells take up glucose without insulin
+<img src="22993d36835f411dc6956c53337acb76.webp" width="850px"><br><br>Weight loss despite polyphagia should raise suspicion of diabetes<br><br><img src="nebli-robbins-fig-24-39.png">
 ```
 
 ## sh-1794896363982 — fonte 1462128264089
@@ -613,9 +551,18 @@ Depois:
 <b>Insulin</b> inhibits {{c1::ketoacid}} <b>formation</b> in the <b>liver</b> because decreased fatty acid degradation provides <u>less acetyl-CoA</u> substrate for {{c1::ketoacid}} formation
 ```
 
-## sh-1791647346120 — fonte 1462809621604
+## sh-1791054011671 — fonte 1462327286091
 
-Sem alteração nos campos de conteúdo.
+**Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
+
+Antes:
+```html
+Lack of insulin → no inhibition of HSL → lipolysis
+```
+Depois:
+```html
+Lack of insulin → no inhibition of HSL → lipolysis<br><br>Ketone bodies are acetoacetate and β-hydroxybutyrate
+```
 
 ## sh-1794896358514 — fonte 1476154095169
 
@@ -654,17 +601,113 @@ Depois:
 <div><div><b>Ketogenesis</b> occurs in both <u>prolonged starvation</u> and <u>ketoacidosis</u> due to <i>depletion</i> of {{c1::oxaloacetate}}, thus <b>preventing</b> <b>gluconeogenesis</b> </div></div>
 ```
 
-## sh-1791054011671 — fonte 1462327286091
+## sh-1791054012320 — fonte 1462327089156
+
+**Text** — cópia NEBLI viva editada em aula anterior; este deck só associa
+
+Antes:
+```html
+<div>Why do patients with <b>diabetes mellitus</b> present with <b>polyuria</b> and <b>polydipsia</b>? </div><br><div>{{c1::Excess glucose is filtered into the urine and pulls water with it}}</div>
+```
+Depois:
+```html
+In diabetes, glucose above the renal threshold stays in the tubular fluid and causes {{c1::<b>osmotic diuresis</b>}}, producing polyuria and thirst.
+```
 
 **Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
 
 Antes:
 ```html
-Lack of insulin → no inhibition of HSL → lipolysis
+
 ```
 Depois:
 ```html
-Lack of insulin → no inhibition of HSL → lipolysis<br><br>Ketone bodies are acetoacetate and β-hydroxybutyrate
+Glucose above the renal threshold causes osmotic diuresis; dehydration then triggers thirst<br><br><img src="nebli-robbins-fig-24-39.png">
+```
+
+## sh-1791054012198 — fonte 1462327363797
+
+**Text** — cópia NEBLI viva editada em aula anterior; este deck só associa
+
+Antes:
+```html
+<div>What type of <b>acidosis</b> will a patient with <b>diabetic ketoacidosis</b> (DKA) experience?</div><br><div>{{c1::High anion gap metabolic acidosis}}</div>
+```
+Depois:
+```html
+Diabetic ketoacidosis causes metabolic acidosis with an {{c1::<b>increased</b>}} anion gap.
+```
+
+**Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
+
+Antes:
+```html
+- "MU<u>D</u>PILES"<br><br>- Due to accumulation of ketones (organic acids)<br><br><img src="8f017a222d5e2a1517be7eb8fccc9de0.webp" width="1000px">
+```
+Depois:
+```html
+- "MU<u>D</u>PILES"<br><br>- Due to accumulation of ketones (organic acids)<br><br><img src="8f017a222d5e2a1517be7eb8fccc9de0.webp" width="1000px"><br><br>Ketoacids add unmeasured anions
+```
+
+## sh-1791054008148 — fonte 1475028551112
+
+**Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
+
+Antes:
+```html
+<img src="6ad9391bea3f632a863a170763033ada.png" width="598">
+```
+Depois:
+```html
+<img src="6ad9391bea3f632a863a170763033ada.png" width="598"><br><br>That is why serum K+ is checked before starting insulin
+```
+
+## sh-1791054008019 — fonte 1462327346466
+
+**Text** — cópia NEBLI viva editada em aula anterior; este deck só associa
+
+Antes:
+```html
+<div>What is the <b>intracellular</b> <b>potassium</b> level in a patient with <b>T1DM</b>?</div><br><div>{{c1::Decreased::Increased or Decreased}}</div>
+```
+Depois:
+```html
+<div>What is the <b>intracellular</b> <b>potassium</b> level in a patient with <b>T1DM</b> in diabetic ketoacidosis?</div><br><div>{{c1::Decreased::Increased or Decreased}}</div>
+```
+
+**Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
+
+Antes:
+```html
+Due to less uptake, secondary to lack of insulin
+```
+Depois:
+```html
+Due to less uptake, secondary to lack of insulin<br><br>Total body K+ is low, so insulin can unmask hypokalemia
+```
+
+## sh-1791054012018 — fonte 1462327329868
+
+**Text** — cópia NEBLI viva editada em aula anterior; este deck só associa
+
+Antes:
+```html
+<div><b>Diabetic ketoacidosis</b> (DKA) is associated with<b> </b>{{c1::<b>Kussmaul</b>}} breathing, which is rapid/deep breathing to compensate for <b>metabolic</b> {{c2::<b>acidosis</b>}} </div>
+```
+Depois:
+```html
+In uncontrolled <b>diabetes mellitus</b>, {{c1::<b>Kussmaul</b>}} breathing compensates for the metabolic {{c2::<b>acidosis</b>}} caused by ketone accumulation.
+```
+
+**Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
+
+Antes:
+```html
+
+```
+Depois:
+```html
+- Deep breathing lowers CO₂ and partially compensates for the pH fall.<br>- Ketone accumulation produces the metabolic disorder; ventilation does not remove its cause.
 ```
 
 ## sh-1791054010873 — fonte 1462327389480
@@ -715,19 +758,6 @@ Depois:
 Type 2 DM produce some insulin → inhibits hormone sensitive lipase → no lipolysis or fatty acid breakdown → no ketone bodies<br><br>HHS shows more severe dehydration and hyperosmolarity, without ketoacidosis
 ```
 
-## sh-1791054010623 — fonte 1487983956917
-
-**Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
-
-Antes:
-```html
-<img src="22993d36835f411dc6956c53337acb76.webp" width="850px">
-```
-Depois:
-```html
-<img src="22993d36835f411dc6956c53337acb76.webp" width="850px"><br><br>HLA class II presents islet antigens to CD4+ T cells
-```
-
 ## sh-1791054013222 — fonte 1524705541467
 
 **Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
@@ -739,6 +769,43 @@ Antes:
 Depois:
 ```html
 <div>- Both glucagon and catecholamines increase the activity of <b>PKA </b>which phosphorylates serine and threonine residues on targets</div><br>- TNF-α can also induce insulin resistance via this same mechanism<br><br>In obesity, fatty acid metabolites activate the same serine kinases in muscle<br>- Cortisol acts mainly through gene expression (more gluconeogenesis, less GLUT-4 translocation), not as a direct Ser/Thr kinase signal
+```
+
+## sh-1791054009046 — fonte 1462326961450
+
+**Text** — cópia NEBLI viva editada em aula anterior; este deck só associa
+
+Antes:
+```html
+<div><b>Type 1 diabetes mellitus</b> is due to {{c1::autoimmune destruction}} of <u>pancreatic </u>{{c2::<u>β</u>}}<u> cells</u> by <b>CD8+ T cells</b>, leading to production of {{c3::<b>anti-glutamic acid decarboxylase</b> (anti-GAD)}} <b>antibodies</b></div>
+```
+Depois:
+```html
+An autoimmune marker of <b>type 1 diabetes</b> is the presence of {{c3::<b>anti-GAD</b>}} antibodies.
+```
+
+**Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
+
+Antes:
+```html
+- <b>Anti-GAD antibodies</b> are seen in ~60-80% of patients during onset of T1DM but are <b><u>not</u></b> the cause<br><br>- Also associated with anti islet-cell cytoplasmic antibodies<br><br>- Autoantibodies against insulin may be present in blood (sign of damage); may be seen before disease develops<br><br><img src="22993d36835f411dc6956c53337acb76.webp" width="850px">
+```
+Depois:
+```html
+- <b>Anti-GAD antibodies</b> are seen in ~60-80% of patients during onset of T1DM but are <b><u>not</u></b> the cause<br><br>- Also associated with anti islet-cell cytoplasmic antibodies<br><br>- Autoantibodies against insulin may be present in blood (sign of damage); may be seen before disease develops<br><br><img src="22993d36835f411dc6956c53337acb76.webp" width="850px"><br><br>GAD65 is a β-cell enzyme; the antibody marks autoimmunity, the T cells do the killing
+```
+
+## sh-1791054010623 — fonte 1487983956917
+
+**Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
+
+Antes:
+```html
+<img src="22993d36835f411dc6956c53337acb76.webp" width="850px">
+```
+Depois:
+```html
+<img src="22993d36835f411dc6956c53337acb76.webp" width="850px"><br><br>HLA class II presents islet antigens to CD4+ T cells
 ```
 
 ## sh-1791054015322 — fonte 1462327481691
@@ -815,4 +882,43 @@ Schwann cells will take up glucose without insulin and convert it to <b>sorbitol
 Depois:
 ```html
 Schwann cells will take up glucose without insulin and convert it to <b>sorbitol</b> in the presence of <u>aldose reductase</u><br><br>Nerve conduction velocity falls
+```
+
+## sh-1791054017972 — fonte 1462327588618
+
+**Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
+
+Antes:
+```html
+Seen in diabetic nephropathy<br><br><img src="1cc0491fe09a87cc7ce3348e776cf87b.webp" width="633"><br><i><span style="font-size: 10pt;">Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Diabetic_nephropathy.jpg">Doc.mari</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons, modifications from AMBOSS under <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.en">CC BY-SA 3.0</a><br></span></i><br><img src="bd8b2d59515a17a289866930cc2b2722.webp" width="1100px">
+```
+Depois:
+```html
+Seen in diabetic nephropathy<br><br><img src="1cc0491fe09a87cc7ce3348e776cf87b.webp" width="633"><img src="bd8b2d59515a17a289866930cc2b2722.webp" width="1100px"><br><br>Nodules are PAS-positive mesangial matrix<br><br><img src="nebli-robbins-fig-24-37.png">
+```
+
+## sh-1791054018470 — fonte 1462327570500
+
+**Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
+
+Antes:
+```html
+- Nonenzymatic glycation causes endoneurial arteriole hyalinization<br><br>- <b><u>Immune dysfunction</u></b> and <u><b>unrecognized trauma</b></u> (due to peripheral neuropathy) also lead to formation of diabetic foot ulcers and autoamputation
+```
+Depois:
+```html
+- Nonenzymatic glycation causes endoneurial arteriole hyalinization<br><br>- <b><u>Immune dysfunction</u></b> and <u><b>unrecognized trauma</b></u> (due to peripheral neuropathy) also lead to formation of diabetic foot ulcers and autoamputation<br><br>Gangrene of the lower limbs is about 100 times more common in diabetes
+```
+
+## sh-1791054017097 — fonte 1484603685634
+
+**Extra** — cópia NEBLI viva editada em aula anterior; este deck só associa
+
+Antes:
+```html
+- Because PDR is a chronic microvascular complication of persistent hyperglycemia<br><br>- The presence of retinal neovascularization in a diabetic patient with albuminuria and/or decreased GFR supports dx of diabetic nephropathy<br><br><img src="98a12dc17f807d9e7951e704b5e83a1d.webp" width="513"><br><i><span style="font-size: 10pt;">Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Fundus_Proliferative_retinopathy_EDA01.JPG">http://www.nei.nih.gov/photo/eyedis/index.asp</a>, Public domain, via Wikimedia Commons</span></i>
+```
+Depois:
+```html
+- Because PDR is a chronic microvascular complication of persistent hyperglycemia<br><br>- The presence of retinal neovascularization in a diabetic patient with albuminuria and/or decreased GFR supports dx of diabetic nephropathy<br><br><img src="98a12dc17f807d9e7951e704b5e83a1d.webp" width="513"><br><br>Retinal hypoxia drives VEGF and new vessel growth
 ```

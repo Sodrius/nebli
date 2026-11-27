@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="410" viewBox="0 0 960 410" role="img" aria-label="A raiz posterior sensitiva, com gânglio espinal, e a raiz anterior motora unem-se para formar o nervo espinal misto">
+  <rect width="960" height="410" rx="24" fill="#f8fafc"/>
+  <style>text{font-family:Arial,Helvetica,sans-serif;fill:#19313e}.h{font-size:28px;font-weight:700}.t{font-size:22px}.s{font-size:19px}.root{stroke-width:14;fill:none;stroke-linecap:round}.edge{stroke:#435a66;stroke-width:3;fill:none}</style>
+  <text x="480" y="44" text-anchor="middle" class="h">Raízes se unem para formar o nervo espinal misto</text>
+  <rect x="60" y="102" width="185" height="255" rx="45" fill="#e4edf1" stroke="#435a66" stroke-width="4"/>
+  <text x="152" y="212" text-anchor="middle" class="t">medula</text><text x="152" y="239" text-anchor="middle" class="t">espinal</text>
+  <path d="M245 148 C370 148,390 193,610 230" class="root" stroke="#2678a4"/>
+  <path d="M245 309 C370 309,390 265,610 230" class="root" stroke="#b45b2f"/>
+  <ellipse cx="415" cy="169" rx="52" ry="30" fill="#b8dff0" stroke="#2678a4" stroke-width="4"/>
+  <text x="415" y="177" text-anchor="middle" class="s">gânglio</text>
+  <path d="M610 230h250" class="root" stroke="#6d5ca2"/>
+  <text x="733" y="196" text-anchor="middle" class="t">nervo espinal</text>
+  <text x="733" y="272" text-anchor="middle" class="s">misto: sensitivo + motor</text>
+  <text x="300" y="109" class="t" fill="#2678a4">POSTERIOR: aferente</text>
+  <text x="290" y="363" class="t" fill="#b45b2f">ANTERIOR: eferente</text>
+  <path d="M545 166l-74-11" stroke="#2678a4" stroke-width="5"/><path d="M485 144l-17 10 14 13" fill="#2678a4"/>
+  <path d="M463 294l78-13" stroke="#b45b2f" stroke-width="5"/><path d="M530 270l18 10-15 13" fill="#b45b2f"/>
+  <text x="480" y="396" text-anchor="middle" class="s">Esquema funcional; não representa o trajeto anatômico em escala.</text>
+</svg>

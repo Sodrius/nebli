@@ -1,0 +1,55 @@
+"""Inventário atômico — 2026-uc03-patologia-65-reparo-tecidual (gerado por nebli.rapido a partir dos cards e das classes das lâminas)."""
+PREFIXO = "pt65"
+AULA = 'Reparo tecidual e cicatrização de feridas (Patologia, UC03; Luiz Fernando Ferraz da Silva)'
+EXC = "EXC: "
+
+SLIDES = [
+ (1, 'capa', 'Capa da aula', []),
+ (2, 'fora_do_recorte', 'Lâmina 2: figura ou detalhe sem card próprio (FORA_DO_RECORTE)', []),
+ (3, 'fora_do_recorte', 'Lâmina 3: figura ou detalhe sem card próprio (FORA_DO_RECORTE)', []),
+ (4, 'conteudo', 'Lâmina 4', [('i4-1', 'Tecido permanente: sem potencial regenerativo relevante', 'ak1487981520428'), ('i4-2', 'Arcabouço preservado regenera, destruído cicatriza', 'au-arcabouco'), ('i4-3', 'Tecido lábil: células-tronco ciclando sempre', 'sh-1792240567845'), ('i4-4', 'Tecido estável: células voltam ao ciclo quando preciso', 'sh-1792240568095')]),
+ (5, 'fora_do_recorte', 'Lâmina 5: figura ou detalhe sem card próprio (FORA_DO_RECORTE)', []),
+ (6, 'fora_do_recorte', 'Lâmina 6: figura ou detalhe sem card próprio (FORA_DO_RECORTE)', []),
+ (7, 'fora_do_recorte', 'Lâmina 7: figura ou detalhe sem card próprio (FORA_DO_RECORTE)', []),
+ (8, 'fora_do_recorte', 'Lâmina 8: figura ou detalhe sem card próprio (FORA_DO_RECORTE)', []),
+ (9, 'fora_do_recorte', 'Lâmina 9: figura ou detalhe sem card próprio (FORA_DO_RECORTE)', []),
+ (10, 'conteudo', 'Lâmina 10', [('i10-1', 'Regeneração: tecido nativo no lugar do lesado', 'ak1487981353937'), ('i10-2', 'Reparo: o tecido lesado é trocado por cicatriz fibrosa', 'ak1487981526005'), ('i10-3', 'Crescimento compensatório do fígado', 'au-compensatorio')]),
+ (11, 'fora_do_recorte', 'Lâmina 11: figura ou detalhe sem card próprio (FORA_DO_RECORTE)', []),
+ (12, 'conteudo', 'Lâmina 12', [('i12-1', 'As células-tronco do intestino ficam nas criptas', 'sh-1790980910905')]),
+ (13, 'fora_do_recorte', 'Lâmina 13: figura ou detalhe sem card próprio (FORA_DO_RECORTE)', []),
+ (14, 'fora_do_recorte', 'Lâmina 14: figura ou detalhe sem card próprio (FORA_DO_RECORTE)', []),
+ (15, 'conteudo', 'Lâmina 15', [('i15-1', 'As fases da cicatrização', 'au-fases')]),
+ (16, 'fora_do_recorte', 'Lâmina 16: figura ou detalhe sem card próprio (FORA_DO_RECORTE)', []),
+ (17, 'fora_do_recorte', 'Lâmina 17: figura ou detalhe sem card próprio (FORA_DO_RECORTE)', []),
+ (18, 'conteudo', 'Lâmina 18', [('i18-1', 'Cicatriz hipertrófica: fica dentro das bordas da ferida', 'ak1487981599441'), ('i18-2', 'Cicatriz hipertrófica: colágeno em paralelo', 'ak1487981602812'), ('i18-3', 'Queloide: passa das bordas da ferida', 'ak1487981612881'), ('i18-4', 'Queloide: colágeno desorganizado', 'ak1487981616609')]),
+ (19, 'conteudo', 'Lâmina 19', [('i19-1', 'Hemostasia: vasoconstrição, plug de plaquetas e fibrina', 'au-hemostasia')]),
+ (20, 'conteudo', 'Lâmina 20', [('i20-1', 'A plaqueta sinaliza o início da inflamação', 'au-plaqueta-sinal')]),
+ (21, 'conteudo', 'Lâmina 21', [('i21-1', 'Macrófago M1 limpa, M2 regula e induz proliferação', 'au-m1-m2'), ('i21-2', 'TNF e IL-1 na inflamação, TGF-β na proliferação', 'au-tnf-tgf'), ('i21-3', 'Os macrófagos predominam depois dos neutrófilos', 'sh-1792242119048'), ('i21-4', 'A resolução da inflamação aguda depende de IL-10 e TGF-β', 'sh-1791743349160')]),
+ (22, 'fora_do_recorte', 'Lâmina 22: figura ou detalhe sem card próprio (FORA_DO_RECORTE)', []),
+ (23, 'fora_do_recorte', 'Lâmina 23: figura ou detalhe sem card próprio (FORA_DO_RECORTE)', []),
+ (24, 'fora_do_recorte', 'Lâmina 24: figura ou detalhe sem card próprio (FORA_DO_RECORTE)', []),
+ (25, 'fora_do_recorte', 'Lâmina 25: figura ou detalhe sem card próprio (FORA_DO_RECORTE)', []),
+ (26, 'conteudo', 'Lâmina 26', [('i26-1', 'A fase proliferativa deposita tecido de granulação', 'ak1487981531796'), ('i26-2', 'Tecido de granulação: colágeno III, capilares e miofibroblastos', 'ak1487981537242'), ('i26-3', 'Os miofibroblastos fazem a contração da ferida', 'ak1487981543711')]),
+ (27, 'conteudo', 'Lâmina 27', [('i27-1', 'Os fibroblastos depositam o colágeno III', 'ak1487981539804'), ('i27-2', 'O PDGF vem das plaquetas ativadas e dos macrófagos', 'ak1487981560574'), ('i27-3', 'O EGF estimula o crescimento celular por tirosina-quinase', 'ak1487981570164'), ('i27-4', 'O colágeno é feito pelos fibroblastos como repetição Gly-X-Y', 'ak1468250287632'), ('i27-5', 'O TGF-β induz fibrose e angiogênese e inibe a inflamação', 'sh-1791983683185'), ('i27-6', 'O PDGF estimula o fibroblasto a fazer colágeno', 'sh-1791983683760')]),
+ (28, 'fora_do_recorte', 'Lâmina 28: figura ou detalhe sem card próprio (FORA_DO_RECORTE)', []),
+ (29, 'conteudo', 'Lâmina 29', [('i29-1', 'A cicatriz troca o colágeno III pelo colágeno I', 'ak1487981545623'), ('i29-2', 'Ligações cruzadas reforçam as fibrilas de colágeno', 'ak1468250383192')]),
+ (30, 'fora_do_recorte', 'Lâmina 30: figura ou detalhe sem card próprio (FORA_DO_RECORTE)', []),
+ (31, 'conteudo', 'Lâmina 31', [('i31-1', 'Os capilares nutrem o tecido de granulação', 'ak1487981541929'), ('i31-2', 'O VEGF faz angiogênese', 'ak1487981568284'), ('i31-3', 'O FGF-2 faz angiogênese', 'ak1487981566131')]),
+ (32, 'fora_do_recorte', 'Lâmina 32: figura ou detalhe sem card próprio (FORA_DO_RECORTE)', []),
+ (33, 'fora_do_recorte', 'Lâmina 33: figura ou detalhe sem card próprio (FORA_DO_RECORTE)', []),
+ (34, 'fora_do_recorte', 'Lâmina 34: figura ou detalhe sem card próprio (FORA_DO_RECORTE)', []),
+ (35, 'fora_do_recorte', 'Lâmina 35: figura ou detalhe sem card próprio (FORA_DO_RECORTE)', []),
+ (36, 'conteudo', 'Lâmina 36', [('i36-1', 'A maturação reduz vasos e remodela o colágeno', 'au-maturacao'), ('i36-2', 'A cicatriz recupera 70–80% da força em três meses', 'ak1487981594443')]),
+ (37, 'fora_do_recorte', 'Lâmina 37: figura ou detalhe sem card próprio (FORA_DO_RECORTE)', []),
+ (38, 'fora_do_recorte', 'Lâmina 38: figura ou detalhe sem card próprio (FORA_DO_RECORTE)', []),
+ (39, 'conteudo', 'Lâmina 39', [('i39-1', 'Primeira intenção: bordas aproximadas', 'ak1487981574852'), ('i39-2', 'Primeira intenção: cicatriz mínima', 'ak1487981576976'), ('i39-3', 'O ponto aproxima, não dá resistência', 'au-pontos')]),
+ (40, 'conteudo', 'Lâmina 40', [('i40-1', 'Segunda intenção: bordas não aproximadas', 'ak1487981578907'), ('i40-2', 'Segunda intenção: cicatriz evidente', 'ak1487981581148'), ('i40-3', 'O escorbuto é a deficiência de vitamina C', 'ak1476583846055'), ('i40-4', 'A infecção atrasa a cicatrização', 'ak1487981587235'), ('i40-5', 'A falta de vitamina C atrasa a cicatrização', 'ak1487981589146'), ('i40-6', 'A falta de zinco e cobre atrasa a cicatrização', 'ak1487981591003'), ('i40-7', 'Corticoide e anti-inflamatório atrasam o reparo', 'au-drogas')]),
+ (41, 'conteudo', 'Lâmina 41', [('i41-1', 'Deiscência: a ferida se abre, mais comum após cirurgia abdominal', 'ak1487981592613')]),
+ (42, 'fora_do_recorte', 'Lâmina 42: figura ou detalhe sem card próprio (FORA_DO_RECORTE)', []),
+ (43, 'fora_do_recorte', 'Lâmina 43: figura ou detalhe sem card próprio (FORA_DO_RECORTE)', []),
+ (44, 'conteudo', 'Lâmina 44', [('i44-1', 'Fibrose difusa da inflamação crônica', 'au-cronica-fibrose')]),
+ (45, 'logistica', 'Lâmina final sem texto', []),
+]
+JUSTIFICATIVAS = {'capa': 'capa sem conteúdo', 'fora_do_recorte': 'figura ou detalhe sem card próprio; o conceito está no card vizinho ou no FORA_DO_RECORTE', 'logistica': 'divisória, leitura recomendada, agradecimento ou repetição'}
+CAPITULO = [('Robbins, Bases Patológicas das Doenças, cap. 3 (Renovação, Regeneração e Reparo dos Tecidos), pp. 80–107', [('l1', 'Atividade proliferativa dos tecidos e papel da matriz na regeneração e no reparo', ['au-arcabouco', 'sh-1792240567845', 'sh-1792240568095', 'ak1487981520428', 'ak1487981353937', 'ak1487981526005', 'au-compensatorio']), ('l2', 'Fatores de crescimento e etapas da cicatrização (granulação, colágeno, angiogênese)', ['ak1487981531796', 'ak1487981537242', 'sh-1791983683185', 'sh-1791983683760', 'ak1487981568284', 'ak1487981566131', 'ak1487981570164']), ('l3', 'Força tênsil, primeira e segunda intenção, fatores que atrasam a cura, cicatriz hipertrófica e fibrose', ['ak1487981594443', 'ak1487981574852', 'ak1487981578907', 'ak1487981587235', 'ak1487981589146', 'au-drogas', 'au-cronica-fibrose'])]), ('Apostila guia de Patologia, aula 9 (reparo tecidual) e monitoria do resumo da P3, aula 11', [('a1', 'Arcabouço, células-tronco e crescimento compensatório', ['au-arcabouco', 'au-compensatorio']), ('a2', 'Fases, macrófagos M1 e M2 e tecido de granulação', ['au-fases', 'au-m1-m2', 'ak1487981537242']), ('a3', 'Sutura aproxima as bordas e fibrose difusa da inflamação crônica', ['au-pontos', 'au-cronica-fibrose'])])]
+EXERCICIOS = [('Provas antigas de Patologia, aula de reparo tecidual (consultar.py, 27 subquestões)', [('p1', 'Fase comprometida e deiscência (2025 P3 4.2)', ['au-fases', 'au-tnf-tgf', 'ak1487981592613']), ('p2', 'Primeira × segunda intenção (2025 P3 4.3)', ['ak1487981574852', 'ak1487981578907']), ('p3', 'Tecido de granulação (2019 P3 2.4, 2016 P2 2.4, 2015 P2sub 3.1)', ['ak1487981537242', 'au-pontos']), ('p4', 'Arcabouço e fibrose (2016 P2 1.7, 2015 P2 3.4, 2015 P2sub 3.2)', ['au-arcabouco', 'au-cronica-fibrose'])])]

@@ -58,7 +58,8 @@ def build():
     for m in made.values(): spec.MEDIA.update(m["media"])
     _fx = getattr(spec, "FAIXAS", [])  # F-20261021-CLAUDE-05: ordem falada (faixas de lâminas na ordem da transcrição), se declarada
     _ch = lambda c: (next((i for i, f in enumerate(_fx) if f[0] <= ordem.slide(c["evid"]) <= f[1]), len(_fx)), ordem.slide(c["evid"]))
-    cards_in_order = sorted(spec.CARDS, key=_ch)  # ordem estrita dos slides (ou da fala; sort estável)
+    # A UC21 pode declarar uma sequência fisiopatológica explícita no spec.
+    cards_in_order = spec.CARDS if (HERE / "ordem.json").exists() else sorted(spec.CARDS, key=_ch)
     shared = {}
     for order, c in enumerate(cards_in_order, 1):
         if c["kind"] == "compartilhado":
@@ -196,6 +197,8 @@ def build():
                        "origens_notas": {o: sum(e["origin"] == o for e in entries) for o in origens},
                        "origens_cards": {o: sum(len(e["cards"]) for e in entries if e["origin"] == o) for o in origens},
                        "compartilhados_associados": len(shared), "creditos_removidos": sum(bool(e["credito_removido"]) for e in entries)}}
+    if (HERE / "ordem.json").exists():
+        plan["ordem_pedagogica"] = json.loads((HERE / "ordem.json").read_text())
     plan["selection_hash"] = h([(e["key"], e["fields_hash"], e["cards"]) for e in entries])
     if plan['pipeline_versao'] >= 18:
         from nebli.relatorio_anking import generate

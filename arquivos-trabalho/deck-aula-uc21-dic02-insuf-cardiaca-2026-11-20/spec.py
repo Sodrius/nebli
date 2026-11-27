@@ -289,6 +289,17 @@ for c in CARDS:
         if x == "__SEM_IMAGEM__": c["extra"] = _re_ff.sub(r'(<br>)*<img[^>]*>', '', c["extra"])
         elif x: c["extra"] = x
 
+_geral_path = HERE / "geral-aplicada.json"
+if _geral_path.exists():
+    _geral = _json.loads(_geral_path.read_text())
+    for c in CARDS:
+        if c["key"] in _geral["fix"]:
+            ajuste = _geral["fix"][c["key"]]
+            c["text"], c["extra"] = ajuste["text"], ajuste["extra"]
+    for n in _geral["new"]:
+        CARDS.append(au(n["chave"], n["frente"], n["cor"], n["bloco"], n["alvo"], n["slide"],
+                        n["motivo"], extra=n["verso"], itens=n["itens"], lacuna=L(n["motivo"])))
+
 finalizar(CARDS, HERE, BUSCA)
 
 VERSO = {}
@@ -315,3 +326,7 @@ REVISAO = {}
 ESCOPO = {"objetivo": "insuficiência cardíaca como doença inteira, do infarto à congestão biventricular", "centrais": [["núcleo do caso: falha da bomba, congestão por lado, formas de apresentação e os achados do paciente", "congestiva-x-nao", "hipertensao-endotelio", "troponina-c", "shunt-edema", "troponina-2026", "enchimento-alto", "compensacoes", "sraa-piora", "sarcomeros", "ak-1471811875076", "dor-infarto", "caso-linha-tempo", "ruptura-trombo", "gasometrias", "estase-figura", "transudato-exsudato", "edema-sacral", "fe-40", "congestao-por-lado", "perfis", "quente-umido", "nyha", "hipertrofia-concentrica", "ak-1471289939766", "ak-1471294040253", "sal-agua", "pressao-venosa", "supra-st", "plato-starling"]],
           "exemplos": ["B1"], "outras_aulas": ["UC03 23 Edema", "UC03 09 Lesão celular", "UC02 Histologia 07 Muscular"]}
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))
+# ordem pela compreensão do mecanismo (revisão geral, F-20261121-CLAUDE-02): ordem.json lista as chaves; as que faltarem vão ao fim na ordem dos slides
+if (HERE / "ordem.json").exists():
+    _ORD = {k: i for i, k in enumerate(_json.loads((HERE / "ordem.json").read_text()))}
+    CARDS.sort(key=lambda c: (_ORD.get(c["key"], 10**6), int(_re.search(r"\d+", c["evid"]).group())))

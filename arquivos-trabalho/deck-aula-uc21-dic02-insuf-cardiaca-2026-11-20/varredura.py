@@ -7,6 +7,9 @@ R = Path(__file__).parent
 
 # entra: nid → (cod, bloco, lâmina, alvo em PT, itens)
 AK = {
+ "1470945336792": ('V-pilar', 'B4', 12, 'HY3 B&B/First Aid normal ECG, QRS e despolarização ventricular da Q8.', ['L12a']),
+ "1470945344201": ('V-pilar', 'B4', 12, 'HY3 First Aid, onda T e repolarização ventricular da Q8.', ['L12a']),
+ "1470945292566": ('V-pilar', 'B4', 12, 'AnKing Step 1, QRS mascara a repolarização atrial. O item II–III da orientadora 8 fica sem esse complemento.', ['L12a']),
  # B2 — o que é IC, sistólica × diastólica, compensações (lâminas 1–2 = objetivos do caso)
  "1471911062062": ("V-pilar", "B2", 1, "IC é síndrome de falha da bomba com congestão e baixa perfusão", ["LV1"]),
  "1471914909206": ("V-prova", "B7", 1, "na disfunção sistólica a FE cai", ["F2p3b", "F6p13"]),

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-label="Influenza: HA prende o vírion ao ácido siálico na entrada; NA corta ácido siálico e libera os vírions após o brotamento">
+  <rect width="960" height="420" rx="24" fill="#f7fafc"/>
+  <style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#182d3b} .title{font-size:29px;font-weight:700}.label{font-size:25px;font-weight:700}.small{font-size:20px}.ha{fill:#2167ae}.na{fill:#aa4b16}.line{stroke:#426372;stroke-width:5;fill:none;stroke-linecap:round}.mem{fill:#d2e8eb;stroke:#426372;stroke-width:4}.vir{fill:#e4eef6;stroke:#426372;stroke-width:4}
+  </style>
+  <text x="480" y="43" text-anchor="middle" class="title">INFLUENZA · duas funções opostas no ácido siálico</text>
+  <line x1="480" y1="65" x2="480" y2="398" stroke="#c7d7dd" stroke-width="3"/>
+  <text x="240" y="91" text-anchor="middle" class="label">ENTRADA</text>
+  <text x="720" y="91" text-anchor="middle" class="label">SAÍDA</text>
+  <rect x="45" y="320" width="390" height="55" rx="15" class="mem"/>
+  <rect x="525" y="320" width="390" height="55" rx="15" class="mem"/>
+  <text x="240" y="405" text-anchor="middle" class="small">membrana da célula</text>
+  <text x="720" y="405" text-anchor="middle" class="small">membrana da célula</text>
+  <circle cx="240" cy="177" r="66" class="vir"/>
+  <circle cx="720" cy="177" r="66" class="vir"/>
+  <path d="M240 242v42" class="line"/><path d="M231 253l9-12 9 12" class="ha"/>
+  <circle cx="240" cy="304" r="13" fill="#ca3283"/>
+  <path d="M240 291v-7" class="line"/>
+  <text x="111" y="228" class="small ha">HA liga</text>
+  <path d="M192 219L225 258" class="line"/>
+  <text x="45" y="285" class="small">ácido siálico</text>
+  <path d="M201 278L228 296" class="line"/>
+  <path d="M720 243v39" class="line"/>
+  <path d="M705 254l15-15 15 15" class="na"/>
+  <circle cx="720" cy="303" r="13" fill="#ca3283"/>
+  <path d="M686 288l30 15" stroke="#aa4b16" stroke-width="6"/>
+  <path d="M721 286v-15" class="line"/>
+  <path d="M817 224l-71 42" class="line"/>
+  <text x="817" y="215" class="small na">NA corta</text>
+  <text x="530" y="286" class="small">ácido siálico</text>
+  <path d="M644 278l62 22" class="line"/>
+  <path d="M770 173l45-30" stroke="#2167ae" stroke-width="5" fill="none"/>
+  <path d="M805 132l15 10-15 11" fill="#2167ae"/>
+  <text x="775" y="108" class="small">vírion livre</text>
+</svg>

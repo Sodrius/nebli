@@ -171,6 +171,17 @@ for c in CARDS:
         if t: c["text"] = t
         if x: c["extra"] = x
 
+_geral_path = HERE / "geral-aplicada.json"
+if _geral_path.exists():
+    _geral = _json.loads(_geral_path.read_text())
+    for c in CARDS:
+        if c["key"] in _geral["fix"]:
+            ajuste = _geral["fix"][c["key"]]
+            c["text"], c["extra"] = ajuste["text"], ajuste["extra"]
+    for n in _geral["new"]:
+        CARDS.append(A(n["chave"], n["frente"], n["cor"], n["bloco"], n["alvo"], n["slide"],
+                       n["motivo"], n["verso"], n["itens"], n["motivo"]))
+
 finalizar(CARDS, HERE, BUSCA)
 REESCRITA_MOTIVOS = _json.loads((HERE / "reescrita-motivos.json").read_text()) if (HERE / "reescrita-motivos.json").exists() else {}
 OV = _json.loads((HERE / "extra-override.json").read_text()) if (HERE / "extra-override.json").exists() else {}
@@ -195,3 +206,7 @@ ESCOPO = {"objetivo": "cirrose alcoólica descompensada: falência hepatocelular
 _verdes = [c["key"] for c in CARDS if _re.match(r"\s*V-(pilar|prova)", str(c.get("motivo", "")))]
 ESCOPO["centrais"] = [["núcleo do caso: fígado normal, álcool, falência, icterícia e hipertensão portal"] + _verdes]
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))
+# ordem pela compreensão do mecanismo (revisão geral, F-20261121-CLAUDE-02): ordem.json lista as chaves; as que faltarem vão ao fim na ordem dos slides
+if (HERE / "ordem.json").exists():
+    _ORD = {k: i for i, k in enumerate(_json.loads((HERE / "ordem.json").read_text()))}
+    CARDS.sort(key=lambda c: (_ORD.get(c["key"], 10**6), int(_re.search(r"\d+", c["evid"]).group())))

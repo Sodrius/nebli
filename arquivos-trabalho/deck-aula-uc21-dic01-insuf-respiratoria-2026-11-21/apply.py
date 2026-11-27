@@ -4,7 +4,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 HERE = Path(__file__).parent
 sys.path.insert(0, str(HERE.parents[1]))
-from nebli.decks import Anki, escrita
+from nebli.decks import Anki, em_tela, escrita
 from nebli.rotulos import arvore, canonical
 
 A = Anki(); plan = json.loads((HERE / "plan.json").read_text())
@@ -90,10 +90,12 @@ def gate_duro():
 def main():
     gate_duro()
     with escrita(A, f"{plan['short'].upper()} {plan['run_id']}"):
-        ensure_clones()
         shared_ids = [int(k) for k in plan["compartilhados"]]
+        if em_tela(A).intersection(shared_ids):
+            raise SystemExit("Uma nota a associar está em tela. Repetir quando a nota mudar.")
         if set(A("findNotes", query=f'"tag:{LESSON_TAG}"')) - set(shared_ids):
             raise SystemExit("A aula já tem cards — reconciliar antes de reaplicar")
+        ensure_clones()
         shared = A("notesInfo", notes=shared_ids)
         before = {"decks_uc08": [d for d in A("deckNames") if d.startswith("NEBLI") and "UC08" in d],
                   "compartilhados": {str(n["noteId"]): {"tags": n["tags"], "cards": {str(c["cardId"]): c["flags"] for c in A("cardsInfo", cards=n["cards"])},
@@ -133,12 +135,6 @@ def main():
                     A("setSpecificValueOfCard", card=c["cardId"], keys=["flags"], newValues=[FLAG[s["cor"]]], warning_check=True)
                     log(op="flag-compartilhado", card=c["cardId"], de=c["flags"], para=FLAG[s["cor"]])
             log(op="addTags-compartilhado", nid=n["noteId"], cor=s["cor"], ordem=s["ordem_tag"])
-        # F-20261101-CLAUDE-03: compartilhado que Davi suspendeu em outra aula vem para esta, dessuspenso, para ele reavaliar
-        from nebli.decks import em_tela
-        from nebli.puxar_suspensos import puxar
-        tela = set(em_tela(A))
-        puxados = [n["noteId"] for n in shared if n["noteId"] not in tela
-                   and puxar(A, n, A("cardsInfo", cards=n["cards"]), DECK, LESSON, log)]
         problems = []
         for r, e in zip(results, plan["entries"]):
             n = A("notesInfo", notes=[r["nid"]])[0]
@@ -155,10 +151,10 @@ def main():
         for n in A("notesInfo", notes=shared_ids):
             for c in A("cardsInfo", cards=n["cards"]):
                 # F-20261016-CLAUDE-08 (refação): nota antiga da própria aula mantida por sh() já morava no deck; só é problema se foi movida agora
-                if canon(c["deckName"]) == DECK and DECK not in before["compartilhados"][str(n["noteId"])].get("decks", []) and n["noteId"] not in puxados:
+                if canon(c["deckName"]) == DECK and DECK not in before["compartilhados"][str(n["noteId"])].get("decks", []):
                     problems.append(f"compartilhado movido {n['noteId']}")
         flags = [c["flag"] for r in results for c in r["cards"].values()]
-        rec = {"run_id": plan["run_id"], "selection_hash": plan["selection_hash"], "deck": DECK, "notes": results, "puxados_para_reavaliar": puxados,
+        rec = {"run_id": plan["run_id"], "selection_hash": plan["selection_hash"], "deck": DECK, "notes": results, "puxados_para_reavaliar": [],
                "cards_tag_aula": len(A("findCards", query=f'"tag:{LESSON_TAG}"')),
                "cards_new_lesson": len(flags), "expected": plan["totais"]["cards"],
                "green": flags.count(3), "blue": flags.count(4), "pink": flags.count(5),
@@ -167,6 +163,11 @@ def main():
         (HERE / "receipt.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1))
         print(json.dumps({k: rec[k] for k in ("cards_new_lesson", "expected", "green", "blue", "pink", "cards_tag_aula", "problems")}, ensure_ascii=False))
         if problems or rec["cards_new_lesson"] != plan["totais"]["cards"]: raise SystemExit("Readback divergente — ver receipt.json (sem sync)")
+        cards = [int(cid) for result in results for cid in result["cards"]]
+        A("suspend", cards=cards)
+        if not all(A("areSuspended", cards=cards)):
+            raise SystemExit("Readback de suspensão divergente")
+        (HERE / "suspensos.json").write_text(json.dumps(cards))
         (HERE / "plan-aplicado.json").write_text(json.dumps(plan, ensure_ascii=False, indent=1))  # base da delta: plano instalado (12/10)
     log(op="sync-solicitado-pelo-escrita")
     from nebli.cores_drive import depois_de_instalar

@@ -6,6 +6,9 @@ from pathlib import Path
 R = Path(__file__).parent
 # nid → (cod, bloco, lâmina, alvo, itens)
 AK = {
+ "1473707322300": ("A-aula", "B3", 10, "SDRA: barreira de difusão espessada", ["F4p15"]),
+ "1473385008578": ("A-aula", "B3", 10, "desvio à direita descarrega mais O₂ no tecido", ["PRp12"]),
+ "1473385207458": ("A-aula", "B3", 10, "pH alto desvia a curva à esquerda", ["PRp12"]),
  "1503185369445": ("A-aula", "B4", 5, "virulência do pneumococo: cápsula e protease de IgA", ["F4p22"]),
  "1503185859638": ("A-aula", "B4", 3, "pneumonia lobar e escarro cor de ferrugem: pneumococo", ["LV1", "L3a"]),
  "1475178187786": ("A-aula", "B5", 10, "pKa do bicarbonato é 6,1", ["F4p18"]),
@@ -70,6 +73,7 @@ AK = {
 }
 FORA_TXT = "fora: detalhe além da visão geral do mecanismo do caso respiratório (Davi, 21/11)"
 MOTIVOS = {
+ "1496528600710": "fora: fonte marcada Only_Step_2; o shunt da pneumonia entra pelos organizadores",
  "1473457119672": "fora: lacuna longa (sim, se o espaço morto < 100%); o contraste com o shunt entra no organizador shunt × espaço morto",
  "1473289531683": "fora: resposta visível na pergunta (zona respiratória); a árvore entra pelos cards de cartilagem e cílios",
  "1503185809494": "fora: fonte marcada Only_Step_2; o pneumococo como causa mais comum entra pelo autoral lavado-figura e pelo organizador",
@@ -86,9 +90,19 @@ def _call(a, **p):
 
 
 def copias(nids):
+    # notas criadas por esta própria corrida (journal addNote) não são "cópia de outra aula": senão o plano as trocaria por sh e a delta apagaria
+    proprias = set()
+    if (R / "journal.jsonl").exists():
+        for l in (R / "journal.jsonl").read_text().splitlines():
+            try:
+                j = json.loads(l)
+            except ValueError:
+                continue
+            if j.get("op") == "addNote" and j.get("nid"):
+                proprias.add(j["nid"])
     out = {}
     for n in nids:
-        r = _call("findNotes", query=f'"tag:NEBLI::source::nid-{n}"')
+        r = [x for x in _call("findNotes", query=f'"tag:NEBLI::source::nid-{n}"') if x not in proprias]
         if r:
             out[n] = r[0]
     return out

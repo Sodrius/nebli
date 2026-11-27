@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 365" role="img" aria-label="First-order elimination: plasma concentration falls exponentially to half after each half-life">
+  <rect width="390" height="365" fill="#fff"/>
+  <text x="195" y="31" text-anchor="middle" font-family="Arial" font-size="22" font-weight="700" fill="#17243a">First-order elimination</text>
+  <text x="195" y="55" text-anchor="middle" font-family="Arial" font-size="15" fill="#39536d">Same fraction removed each half-life</text>
+  <path d="M65 78V286H365" fill="none" stroke="#25384d" stroke-width="3"/>
+  <path d="M67 82 C92 136 118 168 142 184 C165 207 191 226 218 237 C260 261 307 276 361 282" fill="none" stroke="#087d9d" stroke-width="5" stroke-linecap="round"/>
+  <g fill="none" stroke="#a1adba" stroke-width="2" stroke-dasharray="4 5"><path d="M65 184H142V286"/><path d="M65 237H218V286"/></g>
+  <g font-family="Arial" font-size="15" fill="#263d55"><text x="17" y="87">100%</text><text x="27" y="189">50%</text><text x="27" y="242">25%</text><text x="61" y="309">0</text><text x="122" y="309">1 t½</text><text x="198" y="309">2 t½</text><text x="274" y="309">3 t½</text><text x="203" y="348" text-anchor="middle">Time</text><text x="15" y="224" transform="rotate(-90 15 224)" text-anchor="middle">Plasma concentration</text></g>
+</svg>

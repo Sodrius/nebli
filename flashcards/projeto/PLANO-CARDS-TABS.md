@@ -6,7 +6,7 @@ Preferências: MEMORY §§2, 6 e 9. Este documento é um procedimento e uma prop
 
 Depois de assistir à aula e percorrer cards + Tabs, Davi consegue explicar o núcleo, nomear estruturas/achados importantes, reconstruir os conjuntos que organizam o assunto e relacionar os detalhes ao mecanismo. O aprofundamento vem principalmente de explicar por que, como, em quais condições e com quais consequências. Alguns detalhes clínicos ilustram essas relações; não se converte a aula básica em revisão de condutas.
 
-Completude é do conjunto: cada card continua pequeno e focal, e cada Tab continua do tamanho do caminho necessário, sem virar capítulo. Este plano refina a forma atual dos decks; não justifica reescrever o que já funciona nem aumentar decks de modo indiscriminado (F-20261014-CLAUDE-02).
+A completude é do conjunto. Cada card continua pequeno e focal. O Tab pode crescer para revisar os pré-requisitos, explicar o mecanismo ou a relação do card e aprofundar o que está diretamente ligado ao seu alvo, conforme o padrão vigente no [guia do Tab](../../GUIA-EXPLICACOES-TAB.md). Este plano refina a forma atual dos decks; não justifica reescrever o que já funciona nem aumentar decks de modo indiscriminado (F-20261014-CLAUDE-02).
 
 Cards também cobram parte do aprofundamento extra, inclusive detalhe básico relevante que só complete o conhecimento do assunto, sem aplicação imediata nem cobrança em prova (MEMORY §2). O filtro é pertinência, importância e custo de revisão; curiosidades isoladas, enumerações sem propósito e temas com aula própria ficam no Tab ou saem. O que ficar em dúvida vai para a seção **Casos de fronteira** do `percurso-aula.md` (item · fonte · decisão adotada · motivo) e entra no relato, para Davi calibrar a profundidade.
 
@@ -25,7 +25,7 @@ Criar `percurso-aula.md` na corrida com a tabela abaixo. Usar blocos conceituais
 
 Para cada conteúdo da fonte, decidir: **recuperação em card**, **explicação em Tab** ou **exclusão com motivo**. Usar o inventário já existente como base; não manter duas listas de cobertura incompatíveis. Um objetivo central não pode ser considerado coberto só por menção no Tab. Um esclarecimento auxiliar pode ficar só no Tab, mas precisa ter card anfitrião e fonte identificados no percurso. Não produzir card artificial só para abrir um balão.
 
-Separar, dentro de “O que o Tab acrescenta”: fundamento necessário, aprofundamento básico sustentado pelo livro e detalhe clínico ilustrativo, quando útil. Não estipular quota nem obrigar os três em todo texto. Sem fonte suficiente, registrar lacuna em vez de inventar profundidade.
+Em “O que o Tab acrescenta”, partir do alvo daquele card. Indicar o fundamento que ele exige, os elos da explicação e os desdobramentos que permitem entendê-lo mais a fundo. Usar exemplo clínico quando esclarecer diretamente a relação e couber na aula. Sem fonte suficiente, registrar lacuna em vez de inventar profundidade.
 
 ## Exemplo de organização proposto por Davi
 

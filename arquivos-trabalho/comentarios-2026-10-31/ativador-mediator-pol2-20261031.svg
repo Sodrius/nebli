@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-label="O domínio de ligação do ativador prende-se ao DNA no enhancer; o domínio de ativação recruta Mediator, que comunica o sinal à RNA polimerase II no promotor">
+  <rect width="960" height="420" rx="24" fill="#f8fafc"/>
+  <style>text{font-family:Arial,Helvetica,sans-serif;fill:#19313e}.h{font-size:27px;font-weight:700}.t{font-size:22px}.s{font-size:19px}.dna{stroke:#40798a;stroke-width:10;fill:none;stroke-linecap:round}.edge{stroke:#536d7a;stroke-width:5;fill:none;stroke-linecap:round}.box{stroke:#536d7a;stroke-width:3}</style>
+  <text x="480" y="43" text-anchor="middle" class="h">Ativador liga o DNA e recruta a maquinaria de transcrição</text>
+  <path d="M70 315 C190 315,190 380,350 347 C475 320,495 335,610 347 C760 370,755 315,890 315" class="dna"/>
+  <rect x="105" y="286" width="165" height="51" rx="12" fill="#d8edf1"/>
+  <rect x="690" y="286" width="165" height="51" rx="12" fill="#d8edf1"/>
+  <text x="187" y="319" text-anchor="middle" class="t">enhancer</text>
+  <text x="772" y="319" text-anchor="middle" class="t">promotor</text>
+  <rect x="120" y="215" width="140" height="70" rx="14" fill="#d8e7fa" class="box"/>
+  <text x="190" y="244" text-anchor="middle" class="t">ligação</text>
+  <text x="190" y="269" text-anchor="middle" class="t">ao DNA</text>
+  <rect x="120" y="117" width="140" height="70" rx="14" fill="#c2ddf8" class="box"/>
+  <text x="190" y="147" text-anchor="middle" class="t">domínio de</text>
+  <text x="190" y="172" text-anchor="middle" class="t">ativação</text>
+  <path d="M190 215v-28" class="edge"/>
+  <text x="190" y="91" text-anchor="middle" class="t">ATIVADOR</text>
+  <path d="M260 153h118" class="edge"/><path d="M365 143l18 10-18 10" fill="#536d7a"/>
+  <text x="320" y="136" text-anchor="middle" class="s">recruta</text>
+  <rect x="385" y="112" width="195" height="89" rx="18" fill="#d8eecb" class="box"/>
+  <text x="483" y="149" text-anchor="middle" class="t">MEDIATOR</text>
+  <text x="483" y="178" text-anchor="middle" class="s">ponte funcional</text>
+  <path d="M580 153h100" class="edge"/><path d="M666 143l18 10-18 10" fill="#536d7a"/>
+  <text x="632" y="136" text-anchor="middle" class="s">contata</text>
+  <rect x="685" y="112" width="190" height="89" rx="18" fill="#f7dfbe" class="box"/>
+  <text x="780" y="150" text-anchor="middle" class="t">RNA pol II</text>
+  <text x="780" y="178" text-anchor="middle" class="s">transcreve o gene</text>
+  <path d="M780 201v84" class="edge"/>
+  <text x="480" y="402" text-anchor="middle" class="s">Esquema funcional; distâncias no DNA não estão em escala.</text>
+</svg>

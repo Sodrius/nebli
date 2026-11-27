@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="910" viewBox="0 0 900 910" role="img" aria-label="Concentração de fármaco ao longo do tempo: primeira ordem curva, ordem zero reta">
+<rect width="900" height="910" rx="24" fill="#ffffff"/>
+<text x="450" y="60" text-anchor="middle" font-family="Arial,sans-serif" font-size="36" font-weight="700" fill="#17324d">Concentração × tempo</text>
+<g font-family="Arial,sans-serif" fill="#17324d">
+<text x="100" y="130" font-size="30" font-weight="700">1ª ordem · fração constante</text>
+<text x="100" y="530" font-size="30" font-weight="700">Ordem zero · quantidade constante</text>
+</g>
+<g stroke="#334155" stroke-width="5" stroke-linecap="round" fill="none"><path d="M140 170V405H790M140 570V805H790"/></g>
+<g fill="#334155" font-family="Arial,sans-serif" font-size="23"><text x="510" y="450">Tempo</text><text x="510" y="850">Tempo</text><text transform="translate(65 345) rotate(-90)">Concentração</text><text transform="translate(65 745) rotate(-90)">Concentração</text></g>
+<path d="M145 184 C230 260,320 320,420 350 S650 386,780 391" fill="none" stroke="#2563eb" stroke-width="9" stroke-linecap="round"/>
+<path d="M145 585 L780 795" fill="none" stroke="#dc2626" stroke-width="9" stroke-linecap="round"/>
+<g font-family="Arial,sans-serif" font-size="22" fill="#475569"><text x="165" y="393">queda exponencial em eixo linear</text><text x="165" y="788">queda linear enquanto a via está saturada</text></g>
+<text x="450" y="885" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#64748b">Esquema didático · ASHP, Concepts in Clinical Pharmacokinetics, cap. 2</text>
+</svg>

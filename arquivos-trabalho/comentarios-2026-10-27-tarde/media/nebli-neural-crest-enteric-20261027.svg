@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 500" role="img" aria-label="Neural crest cells migrate into the developing gut and become myenteric ganglia between muscle layers">
+  <rect width="390" height="500" fill="#fff"/>
+  <text x="195" y="29" text-anchor="middle" font-family="Arial" font-size="21" font-weight="700" fill="#17243a">Origin of the myenteric plexus</text>
+  <path d="M95 123Q195 51 295 123" fill="none" stroke="#516fa2" stroke-width="33" stroke-linecap="round"/>
+  <path d="M108 105Q195 50 282 105" fill="none" stroke="#da8bb9" stroke-width="13" stroke-linecap="round"/>
+  <g fill="#b22a76"><circle cx="143" cy="77" r="9"/><circle cx="180" cy="65" r="9"/><circle cx="218" cy="65" r="9"/><circle cx="253" cy="78" r="9"/></g>
+  <text x="195" y="166" text-anchor="middle" font-family="Arial" font-size="19" fill="#263d55">Neural crest cells</text>
+  <path d="M195 179V221" stroke="#b22a76" stroke-width="5"/>
+  <path d="M184 216L195 235 206 216Z" fill="#b22a76"/>
+  <text x="195" y="253" text-anchor="middle" font-family="Arial" font-size="18" fill="#263d55">migrate into the gut wall</text>
+  <rect x="28" y="285" width="334" height="47" rx="10" fill="#e2a767"/>
+  <text x="195" y="315" text-anchor="middle" font-family="Arial" font-size="19" fill="#263d55">Longitudinal muscle</text>
+  <rect x="28" y="343" width="334" height="64" rx="10" fill="#f2ce92"/>
+  <g fill="#b22a76"><circle cx="108" cy="371" r="11"/><circle cx="145" cy="371" r="11"/><circle cx="181" cy="371" r="11"/></g>
+  <text x="272" y="377" text-anchor="middle" font-family="Arial" font-size="18" fill="#263d55">Myenteric ganglia</text>
+  <rect x="28" y="418" width="334" height="47" rx="10" fill="#e2a767"/>
+  <text x="195" y="448" text-anchor="middle" font-family="Arial" font-size="19" fill="#263d55">Circular muscle</text>
+</svg>

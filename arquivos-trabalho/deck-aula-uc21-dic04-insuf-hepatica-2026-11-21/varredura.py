@@ -6,6 +6,8 @@ from pathlib import Path
 R = Path(__file__).parent
 # nid → (cod, bloco, lâmina, alvo, itens)
 AK = {
+ "1475204055693": ('A-aula', 'B7', 13, 'compensação respiratória esperada pela fórmula de Winter', ['L9a']),
+ "1476583592918": ('A-aula', 'B2', 13, 'vitamina B6 na transaminação', ['L13a']),
  "1576690231792": ("A-aula", "B6", 2, "IC direita causa ascite por hipertensão portal pós-hepática", ["LV5"]),
  "1486770898373": ("A-aula", "B6", 8, "varizes: atalho entre gástrica esquerda e ázigos", ["L8a", "F2p10"]),
  "1486522637384": ("V-pilar", "B3", 10, "cirrose = fibrose em faixas com nódulos de regeneração", ["L10a", "L1a"]),
@@ -115,9 +117,19 @@ def _call(a, **p):
 
 
 def copias(nids):
+    # notas criadas por esta própria corrida (journal addNote) não são "cópia de outra aula": senão o plano as trocaria por sh e a delta apagaria
+    proprias = set()
+    if (R / "journal.jsonl").exists():
+        for l in (R / "journal.jsonl").read_text().splitlines():
+            try:
+                j = json.loads(l)
+            except ValueError:
+                continue
+            if j.get("op") == "addNote" and j.get("nid"):
+                proprias.add(j["nid"])
     out = {}
     for n in nids:
-        r = _call("findNotes", query=f'"tag:NEBLI::source::nid-{n}"')
+        r = [x for x in _call("findNotes", query=f'"tag:NEBLI::source::nid-{n}"') if x not in proprias]
         if r:
             out[n] = r[0]
     return out

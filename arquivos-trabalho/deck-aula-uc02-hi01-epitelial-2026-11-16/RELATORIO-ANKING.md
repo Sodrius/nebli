@@ -120,7 +120,7 @@ Antes:
 ```
 Depois:
 ```html
-- Pollution and biomass smoke impair this clearance<br><br><img src="im67-escada-mucociliar.png" style="width:100%;max-width:850px;height:auto">
+Cilia beat in coordinated waves, pushing the mucus sheet with trapped particles up to the pharynx, where it is swallowed<br>Smoke and pollution slow the beat, so mucus pools and bacteria settle in the airway<br><br><img src="im67-escada-mucociliar.png" style="width:100%;max-width:850px;height:auto"><br><br>
 ```
 
 ## sh-1791023355944 — fonte 1702294881426

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="420" viewBox="0 0 1100 420" role="img" aria-label="Dicer corta RNA dupla fita em siRNA; a fita guia fica no RISC com Argonauta; o mRNA complementar é cortado e o guia permanece para outro alvo">
+  <rect width="1100" height="420" rx="22" fill="#f8fafc"/>
+  <style>text{font-family:Arial,Helvetica,sans-serif;fill:#19313e}.h{font-size:27px;font-weight:700}.t{font-size:21px;font-weight:700}.s{font-size:18px}.box{stroke:#59717d;stroke-width:3}.arrow{stroke:#59717d;stroke-width:5;fill:none;stroke-linecap:round}</style>
+  <text x="550" y="43" text-anchor="middle" class="h">RNAi: do RNA dupla fita ao silenciamento repetido</text>
+  <rect x="35" y="113" width="235" height="178" rx="17" fill="#d9eaf4" class="box"/>
+  <rect x="305" y="113" width="235" height="178" rx="17" fill="#dbefe2" class="box"/>
+  <rect x="575" y="113" width="235" height="178" rx="17" fill="#f5e9cf" class="box"/>
+  <rect x="845" y="113" width="220" height="178" rx="17" fill="#e9e0f5" class="box"/>
+  <text x="152" y="152" text-anchor="middle" class="t">1 · Dicer</text>
+  <text x="152" y="189" text-anchor="middle" class="s">corta dsRNA</text>
+  <text x="152" y="217" text-anchor="middle" class="s">em siRNA curto</text>
+  <text x="422" y="152" text-anchor="middle" class="t">2 · RISC</text>
+  <text x="422" y="189" text-anchor="middle" class="s">retém a fita guia</text>
+  <text x="422" y="217" text-anchor="middle" class="s">com Argonauta</text>
+  <text x="692" y="152" text-anchor="middle" class="t">3 · Alvo</text>
+  <text x="692" y="189" text-anchor="middle" class="s">guia pareia com</text>
+  <text x="692" y="217" text-anchor="middle" class="s">mRNA complementar</text>
+  <text x="955" y="152" text-anchor="middle" class="t">4 · Corte</text>
+  <text x="955" y="189" text-anchor="middle" class="s">Argonauta corta;</text>
+  <text x="955" y="217" text-anchor="middle" class="s">mRNA é degradado</text>
+  <path d="M270 202h30M540 202h30M810 202h30" class="arrow"/>
+  <path d="M287 192l16 10-16 10M557 192l16 10-16 10M827 192l16 10-16 10" fill="#59717d"/>
+  <path d="M952 291v57H427v-49" class="arrow"/>
+  <path d="M417 312l10-17 10 17" fill="#59717d"/>
+  <text x="692" y="337" text-anchor="middle" class="s">fita guia permanece no RISC → pode reconhecer outro mRNA</text>
+  <text x="550" y="394" text-anchor="middle" class="s">Esquema da via de siRNA com complementaridade extensa; não mostra repressão por miRNA.</text>
+</svg>

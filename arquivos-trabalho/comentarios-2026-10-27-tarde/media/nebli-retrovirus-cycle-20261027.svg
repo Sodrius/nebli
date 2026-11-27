@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 550" role="img" aria-label="Retroviral RNA is reverse transcribed into DNA, integrated as a provirus, then transcribed into viral RNA by host RNA polymerase II">
+  <rect width="390" height="550" fill="#fff"/>
+  <text x="195" y="32" text-anchor="middle" font-family="Arial" font-size="21" font-weight="700" fill="#17243a">Retroviral replication</text>
+  <g font-family="Arial" text-anchor="middle" fill="#1d334b">
+    <rect x="37" y="53" width="316" height="72" rx="13" fill="#dcebf2"/><text x="195" y="82" font-size="23" font-weight="700">Viral RNA</text><text x="195" y="107" font-size="17">incoming genome</text>
+    <text x="195" y="152" font-size="18">↓ reverse transcriptase</text>
+    <rect x="37" y="169" width="316" height="72" rx="13" fill="#e8e1f5"/><text x="195" y="198" font-size="23" font-weight="700">Viral DNA</text><text x="195" y="223" font-size="17">made using host tRNA primer</text>
+    <text x="195" y="268" font-size="18">↓ integrase</text>
+    <rect x="37" y="285" width="316" height="72" rx="13" fill="#f4e6d8"/><text x="195" y="314" font-size="23" font-weight="700">Provirus</text><text x="195" y="339" font-size="17">viral DNA in host chromosome</text>
+    <text x="195" y="384" font-size="18">↓ host RNA polymerase II</text>
+    <rect x="37" y="401" width="316" height="72" rx="13" fill="#e2f0df"/><text x="195" y="430" font-size="23" font-weight="700">New viral RNA</text><text x="195" y="455" font-size="17">transcribed from provirus</text>
+    <text x="195" y="515" font-size="17">RNA is not integrated directly.</text>
+  </g>
+</svg>

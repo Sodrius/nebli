@@ -1,0 +1,8 @@
+# Rodada de comentários de 04/11
+
+- Coleta: 27 pendências (5 comentários novos e 22 marcações/comandos). Após a correção, restaram só os dois comentários de interface sobre o coração de gostei.
+- Anki vivo: 25 pendências tratadas, duas legendas de fonte semelhantes fora da coleta também removidas. IDs, histórico, flags e suspensões preservados; o card isolado de HA continua suspenso. Backups antes da escrita em `backup-parte1.json`, `backup-parte2.json` e `backup-parte3.json`; escritas sincronizadas.
+- Figuras: origem registrada em `fontes-imagens.json`; checagem dos 5.890 notes NEBLI encontrou zero fontes visíveis sob figuras e zero arquivos novos ausentes na mídia.
+- Principal erro: organizador com eixo útil, mas lacuna no detalhe secundário e pista que entrega a resposta. GUIA-1/2/3, MEMORY e verificador por casos atualizados. Gates automáticos novos: `imagens_cards.fontes_visiveis_sob_imagem` e inicial de sigla curta em `verificador_casos.forma_das_lacunas`. Dois testes de regressão passaram.
+- Tabs: 42 gerados para cards ausentes ou alterados. Auditoria final: 6.948 cards, zero ausentes, zero hashes desatualizados, zero vazios e zero formato inválido. O único status `revisar` é `NEBLI Teste gestos`, card técnico fora das aulas. Quatro Tabs gerados foram lidos.
+- Gate da rodada: 8/8. A própria rodada declara como pendente a inspeção visual do coração em 1791630905957 e 1792787231967. O add-on mede a largura do ícone e deixa 12 px até a bandeira; código instalado e Anki reaberto. A captura da tela não ficou disponível neste ambiente, então não marcar esses comentários como conferidos visualmente.

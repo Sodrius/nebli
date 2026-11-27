@@ -10817,6 +10817,2701 @@
     "explicacao": "Menores concentrações do antimicrobiano que impedem o crescimento.",
     "contexto": []
    }
+  ],
+  "TREX1": [
+   {
+    "significado": "three prime repair exonuclease 1",
+    "explicacao": "nuclease que degrada DNA, inclusive o das pontes de cromatina",
+    "contexto": []
+   }
+  ],
+  "CO2": [
+   {
+    "significado": "dióxido de carbono (gás carbônico)",
+    "explicacao": "gás eliminado pelos pulmões",
+    "contexto": []
+   }
+  ],
+  "PEEP": [
+   {
+    "significado": "pressão positiva ao final da expiração",
+    "explicacao": "pressão mantida pelo ventilador para conservar unidades pulmonares abertas",
+    "contexto": []
+   }
+  ],
+  "G-CSF": [
+   {
+    "significado": "fator estimulador de colônias de granulócitos",
+    "explicacao": "sinal que aumenta a produção e a liberação de neutrófilos pela medula",
+    "contexto": []
+   }
+  ],
+  "LBR": [
+   {
+    "significado": "receptor de lamina B (lamin B receptor)",
+    "explicacao": "Proteína da membrana nuclear interna ligada à organização da cromatina e à forma nuclear dos granulócitos.",
+    "contexto": []
+   }
+  ],
+  "T-loop": [
+   {
+    "significado": "telomere loop (laço telomérico)",
+    "explicacao": "dobra que insere a ponta 3′ no próprio DNA telomérico",
+    "contexto": []
+   }
+  ],
+  "D-loop": [
+   {
+    "significado": "displacement loop (laço de deslocamento)",
+    "explicacao": "bolha criada quando uma fita invade a dupla hélice e desloca outra",
+    "contexto": []
+   }
+  ],
+  "POT1": [
+   {
+    "significado": "protection of telomeres 1 (proteção dos telômeros 1)",
+    "explicacao": "proteína que se liga ao DNA telomérico de fita simples",
+    "contexto": []
+   }
+  ],
+  "TIN2": [
+   {
+    "significado": "TRF1-interacting nuclear protein 2",
+    "explicacao": "proteína que une componentes da shelterina",
+    "contexto": []
+   }
+  ],
+  "TPP1": [
+   {
+    "significado": "proteína telomérica codificada pelo gene ACD",
+    "explicacao": "recruta a telomerase e aumenta sua processividade",
+    "contexto": [
+     "telômero",
+     "telomerase",
+     "shelterina"
+    ]
+   }
+  ],
+  "RAP1": [
+   {
+    "significado": "repressor/activator protein 1",
+    "explicacao": "componente da shelterina associado a TRF2",
+    "contexto": [
+     "telômero",
+     "telomerase",
+     "shelterina"
+    ]
+   }
+  ],
+  "O2": [
+   {
+    "significado": "oxigênio",
+    "explicacao": "gás que passa do alvéolo para o sangue",
+    "contexto": []
+   }
+  ],
+  "H2O": [
+   {
+    "significado": "água",
+    "explicacao": "participa da hidratação do CO2",
+    "contexto": []
+   }
+  ],
+  "H2CO3": [
+   {
+    "significado": "ácido carbônico",
+    "explicacao": "intermediário entre bicarbonato e CO2",
+    "contexto": []
+   }
+  ],
+  "P50": [
+   {
+    "significado": "pressão parcial de oxigênio com 50% de saturação",
+    "explicacao": "indica a afinidade da hemoglobina; quanto maior, menor a afinidade",
+    "contexto": []
+   }
+  ],
+  "DPPC": [
+   {
+    "significado": "dipalmitoilfosfatidilcolina",
+    "explicacao": "principal fosfolipídio responsável por baixar muito a tensão quando o filme é comprimido",
+    "contexto": []
+   }
+  ],
+  "SP-B": [
+   {
+    "significado": "proteína B do surfactante",
+    "explicacao": "proteína hidrofóbica essencial para formar e espalhar o filme",
+    "contexto": []
+   }
+  ],
+  "SP-C": [
+   {
+    "significado": "proteína C do surfactante",
+    "explicacao": "proteína hidrofóbica que ajuda os lipídios a se espalhar na interface",
+    "contexto": []
+   }
+  ],
+  "ABCA3": [
+   {
+    "significado": "transportador da família ATP-binding cassette, subfamília A, membro 3",
+    "explicacao": "proteína que leva lipídios para dentro dos corpos lamelares",
+    "contexto": []
+   }
+  ],
+  "ECF": [
+   {
+    "significado": "extracellular fluid (líquido extracelular)",
+    "explicacao": "líquido fora das células, incluindo plasma e interstício",
+    "contexto": []
+   }
+  ],
+  "ICF": [
+   {
+    "significado": "intracellular fluid (líquido intracelular)",
+    "explicacao": "líquido dentro das células",
+    "contexto": []
+   }
+  ],
+  "CD45": [
+   {
+    "significado": "grupamento de diferenciação 45",
+    "explicacao": "proteína de superfície usada para identificar leucócitos",
+    "contexto": []
+   }
+  ],
+  "IL-1β": [
+   {
+    "significado": "interleucina 1 beta",
+    "explicacao": "citocina inflamatória",
+    "contexto": []
+   }
+  ],
+  "IFN-γ": [
+   {
+    "significado": "interferon gama",
+    "explicacao": "citocina que ativa macrófagos",
+    "contexto": []
+   }
+  ],
+  "TNF-α": [
+   {
+    "significado": "fator de necrose tumoral alfa",
+    "explicacao": "citocina inflamatória que interfere na ação da insulina",
+    "contexto": []
+   }
+  ],
+  "NOD": [
+   {
+    "significado": "non-obese diabetic (diabético não obeso)",
+    "explicacao": "linhagem de camundongo que desenvolve diabetes autoimune",
+    "contexto": [
+     "camundongo",
+     "linhagem",
+     "non-obese"
+    ]
+   }
+  ],
+  "Km": [
+   {
+    "significado": "constante de Michaelis",
+    "explicacao": "concentração que dá metade da velocidade máxima",
+    "contexto": []
+   }
+  ],
+  "SLC2A2": [
+   {
+    "significado": "solute carrier family 2 member 2",
+    "explicacao": "gene que codifica o GLUT2",
+    "contexto": []
+   }
+  ],
+  "KMT2D": [
+   {
+    "significado": "lysine methyltransferase 2D",
+    "explicacao": "enzima que metila histonas",
+    "contexto": []
+   }
+  ],
+  "CREBBP": [
+   {
+    "significado": "CREB-binding protein",
+    "explicacao": "acetiltransferase que regula a transcrição",
+    "contexto": []
+   }
+  ],
+  "EZH2": [
+   {
+    "significado": "enhancer of zeste homolog 2",
+    "explicacao": "enzima que metila histonas e reprime genes",
+    "contexto": []
+   }
+  ],
+  "CD10": [
+   {
+    "significado": "cluster of differentiation 10",
+    "explicacao": "marcador de superfície presente em células do centro germinativo",
+    "contexto": []
+   }
+  ],
+  "BCL6": [
+   {
+    "significado": "B-cell lymphoma 6",
+    "explicacao": "regulador da transcrição típico do centro germinativo",
+    "contexto": []
+   }
+  ],
+  "CCND1": [
+   {
+    "significado": "ciclina D1",
+    "explicacao": "gene de uma proteína que promove o avanço no ciclo celular",
+    "contexto": []
+   }
+  ],
+  "ENaC": [
+   {
+    "significado": "canal epitelial de sódio",
+    "explicacao": "permite a entrada de sódio pela face da célula voltada para a luz",
+    "contexto": []
+   }
+  ],
+  "SUS": [
+   {
+    "significado": "Sistema Único de Saúde",
+    "explicacao": "sistema público de saúde brasileiro",
+    "contexto": []
+   }
+  ],
+  "CURB-65": [
+   {
+    "significado": "Confusion, Urea, Respiratory rate, Blood pressure, idade 65 ou mais",
+    "explicacao": "escore de gravidade da pneumonia comunitária",
+    "contexto": []
+   }
+  ],
+  "PAD4": [
+   {
+    "significado": "peptidil arginina deiminase 4",
+    "explicacao": "enzima que modifica histonas e favorece a descompactação da cromatina.",
+    "contexto": []
+   }
+  ],
+  "DNase": [
+   {
+    "significado": "desoxirribonuclease",
+    "explicacao": "enzima que corta DNA.",
+    "contexto": []
+   }
+  ],
+  "WBC": [
+   {
+    "significado": "white blood cell (leucócito, glóbulo branco)",
+    "explicacao": "célula de defesa; a contagem aparece no hemograma",
+    "contexto": []
+   }
+  ],
+  "AASLD": [
+   {
+    "significado": "American Association for the Study of Liver Diseases",
+    "explicacao": "sociedade americana que publica orientações sobre doenças do fígado",
+    "contexto": []
+   }
+  ],
+  "HCA2": [
+   {
+    "significado": "receptor 2 de ácidos hidroxicarboxílicos",
+    "explicacao": "receptor do adipócito ativado por β-hidroxibutirato e ácido nicotínico; reduz a lipólise",
+    "contexto": []
+   }
+  ],
+  "Gi": [
+   {
+    "significado": "proteína G inibitória",
+    "explicacao": "proteína de sinalização que reduz a produção de AMPc",
+    "contexto": []
+   }
+  ],
+  "MCL1": [
+   {
+    "significado": "myeloid cell leukemia 1",
+    "explicacao": "proteína antiapoptótica da família BCL2",
+    "contexto": []
+   }
+  ],
+  "BCL-XL": [
+   {
+    "significado": "B-cell lymphoma extra large",
+    "explicacao": "outra proteína antiapoptótica da família",
+    "contexto": []
+   }
+  ],
+  "DP": [
+   {
+    "significado": "grupo HLA-DP",
+    "explicacao": "outro conjunto de moléculas de classe II.",
+    "contexto": [
+     "hla-dp",
+     "classe ii",
+     "histocompatibilidade"
+    ]
+   }
+  ],
+  "CAGE": [
+   {
+    "significado": "Cut down, Annoyed, Guilty, Eye-opener",
+    "explicacao": "quatro perguntas de rastreio sobre reduzir o uso, incomodar-se com críticas, sentir culpa e beber ao acordar",
+    "contexto": []
+   }
+  ],
+  "AUDIT": [
+   {
+    "significado": "Alcohol Use Disorders Identification Test",
+    "explicacao": "questionário de dez itens da OMS para consumo de risco, nocivo e possível dependência",
+    "contexto": []
+   }
+  ],
+  "NIAAA": [
+   {
+    "significado": "National Institute on Alcohol Abuse and Alcoholism",
+    "explicacao": "instituto dos Estados Unidos que pesquisa o álcool e seus efeitos",
+    "contexto": []
+   }
+  ],
+  "SP-A": [
+   {
+    "significado": "proteína A do surfactante",
+    "explicacao": "colectina que se liga a microrganismos e participa da defesa alveolar",
+    "contexto": []
+   }
+  ],
+  "SP-D": [
+   {
+    "significado": "proteína D do surfactante",
+    "explicacao": "colectina que agrupa microrganismos e facilita sua remoção",
+    "contexto": []
+   }
+  ],
+  "Tm": [
+   {
+    "significado": "transporte máximo",
+    "explicacao": "maior taxa de reabsorção que um sistema de transporte alcança",
+    "contexto": []
+   }
+  ],
+  "SLC5A2": [
+   {
+    "significado": "solute carrier family 5 member 2",
+    "explicacao": "gene que codifica o SGLT2",
+    "contexto": []
+   }
+  ],
+  "PDGF-BB": [
+   {
+    "significado": "fator de crescimento derivado de plaquetas, dímero BB",
+    "explicacao": "sinal liberado pelo endotélio que atrai e mantém pericitos",
+    "contexto": []
+   }
+  ],
+  "PDGF-B": [
+   {
+    "significado": "cadeia B do fator de crescimento derivado de plaquetas",
+    "explicacao": "proteína que forma o dímero PDGF-BB",
+    "contexto": []
+   }
+  ],
+  "PDGFRβ": [
+   {
+    "significado": "receptor beta do fator de crescimento derivado de plaquetas",
+    "explicacao": "receptor presente no pericito, usado também para identificá-lo",
+    "contexto": []
+   }
+  ],
+  "SaO2": [
+   {
+    "significado": "saturação arterial de oxigênio",
+    "explicacao": "porcentagem da hemoglobina arterial ocupada por oxigênio",
+    "contexto": []
+   }
+  ],
+  "CaO2": [
+   {
+    "significado": "conteúdo arterial de oxigênio",
+    "explicacao": "oxigênio total no sangue arterial",
+    "contexto": []
+   }
+  ],
+  "Hb": [
+   {
+    "significado": "hemoglobina",
+    "explicacao": "proteína das hemácias que transporta a maior parte do oxigênio",
+    "contexto": []
+   }
+  ],
+  "53BP1": [
+   {
+    "significado": "p53-binding protein 1 (proteína 1 ligadora de p53)",
+    "explicacao": "proteína recrutada a quebras de DNA",
+    "contexto": []
+   }
+  ],
+  "PaCO₂": [
+   {
+    "significado": "pressão parcial arterial de gás carbônico",
+    "explicacao": "reflete a adequação da ventilação alveolar",
+    "contexto": []
+   }
+  ],
+  "CO₂": [
+   {
+    "significado": "dióxido de carbono",
+    "explicacao": "gás produzido pelo metabolismo e eliminado na expiração",
+    "contexto": []
+   }
+  ],
+  "HHS": [
+   {
+    "significado": "hyperosmolar hyperglycemic state (estado hiperosmolar hiperglicêmico)",
+    "explicacao": "hiperglicemia muito alta com desidratação e hiperosmolalidade, com pouca cetose",
+    "contexto": []
+   }
+  ],
+  "FITC": [
+   {
+    "significado": "isotiocianato de fluoresceína",
+    "explicacao": "marcador que emite fluorescência verde",
+    "contexto": []
+   }
+  ],
+  "NaCl": [
+   {
+    "significado": "cloreto de sódio",
+    "explicacao": "Sal formado por íons sódio e cloreto, importante na composição dos líquidos corporais.",
+    "contexto": []
+   }
+  ],
+  "APAF1": [
+   {
+    "significado": "apoptotic protease-activating factor 1",
+    "explicacao": "proteína que, com o citocromo c, monta o apoptossomo",
+    "contexto": []
+   }
+  ],
+  "ATP11C": [
+   {
+    "significado": "ATPase transportadora de fosfolipídios 11C",
+    "explicacao": "flipase que leva a fosfatidilserina para o folheto interno",
+    "contexto": []
+   }
+  ],
+  "Th1": [
+   {
+    "significado": "linfócito T auxiliar tipo 1",
+    "explicacao": "célula CD4 que produz IFN-γ e ativa macrófagos",
+    "contexto": []
+   }
+  ],
+  "T-bet": [
+   {
+    "significado": "fator de transcrição T-box expresso em células T",
+    "explicacao": "comanda o programa Th1",
+    "contexto": []
+   }
+  ],
+  "LytA": [
+   {
+    "significado": "autolisina A do pneumococo",
+    "explicacao": "enzima da própria bactéria que corta o peptidoglicano e pode rompê-la",
+    "contexto": []
+   }
+  ],
+  "PaO₂": [
+   {
+    "significado": "pressão parcial arterial de oxigênio",
+    "explicacao": "oxigênio dissolvido no sangue arterial, medido na gasometria",
+    "contexto": []
+   }
+  ],
+  "ARDS": [
+   {
+    "significado": "síndrome do desconforto respiratório agudo (acute respiratory distress syndrome)",
+    "explicacao": "lesão inflamatória difusa do pulmão com edema e hipoxemia",
+    "contexto": []
+   }
+  ],
+  "HCO3-": [
+   {
+    "significado": "íon bicarbonato",
+    "explicacao": "principal tampão do plasma, reduzido na acidose metabólica",
+    "contexto": []
+   }
+  ],
+  "AKI": [
+   {
+    "significado": "Acute Kidney Injury (lesão renal aguda)",
+    "explicacao": "perda de função dos rins em horas ou dias",
+    "contexto": []
+   }
+  ],
+  "CNS": [
+   {
+    "significado": "central nervous system (sistema nervoso central)",
+    "explicacao": "encéfalo e medula espinal",
+    "contexto": []
+   }
+  ],
+  "BBB": [
+   {
+    "significado": "blood-brain barrier (barreira hematoencefálica)",
+    "explicacao": "barreira seletiva entre o sangue e o tecido nervoso",
+    "contexto": []
+   }
+  ],
+  "VE-caderina": [
+   {
+    "significado": "caderina vascular endotelial (vascular endothelial cadherin)",
+    "explicacao": "proteína de adesão que une células endoteliais nas junções aderentes",
+    "contexto": []
+   }
+  ],
+  "ETS": [
+   {
+    "significado": "E26 transformation-specific",
+    "explicacao": "família de fatores de transcrição que reconhecem um núcleo GGAA",
+    "contexto": []
+   }
+  ],
+  "GABP": [
+   {
+    "significado": "GA-binding protein (proteína ligadora de GA)",
+    "explicacao": "fator da família ETS que ativa o promotor mutado de TERT",
+    "contexto": []
+   }
+  ],
+  "CRM": [
+   {
+    "significado": "Conselho Regional de Medicina",
+    "explicacao": "órgão que registra médicos e apura infrações éticas em cada estado",
+    "contexto": []
+   }
+  ],
+  "CFM": [
+   {
+    "significado": "Conselho Federal de Medicina",
+    "explicacao": "órgão que normatiza o exercício da medicina no Brasil",
+    "contexto": []
+   }
+  ],
+  "AGL": [
+   {
+    "significado": "ácidos graxos livres",
+    "explicacao": "ácidos graxos não esterificados, transportados no sangue pela albumina",
+    "contexto": []
+   }
+  ],
+  "RodA": [
+   {
+    "significado": "proteína A da camada de bastonetes (rodlet A)",
+    "explicacao": "hidrofobina que recobre o conídio e reduz seu reconhecimento imune",
+    "contexto": []
+   }
+  ],
+  "CcO2": [
+   {
+    "significado": "conteúdo capilar final de oxigênio",
+    "explicacao": "oxigênio no sangue de um capilar pulmonar ideal",
+    "contexto": []
+   }
+  ],
+  "CvO2": [
+   {
+    "significado": "conteúdo venoso misto de oxigênio",
+    "explicacao": "oxigênio no sangue que chega aos pulmões pela artéria pulmonar",
+    "contexto": []
+   }
+  ],
+  "PE": [
+   {
+    "significado": "pulmonary embolism (embolia pulmonar)",
+    "explicacao": "obstrução de artérias pulmonares, geralmente por trombo",
+    "contexto": [
+     "pulmonar",
+     "embolia",
+     "pulmonary embolism"
+    ]
+   }
+  ],
+  "COPD": [
+   {
+    "significado": "chronic obstructive pulmonary disease (doença pulmonar obstrutiva crônica, DPOC)",
+    "explicacao": "limitação persistente ao fluxo de ar",
+    "contexto": []
+   }
+  ],
+  "O₂": [
+   {
+    "significado": "oxigênio",
+    "explicacao": "gás captado nos alvéolos e levado pela hemoglobina",
+    "contexto": []
+   }
+  ],
+  "FoxO1": [
+   {
+    "significado": "forkhead box O1",
+    "explicacao": "fator de transcrição que ajuda a célula a responder ao estresse e a manter sua identidade",
+    "contexto": []
+   }
+  ],
+  "ATS": [
+   {
+    "significado": "American Thoracic Society",
+    "explicacao": "sociedade americana de doenças torácicas, que publica diretrizes respiratórias",
+    "contexto": []
+   }
+  ],
+  "FiO2": [
+   {
+    "significado": "fração inspirada de oxigênio",
+    "explicacao": "proporção de oxigênio no gás que a pessoa respira; dividir a PaO2 por ela estima a eficiência da oxigenação",
+    "contexto": []
+   }
+  ],
+  "MnSOD": [
+   {
+    "significado": "superóxido dismutase dependente de manganês",
+    "explicacao": "enzima mitocondrial que remove superóxido.",
+    "contexto": []
+   }
+  ],
+  "PMP": [
+   {
+    "significado": "piridoxamina 5'-fosfato",
+    "explicacao": "forma da coenzima enquanto carrega o nitrogênio",
+    "contexto": []
+   }
+  ],
+  "RBC": [
+   {
+    "significado": "red blood cell (hemácia)",
+    "explicacao": "célula do sangue que transporta oxigênio e não tem mitocôndrias",
+    "contexto": []
+   }
+  ],
+  "SLC2A1": [
+   {
+    "significado": "solute carrier family 2 member 1",
+    "explicacao": "gene que codifica o GLUT1",
+    "contexto": []
+   }
+  ],
+  "LCR": [
+   {
+    "significado": "líquido cefalorraquidiano",
+    "explicacao": "líquido que envolve o cérebro e a medula espinal",
+    "contexto": []
+   }
+  ],
+  "DLCO": [
+   {
+    "significado": "capacidade de difusão pulmonar para o monóxido de carbono",
+    "explicacao": "exame que estima a transferência de gás do alvéolo para o sangue",
+    "contexto": []
+   }
+  ],
+  "CST": [
+   {
+    "significado": "complexo CTC1–STN1–TEN1",
+    "explicacao": "limita a telomerase e ajuda a completar a fita rica em C",
+    "contexto": []
+   }
+  ],
+  "DCCT": [
+   {
+    "significado": "Diabetes Control and Complications Trial",
+    "explicacao": "ensaio que comparou controle intensivo e convencional no diabetes tipo 1",
+    "contexto": []
+   }
+  ],
+  "UKPDS": [
+   {
+    "significado": "United Kingdom Prospective Diabetes Study",
+    "explicacao": "estudo sobre controle intensivo no diabetes tipo 2",
+    "contexto": []
+   }
+  ],
+  "RLL": [
+   {
+    "significado": "right lower lobe (lobo inferior direito)",
+    "explicacao": "o lobo de baixo do pulmão direito",
+    "contexto": []
+   }
+  ],
+  "CCR4-NOT": [
+   {
+    "significado": "complexo CCR4-NOT de desadenilação",
+    "explicacao": "encurta a cauda poli(A) dos mensageiros",
+    "contexto": []
+   }
+  ],
+  "HOXB8": [
+   {
+    "significado": "homeobox B8",
+    "explicacao": "gene de fator de transcrição ligado ao desenvolvimento do embrião",
+    "contexto": []
+   }
+  ],
+  "PCO₂": [
+   {
+    "significado": "pressão parcial de dióxido de carbono",
+    "explicacao": "pressão exercida pelo gás carbônico no gás ou no sangue",
+    "contexto": []
+   }
+  ],
+  "ATPase": [
+   {
+    "significado": "adenosina trifosfatase",
+    "explicacao": "enzima que quebra ATP e libera energia",
+    "contexto": []
+   }
+  ],
+  "CSF": [
+   {
+    "significado": "cerebrospinal fluid (líquido cerebrospinal, ou líquor)",
+    "explicacao": "líquido que preenche os ventrículos e envolve encéfalo e medula",
+    "contexto": []
+   }
+  ],
+  "MUC5AC": [
+   {
+    "significado": "mucina 5AC",
+    "explicacao": "glicoproteína formadora de gel secretada principalmente pelas células caliciformes das vias aéreas",
+    "contexto": []
+   }
+  ],
+  "ISPAD": [
+   {
+    "significado": "International Society for Pediatric and Adolescent Diabetes",
+    "explicacao": "sociedade internacional que publica diretrizes de diabetes em crianças e adolescentes",
+    "contexto": []
+   }
+  ],
+  "PECARN": [
+   {
+    "significado": "Pediatric Emergency Care Applied Research Network",
+    "explicacao": "rede norte-americana de pesquisa em emergência pediátrica",
+    "contexto": []
+   }
+  ],
+  "CEM": [
+   {
+    "significado": "Código de Ética Médica",
+    "explicacao": "normas de conduta do médico, aprovadas pela Resolução 2.217/2018 do Conselho Federal de Medicina",
+    "contexto": []
+   }
+  ],
+  "SPIKES": [
+   {
+    "significado": "Setting, Perception, Invitation, Knowledge, Emotions, Strategy and summary",
+    "explicacao": "roteiro de seis passos para comunicar más notícias",
+    "contexto": []
+   }
+  ],
+  "Krt8": [
+   {
+    "significado": "queratina 8",
+    "explicacao": "proteína do citoesqueleto que marca células alveolares em transição",
+    "contexto": []
+   }
+  ],
+  "Iba1": [
+   {
+    "significado": "ionized calcium-binding adapter molecule 1",
+    "explicacao": "proteína usada para marcar micróglia e macrófagos",
+    "contexto": []
+   }
+  ],
+  "IDH": [
+   {
+    "significado": "isocitrato desidrogenase",
+    "explicacao": "Enzima que converte isocitrato em alfa-cetoglutarato; certas mutações alteram essa atividade e aparecem em tumores.",
+    "contexto": []
+   }
+  ],
+  "CLT": [
+   {
+    "significado": "Consolidação das Leis do Trabalho",
+    "explicacao": "conjunto de normas que regula o emprego formal no Brasil",
+    "contexto": []
+   }
+  ],
+  "CHF": [
+   {
+    "significado": "congestive heart failure (insuficiência cardíaca congestiva)",
+    "explicacao": "falha da bomba cardíaca com congestão, que pode causar edema pulmonar",
+    "contexto": []
+   }
+  ],
+  "EDIC": [
+   {
+    "significado": "Epidemiology of Diabetes Interventions and Complications",
+    "explicacao": "acompanhamento de longo prazo dos participantes do DCCT",
+    "contexto": []
+   }
+  ],
+  "L-DOPA": [
+   {
+    "significado": "L-3,4-di-hidroxifenilalanina",
+    "explicacao": "precursor da dopamina",
+    "contexto": []
+   }
+  ],
+  "HMG-CoA": [
+   {
+    "significado": "3-hidroxi-3-metilglutaril-coenzima A",
+    "explicacao": "intermediário da cetogênese e da síntese de colesterol",
+    "contexto": []
+   }
+  ],
+  "XLA": [
+   {
+    "significado": "agamaglobulinemia ligada ao X",
+    "explicacao": "defeito de BTK que bloqueia a formação de linfócitos B",
+    "contexto": []
+   }
+  ],
+  "H₂O": [
+   {
+    "significado": "água",
+    "explicacao": "reage com o CO₂ para formar ácido carbônico",
+    "contexto": []
+   }
+  ],
+  "H₂CO₃": [
+   {
+    "significado": "ácido carbônico",
+    "explicacao": "intermediário entre o CO₂ e o bicarbonato",
+    "contexto": []
+   }
+  ],
+  "PO₂": [
+   {
+    "significado": "pressão parcial de oxigênio",
+    "explicacao": "pressão exercida pelo oxigênio no gás ou no sangue",
+    "contexto": []
+   }
+  ],
+  "CID": [
+   {
+    "significado": "Classificação Internacional de Doenças",
+    "explicacao": "sistema da OMS que dá um código a cada doença ou condição",
+    "contexto": [
+     "atestado",
+     "classificação internacional",
+     "código",
+     "documento médico"
+    ]
+   }
+  ],
+  "ONU": [
+   {
+    "significado": "Organização das Nações Unidas",
+    "explicacao": "organização internacional à qual a OMS é ligada",
+    "contexto": []
+   }
+  ],
+  "IA-2": [
+   {
+    "significado": "antígeno 2 associado à insulinoma",
+    "explicacao": "proteína dos grânulos secretores, alvo de autoanticorpos",
+    "contexto": []
+   }
+  ],
+  "ZnT8": [
+   {
+    "significado": "transportador de zinco 8",
+    "explicacao": "leva zinco aos grânulos de insulina e é alvo de autoanticorpos",
+    "contexto": []
+   }
+  ],
+  "p53": [
+   {
+    "significado": "proteína supressora de tumor p53",
+    "explicacao": "Fator de transcrição codificado por TP53 que coordena respostas ao estresse celular.",
+    "contexto": []
+   }
+  ],
+  "p16": [
+   {
+    "significado": "proteína p16, inibidora de CDK4 e CDK6",
+    "explicacao": "Freia o avanço do ciclo celular pela via de RB.",
+    "contexto": []
+   }
+  ],
+  "p21": [
+   {
+    "significado": "proteína p21, inibidora de quinases dependentes de ciclina",
+    "explicacao": "Pode ser induzida por p53 e ajuda a interromper o ciclo celular.",
+    "contexto": []
+   }
+  ],
+  "gp120": [
+   {
+    "significado": "glicoproteína de 120 quilodáltons",
+    "explicacao": "Componente do envelope do HIV que reconhece CD4 e correceptores.",
+    "contexto": []
+   }
+  ],
+  "gp41": [
+   {
+    "significado": "glicoproteína de 41 quilodáltons",
+    "explicacao": "Componente do envelope do HIV que participa da fusão de membranas.",
+    "contexto": []
+   }
+  ],
+  "hTR": [
+   {
+    "significado": "human telomerase RNA, RNA da telomerase humana",
+    "explicacao": "Componente de RNA, codificado por TERC, que fornece o molde da telomerase.",
+    "contexto": []
+   }
+  ],
+  "mRNA": [
+   {
+    "significado": "messenger RNA, RNA mensageiro",
+    "explicacao": "Molécula que apresenta aos ribossomos a sequência a traduzir em proteína.",
+    "contexto": []
+   }
+  ],
+  "miRNA": [
+   {
+    "significado": "microRNA",
+    "explicacao": "Pequeno RNA que regula a expressão de RNAs mensageiros.",
+    "contexto": []
+   }
+  ],
+  "miR": [
+   {
+    "significado": "microRNA",
+    "explicacao": "Abreviação usada na nomenclatura dos microRNAs.",
+    "contexto": []
+   }
+  ],
+  "siRNA": [
+   {
+    "significado": "small interfering RNA, pequeno RNA interferente",
+    "explicacao": "RNA curto que pode orientar o silenciamento de uma sequência complementar.",
+    "contexto": []
+   }
+  ],
+  "cAMP": [
+   {
+    "significado": "cyclic adenosine monophosphate, monofosfato cíclico de adenosina",
+    "explicacao": "Segundo mensageiro intracelular também chamado AMPc.",
+    "contexto": []
+   }
+  ],
+  "pAVMs": [
+   {
+    "significado": "pulmonary arteriovenous malformations, malformações arteriovenosas pulmonares",
+    "explicacao": "Comunicações que permitem ao sangue contornar a rede capilar alveolar.",
+    "contexto": []
+   }
+  ],
+  "pH": [
+   {
+    "significado": "medida logarítmica da atividade dos íons hidrogênio",
+    "explicacao": "Indica a acidez de uma solução.",
+    "contexto": []
+   }
+  ],
+  "pKa": [
+   {
+    "significado": "logaritmo negativo da constante de dissociação ácida",
+    "explicacao": "pH em que as formas protonada e desprotonada têm concentrações iguais na aproximação usual.",
+    "contexto": []
+   }
+  ],
+  "IMRT": [
+   {
+    "significado": "intensity-modulated radiation therapy (radioterapia de intensidade modulada)",
+    "explicacao": "varia a intensidade dentro dos feixes para moldar a dose ao alvo",
+    "contexto": []
+   }
+  ],
+  "cc": [
+   {
+    "significado": "centímetro cúbico",
+    "explicacao": "unidade de volume equivalente a 1 mL",
+    "contexto": []
+   }
+  ],
+  "PARSPORT": [
+   {
+    "significado": "Parotid-Sparing Intensity Modulated versus Conventional Radiotherapy",
+    "explicacao": "ensaio que comparou IMRT poupadora de parótida com radioterapia convencional",
+    "contexto": []
+   }
+  ],
+  "eV": [
+   {
+    "significado": "elétron-volt",
+    "explicacao": "energia ganha por um elétron ao atravessar uma diferença de potencial de 1 volt",
+    "contexto": []
+   }
+  ],
+  "POLH": [
+   {
+    "significado": "DNA polymerase eta",
+    "explicacao": "gene da polimerase que atravessa certas lesões por ultravioleta",
+    "contexto": []
+   }
+  ],
+  "kb": [
+   {
+    "significado": "quilobase",
+    "explicacao": "mil bases; em DNA de fita dupla, mil pares de bases",
+    "contexto": []
+   }
+  ],
+  "Gy": [
+   {
+    "significado": "gray",
+    "explicacao": "unidade de dose absorvida, igual a 1 joule por quilograma",
+    "contexto": []
+   }
+  ],
+  "QUANTEC": [
+   {
+    "significado": "Quantitative Analyses of Normal Tissue Effects in the Clinic",
+    "explicacao": "revisões que relacionam dose, volume e risco de lesão em órgãos normais",
+    "contexto": []
+   }
+  ],
+  "cTNM": [
+   {
+    "significado": "TNM clínico",
+    "explicacao": "extensão avaliada antes do tratamento",
+    "contexto": []
+   }
+  ],
+  "pTNM": [
+   {
+    "significado": "TNM patológico",
+    "explicacao": "extensão avaliada com a análise da peça cirúrgica",
+    "contexto": []
+   }
+  ],
+  "ypT0": [
+   {
+    "significado": "pT0 após tratamento prévio",
+    "explicacao": "ausência de tumor primário viável na peça depois de terapia",
+    "contexto": []
+   }
+  ],
+  "Fc": [
+   {
+    "significado": "fragmento cristalizável",
+    "explicacao": "haste do anticorpo, reconhecida por células do sistema imune",
+    "contexto": []
+   }
+  ],
+  "Fcγ": [
+   {
+    "significado": "Fc de imunoglobulina G",
+    "explicacao": "designa receptores para a haste da IgG",
+    "contexto": []
+   }
+  ],
+  "FcγRIIIa": [
+   {
+    "significado": "receptor IIIa para Fc da IgG",
+    "explicacao": "forma do CD16 presente em células NK e macrófagos",
+    "contexto": []
+   }
+  ],
+  "ADCP": [
+   {
+    "significado": "fagocitose celular dependente de anticorpo",
+    "explicacao": "um fagócito engole o alvo revestido",
+    "contexto": []
+   }
+  ],
+  "mmHg": [
+   {
+    "significado": "milímetros de mercúrio",
+    "explicacao": "unidade de pressão",
+    "contexto": []
+   }
+  ],
+  "α1": [
+   {
+    "significado": "receptor adrenérgico alfa 1",
+    "explicacao": "receptor de noradrenalina que promove contração de músculo liso",
+    "contexto": []
+   }
+  ],
+  "α2": [
+   {
+    "significado": "receptor adrenérgico alfa 2",
+    "explicacao": "receptor que, em terminações nervosas, reduz a liberação de neurotransmissores",
+    "contexto": []
+   }
+  ],
+  "PARP1": [
+   {
+    "significado": "poli(ADP-ribose) polimerase 1",
+    "explicacao": "enzima que detecta quebras no DNA e monta cadeias que recrutam o reparo",
+    "contexto": []
+   }
+  ],
+  "XRCC1": [
+   {
+    "significado": "X-ray repair cross-complementing protein 1",
+    "explicacao": "proteína de apoio que reúne enzimas do reparo de quebras de uma fita",
+    "contexto": []
+   }
+  ],
+  "PARG": [
+   {
+    "significado": "poli(ADP-ribose) glicoidrolase",
+    "explicacao": "enzima que desfaz as cadeias de ADP-ribose",
+    "contexto": []
+   }
+  ],
+  "LDH-A": [
+   {
+    "significado": "lactato desidrogenase, subunidade A",
+    "explicacao": "Subunidade A de isoenzimas da lactato desidrogenase.",
+    "contexto": []
+   }
+  ],
+  "HR": [
+   {
+    "significado": "homologous recombination, recombinação homóloga",
+    "explicacao": "repara quebra dupla copiando uma sequência homóloga",
+    "contexto": [
+     "dna",
+     "recombinação",
+     "quebra"
+    ]
+   }
+  ],
+  "RAD51": [
+   {
+    "significado": "recombinase da família RAD",
+    "explicacao": "forma o filamento que busca homologia e invade o DNA",
+    "contexto": []
+   }
+  ],
+  "vWbp": [
+   {
+    "significado": "von Willebrand factor-binding protein (proteína ligadora do fator de von Willebrand)",
+    "explicacao": "proteína de S. aureus que também ativa a protrombina",
+    "contexto": []
+   }
+  ],
+  "HeLa": [
+   {
+    "significado": "linhagem nomeada a partir de Henrietta Lacks",
+    "explicacao": "células humanas de tumor do colo do útero usadas em pesquisa",
+    "contexto": []
+   }
+  ],
+  "mTORC1": [
+   {
+    "significado": "complexo 1 do alvo mecanístico da rapamicina",
+    "explicacao": "estimula o crescimento e as sínteses celulares",
+    "contexto": []
+   }
+  ],
+  "FK228": [
+   {
+    "significado": "código de pesquisa da romidepsina",
+    "explicacao": "nome usado para a romidepsina em estudos experimentais",
+    "contexto": []
+   }
+  ],
+  "log10": [
+   {
+    "significado": "logaritmo na base 10",
+    "explicacao": "expoente ao qual se eleva 10 para obter o número",
+    "contexto": []
+   }
+  ],
+  "PKM": [
+   {
+    "significado": "piruvato quinase M (gene)",
+    "explicacao": "gene que origina PKM1 e PKM2",
+    "contexto": []
+   }
+  ],
+  "PKM1": [
+   {
+    "significado": "piruvato quinase M1",
+    "explicacao": "isoforma muito ativa, comum em tecidos como o músculo",
+    "contexto": []
+   }
+  ],
+  "PKM2": [
+   {
+    "significado": "piruvato quinase M2",
+    "explicacao": "forma regulável da última enzima formadora de ATP na glicólise",
+    "contexto": []
+   }
+  ],
+  "V-ATPase": [
+   {
+    "significado": "ATPase do tipo vacuolar",
+    "explicacao": "bomba de prótons que acidifica vesículas e organelas",
+    "contexto": []
+   }
+  ],
+  "mL": [
+   {
+    "significado": "mililitro",
+    "explicacao": "unidade de volume",
+    "contexto": []
+   }
+  ],
+  "S100B": [
+   {
+    "significado": "proteína B ligadora de cálcio da família S100",
+    "explicacao": "marcador usado para reconhecer células gliais",
+    "contexto": []
+   }
+  ],
+  "Plp1": [
+   {
+    "significado": "gene da proteína proteolipídica 1",
+    "explicacao": "usado para atingir geneticamente células gliais no experimento",
+    "contexto": []
+   }
+  ],
+  "H2O2": [
+   {
+    "significado": "peróxido de hidrogênio",
+    "explicacao": "oxidante que as peroxidases reduzem a água",
+    "contexto": []
+   }
+  ],
+  "GPx1": [
+   {
+    "significado": "glutationa peroxidase 1",
+    "explicacao": "isoforma clássica que usa GSH e contém selênio",
+    "contexto": []
+   }
+  ],
+  "GPx4": [
+   {
+    "significado": "glutationa peroxidase 4",
+    "explicacao": "reduz hidroperóxidos de lipídios em membranas",
+    "contexto": []
+   }
+  ],
+  "γH2AX": [
+   {
+    "significado": "histona H2AX fosforilada",
+    "explicacao": "marca da cromatina ao redor de danos no DNA",
+    "contexto": []
+   }
+  ],
+  "HK2": [
+   {
+    "significado": "hexoquinase 2",
+    "explicacao": "isoforma frequentemente aumentada em tumores; Hk2 designa o gene no camundongo",
+    "contexto": []
+   }
+  ],
+  "APL": [
+   {
+    "significado": "acute promyelocytic leukemia, ou leucemia promielocítica aguda",
+    "explicacao": "leucemia mieloide com acúmulo de promielócitos anormais",
+    "contexto": []
+   }
+  ],
+  "t-PA": [
+   {
+    "significado": "ativador do plasminogênio tecidual",
+    "explicacao": "enzima que converte plasminogênio em plasmina",
+    "contexto": []
+   }
+  ],
+  "acetil-CoA": [
+   {
+    "significado": "acetil-coenzima A",
+    "explicacao": "leva dois carbonos ao ciclo de Krebs",
+    "contexto": []
+   }
+  ],
+  "FMISO": [
+   {
+    "significado": "18F-fluoromisonidazol",
+    "explicacao": "traçador de PET retido em células viáveis hipóxicas",
+    "contexto": []
+   }
+  ],
+  "µm": [
+   {
+    "significado": "micrômetro",
+    "explicacao": "um milésimo de milímetro, escala usada para medir células",
+    "contexto": []
+   }
+  ],
+  "DNA-PKcs": [
+   {
+    "significado": "subunidade catalítica da proteína quinase dependente de DNA",
+    "explicacao": "quinase que atua com Artemis",
+    "contexto": []
+   }
+  ],
+  "DNA-PK": [
+   {
+    "significado": "proteína quinase dependente de DNA",
+    "explicacao": "complexo de Ku com DNA-PKcs",
+    "contexto": []
+   }
+  ],
+  "kDa": [
+   {
+    "significado": "quilodálton",
+    "explicacao": "unidade de massa de proteínas",
+    "contexto": []
+   }
+  ],
+  "FEN1": [
+   {
+    "significado": "flap endonuclease 1",
+    "explicacao": "corta abas de DNA deslocadas durante a síntese",
+    "contexto": []
+   }
+  ],
+  "6-P": [
+   {
+    "significado": "6-fosfato",
+    "explicacao": "indica um fosfato no carbono 6 do açúcar",
+    "contexto": []
+   }
+  ],
+  "ME1": [
+   {
+    "significado": "enzima málica 1",
+    "explicacao": "converte malato em piruvato no citosol",
+    "contexto": []
+   }
+  ],
+  "MTHFD": [
+   {
+    "significado": "metilenotetra-hidrofolato desidrogenase",
+    "explicacao": "enzima do ciclo do folato que oxida unidades de um carbono",
+    "contexto": []
+   }
+  ],
+  "SPINK1": [
+   {
+    "significado": "inibidor de serino protease Kazal tipo 1",
+    "explicacao": "peptídeo pancreático que bloqueia a tripsina",
+    "contexto": []
+   }
+  ],
+  "PRSS1": [
+   {
+    "significado": "gene da serino protease 1",
+    "explicacao": "codifica o tripsinogênio catiônico",
+    "contexto": []
+   }
+  ],
+  "R122H": [
+   {
+    "significado": "arginina 122 trocada por histidina",
+    "explicacao": "mutação que dificulta a degradação da tripsina",
+    "contexto": []
+   }
+  ],
+  "LET": [
+   {
+    "significado": "transferência linear de energia",
+    "explicacao": "mede a energia depositada por unidade de caminho da radiação",
+    "contexto": []
+   }
+  ],
+  "MV": [
+   {
+    "significado": "megavolt",
+    "explicacao": "Unidade de potencial elétrico equivalente a um milhão de volts; também usada para qualificar feixes de radioterapia.",
+    "contexto": []
+   }
+  ],
+  "HIF-1α": [
+   {
+    "significado": "subunidade alfa do HIF-1",
+    "explicacao": "parte estabilizada na hipóxia",
+    "contexto": []
+   }
+  ],
+  "E1α": [
+   {
+    "significado": "subunidade alfa da enzima 1 do complexo",
+    "explicacao": "local fosforilado pelas quinases",
+    "contexto": []
+   }
+  ],
+  "LDHA": [
+   {
+    "significado": "lactato desidrogenase A",
+    "explicacao": "Subunidade A que integra isoenzimas da lactato desidrogenase, uma reação reversível.",
+    "contexto": []
+   }
+  ],
+  "TGF-β": [
+   {
+    "significado": "fator de crescimento transformador beta",
+    "explicacao": "sinal que estimula fibroblastos a produzir matriz e favorece fibrose",
+    "contexto": []
+   }
+  ],
+  "TGFBR2": [
+   {
+    "significado": "transforming growth factor beta receptor 2",
+    "explicacao": "gene do receptor tipo II do TGF-β",
+    "contexto": []
+   }
+  ],
+  "PDCD1": [
+   {
+    "significado": "programmed cell death 1",
+    "explicacao": "gene que codifica o PD-1",
+    "contexto": []
+   }
+  ],
+  "CD279": [
+   {
+    "significado": "grupamento de diferenciação 279",
+    "explicacao": "outra designação do PD-1",
+    "contexto": []
+   }
+  ],
+  "Treg": [
+   {
+    "significado": "linfócito T regulador",
+    "explicacao": "célula que contém respostas imunes",
+    "contexto": []
+   }
+  ],
+  "ITSM": [
+   {
+    "significado": "motivo de troca de imunorreceptor com tirosina",
+    "explicacao": "sequência importante para o recrutamento de SHP2 pelo PD-1",
+    "contexto": []
+   }
+  ],
+  "SHP2": [
+   {
+    "significado": "fosfatase 2 com domínios SH2",
+    "explicacao": "retira fosfatos de proteínas sinalizadoras",
+    "contexto": []
+   }
+  ],
+  "PPA": [
+   {
+    "significado": "parahippocampal place area (área para-hipocampal de lugares)",
+    "explicacao": "região do córtex que responde de modo preferencial a cenários e ambientes",
+    "contexto": []
+   }
+  ],
+  "START-B": [
+   {
+    "significado": "Standardisation of Breast Radiotherapy, ensaio B",
+    "explicacao": "ensaio britânico que testou menos frações de radioterapia no câncer de mama inicial",
+    "contexto": []
+   }
+  ],
+  "ICC": [
+   {
+    "significado": "células intersticiais de Cajal",
+    "explicacao": "células da parede digestória que geram e transmitem o ritmo elétrico do músculo liso",
+    "contexto": [
+     "cajal",
+     "intersticiais",
+     "ondas lentas"
+    ]
+   }
+  ],
+  "pVHL": [
+   {
+    "significado": "proteína von Hippel-Lindau",
+    "explicacao": "reconhece o HIF-α hidroxilado dentro de um complexo ubiquitina-ligase",
+    "contexto": []
+   }
+  ],
+  "HIF-2α": [
+   {
+    "significado": "subunidade alfa do HIF-2",
+    "explicacao": "principal reguladora da eritropoietina no adulto",
+    "contexto": []
+   }
+  ],
+  "HIF1β": [
+   {
+    "significado": "subunidade beta do fator induzível por hipóxia",
+    "explicacao": "parceira estável das subunidades alfa",
+    "contexto": []
+   }
+  ],
+  "ARNT": [
+   {
+    "significado": "translocador nuclear do receptor de aril-hidrocarbonetos",
+    "explicacao": "outro nome do HIF-1β",
+    "contexto": []
+   }
+  ],
+  "PHD": [
+   {
+    "significado": "proteínas com domínio prolil-hidroxilase",
+    "explicacao": "usam oxigênio para marcar o HIF-α",
+    "contexto": []
+   }
+  ],
+  "JC": [
+   {
+    "significado": "vírus JC (iniciais do paciente em que foi isolado)",
+    "explicacao": "poliomavírus humano associado à leucoencefalopatia multifocal progressiva",
+    "contexto": []
+   }
+  ],
+  "Dq": [
+   {
+    "significado": "dose quase limiar",
+    "explicacao": "medida, em dose, da largura do ombro da curva de sobrevivência",
+    "contexto": []
+   }
+  ],
+  "D0": [
+   {
+    "significado": "dose D zero, ou dose letal média",
+    "explicacao": "dose que na parte reta reduz a sobrevivência a cerca de 37% do valor anterior",
+    "contexto": []
+   }
+  ],
+  "ln": [
+   {
+    "significado": "logaritmo natural",
+    "explicacao": "logaritmo de base e, usado para relacionar Dq, D0 e n",
+    "contexto": []
+   }
+  ],
+  "TD": [
+   {
+    "significado": "tolerance dose (dose de tolerância)",
+    "explicacao": "dose associada a certa probabilidade de lesão em tecido normal",
+    "contexto": []
+   }
+  ],
+  "GTV": [
+   {
+    "significado": "gross tumor volume (volume tumoral macroscópico)",
+    "explicacao": "tumor identificável por exame ou imagem",
+    "contexto": []
+   }
+  ],
+  "CTV": [
+   {
+    "significado": "clinical target volume (volume-alvo clínico)",
+    "explicacao": "tumor visível mais as áreas com risco de doença microscópica",
+    "contexto": []
+   }
+  ],
+  "PTV": [
+   {
+    "significado": "planning target volume (volume-alvo de planejamento)",
+    "explicacao": "volume que acrescenta ao CTV a margem para incertezas geométricas",
+    "contexto": []
+   }
+  ],
+  "EPCAM": [
+   {
+    "significado": "epithelial cell adhesion molecule",
+    "explicacao": "gene de adesão celular vizinho ao MSH2",
+    "contexto": []
+   }
+  ],
+  "β2": [
+   {
+    "significado": "receptor beta-2 adrenérgico",
+    "explicacao": "sua ativação relaxa o músculo liso dos brônquios",
+    "contexto": []
+   }
+  ],
+  "ALSYMPCA": [
+   {
+    "significado": "Alpharadin in Symptomatic Prostate Cancer",
+    "explicacao": "ensaio clínico que comparou rádio-223 com placebo no câncer de próstata com metástases ósseas",
+    "contexto": []
+   }
+  ],
+  "kg": [
+   {
+    "significado": "quilograma",
+    "explicacao": "unidade de massa, mil gramas",
+    "contexto": []
+   }
+  ],
+  "cmH₂O": [
+   {
+    "significado": "centímetro de água",
+    "explicacao": "unidade de pressão usada na mecânica respiratória",
+    "contexto": []
+   }
+  ],
+  "anti-IgG": [
+   {
+    "significado": "anticorpo contra imunoglobulina G",
+    "explicacao": "reagente que localiza a IgG ligada ao tecido",
+    "contexto": []
+   }
+  ],
+  "mTORC2": [
+   {
+    "significado": "complexo 2 do alvo mecanístico da rapamicina",
+    "explicacao": "outro complexo de mTOR, que ativa a AKT",
+    "contexto": []
+   }
+  ],
+  "TXNIP": [
+   {
+    "significado": "proteína de interação com tiorredoxina",
+    "explicacao": "reduz a captação de glicose, em parte por internalizar o GLUT1",
+    "contexto": []
+   }
+  ],
+  "S2-S4": [
+   {
+    "significado": "segundo ao quarto segmentos sacrais",
+    "explicacao": "níveis de origem das fibras do nervo pudendo",
+    "contexto": []
+   }
+  ],
+  "DBH": [
+   {
+    "significado": "dopamina β-hidroxilase",
+    "explicacao": "enzima vesicular que converte dopamina em noradrenalina",
+    "contexto": []
+   }
+  ],
+  "PHGDH": [
+   {
+    "significado": "fosfoglicerato desidrogenase",
+    "explicacao": "inicia a síntese de serina a partir da glicólise",
+    "contexto": []
+   }
+  ],
+  "NF2": [
+   {
+    "significado": "gene NF2, associado à neurofibromatose tipo 2",
+    "explicacao": "Codifica a proteína merlina; certas alterações se associam a schwannomas e outros tumores.",
+    "contexto": []
+   }
+  ],
+  "APRT": [
+   {
+    "significado": "adenina fosforribosiltransferase",
+    "explicacao": "enzima que recupera adenina",
+    "contexto": []
+   }
+  ],
+  "HPRT1": [
+   {
+    "significado": "gene da hipoxantina fosforribosiltransferase 1",
+    "explicacao": "codifica a HGPRT",
+    "contexto": []
+   }
+  ],
+  "OER": [
+   {
+    "significado": "razão de aumento pelo oxigênio (oxygen enhancement ratio)",
+    "explicacao": "compara as doses sem e com oxigênio para o mesmo efeito",
+    "contexto": []
+   }
+  ],
+  "AE2": [
+   {
+    "significado": "trocador de ânions 2",
+    "explicacao": "troca cloreto por bicarbonato, secretando este na bile",
+    "contexto": []
+   }
+  ],
+  "H2AX": [
+   {
+    "significado": "variante H2AX da histona H2A",
+    "explicacao": "quando fosforilada, marca a cromatina ao redor da quebra",
+    "contexto": []
+   }
+  ],
+  "TCL1": [
+   {
+    "significado": "T-cell leukemia/lymphoma 1",
+    "explicacao": "oncogene que favorece sobrevivência e proliferação linfoide",
+    "contexto": []
+   }
+  ],
+  "MuRF1": [
+   {
+    "significado": "muscle RING finger protein 1",
+    "explicacao": "ubiquitina ligase muscular ligada à atrofia",
+    "contexto": []
+   }
+  ],
+  "Akt": [
+   {
+    "significado": "proteína quinase B",
+    "explicacao": "quinase que atua depois da PI3K e estimula crescimento e uso de glicose",
+    "contexto": []
+   }
+  ],
+  "FoxO": [
+   {
+    "significado": "forkhead box O",
+    "explicacao": "família de fatores de transcrição que ativa genes de atrofia",
+    "contexto": []
+   }
+  ],
+  "SHP": [
+   {
+    "significado": "parceiro heterodimérico pequeno",
+    "explicacao": "proteína que reprime a transcrição de genes como CYP7A1",
+    "contexto": []
+   }
+  ],
+  "NGFR": [
+   {
+    "significado": "nerve growth factor receptor, receptor do fator de crescimento nervoso",
+    "explicacao": "proteína usada como marcador dos neurônios colinérgicos do prosencéfalo basal",
+    "contexto": []
+   }
+  ],
+  "RAD23B": [
+   {
+    "significado": "homólogo B da proteína RAD23",
+    "explicacao": "parceiro que estabiliza e auxilia o XPC",
+    "contexto": []
+   }
+  ],
+  "UV-DDB": [
+   {
+    "significado": "proteína de ligação a DNA danificado por ultravioleta",
+    "explicacao": "ajuda a localizar lesões causadas por ultravioleta",
+    "contexto": []
+   }
+  ],
+  "CHK1": [
+   {
+    "significado": "checkpoint kinase 1",
+    "explicacao": "quinase de ponto de checagem ativada sobretudo pela ATR",
+    "contexto": []
+   }
+  ],
+  "CDC25": [
+   {
+    "significado": "cell division cycle 25",
+    "explicacao": "fosfatase que ativa CDKs ao retirar fosfatos inibitórios",
+    "contexto": []
+   }
+  ],
+  "AAPM": [
+   {
+    "significado": "American Association of Physicists in Medicine",
+    "explicacao": "associação de físicos médicos que publica recomendações técnicas",
+    "contexto": []
+   }
+  ],
+  "STK11": [
+   {
+    "significado": "serina/treonina quinase 11",
+    "explicacao": "gene que codifica a LKB1",
+    "contexto": []
+   }
+  ],
+  "He": [
+   {
+    "significado": "hélio",
+    "explicacao": "elemento com dois prótons; o núcleo de hélio-4 equivale à partícula alfa",
+    "contexto": []
+   }
+  ],
+  "MutLα": [
+   {
+    "significado": "complexo homólogo da proteína bacteriana MutL",
+    "explicacao": "coordena o reparo depois do reconhecimento do erro",
+    "contexto": []
+   }
+  ],
+  "NY-ESO-1": [
+   {
+    "significado": "antígeno 1 de carcinoma escamoso de esôfago de Nova York",
+    "explicacao": "proteína expressa por alguns tumores e reconhecível pelo sistema imune",
+    "contexto": []
+   }
+  ],
+  "cGAS": [
+   {
+    "significado": "GMP-AMP cíclico sintase",
+    "explicacao": "sensor que detecta DNA no citoplasma",
+    "contexto": []
+   }
+  ],
+  "STING": [
+   {
+    "significado": "estimulador de genes de interferon",
+    "explicacao": "proteína ativada após o sinal de cGAS, que induz interferon",
+    "contexto": []
+   }
+  ],
+  "SHOCK": [
+   {
+    "significado": "SHould we emergently revascularize Occluded Coronaries for cardiogenic shocK?",
+    "explicacao": "ensaio clínico e registro sobre choque cardiogênico após infarto",
+    "contexto": []
+   }
+  ],
+  "ICH": [
+   {
+    "significado": "International Council for Harmonisation",
+    "explicacao": "conselho que harmoniza exigências técnicas para o desenvolvimento de medicamentos",
+    "contexto": []
+   }
+  ],
+  "E9": [
+   {
+    "significado": "diretriz de eficácia número 9 do ICH",
+    "explicacao": "orientação sobre princípios estatísticos em ensaios clínicos",
+    "contexto": [
+     "ich",
+     "estatístico",
+     "ensaio clínico"
+    ]
+   }
+  ],
+  "IDH1": [
+   {
+    "significado": "isocitrato desidrogenase 1",
+    "explicacao": "isoforma do citosol e dos peroxissomos",
+    "contexto": []
+   }
+  ],
+  "LKB1": [
+   {
+    "significado": "quinase hepática B1",
+    "explicacao": "ativa a AMPK e atua como supressor tumoral",
+    "contexto": []
+   }
+  ],
+  "TSC2": [
+   {
+    "significado": "proteína 2 da esclerose tuberosa",
+    "explicacao": "componente do complexo TSC que age sobre Rheb",
+    "contexto": []
+   }
+  ],
+  "FBPase-2": [
+   {
+    "significado": "frutose-2,6-bisfosfatase",
+    "explicacao": "degrada a frutose-2,6-bisfosfato",
+    "contexto": []
+   }
+  ],
+  "PFKFB3": [
+   {
+    "significado": "6-fosfofruto-2-quinase/frutose-2,6-bisfosfatase 3",
+    "explicacao": "isoforma que favorece a formação do ativador",
+    "contexto": []
+   }
+  ],
+  "TIGAR": [
+   {
+    "significado": "TP53-induced glycolysis and apoptosis regulator",
+    "explicacao": "proteína que baixa a frutose-2,6-bisfosfato e freia a glicólise",
+    "contexto": []
+   }
+  ],
+  "AKT1": [
+   {
+    "significado": "isoforma 1 da AKT",
+    "explicacao": "uma das três formas da proteína quinase B",
+    "contexto": []
+   }
+  ],
+  "E17K": [
+   {
+    "significado": "glutamato 17 trocado por lisina",
+    "explicacao": "notação de mutação: aminoácido original, posição e substituto",
+    "contexto": []
+   }
+  ],
+  "TCA": [
+   {
+    "significado": "ácidos tricarboxílicos (tricarboxylic acid)",
+    "explicacao": "nome do ciclo de Krebs, que oxida acetil-CoA e fornece precursores",
+    "contexto": []
+   }
+  ],
+  "ASCT2": [
+   {
+    "significado": "transportador de alanina, serina e cisteína 2",
+    "explicacao": "proteína de membrana que também transporta glutamina",
+    "contexto": []
+   }
+  ],
+  "DOI": [
+   {
+    "significado": "Digital Object Identifier",
+    "explicacao": "identificador permanente de uma publicação",
+    "contexto": []
+   }
+  ],
+  "ISSN": [
+   {
+    "significado": "International Standard Serial Number",
+    "explicacao": "número que identifica um periódico",
+    "contexto": []
+   }
+  ],
+  "STRAD": [
+   {
+    "significado": "pseudoquinase adaptadora relacionada à STE20",
+    "explicacao": "parceira que ativa a LKB1",
+    "contexto": []
+   }
+  ],
+  "MO25": [
+   {
+    "significado": "mouse protein 25",
+    "explicacao": "proteína de suporte que estabiliza o complexo da LKB1",
+    "contexto": []
+   }
+  ],
+  "CaMKK2": [
+   {
+    "significado": "quinase da quinase dependente de cálcio-calmodulina 2",
+    "explicacao": "outra ativadora da AMPK, responsiva ao cálcio",
+    "contexto": []
+   }
+  ],
+  "Cys358": [
+   {
+    "significado": "cisteína na posição 358",
+    "explicacao": "resíduo da piruvato quinase M2 sensível à oxidação",
+    "contexto": []
+   }
+  ],
+  "NF-κB": [
+   {
+    "significado": "nuclear factor kappa B",
+    "explicacao": "família de fatores de transcrição da inflamação e da imunidade",
+    "contexto": []
+   }
+  ],
+  "RING": [
+   {
+    "significado": "really interesting new gene",
+    "explicacao": "domínio com zinco comum em ubiquitina ligases",
+    "contexto": []
+   }
+  ],
+  "26S": [
+   {
+    "significado": "coeficiente de sedimentação 26 Svedberg",
+    "explicacao": "nome do proteassomo completo, núcleo mais partes reguladoras",
+    "contexto": []
+   }
+  ],
+  "TSC": [
+   {
+    "significado": "complexo da esclerose tuberosa",
+    "explicacao": "freio que inativa Rheb",
+    "contexto": []
+   }
+  ],
+  "FKBP12": [
+   {
+    "significado": "proteína de 12 kDa ligadora de FK506",
+    "explicacao": "parceira da rapamicina na inibição de mTOR",
+    "contexto": []
+   }
+  ],
+  "FRB": [
+   {
+    "significado": "FKBP12–rapamycin binding domain",
+    "explicacao": "região do mTOR onde se liga o par fármaco–FKBP12",
+    "contexto": []
+   }
+  ],
+  "ICRP": [
+   {
+    "significado": "Comissão Internacional de Proteção Radiológica",
+    "explicacao": "entidade que publica recomendações sobre proteção contra radiação",
+    "contexto": []
+   }
+  ],
+  "SH": [
+   {
+    "significado": "grupo sulfidrila ou tiol",
+    "explicacao": "enxofre ligado a hidrogênio, capaz de doar esse hidrogênio a radicais",
+    "contexto": [
+     "tiol",
+     "sulfidrila",
+     "radical"
+    ]
+   }
+  ],
+  "WR-1065": [
+   {
+    "significado": "código do metabólito ativo da amifostina (WR: Walter Reed)",
+    "explicacao": "tiol que captura radicais e protege células",
+    "contexto": []
+   }
+  ],
+  "LDHB": [
+   {
+    "significado": "gene da lactato desidrogenase B",
+    "explicacao": "codifica a subunidade H",
+    "contexto": []
+   }
+  ],
+  "KRas": [
+   {
+    "significado": "homólogo do oncogene viral do sarcoma de rato de Kirsten",
+    "explicacao": "proteína de sinalização que, mutada, estimula a proliferação",
+    "contexto": []
+   }
+  ],
+  "ErbB2": [
+   {
+    "significado": "receptor ErbB2, também chamado HER2",
+    "explicacao": "receptor de membrana que promove crescimento quando muito ativo",
+    "contexto": []
+   }
+  ],
+  "NIS": [
+   {
+    "significado": "sodium/iodide symporter (simportador sódio/iodeto)",
+    "explicacao": "proteína de membrana que leva iodeto para dentro da célula",
+    "contexto": []
+   }
+  ],
+  "AK1": [
+   {
+    "significado": "adenilato quinase 1",
+    "explicacao": "isoforma do citosol",
+    "contexto": []
+   }
+  ],
+  "AK2": [
+   {
+    "significado": "adenilato quinase 2",
+    "explicacao": "isoforma do espaço intermembranas mitocondrial",
+    "contexto": []
+   }
+  ],
+  "BARD1": [
+   {
+    "significado": "BRCA1-associated RING domain protein 1",
+    "explicacao": "parceira estável de BRCA1",
+    "contexto": []
+   }
+  ],
+  "BRCT": [
+   {
+    "significado": "BRCA1 C-terminal",
+    "explicacao": "domínio que reconhece proteínas fosforiladas",
+    "contexto": []
+   }
+  ],
+  "BRC": [
+   {
+    "significado": "repetições BRC",
+    "explicacao": "motivos de BRCA2 que se ligam a RAD51",
+    "contexto": []
+   }
+  ],
+  "dsDNA": [
+   {
+    "significado": "double-stranded DNA",
+    "explicacao": "DNA de fita dupla",
+    "contexto": []
+   }
+  ],
+  "PALB2": [
+   {
+    "significado": "partner and localizer of BRCA2",
+    "explicacao": "ponte entre BRCA1 e BRCA2",
+    "contexto": []
+   }
+  ],
+  "FA": [
+   {
+    "significado": "Fanconi anemia (anemia de Fanconi)",
+    "explicacao": "doença de reparo do DNA que dá nome à via",
+    "contexto": [
+     "fanconi",
+     "fanc",
+     "entrecruzamento"
+    ]
+   }
+  ],
+  "FANC": [
+   {
+    "significado": "genes do grupo da anemia de Fanconi",
+    "explicacao": "genes cujos produtos atuam na via FA",
+    "contexto": []
+   }
+  ],
+  "ADAM17": [
+   {
+    "significado": "desintegrina e metaloprotease 17",
+    "explicacao": "enzima que corta proteínas da superfície celular",
+    "contexto": []
+   }
+  ],
+  "IKKβ": [
+   {
+    "significado": "subunidade beta da quinase do IκB",
+    "explicacao": "parte catalítica do IKK importante na resposta inflamatória",
+    "contexto": []
+   }
+  ],
+  "IκB": [
+   {
+    "significado": "inibidor do NF-κB",
+    "explicacao": "retém o NF-κB no citoplasma",
+    "contexto": []
+   }
+  ],
+  "Ku": [
+   {
+    "significado": "heterodímero Ku70/80",
+    "explicacao": "anel que reconhece pontas de DNA",
+    "contexto": []
+   }
+  ],
+  "Rb": [
+   {
+    "significado": "proteína do retinoblastoma",
+    "explicacao": "supressor tumoral que freia os fatores E2F",
+    "contexto": []
+   }
+  ],
+  "FcεRI": [
+   {
+    "significado": "receptor I de alta afinidade para Fc da IgE",
+    "explicacao": "reconhece a haste da IgE",
+    "contexto": []
+   }
+  ],
+  "FORT": [
+   {
+    "significado": "nome do ensaio britânico de radioterapia em linfoma folicular",
+    "explicacao": "estudo que comparou 4 Gy com 24 Gy em linfomas indolentes",
+    "contexto": []
+   }
+  ],
+  "Ci": [
+   {
+    "significado": "curie",
+    "explicacao": "unidade antiga de atividade radioativa, igual a 3,7 × 10¹⁰ desintegrações por segundo",
+    "contexto": []
+   }
+  ],
+  "Sv": [
+   {
+    "significado": "sievert",
+    "explicacao": "unidade das doses equivalente e efetiva em proteção radiológica",
+    "contexto": []
+   }
+  ],
+  "mGy": [
+   {
+    "significado": "miligray",
+    "explicacao": "um milésimo de gray",
+    "contexto": []
+   }
+  ],
+  "mSv": [
+   {
+    "significado": "milisievert",
+    "explicacao": "um milésimo de sievert",
+    "contexto": []
+   }
+  ],
+  "CBCT": [
+   {
+    "significado": "cone-beam computed tomography (tomografia de feixe cônico)",
+    "explicacao": "tomografia feita no aparelho para conferir a posição do paciente",
+    "contexto": []
+   }
+  ],
+  "Phox2b": [
+   {
+    "significado": "paired-like homeobox 2B",
+    "explicacao": "fator de transcrição importante no desenvolvimento de neurônios autonômicos",
+    "contexto": []
+   }
+  ],
+  "IMC": [
+   {
+    "significado": "índice de massa corporal",
+    "explicacao": "peso dividido pela altura ao quadrado",
+    "contexto": []
+   }
+  ],
+  "HF": [
+   {
+    "significado": "heart failure",
+    "explicacao": "insuficiência cardíaca, em que o coração não atende bem às demandas do corpo",
+    "contexto": []
+   }
+  ],
+  "CKD": [
+   {
+    "significado": "chronic kidney disease",
+    "explicacao": "doença renal crônica, alteração persistente dos rins",
+    "contexto": []
+   }
+  ],
+  "RTOG": [
+   {
+    "significado": "Radiation Therapy Oncology Group",
+    "explicacao": "grupo cooperativo que conduziu ensaios clínicos de radioterapia",
+    "contexto": []
+   }
+  ],
+  "V12": [
+   {
+    "significado": "volume que recebe 12 Gy ou mais",
+    "explicacao": "medida do plano ligada ao risco de lesão cerebral pela radiação",
+    "contexto": []
+   }
+  ],
+  "MSH": [
+   {
+    "significado": "MutS homolog (homólogo de MutS)",
+    "explicacao": "família de proteínas que reconhecem erros de pareamento",
+    "contexto": []
+   }
+  ],
+  "CONSORT": [
+   {
+    "significado": "Consolidated Standards of Reporting Trials",
+    "explicacao": "diretriz que define o que um ensaio randomizado deve informar na publicação",
+    "contexto": []
+   }
+  ],
+  "R0": [
+   {
+    "significado": "sem tumor residual detectado",
+    "explicacao": "margens examinadas livres de neoplasia",
+    "contexto": []
+   }
+  ],
+  "R1": [
+   {
+    "significado": "tumor residual microscópico",
+    "explicacao": "sobra de doença vista apenas ao microscópio",
+    "contexto": []
+   }
+  ],
+  "R2": [
+   {
+    "significado": "tumor residual macroscópico",
+    "explicacao": "sobra de doença visível a olho nu",
+    "contexto": []
+   }
+  ],
+  "50S": [
+   {
+    "significado": "subunidade ribossômica de 50 unidades Svedberg",
+    "explicacao": "parte maior do ribossomo bacteriano",
+    "contexto": []
+   }
+  ],
+  "FcRn": [
+   {
+    "significado": "receptor Fc neonatal",
+    "explicacao": "recicla a IgG e prolonga sua meia-vida",
+    "contexto": []
+   }
+  ],
+  "roGFP2": [
+   {
+    "significado": "proteína verde fluorescente sensível a redox, versão 2",
+    "explicacao": "sensor cuja fluorescência muda com o estado de oxidação",
+    "contexto": []
+   }
+  ],
+  "Fab": [
+   {
+    "significado": "fragmento de ligação ao antígeno",
+    "explicacao": "cada um dos braços do anticorpo",
+    "contexto": []
+   }
+  ],
+  "BTV": [
+   {
+    "significado": "biological target volume (volume-alvo biológico)",
+    "explicacao": "subvolume definido por imagem de uma característica biológica",
+    "contexto": []
+   }
+  ],
+  "Emax": [
+   {
+    "significado": "efeito máximo",
+    "explicacao": "altura do platô da curva concentração–resposta",
+    "contexto": []
+   }
+  ],
+  "KB": [
+   {
+    "significado": "constante de dissociação do antagonista",
+    "explicacao": "concentração que ocupa metade dos receptores no equilíbrio, sem agonista; quanto menor, maior a afinidade",
+    "contexto": [
+     "antagonista",
+     "afinidade",
+     "schild"
+    ]
+   }
+  ],
+  "IDH2": [
+   {
+    "significado": "isocitrato desidrogenase 2",
+    "explicacao": "isoforma mitocondrial",
+    "contexto": []
+   }
+  ],
+  "TET": [
+   {
+    "significado": "translocação dez-onze (ten-eleven translocation)",
+    "explicacao": "dioxigenases que iniciam a desmetilação do DNA",
+    "contexto": []
+   }
+  ],
+  "ACLY": [
+   {
+    "significado": "ATP-citrato liase",
+    "explicacao": "enzima citosólica que converte citrato em acetil-CoA e oxaloacetato",
+    "contexto": []
+   }
+  ],
+  "ACSS2": [
+   {
+    "significado": "acil-CoA sintetase de cadeia curta 2",
+    "explicacao": "enzima que produz acetil-CoA a partir de acetato",
+    "contexto": []
+   }
+  ],
+  "GLS1": [
+   {
+    "significado": "glutaminase 1",
+    "explicacao": "isoforma da glutaminase visada por inibidores como o CB-839",
+    "contexto": []
+   }
+  ],
+  "CB-839": [
+   {
+    "significado": "código de pesquisa do telaglenastate",
+    "explicacao": "inibidor experimental da GLS1",
+    "contexto": []
+   }
+  ],
+  "FcγRIII": [
+   {
+    "significado": "receptor III para Fc da IgG",
+    "explicacao": "outro nome do CD16",
+    "contexto": []
+   }
+  ],
+  "CD3ζ": [
+   {
+    "significado": "cadeia zeta associada ao CD3",
+    "explicacao": "adaptadora que transmite sinais de ativação",
+    "contexto": []
+   }
+  ],
+  "FcεRIγ": [
+   {
+    "significado": "cadeia gama do receptor de alta afinidade para IgE",
+    "explicacao": "adaptadora compartilhada com outros receptores, inclusive o CD16a",
+    "contexto": []
+   }
+  ],
+  "TG-43": [
+   {
+    "significado": "Task Group 43 (grupo de trabalho 43 da associação americana de físicos médicos)",
+    "explicacao": "método padronizado de cálculo de dose ao redor de fontes de braquiterapia",
+    "contexto": []
+   }
+  ],
+  "TH17": [
+   {
+    "significado": "linfócito T auxiliar produtor de interleucina 17",
+    "explicacao": "subtipo de célula T ligado à inflamação",
+    "contexto": []
+   }
+  ],
+  "ACL": [
+   {
+    "significado": "ATP-citrato liase",
+    "explicacao": "transforma citrato em acetil-CoA e oxaloacetato no citosol",
+    "contexto": []
+   }
+  ],
+  "MUTYH": [
+   {
+    "significado": "mutY DNA glicosilase",
+    "explicacao": "enzima que remove a adenina pareada com 8-oxoguanina",
+    "contexto": []
+   }
+  ],
+  "BNCT": [
+   {
+    "significado": "boron neutron capture therapy (terapia por captura de nêutrons em boro)",
+    "explicacao": "tratamento em que o boro-10 captura nêutrons e libera partículas de alcance muito curto",
+    "contexto": []
+   }
+  ],
+  "HIF-1β": [
+   {
+    "significado": "subunidade beta do HIF-1",
+    "explicacao": "parceira nuclear estável, igual à ARNT",
+    "contexto": []
+   }
+  ],
+  "HIF-α": [
+   {
+    "significado": "subunidades alfa dos fatores induzíveis por hipóxia",
+    "explicacao": "conjunto das subunidades sensíveis ao oxigênio",
+    "contexto": []
+   }
+  ],
+  "FIH": [
+   {
+    "significado": "fator inibidor do HIF",
+    "explicacao": "asparaginil hidroxilase que reduz a atividade transcricional",
+    "contexto": []
+   }
+  ],
+  "bHLH-PAS": [
+   {
+    "significado": "basic helix-loop-helix e domínio Per-ARNT-Sim",
+    "explicacao": "domínios usados para formar pares e ligar o DNA",
+    "contexto": []
+   }
+  ],
+  "R200W": [
+   {
+    "significado": "troca de arginina por triptofano na posição 200",
+    "explicacao": "variante da pVHL ligada à policitemia de Chuvash",
+    "contexto": []
+   }
+  ],
+  "kcal": [
+   {
+    "significado": "quilocaloria",
+    "explicacao": "unidade de energia usada em nutrição",
+    "contexto": []
+   }
+  ],
+  "ACC1": [
+   {
+    "significado": "acetil-CoA carboxilase 1",
+    "explicacao": "isoforma citosólica voltada à síntese",
+    "contexto": []
+   }
+  ],
+  "ACC2": [
+   {
+    "significado": "acetil-CoA carboxilase 2",
+    "explicacao": "isoforma que regula a oxidação de gorduras",
+    "contexto": []
+   }
+  ],
+  "PFKFB": [
+   {
+    "significado": "6-fosfofruto-2-quinase/frutose-2,6-bisfosfatase",
+    "explicacao": "família de enzimas que faz e desfaz a frutose-2,6-bisfosfato",
+    "contexto": []
+   }
+  ],
+  "BLM": [
+   {
+    "significado": "Bloom syndrome protein",
+    "explicacao": "helicase RecQ que controla intermediários de recombinação e replicação",
+    "contexto": []
+   }
+  ],
+  "RecQ": [
+   {
+    "significado": "família de helicases nomeada a partir do gene recQ bacteriano",
+    "explicacao": "enzimas que ajudam a manter a estabilidade do genoma",
+    "contexto": []
+   }
+  ],
+  "BrdU": [
+   {
+    "significado": "bromodesoxiuridina",
+    "explicacao": "análogo da timidina usado para marcar DNA recém-sintetizado",
+    "contexto": []
+   }
+  ],
+  "mLST8": [
+   {
+    "significado": "mammalian lethal with SEC13 protein 8",
+    "explicacao": "Proteína estrutural, também chamada GβL, integrante dos complexos de mTOR.",
+    "contexto": []
+   }
+  ],
+  "S6K1": [
+   {
+    "significado": "quinase 1 da proteína ribossômica S6",
+    "explicacao": "quinase ativada por mTORC1",
+    "contexto": []
+   }
+  ],
+  "4E-BP1": [
+   {
+    "significado": "proteína 1 ligadora de eIF4E",
+    "explicacao": "repressor da tradução inativado por fosforilação",
+    "contexto": []
+   }
+  ],
+  "SaO₂": [
+   {
+    "significado": "saturação arterial de oxigênio",
+    "explicacao": "porcentagem dos sítios da hemoglobina arterial ocupados por O₂",
+    "contexto": []
+   }
+  ],
+  "FFA2": [
+   {
+    "significado": "receptor de ácido graxo livre 2",
+    "explicacao": "receptor de ácidos graxos curtos, também chamado GPR43",
+    "contexto": []
+   }
+  ],
+  "FFA3": [
+   {
+    "significado": "receptor de ácido graxo livre 3",
+    "explicacao": "receptor de ácidos graxos curtos, também chamado GPR41",
+    "contexto": []
+   }
+  ],
+  "GPR41": [
+   {
+    "significado": "receptor acoplado à proteína G 41",
+    "explicacao": "nome alternativo do FFA3",
+    "contexto": []
+   }
+  ],
+  "GPR43": [
+   {
+    "significado": "receptor acoplado à proteína G 43",
+    "explicacao": "nome alternativo do FFA2",
+    "contexto": []
+   }
+  ],
+  "GPR109A": [
+   {
+    "significado": "receptor acoplado à proteína G 109A",
+    "explicacao": "responde ao butirato e à niacina",
+    "contexto": []
+   }
+  ],
+  "CYP2C8": [
+   {
+    "significado": "citocromo P450, família 2, subfamília C, membro 8",
+    "explicacao": "Isoforma da família citocromo P450 envolvida no metabolismo de diferentes fármacos.",
+    "contexto": []
+   }
+  ],
+  "bHLH": [
+   {
+    "significado": "hélice-alça-hélice básica",
+    "explicacao": "domínio de pareamento e ligação ao DNA",
+    "contexto": []
+   }
+  ],
+  "HRE": [
+   {
+    "significado": "elemento de resposta à hipóxia",
+    "explicacao": "sequência do DNA onde o HIF se liga",
+    "contexto": []
+   }
+  ],
+  "SARS-CoV-2": [
+   {
+    "significado": "coronavírus 2 da síndrome respiratória aguda grave",
+    "explicacao": "vírus causador da COVID-19",
+    "contexto": []
+   }
+  ],
+  "IGRT": [
+   {
+    "significado": "image-guided radiotherapy (radioterapia guiada por imagem)",
+    "explicacao": "usa imagens na sala para conferir e corrigir a posição",
+    "contexto": []
+   }
+  ],
+  "ICRU": [
+   {
+    "significado": "International Commission on Radiation Units and Measurements",
+    "explicacao": "comissão que padroniza grandezas e volumes em radiação",
+    "contexto": []
+   }
+  ],
+  "2D": [
+   {
+    "significado": "bidimensional",
+    "explicacao": "planejamento sobre imagens planas, como radiografias",
+    "contexto": []
+   }
+  ],
+  "3D": [
+   {
+    "significado": "tridimensional",
+    "explicacao": "planejamento que usa o volume reconstruído do paciente",
+    "contexto": []
+   }
+  ],
+  "OH": [
+   {
+    "significado": "oxigênio e hidrogênio na unidade OH",
+    "explicacao": "Pode indicar grupo hidroxila ligado a outra estrutura; na forma •OH, indica o radical hidroxila.",
+    "contexto": []
+   }
+  ],
+  "Apaf-1": [
+   {
+    "significado": "fator 1 ativador de protease apoptótica",
+    "explicacao": "proteína que se une ao citocromo c para montar o apoptossomo",
+    "contexto": []
+   }
+  ],
+  "Bax": [
+   {
+    "significado": "proteína X associada a BCL-2",
+    "explicacao": "proteína pró-apoptótica que permeabiliza a mitocôndria",
+    "contexto": []
+   }
+  ],
+  "Bak": [
+   {
+    "significado": "antagonista/matador homólogo de BCL-2",
+    "explicacao": "atua com a Bax na membrana mitocondrial externa",
+    "contexto": []
+   }
+  ],
+  "Bid": [
+   {
+    "significado": "agonista de morte que interage com o domínio BH3",
+    "explicacao": "quando clivada, conecta a caspase-8 à via mitocondrial",
+    "contexto": []
+   }
   ]
  }
 }

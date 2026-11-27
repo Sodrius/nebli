@@ -1,0 +1,34 @@
+"""Prepara feedback recebido no estudo de 27/10; preserva campos e índices editados."""
+import hashlib
+import json
+from pathlib import Path
+
+R=Path(__file__).resolve().parent
+snap=json.loads((R/'feedback-27-snapshot.json').read_text())
+by={n['noteId']:n for n in snap['notes']}
+fix={
+1791627547475:({'Extra':'Mediator connects enhancer-bound activators to the Pol II preinitiation complex; general factors position Pol II at the promoter.'},'Verso reduzido a uma relação de 20 palavras, mantendo a diferença ativador–Mediator–fatores gerais.','Aula BM46; revisão da nota 26/10.'),
+1791627549276:({'Extra':'Gal4 binds DNA and recruits coactivators, including Mediator and chromatin modifiers, to support Pol II transcription.'},'Verso curto com a relação causal, sem lista de coativadores intercambiáveis.','Aula BM46, Gal4/Mediator.'),
+1791628672497:({'Extra':'Eumycetoma causes chronic swelling, draining sinus tracts and grains in the discharge; dark grains help identify the agent.<br><img src="mb48-micetoma-graos.png" style="width:100%;max-width:900px;height:auto;display:block;margin:18px auto">'},'Comentário passa a descrever sintomas e usa a cor dos grãos para ligar o quadro à imagem.','Aula MB48; quadro clínico de eumicetoma.'),
+1791631346842:({'Extra':'Methyl-CpG readers recruit HDACs, which remove histone acetyl marks, and remodelers, which reposition nucleosomes. Both restrict promoter access.<br><img src="nebli-bm52-179-20261026.png" style="width:100%;max-width:706px;height:auto;display:block;margin:18px auto 8px">'},'Diz a função de cada cloze em duas frases curtas; imagem já conferida.','Aula BM52, figura de leitores de CpG metilado.'),
+1792175049737:({'Text':'In <b>immunocompromised patients</b> with a central venous catheter, <i>Malassezia furfur</i> can cause {{c1::fungemia}}.',
+                 'Extra':'This is an invasive bloodstream complication, unlike superficial pityriasis versicolor. Central catheters and lipid infusions increase risk; folliculitis is another manifestation.'},'Cobra complicação específica e conserva o contexto do hospedeiro; outras manifestações ficam no verso.','Catheter-related Malassezia furfur fungemia in immunocompromised patients, PMID 8213867.'),
+1792624458027:({'Extra':'First order removes a constant fraction: ln[concentration] declines linearly. Zero order removes a constant amount: concentration declines linearly.<br><img src="6f3683a2c81bd73b21e1e49ee1cfc83e.jpeg" style="width:100%;max-width:500px;height:auto;display:block;margin:12px auto"><img src="8099e49f127df6b8d2ef1c6cf1629557.jpeg" style="width:100%;max-width:500px;height:auto;display:block;margin:12px auto">'},'Compara as ordens com dois gráficos de fonte já presentes no Anki e esclarece a escala logarítmica do primeiro.','Figuras originais AnKing: 6f3683a2c81bd73b21e1e49ee1cfc83e.jpeg e 8099e49f127df6b8d2ef1c6cf1629557.jpeg; ASHP, Concepts in Clinical Pharmacokinetics, cap. 2.'),
+1792624465974:({'Extra':'High extraction is limited by liver blood flow. Low extraction depends more on free drug fraction and intrinsic enzyme activity.'},'Duas frases curtas conservam o mecanismo comparativo sem repetir a frente inteira.','Aula de farmacocinética, clearance hepático.'),
+1792657543181:({'Extra':'Clearance equals organ blood flow × extraction ratio. When extraction approaches 1, nearly all delivered drug is removed.'},'Fórmula e consequência em menos de 25 palavras; evita comentário longo.','Aula de farmacocinética, razão de extração.'),
+1792677734151:({'Extra':'Capsid symmetry, envelope and size describe particle structure. Genome type and Baltimore class describe different, molecular dimensions.'},'Verso reduzido sem desfazer os índices que Davi editou na frente.','Aula MB57, critérios estruturais versus Baltimore.'),
+1792695026035:({'Extra':'Fork synthesis uses RNA primers; adenovirus uses a terminal protein and parvovirus a DNA hairpin to start strand displacement.<br><img src="mb58-mecanismos.png" style="width:100%;max-width:1300px;height:auto;display:block;margin:18px auto">'},'Legenda reduzida a uma relação de 20 palavras; a figura ampliada é preservada.','Aula MB58, figura de mecanismos de replicação de DNA.'),
+1792695026715:({'Extra':'Linear DNA loses terminal bases after removal of the last RNA primer. Circular DNA avoids free ends; protein priming, rolling circle and hairpins provide alternative replication strategies.<br><img src="mb58-slide33-figura-20261027.png" style="width:100%;max-width:1000px;height:auto;display:block;margin:18px auto">'},'Usa recorte da figura original da aula para mostrar os iniciadores na extremidade 5′, com explicação curta das soluções.','Aula MB58, lâmina 33: problema da extremidade 5′.'),
+1792695030040:({'Extra':'Host Pol II transcribes viral genes in the nucleus. Adenovirus encodes a DNA polymerase adapted to initiate genome replication from a terminal protein primer.'},'Explica por que a origem das duas polimerases difere: transcrição versus replicação por primer proteico.','Aula MB58, lâminas 46–49.'),
+1792695036313:({'Text':'<div data-nebli-organizacao="true"><b>Retroviral replication</b><br><b>Reverse transcription:</b> host {{c1::tRNA}} primes DNA.<br><b>Integration:</b> viral DNA joins host DNA.<br><b>Transcription:</b> host {{c2::RNA polymerase II}} makes viral RNA.<br><b>Unspliced RNA:</b> genome or mRNA.</div>',
+                 'Extra':'Host tRNA starts reverse transcription; host Pol II transcribes the integrated provirus. Unspliced RNA is translated or packaged.'},'Reduz a frente, distribui negrito pelas etapas e mantém apenas tRNA e Pol II como alvos distintos dos cards de HIV. Verso reduzido.','Aula MB58, ciclo retroviral; card HIV 1792695051190 já cobre RT e integrase.'),
+1792713409954:({'Extra':'<b>Gastroesophageal</b> → esophageal varices<br><b>Anorectal</b> → rectal varices<br><b>Paraumbilical</b> → caput medusae<br><b>Retroperitoneal</b> → posterior collaterals<br><img src="an11-anastomoses-moore-recorte-20261027.png" style="width:100%;max-width:1050px;height:auto;display:block;margin:18px auto">'},'Mantém a frente organizada por Davi e o comentário em inglês, com quatro regiões e consequências.','Moore, anastomoses portossistêmicas; figura da aula AN11.')
+}
+rows=[]
+for nid,(after,motivo,fonte) in fix.items():
+ n=by[nid];before={k:v['value'] for k,v in n['fields'].items()}
+ if 'CORRIGIDO, 27, 10, 26.' not in before['NEBLI_Comentario']:
+  after['NEBLI_Comentario']=before['NEBLI_Comentario']+'<br>CORRIGIDO, 27, 10, 26.'
+ rows.append({'nid':nid,'before':before,'after':after,'motivo':motivo,'fonte':fonte,'sha256':hashlib.sha256(json.dumps(before,sort_keys=True,ensure_ascii=False).encode()).hexdigest()})
+(R/'feedback-27-propostas.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2))
+print(len(rows),'propostas, sem tocar no Anki')

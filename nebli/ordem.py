@@ -95,7 +95,13 @@ def check(lesson_tag, notes, others, plan=None):
         faixas = plan.get("_faixas") or []  # F-20261021-CLAUDE-05: ordem da fala declarada em escopo.json › ordem_da_fala
         key = lambda s: (next((i for i, f in enumerate(faixas) if f[0] <= s <= f[1]), len(faixas)), s)
         back = [(o, s) for (o, s), (_, prev) in zip(first[1:], first) if s and prev and key(s) < key(prev)]
-        if back:
+        pedagogica = plan.get("ordem_pedagogica")
+        if pedagogica is not None:
+            ordered = [(e["order"], e["key"]) for e in entries]
+            ordered.extend((s["order"], f"sh-{nid}") for nid, s in plan.get("compartilhados", {}).items())
+            if [key for _, key in sorted(ordered)] != pedagogica:
+                problems.append("as posições do plano divergem da sequência pedagógica declarada")
+        elif back:
             # Gate duro (F-20261002-CLAUDE-09): o Browser tem de seguir os slides do primeiro ao último, sem voltar.
             problems.append(f"{len(back)} recuo(s) de slide na sequência (ordenar as entradas pelo slide; card que ilustra "
                             f"um slide anterior cita esse slide em 'evid'): {back[:6]}")

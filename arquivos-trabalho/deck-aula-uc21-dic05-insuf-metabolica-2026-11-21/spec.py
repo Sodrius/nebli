@@ -164,6 +164,19 @@ for c in CARDS:
         if t: c["text"] = t
         if x: c["extra"] = x
 
+_GA = _json.loads((HERE / "geral-aplicada.json").read_text()) if (HERE / "geral-aplicada.json").exists() else {"fix": {}, "new": []}
+for n in _GA["new"]:
+    CARDS.append(au(n["chave"], n["frente"], n["cor"], "B4", n["motivo"][:60], n["slide"], "revisão geral (F-20261121-CLAUDE-02): " + n["motivo"],
+                    extra=n["verso"], itens=n["itens"], lacuna=L("revisão geral: pergunta do caso, prova ou comparativo sem card")))
+for c in CARDS:
+    if c["key"] in _GA["fix"]:
+        f = _GA["fix"][c["key"]]
+        if c["key"].startswith("sh-"):
+            c.setdefault("fields_override", {})["Text"] = f["text"]
+        else:
+            c["text"] = f["text"]
+            if f["extra"]: c["extra"] = f["extra"]
+
 finalizar(CARDS, HERE, BUSCA)
 REESCRITA_MOTIVOS = _json.loads((HERE / "reescrita-motivos.json").read_text()) if (HERE / "reescrita-motivos.json").exists() else {}
 OV = _json.loads((HERE / "extra-override.json").read_text()) if (HERE / "extra-override.json").exists() else {}
@@ -187,3 +200,7 @@ ESCOPO = {"objetivo": "DM1 descompensado em cetoacidose: falta de insulina e sua
 _verdes = [c["key"] for c in CARDS if _re.match(r"\s*V-(pilar|prova)", str(c.get("motivo", "")))]
 ESCOPO["centrais"] = [["núcleo do caso: insulina normal, DM1 × DM2, cetoacidose, água, potássio e complicações"] + _verdes]
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))
+# ordem pela compreensão do mecanismo (revisão geral, F-20261121-CLAUDE-02): ordem.json lista as chaves; as que faltarem vão ao fim na ordem dos slides
+if (HERE / "ordem.json").exists():
+    _ORD = {k: i for i, k in enumerate(_json.loads((HERE / "ordem.json").read_text()))}
+    CARDS.sort(key=lambda c: (_ORD.get(c["key"], 10**6), int(_re.search(r"\d+", c["evid"]).group())))

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430" role="img" aria-label="Cavidade do tubo neural: mesencéfalo origina aqueduto cerebral; ponte e bulbo, quarto ventrículo; medula espinal, canal central">
+  <rect width="960" height="430" rx="24" fill="#f8fafc"/>
+  <style>text{font-family:Arial,Helvetica,sans-serif;fill:#19313e}.h{font-size:28px;font-weight:700}.t{font-size:23px}.s{font-size:19px}.edge{stroke:#47727f;stroke-width:5;fill:none;stroke-linecap:round}</style>
+  <text x="480" y="44" text-anchor="middle" class="h">A cavidade do tubo neural persiste em três níveis</text>
+  <text x="105" y="93" class="t">Região embrionária</text><text x="620" y="93" class="t">Cavidade derivada</text>
+  <rect x="80" y="116" width="365" height="76" rx="16" fill="#d8edf1"/>
+  <rect x="80" y="211" width="365" height="76" rx="16" fill="#cbe6e8"/>
+  <rect x="80" y="306" width="365" height="76" rx="16" fill="#b9dee2"/>
+  <text x="262" y="163" text-anchor="middle" class="t">Mesencéfalo</text>
+  <text x="262" y="258" text-anchor="middle" class="t">Ponte e bulbo</text>
+  <text x="262" y="353" text-anchor="middle" class="t">Medula espinal</text>
+  <path d="M453 154h103M453 249h103M453 344h103" class="edge"/>
+  <path d="M542 144l19 10-19 10M542 239l19 10-19 10M542 334l19 10-19 10" fill="#47727f"/>
+  <rect x="570" y="116" width="315" height="76" rx="16" fill="#dce5f7"/>
+  <rect x="570" y="211" width="315" height="76" rx="16" fill="#d0dff5"/>
+  <rect x="570" y="306" width="315" height="76" rx="16" fill="#c2d5f2"/>
+  <text x="727" y="163" text-anchor="middle" class="t">Aqueduto cerebral</text>
+  <text x="727" y="258" text-anchor="middle" class="t">Quarto ventrículo</text>
+  <text x="727" y="353" text-anchor="middle" class="t">Canal central</text>
+  <text x="480" y="413" text-anchor="middle" class="s">No prosencéfalo, a cavidade forma os ventrículos laterais e o terceiro.</text>
+</svg>

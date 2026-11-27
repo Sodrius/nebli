@@ -6,6 +6,9 @@ from pathlib import Path
 R = Path(__file__).parent
 # nid → (cod, bloco, lâmina, alvo, itens)
 AK = {
+ "1475713391833": ('A-aula', 'B5', 6, 'Definição morfológica com imagens de dilatação da pelve e dos cálices. Abra a mídia e preserve os painéis. Complementa o card aplicado ao caso, cujo ultrassom não traz a imagem de uma obstrução.', ['L6f', 'F2p13']),
+ "1475196572668": ('A-aula', 'B7', 9, 'Mostra como o fosfato capta prótons no néfron distal. A nova pergunta de carga diária distingue número e formas, sem repetir a reação.', ['F5p14', 'F5p15', 'F2p12']),
+ "1475204047599": ('A-aula', 'B7', 6, 'Fórmula de Winters com teste de distúrbio misto no Extra, diretamente útil para prova Q21 e para a pergunta 7c. Preservar os dois irmãos originais e a imagem.', ['L6d']),
  "1475376588139": ("V-prova", "B3", 9, "LES faz glomerulonefrite proliferativa difusa", ["L9a", "F2p7"]),
  "1475376597881": ("A-aula", "B3", 9, "alças em arame na nefrite lúpica", ["F2p8"]),
  "1475376608583": ("V-prova", "B3", 9, "imunofluorescência granular na nefrite lúpica", ["F2p14", "L7a"]),
@@ -185,9 +188,19 @@ def _call(a, **p):
 
 
 def copias(nids):
+    # notas criadas por esta própria corrida (journal addNote) não são "cópia de outra aula": senão o plano as trocaria por sh e a delta apagaria
+    proprias = set()
+    if (R / "journal.jsonl").exists():
+        for l in (R / "journal.jsonl").read_text().splitlines():
+            try:
+                j = json.loads(l)
+            except ValueError:
+                continue
+            if j.get("op") == "addNote" and j.get("nid"):
+                proprias.add(j["nid"])
     out = {}
     for n in nids:
-        r = _call("findNotes", query=f'"tag:NEBLI::source::nid-{n}"')
+        r = [x for x in _call("findNotes", query=f'"tag:NEBLI::source::nid-{n}"') if x not in proprias]
         if r:
             out[n] = r[0]
     return out

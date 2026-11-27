@@ -6,6 +6,14 @@ from pathlib import Path
 R = Path(__file__).parent
 # nid → (cod, bloco, lâmina, alvo, itens)
 AK = {
+ "1462327441833": ("A-aula", "B6", 8, "estado hiperosmolar: glicose acima de 600 e osmolaridade alta", ["L8g"]),
+ "1462327588618": ("A-aula", "B7", 9, "glicação de pequenos vasos: nódulos de Kimmelstiel-Wilson", ["L9c", "F2p17"]),
+ "1462327570500": ("A-aula", "B7", 9, "glicação de vasos grandes: doença vascular periférica e amputação", ["L6b", "F2p17"]),
+ "1484603685634": ("A-aula", "B7", 9, "retinopatia proliferativa: vasos novos tracionam a retina", ["L6b", "L9c"]),
+ "1573310478617": ("A-aula", "B5", 5, "potássio acima de 6,5: emergência no ECG", ["L5c"]),
+ "1462809734046": ("A-aula", "B2", 7, "glucagon é catabólico", ["L7e", "L7f"]),
+ "1462122701249": ("A-aula", "B3", 7, "peptídeo C mostra a função da célula beta", ["L7j"]),
+ "1462127759504": ("A-aula", "B2", 7, "glicoquinase fosforila a glicose na célula beta", ["L7d"]),
  "1462327346466": ("V-pilar", "B5", 5, "potássio intracelular baixo na cetoacidose", ["L5c"]),
  "1462326105448": ("V-pilar", "B3", 7, "DM1 é deficiência de insulina", ["L7a"]),
  "1462326951145": ("V-pilar", "B3", 7, "DM2 é resistência à insulina", ["L7a"]),
@@ -62,6 +70,13 @@ AK = {
 }
 FORA_TXT = "fora: detalhe além da visão geral do mecanismo do caso (Davi, 21/11)"
 MOTIVOS = {
+ "1686427339913": "fora: fonte marcada Only_Step_2; a família autoimune entra pelo hla-familia",
+ "1496697312223": "fora: fonte marcada Only_Step_2; o lactato da hipoperfusão entra pelo autoral hipovolemia-choque",
+ "1500922191457": "fora: fonte marcada Only_Step_2; a amputação entra pelo 1462327570500",
+ "1550626495694": "fora: fonte marcada Only_Step_2; o hiperosmolar sem cetonas entra pelo cad-x-ehh e pelo 1462327441833",
+ "1502845294644": "fora: fonte marcada Only_Step_2; o potássio corporal baixo entra pelo autoral potassio",
+ "1475364120802": "fora: resposta longa (frase inteira); a nefropatia entra pelo Kimmelstiel-Wilson e pelo micro × macro",
+ "1584369552972": "fora: lacuna de 4 palavras; a lesão pré-renal entra pelo autoral pre-renal",
  "1475028568425": "fora: lacuna longa (H+/K+); a troca pela acidose entra no autoral potassio e no 1475028554589",
  "1502564341435": "fora: fonte marcada Only_Step_2; os sintomas da cetoacidose entram pelo autoral sintomas-cad",
  "1584134575365": "fora: a gordura que bloqueia a insulina no músculo entra pelo autoral com a figura do grupo (resistencia-figura)",
@@ -81,9 +96,19 @@ def _call(a, **p):
 
 
 def copias(nids):
+    # notas criadas por esta própria corrida (journal addNote) não são "cópia de outra aula": senão o plano as trocaria por sh e a delta apagaria
+    proprias = set()
+    if (R / "journal.jsonl").exists():
+        for l in (R / "journal.jsonl").read_text().splitlines():
+            try:
+                j = json.loads(l)
+            except ValueError:
+                continue
+            if j.get("op") == "addNote" and j.get("nid"):
+                proprias.add(j["nid"])
     out = {}
     for n in nids:
-        r = _call("findNotes", query=f'"tag:NEBLI::source::nid-{n}"')
+        r = [x for x in _call("findNotes", query=f'"tag:NEBLI::source::nid-{n}"') if x not in proprias]
         if r:
             out[n] = r[0]
     return out

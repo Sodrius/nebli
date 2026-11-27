@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="830" viewBox="0 0 900 830" role="img" aria-label="Quatro soluções virais para a replicação das extremidades do DNA">
+<rect width="900" height="830" rx="24" fill="#f8fafc"/>
+<text x="450" y="58" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#17324d">Como copiar as extremidades do DNA?</text>
+<text x="450" y="94" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#475569">Quatro arquiteturas da aula MB58</text>
+<g font-family="Arial,sans-serif" fill="#17324d" font-size="28" font-weight="700">
+<rect x="65" y="128" width="770" height="145" rx="18" fill="#dbeafe"/><text x="230" y="182">DNA circular</text><text x="230" y="220" font-size="23" font-weight="400">sem extremidade linear</text>
+<rect x="65" y="288" width="770" height="145" rx="18" fill="#ccfbf1"/><text x="230" y="342">Primer proteico</text><text x="230" y="380" font-size="23" font-weight="400">fornece 3′-OH no terminal</text>
+<rect x="65" y="448" width="770" height="145" rx="18" fill="#ede9fe"/><text x="230" y="502">Círculo rolante</text><text x="230" y="540" font-size="23" font-weight="400">gera cópias em sequência</text>
+<rect x="65" y="608" width="770" height="145" rx="18" fill="#fef3c7"/><text x="230" y="662">Grampo de DNA</text><text x="230" y="700" font-size="23" font-weight="400">a ponta dobrada inicia síntese</text>
+</g>
+<g fill="none" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="148" cy="200" r="38" stroke="#2563eb"/>
+<path d="M105 366h87" stroke="#0d9488"/><circle cx="105" cy="366" r="12" fill="#0d9488" stroke="none"/>
+<circle cx="148" cy="520" r="37" stroke="#7c3aed"/><path d="M185 520h35" stroke="#7c3aed"/>
+<path d="M105 686h75q24 0 24-24t-24-24h-35" stroke="#d97706"/>
+</g>
+<text x="450" y="797" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#64748b">Base: aula MB58, lâminas 33–61 · esquema geral</text>
+</svg>
