@@ -21,6 +21,7 @@ próprio executor. Cada trava abaixo confere o conteúdo contra o texto (do card
   p1 porquê no card     autoral de item de mecanismo (T1–T4, T7) aponta em `porque_no_card` o trecho literal do card que traz o
                         porquê, com ligação causal (comparar palavras PT×EN reprovava card bom: medido em 26/11).
   o1 organizador        item com `elementos` (lista de fatores, critérios, consequências…) tem um card que traz todos eles.
+  a1 proporção         autoral ≤ 50% dos cards do deck (próprios + associadas), como o deck-modelo 70 (F-20261127-CLAUDE-01).
   r1 explica provado    autoral julgado “explica” cita em `evidencia_porque` o trecho literal do card que carrega o porquê.
 A cobertura do livro e as páginas sem conteúdo verificadas ficam no planejamento (`nebli.lista`, versão 3).
 """
@@ -329,11 +330,30 @@ def r1_explica_provado(run, plan):
     return [f"autoral “explica” sem evidencia_porque literal (≥ 5 palavras copiadas do card que mostram o porquê): {pend[:5]}"] if pend else []
 
 
+AUTORAL_MAX = 0.50  # F-20261127-CLAUDE-01: deck-modelo 70 Choque e CIVD tem 37 autorais em 75 cards (49%); a 85 saiu com 56/75
+
+
+def _n_cards(e):
+    return len(e.get("cards") or []) or 1
+
+
+def a1_proporcao_autoral(run, plan):
+    """Davi (27/11, deck 85): “autorais ficaram fora do padrão dos exemplares, ficou com falta de anking e excesso de autoral e deck
+    ficou incompleto”. Conta os cards do deck da aula: próprios (AnKing, MCAT, referência, autoral) + associadas, que desde 27/11 moram
+    no deck novo. Autoral acima de AUTORAL_MAX reprova: o AnKing a serviço da aula carrega o volume (GUIA-4 §2)."""
+    aut = sum(_n_cards(e) for e in plan.get("entries", []) if e.get("origin") == "Autoral")
+    tot = sum(_n_cards(e) for e in plan.get("entries", [])) + sum(int(x.get("n_cards") or 1) for x in (plan.get("compartilhados") or {}).values())
+    if tot and aut / tot > AUTORAL_MAX:
+        return [f"autoral em {aut} de {tot} cards do deck ({aut / tot:.0%} > {AUTORAL_MAX:.0%}; modelo 70: 49%): trocar por AnKing da seção ou associada puxada o autoral que diz o mesmo"]
+    return []
+
+
 def montagem(run, plan, anki=None):
     """Pendências v21 da etapa 4 (lista vazia = verde)."""
     if not aplica(run):
         return []
-    return b1_busca_por_item(run) + b2_decisoes(run, plan, anki) + p1_porque_no_card(run, plan) + o1_organizadores(run, plan)
+    return (b1_busca_por_item(run) + b2_decisoes(run, plan, anki) + p1_porque_no_card(run, plan) + o1_organizadores(run, plan)
+            + a1_proporcao_autoral(run, plan))
 
 
 def revisao(run, plan):

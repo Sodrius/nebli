@@ -95,6 +95,51 @@ def puxar(A, nota, cards, deck, aula, log):
     return True
 
 
+def puxar_para_aula(A, nota, cards, deck, aula, log):
+    """F-20261127-CLAUDE-01 (Davi, 27/11): “sempre puxar pra si quando fizer novo deck, é essa a regra. se está dessuspensa no deck
+    anterior, deixa como principal desse deck e associada ao deck anterior, ao invés de ao contrário, para eu saber que novamente está
+    sendo importante para nova aula”. Toda associada (sh) passa a morar no deck da aula nova, dessuspensa; a tag da aula antiga fica
+    (associação). Suspensão de Davi (deck de origem com cards ativos) ganha `NEBLI::reavaliar::<aula>`; suspensão por fase não.
+    Nota retirada pelo pipeline não se puxa. Devolve os cardIds alterados (vazio = já estava no deck e ativa)."""
+    from nebli.rotulos import canonical
+    if any(t.startswith("NEBLI::retirado") for t in nota["tags"]):
+        return []
+    alvo = canonical(deck)
+    mover = [c["cardId"] for c in cards if canonical(c["deckName"]) != alvo]
+    susp = [c["cardId"] for c in cards if c["queue"] == -1]
+    if not mover and not susp:
+        return []
+    de_davi = bool(susp) and suspensa_de_davi(nota, cards) and any(
+        A("findCards", query=f'deck:"{d}" -is:suspended') for d in {c["deckName"] for c in cards if c["queue"] == -1})
+    if mover:
+        A("changeDeck", cards=mover, deck=deck)
+    if susp:
+        A("unsuspend", cards=susp)
+    if de_davi:
+        A("addTags", notes=[nota["noteId"]], tags=TAG + aula)
+    log(op="puxado-para-aula", nid=nota["noteId"], movidos=mover, dessuspensos=susp, reavaliar=de_davi,
+        de=sorted({c["deckName"] for c in cards if c["cardId"] in mover}), para=deck)
+    return sorted(set(mover) | set(susp))
+
+
+def fora_do_deck(A, plan):
+    """Associadas da aula que não estão no deck dela ou seguem suspensas (F-20261127-CLAUDE-01). Suspensa no deck novo só vale
+    quando Davi decidiu na reavaliação (tag `NEBLI::reavaliar::<aula>`)."""
+    from nebli.rotulos import arvore, canonical
+    deck, aula = canonical(arvore(plan["deck"])), plan["lesson_id"]
+    ids = [int(k) for k in (plan.get("compartilhados") or {})]
+    fora, susp = [], []
+    for n in (A("notesInfo", notes=ids) if ids else []):
+        if not n or any(t.startswith("NEBLI::retirado") for t in n["tags"]):
+            continue
+        cs = A("cardsInfo", cards=n["cards"])
+        if any(canonical(c["deckName"]) != deck for c in cs):
+            fora.append(n["noteId"])
+        elif any(c["queue"] == -1 for c in cs) and TAG + aula not in n["tags"]:
+            susp.append(n["noteId"])
+    return fora, susp
+
+
 def pendentes(A, lesson, deck):
     """Notas com a etiqueta da aula cujos cards em OUTRO deck estão suspensos por Davi (F-20261110-CLAUDE-03)."""
     from nebli.rotulos import canonical as canon
@@ -111,7 +156,7 @@ def main(argv=None):
     import argparse
 
     ap = argparse.ArgumentParser()
-    ap.add_argument("acao", choices=["aplicar"])
+    ap.add_argument("acao", choices=["aplicar", "puxar"])  # puxar: F-20261127-CLAUDE-01, todas as associadas para o deck da aula
     ap.add_argument("corrida")
     ap.add_argument("--seco", action="store_true")
     a = ap.parse_args(argv)
@@ -120,6 +165,24 @@ def main(argv=None):
     lesson, deck = plan["lesson_id"], plan["deck"]
     from nebli.decks import Anki, escrita, em_tela
     A = Anki()
+    if a.acao == "puxar":
+        from nebli.rotulos import arvore
+        fora, susp = fora_do_deck(A, plan)
+        alvo = sorted(set(fora) | set(susp))
+        print(len(fora), "fora do deck;", len(susp), "suspensas no deck:", alvo[:40])
+        if a.seco or not alvo:
+            return
+        log = []
+        with escrita(A, f"puxar-associadas-{lesson}", sync=False):
+            tela = set(em_tela(A))
+            for n in A("notesInfo", notes=alvo):
+                if n["noteId"] not in tela:
+                    puxar_para_aula(A, n, A("cardsInfo", cards=n["cards"]), arvore(deck), lesson, lambda **k: log.append(k))
+        with open(run / "journal.jsonl", "a", encoding="utf-8") as f:
+            for x in log:
+                f.write(json.dumps(dict(x, fonte="F-20261127-CLAUDE-01"), ensure_ascii=False) + "\n")
+        print(len(log), "puxada(s);", len(alvo) - len(log), "em tela (rodar de novo depois)")
+        return
     pend = pendentes(A, lesson, deck)
     for n, cs in pend:
         print(n["noteId"], [c["cardId"] for c in cs if c["queue"] == -1], sorted({c["deckName"].split("::")[-1][:30] for c in cs}))

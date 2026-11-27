@@ -512,6 +512,11 @@ def verificar(run, plan, fase="pre", com_anki=True):
             falhas = [lab for lab, ok in vivos if ok is not True]
             if _nova(run):
                 falhas += conferencia_final(run)
+            from nebli.decks import Anki
+            from nebli.puxar_suspensos import fora_do_deck  # F-20261127-CLAUDE-01: associada mora no deck da aula, dessuspensa
+            fora, susp = fora_do_deck(Anki(), plan)
+            if fora or susp:
+                falhas.append(f"associadas fora do deck {fora[:4]} ou suspensas {susp[:4]} (python3 -m nebli.puxar_suspensos puxar <corrida>)")
             out.append(("[12] instalado = plano (ordem, texto vivo, árvore)" + (f": {falhas[:3]}" if falhas else ""), not falhas))
         else:
             out.append(("[12] instalado = plano: conferir com o Anki aberto (sem --sem-anki)", None))

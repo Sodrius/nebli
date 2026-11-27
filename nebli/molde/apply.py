@@ -133,12 +133,13 @@ def main():
                     A("setSpecificValueOfCard", card=c["cardId"], keys=["flags"], newValues=[FLAG[s["cor"]]], warning_check=True)
                     log(op="flag-compartilhado", card=c["cardId"], de=c["flags"], para=FLAG[s["cor"]])
             log(op="addTags-compartilhado", nid=n["noteId"], cor=s["cor"], ordem=s["ordem_tag"])
-        # F-20261101-CLAUDE-03: compartilhado que Davi suspendeu em outra aula vem para esta, dessuspenso, para ele reavaliar
+        # F-20261127-CLAUDE-01: toda associada vem morar no deck desta aula, dessuspensa (a tag da aula antiga fica); suspensão de Davi
+        # ganha NEBLI::reavaliar::<aula> (F-20261110-CLAUDE-03). Nota em tela fica para `python3 -m nebli.puxar_suspensos puxar <corrida>`.
         from nebli.decks import em_tela
-        from nebli.puxar_suspensos import puxar
+        from nebli.puxar_suspensos import puxar_para_aula
         tela = set(em_tela(A))
         puxados = [n["noteId"] for n in shared if n["noteId"] not in tela
-                   and puxar(A, n, A("cardsInfo", cards=n["cards"]), DECK, LESSON, log)]
+                   and puxar_para_aula(A, n, A("cardsInfo", cards=n["cards"]), DECK, LESSON, log)]
         problems = []
         for r, e in zip(results, plan["entries"]):
             n = A("notesInfo", notes=[r["nid"]])[0]
@@ -152,11 +153,9 @@ def main():
                 if canon(c["deckName"]) != DECK: problems.append(f"deck {e['key']}")
                 if c["queue"] == -1: problems.append(f"suspenso {e['key']}")
             r["cards"] = {str(c["cardId"]): {"ord": c["ord"], "flag": c["flags"]} for c in ci}
-        for n in A("notesInfo", notes=shared_ids):
-            for c in A("cardsInfo", cards=n["cards"]):
-                # F-20261016-CLAUDE-08 (refação): nota antiga da própria aula mantida por sh() já morava no deck; só é problema se foi movida agora
-                if canon(c["deckName"]) == DECK and DECK not in before["compartilhados"][str(n["noteId"])].get("decks", []) and n["noteId"] not in puxados:
-                    problems.append(f"compartilhado movido {n['noteId']}")
+        from nebli.puxar_suspensos import fora_do_deck
+        fora, susp = fora_do_deck(A, plan)  # F-20261127-CLAUDE-01: associada fora do deck só se estava em tela (rodar puxar depois)
+        problems += [f"associada fora do deck {n}" for n in fora if n not in tela] + [f"associada suspensa {n}" for n in susp if n not in tela]
         flags = [c["flag"] for r in results for c in r["cards"].values()]
         rec = {"run_id": plan["run_id"], "selection_hash": plan["selection_hash"], "deck": DECK, "notes": results, "puxados_para_reavaliar": puxados,
                "cards_tag_aula": len(A("findCards", query=f'"tag:{LESSON_TAG}"')),

@@ -220,6 +220,13 @@ def main(argv=None):
                 for c in A("cardsInfo", cards=A("notesInfo", notes=[int(n)])[0]["cards"]):
                     if c["flags"] in (0, 3, 4, 5) and rank[flag] > rank[c["flags"]]:  # bandeira sobe só para cor maior; marca de Davi fica
                         set_flag(A, c["cardId"], flag)
+        # F-20261127-CLAUDE-01: toda associada passa a morar no deck desta aula, dessuspensa (a tag da aula antiga fica)
+        from nebli.decks import em_tela
+        from nebli.puxar_suspensos import puxar_para_aula
+        tela = set(em_tela(A))
+        for n in A("notesInfo", notes=[int(k) for k in plan.get("compartilhados", {})]):
+            if n and n["noteId"] not in tela:
+                puxar_para_aula(A, n, A("cardsInfo", cards=n["cards"]), DECK, plan["lesson_id"], log)
         problems, suspended = [], []
         for r, e in zip(results, plan["entries"]):
             n = A("notesInfo", notes=[r["nid"]])[0]

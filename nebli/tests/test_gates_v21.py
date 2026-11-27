@@ -245,3 +245,66 @@ class NegritoV21Tests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ProporcaoAutoralTests(unittest.TestCase):
+    """F-20261127-CLAUDE-01: a 85 saiu com 56 autorais em 75 cards; o deck-modelo 70 tem 49%."""
+
+    def _plan(self, aut, ak, sh=0):
+        es = [{"key": f"au{i}", "origin": "Autoral", "cards": [{"ord": 0}]} for i in range(aut)]
+        es += [{"key": f"ak{i}", "origin": "AnKing", "cards": [{"ord": 0}]} for i in range(ak)]
+        return {"entries": es, "compartilhados": {str(i): {"n_cards": 1} for i in range(sh)}}
+
+    def test_deck_85_reprova(self):
+        self.assertTrue(v.a1_proporcao_autoral(None, self._plan(56, 19)))
+
+    def test_modelo_70_passa(self):
+        self.assertEqual(v.a1_proporcao_autoral(None, self._plan(37, 38)), [])
+
+    def test_associadas_contam(self):
+        self.assertEqual(v.a1_proporcao_autoral(None, self._plan(40, 10, sh=35)), [])
+
+
+class AssociadaNoDeckTests(unittest.TestCase):
+    """F-20261127-CLAUDE-01: “sempre puxar pra si quando fizer novo deck”."""
+
+    def _A(self, notas, cards):
+        def A(acao, **p):
+            if acao == "notesInfo":
+                return [notas[n] for n in p["notes"]]
+            if acao == "cardsInfo":
+                return [cards[c] for c in p["cards"]]
+            raise AssertionError(acao)
+        return A
+
+    def test_fora_do_deck_e_suspensa(self):
+        from nebli.puxar_suspensos import fora_do_deck
+        plan = {"deck": "NEBLI::Primeiro ano::Segundo semestre::UC03::P4::BM::85 X", "lesson_id": "aula85",
+                "compartilhados": {"1": {}, "2": {}, "3": {}, "4": {}}}
+        D = plan["deck"]
+        notas = {1: {"noteId": 1, "tags": [], "cards": [11]}, 2: {"noteId": 2, "tags": [], "cards": [21]},
+                 3: {"noteId": 3, "tags": [], "cards": [31]}, 4: {"noteId": 4, "tags": ["NEBLI::reavaliar::aula85"], "cards": [41]}}
+        cards = {11: {"deckName": "NEBLI::Primeiro ano::Primeiro semestre::UC02::12 DNA", "queue": -1},
+                 21: {"deckName": D, "queue": -1}, 31: {"deckName": D, "queue": 0}, 41: {"deckName": D, "queue": -1}}
+        fora, susp = fora_do_deck(self._A(notas, cards), plan)
+        self.assertEqual((fora, susp), ([1], [2]))
+
+    def test_puxar_move_e_dessuspende(self):
+        from nebli.puxar_suspensos import puxar_para_aula
+        chamadas = []
+        def A(acao, **p):
+            chamadas.append(acao)
+            return [] if acao == "findCards" else None
+        nota = {"noteId": 1, "tags": ["NEBLI::uc02-12"], "cards": [11, 12]}
+        cs = [{"cardId": 11, "deckName": "NEBLI::Primeiro ano::Primeiro semestre::UC02::12 DNA", "queue": -1},
+              {"cardId": 12, "deckName": "NEBLI::Primeiro ano::Primeiro semestre::UC02::12 DNA", "queue": -1}]
+        feitos = puxar_para_aula(A, nota, cs, "NEBLI::Primeiro ano::Segundo semestre::UC03::P4::BM::85 X", "aula85", lambda **k: None)
+        self.assertEqual(feitos, [11, 12])
+        self.assertIn("changeDeck", chamadas)
+        self.assertIn("unsuspend", chamadas)
+        self.assertNotIn("addTags", chamadas)  # suspensão por fase (deck antigo todo suspenso) não é de Davi
+
+    def test_retirada_nao_puxa(self):
+        from nebli.puxar_suspensos import puxar_para_aula
+        nota = {"noteId": 1, "tags": ["NEBLI::retirado::x"], "cards": [11]}
+        self.assertEqual(puxar_para_aula(lambda *a, **k: None, nota, [{"cardId": 11, "deckName": "A", "queue": -1}], "B", "x", lambda **k: None), [])
