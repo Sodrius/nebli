@@ -52,3 +52,24 @@ class V19Tests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class FamiliasTests(unittest.TestCase):
+    """26/11: diagnóstico escrito uma vez por família e copiado aos itens; caso particular do item é preservado."""
+
+    def test_espalha_sem_sobrescrever(self):
+        import json, tempfile
+        from pathlib import Path
+        from nebli.rodada_comentarios import familias
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d)
+            (p / "RODADA.json").write_text(json.dumps({"itens": [{"nid": 1}, {"nid": 2, "causa": "própria"}, {"nid": 3}]}))
+            (p / "familias.json").write_text(json.dumps({"negrito": {"nids": [1, 2], "causa": "c" * 50,
+                                                                     "modelo": {"tipo": "T4", "nid": "1793784423639"}}}))
+            n, sem = familias(p)
+            r = {i["nid"]: i for i in json.loads((p / "RODADA.json").read_text())["itens"]}
+            self.assertEqual(r[1]["causa"], "c" * 50)
+            self.assertEqual(r[2]["causa"], "própria")
+            self.assertEqual(r[2]["modelo"]["nid"], "1793784423639")
+            self.assertEqual(sem, [3])
+            self.assertEqual(n, 3)

@@ -314,8 +314,39 @@ def _leitura(pasta, r):
     return (rot + ("" if ok else ": versão lida ≠ vigente ou aprendizados < 2"), ok)
 
 
+CAMPOS_FAMILIA = ("causa", "prevencao", "criterio_lateral", "modelo", "anti")
+
+
+def familias(pasta):
+    """Davi, 26/11: “gastou mt token atoa, sem realmente compreender o problema […] prioriza deixar como os bons exemplares”.
+    O diagnóstico é da FAMÍLIA de defeito, não do item: escrito uma vez em `<pasta>/familias.json`
+    ({"<familia>": {"nids": [...], "causa", "prevencao", "criterio_lateral", "modelo": {"tipo","nid"}, "anti": "<nid>"}})
+    e copiado aqui para cada item da família. Campo que o item já tem (caso particular) não é sobrescrito."""
+    pasta = Path(pasta)
+    r = json.loads((pasta / "RODADA.json").read_text(encoding="utf-8"))
+    fams = json.loads((pasta / "familias.json").read_text(encoding="utf-8"))
+    por_nid = {int(i["nid"]): i for i in r.get("itens", [])}
+    n, sem = 0, set(por_nid)
+    for nome, f in fams.items():
+        for nid in f.get("nids", []):
+            it = por_nid.get(int(nid))
+            if it is None:
+                continue
+            sem.discard(int(nid))
+            it["familia"] = nome
+            for k in CAMPOS_FAMILIA:
+                if f.get(k) and not it.get(k):
+                    it[k] = f[k]; n += 1
+    (pasta / "RODADA.json").write_text(json.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8")
+    return n, sorted(sem)
+
+
 def main(argv=None):
     a = argv if argv is not None else sys.argv[1:]
+    if len(a) == 2 and a[0] == "familias":
+        n, sem = familias(a[1])
+        print(f"{n} campo(s) copiados das famílias; itens sem família: {sem[:10]}{' …' if len(sem) > 10 else ''}")
+        return 1 if sem else 0
     if len(a) != 2 or a[0] not in ("abrir", "verificar"):
         print(__doc__); return 2
     from nebli.decks import Anki

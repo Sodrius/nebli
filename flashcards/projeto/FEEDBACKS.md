@@ -2374,3 +2374,9 @@ Regra reescrita no MEMORY §1 (substitui o trecho da F-20261126-CLAUDE-02 sobre 
 > exemplares indicam bem o que gosto e o que não
 
 A skill de correção compara um exemplar aprovado e um anti-exemplar da mesma família antes de editar e volta a eles na conferência da indução.
+
+## F-20261126-CLAUDE-04 — avulsos do Docs: qualidade, imagens no card, skill de comentários barata e por exemplar
+
+Davi, literal (26/11, chat): “garante que temos cards do que coloquei para grar card lá no fim e que as imagens foram incorporadas”; “que já atribui para o deck correto o card onde ele deve entrar, que pega as imagens que eu coloco quando elas são imagens visuais, não puramente organizativas, ou que vem, sei lá, da IA que eu peguei para me dar uma ideia de card, que essas imagens também sejam postas em algum card no deck”; “deixa consolidada esse skill para das próximas vezes já ir assim, gerando com qualidade e puxando sempre dos exemplares”; “ajuste a skill de correção de comentários para ela gastar menos token, porque está gastando muito, e tem que bater mais com os exemplares. O que eu quero no fundo são os exemplares.” No Docs: “sinto que a correção dos comentários da última vez foi mal feita, gastou mt token atoa, sem realmente compreender o problema e melhorar os cards. tem que ter uma skill que prioriza deixar como os bons exemplares e realmente ajustar os cards, além de colocar os erros como novos exemplares conforme a família de problema”.
+
+Aplicação: skill `complementar-deck` (destino de cada imagem, diff com a rodada anterior, nota-âncora para o deck, auditoria da leva anterior); skill `correcao-de-comentarios` reescrita por família com `nebli.rodada_comentarios familias` (teste em `test_rodada_comentarios.FamiliasTests`). Rodada: `arquivos-trabalho/avulsos-doc-estudo-2026-11-26`.
