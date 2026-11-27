@@ -133,6 +133,10 @@ class GatesV20Tests(unittest.TestCase):
             self.assertTrue(g.g10_foco(run, dict(dose, lesson="2026-uc19-farmacologia-02-x"))[1])  # na farmacologia, dose é FK
             trat = dict(clin, lesson="2026-uc19-farmacologia-02-x")
             self.assertFalse(g.g10_foco(run, trat)[1])  # tratamento continua clínica na farmacologia
+            radio = "2026-uc03-radiologia-84-principios-radioterapia"
+            gy = {"entries": base + [_entry("g", ["L1"], "Small doses kill few cells, forming the survival curve {{c1::shoulder}}")], "compartilhados": {}}
+            self.assertTrue(g.g10_foco(run, dict(gy, lesson=radio))[1])  # na radioterapia, dose (Gy) é grandeza física
+            self.assertFalse(g.g10_foco(run, dict(clin, lesson=radio))[1])  # tratamento continua clínica na radioterapia
 
     def test_g11_revisao_ausente_desatualizada_ou_aberta_reprova(self):
         with tempfile.TemporaryDirectory() as d:

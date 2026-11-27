@@ -158,6 +158,16 @@ class BuscaV21Tests(unittest.TestCase):
         self.assertTrue(v.conferir_motivo("333", "outra-aula: cardiologia avançada", self.plan, self.run_, {}, anki))
         self.assertTrue(v.conferir_motivo("333", "outra-aula: imunologia dos tumores", self.plan, self.run_, {}, None))
 
+    def test_b2_clinica_em_portugues_do_osler(self):
+        v._META = {"666": {"frente": "Câncer de Mama. São indicações de radioterapia adjuvante: cirurgia conservadora", "extra": ""},
+                   "777": {"frente": "A melanina absorve a luz ultravioleta antes do núcleo", "extra": ""}}
+        self.assertIsNone(v.conferir_motivo("666", "clinica", self.plan, self.run_, {}, None))   # conduta clínica em PT
+        self.assertTrue(v.conferir_motivo("777", "clinica", self.plan, self.run_, {}, None))     # mecanismo em PT não é clínica
+        v._META["888"] = {"frente": "", "extra": ""}                                               # nota indexada só com imagem
+        self.assertIsNone(v.conferir_motivo("888", "nao-relacionado", self.plan, self.run_, {}, None))
+        self.assertTrue(v.conferir_motivo("888", "clinica", self.plan, self.run_, {}, None))
+        self.assertTrue(v.conferir_motivo("999", "nao-relacionado", self.plan, self.run_, {}, None))  # fora do índice continua reprovando
+
 
 class PorqueOrganizadorExplicaTests(unittest.TestCase):
     def test_p1_autoral_de_mecanismo_aponta_o_trecho_causal_do_card(self):

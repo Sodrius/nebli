@@ -395,7 +395,9 @@ def g10_foco(run, plan):
     # 12/11 (UC19 02): em aula de farmacologia a dose é o objeto da farmacocinética (ataque, manutenção, fração da dose), não conduta;
     # “dose” sozinha não conta como clínica ali. Tratamento, paciente, idoso etc. continuam contando.
     rx = CLINICA
-    if "farmacologia" in str(plan.get("lesson_id") or plan.get("lesson") or plan.get("deck") or "").lower() or "farmacologia" in str(d.get("aula", "")).lower():
+    # 26/11 (UC03 84): em radioterapia a dose (Gy) é a grandeza física do mecanismo (curva de sobrevida, tolerância, fração), não conduta.
+    alvo = (str(plan.get("lesson_id") or plan.get("lesson") or plan.get("deck") or "") + " " + str(d.get("aula", ""))).lower()
+    if "farmacologia" in alvo or "radioterapia" in alvo:
         rx = re.compile(CLINICA.pattern.replace(r"dos(?:e|ing)|", r"dosing|dosage|"), re.I)
     clin = [e["key"] for e in entries if rx.search(_txt(_frente(e)))]
     share = len(clin) / max(1, len(entries))

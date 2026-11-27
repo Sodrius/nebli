@@ -37,6 +37,11 @@ TOP_ANKING = 3
 SIM_EXTERNO = 0.68         # 26/11: p90 dos acervos externos nas consultas da 82 fica entre 0,63 e 0,72
 SEM_DECISAO = ("NEBLI-vivo", "Kenhub")   # NEBLI-vivo vira associada pelo sh(); Kenhub tem rota própria (nebli.estruturas)
 MOTIVOS = ("repete:", "clinica", "outra-aula:", "only-step2", "nao-relacionado")
+# 26/11 (UC03 84): o Osler, acervo de referência clínico, é em português; a conferência de “clinica” lia só o vocabulário em inglês.
+CLINICA_PT = re.compile(r"\b(tratamento|tratar|conduta|paciente|pacientes|diagnostic\w*|exame|exames|indicac\w*|indicad\w*|sintoma\w*|"
+                        r"prognostic\w*|estadiamento|quadro clinico|manifesta-se|terapia|quimioterapia|radioterapia|cirurgia|"
+                        r"rastreio|rastreamento|criterio\w* diagnostic\w*|mulher de|homem de|anos com|dor|febre|"
+                        r"disease|indications?|exam|suggests?|apgar|scan)\b")
 ELEMENTOS_MIN = 0.8
 _STOP = set("""de da do das dos em no na nos nas um uma que se por para com como ao aos pela pelo pelas pelos mais menos não sua seu
 isso esse essa este esta entre sobre quando onde também ser são está estão tem têm cada qual porque pois assim então ainda depois
@@ -185,8 +190,10 @@ def conferir_motivo(nid, motivo, plan, run, d, anki=None):
         return None if str(nid) in _no_plano(plan) else "marcado “entra” e ausente do plano (nem cópia nem associada)"
     if not any(xl.startswith(p) for p in MOTIVOS):
         return f"motivo fora da lista fechada {MOTIVOS}: “{x[:50]}”"
-    if not texto.strip():
+    if not m:
         return "nota fora do índice (rodar nebli.semantica indexar)"
+    if not texto.strip():  # nota indexada só com imagem: não tem palavra que a ligue à aula
+        return None if xl.startswith("nao-relacionado") else "nota sem texto: só “nao-relacionado” ou “entra”"
     if xl.startswith("repete:"):
         ref = x.split(":", 1)[1].strip()
         alvo = next((e for e in plan.get("entries", []) if ref in (e.get("key"), str(e.get("src")))), None)
@@ -204,7 +211,7 @@ def conferir_motivo(nid, motivo, plan, run, d, anki=None):
         from nebli.gates_v20 import CLINICA
         if d.get("clinica_e_tema"):
             return "aula marcada clinica_e_tema: clínica do tema entra"
-        return None if CLINICA.search(texto) else "o texto do card não é clínico (tratamento, paciente, diagnóstico…)"
+        return None if (CLINICA.search(texto) or CLINICA_PT.search(_norm(texto))) else "o texto do card não é clínico (tratamento, paciente, diagnóstico…)"
     if xl.startswith("outra-aula:"):
         nome = _norm(x.split(":", 1)[1]).strip()
         if len(nome) < 5:
