@@ -107,6 +107,9 @@ def _registrar(run, arquivos, origem, categoria, src: Path, cache_uc: Path | Non
         return
     chave = hashlib.sha1(f"{src}|{tamanho}".encode()).hexdigest()[:12]
     base = (cache_uc / f"{chave}-{src.stem[:60]}") if cache_uc else (run / "fontes" / categoria / src.stem[:80])
+    if not cache_uc and len(src.stem) > 80:
+        # 27/11: nomes longos que só diferem no fim (… aos Fungos / … aos Vírus) colidiam no truncamento
+        base = run / "fontes" / categoria / f"{src.stem[:66]}-{chave[:8]}"
     local, texto = base.with_suffix(src.suffix.lower()), base.with_suffix(".txt")
     if not (texto.exists() and local.exists()):
         if not _copiar(src, local):
