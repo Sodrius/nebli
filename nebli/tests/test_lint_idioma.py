@@ -47,3 +47,11 @@ class IdiomaAnatomiaTest(unittest.TestCase):
     def test_outras_materias_continuam_em_ingles(self):
         from nebli.lint_cards import idioma_frente
         self.assertEqual(idioma_frente({'deck': 'NEBLI::UC03::P4::Patologia::70 Choque'}), 'en')
+
+
+class ArtigoATest(unittest.TestCase):
+    def test_frente_portuguesa_com_artigo_a_nao_vira_ingles(self):
+        from nebli.lint_cards import idioma_problemas
+        pt = 'A circulação posterior tem como artérias principais a vertebral, a basilar, a cerebral posterior e a comunicante {{c1::<b>posterior</b>}}'
+        p = {'deck': 'NEBLI::UC07::P1::Anatomia::04 Irrigação', 'entries': [{'key': 'a', 'origin': 'Autoral', 'fields': {'Text': pt, 'Extra': 'Short line'}}]}
+        self.assertEqual(idioma_problemas(p), [])

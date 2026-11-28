@@ -824,3 +824,5 @@ Mesma família (rodada comentarios-2026-11-27): 1790981523773, 1792713399954, 17
 Mesma família (rodada comentarios-2026-11-27): 1795688945810
 Mesma família imagem, chegou durante a rodada (comentarios-2026-11-27): 1795688931881
 Mesma família tamanho-imagem, chegou no fim da rodada (comentarios-2026-11-27): 1794688530885 — “imagens várias ficaram com tamanho em desacordo / lembra que uso 60% de aumento”
+Chegaram no fim da rodada (comentarios-2026-11-27): imagem 1791022173950 (“coloca mais uma imagem dessas veias num desenho de anatomia vascular”), 1794688535188; comentario 1792697327853
+Escrita, reincidência no fim da rodada (comentarios-2026-11-27): 1795223752442 (“mal escrito!!!!! NÃO CONSIGO COMPREENDER!!”) → a condição e o porquê na frente: anti-PD-1 só funciona se os T já {{c1::recognize}} o tumor, porque remove um freio

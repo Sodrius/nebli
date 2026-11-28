@@ -28,7 +28,7 @@ from nebli.kenhub import recorte
 OCUPACAO_MIN = 0.85
 ALTURA_MIN = 0.65
 EM_PX = 20.0                                  # fonte-base do cartão do Anki
-JANELAS = {"notebook-160": (1440 / 1.6, 900 / 1.6, 1.6), "celular": (390.0, 844.0, 1.0)}
+JANELAS = {"notebook-60": (1440 / 0.6, 900 / 0.6, 0.6), "celular": (390.0, 844.0, 1.0)}   # 28/11: Davi usa zoom de 60%, não 160%
 
 # Por modelo: caminho do elemento da figura em cada estado (do mais externo ao img), e do comentário.
 MODELOS = {
@@ -179,10 +179,20 @@ def teto_altura(css, modelo, estado, janela):
     mobile = janela == "celular"
     blocos = _blocos(css, vw, mobile)
     caminho = MODELOS[modelo]["figura"][estado]
-    v = _propriedade(blocos, caminho, "max-height", mobile)
+    v = altura_explicita(css, modelo, estado, janela) or _propriedade(blocos, caminho, "max-height", mobile)
     if v is None or v.strip() in ("none", "100%"):
         return None, vh
     return _calc(v, vh, vw), vh
+
+
+def altura_explicita(css, modelo, estado, janela):
+    """`height` da figura em vh/calc (não auto). Sem ela a figura aparece no tamanho do arquivo × zoom: com zoom de 60% uma figura
+    recortada (menos pixels) aparece menor que as outras — Davi, 28/11 (1794688530885): “imagens várias ficaram com tamanho em desacordo /
+    lembra que uso 60% de aumento”."""
+    vw, vh, _ = JANELAS[janela]
+    mobile = janela == "celular"
+    h = _propriedade(_blocos(css, vw, mobile), MODELOS[modelo]["figura"][estado], "height", mobile)
+    return h if h and "vh" in h else None
 
 
 def _px(v, vh, vw, em):
@@ -209,7 +219,7 @@ def altura_comentario(css, modelo, janela):
     if mar:
         n = [_px(x, vh, vw, fonte) if x not in ("auto",) else 0.0 for x in mar.split()]
         marv = n[0] if n else 0.0
-    linhas = 2 if janela == "notebook-160" else 4
+    linhas = 2 if janela == "notebook-60" else 4
     return linhas * fonte * lh + padv + marv + 8 + MODELOS[modelo]["extra_px"]   # 8 = padding do cartão
 
 
@@ -233,13 +243,16 @@ def verificar_css(css: str, modelo: str) -> list[str]:
         for estado in MODELOS[modelo]["figura"]:
             teto, vh = teto_altura(css, modelo, estado, janela)
             if teto is None:
-                prob.append(f"{janela}/{estado}: figura sem teto de altura (max-height): com zoom de 160% uma figura quadrada passa da janela e a página rola")
+                prob.append(f"{janela}/{estado}: figura sem teto de altura (max-height): uma figura alta passa da janela e a página rola")
                 continue
+            if janela != "celular" and not altura_explicita(css, modelo, estado, janela):
+                prob.append(f"{janela}/{estado}: figura sem altura explícita (height em vh): com zoom de 60% ela aparece no tamanho do "
+                            "arquivo × 0,6 e as recortadas ficam menores que as outras")
             frac = teto / vh
             topo = MODELOS[modelo].get("topo_px", {}).get(estado, 0)
             if frac < ALTURA_MIN:
                 prob.append(f"{janela}/{estado}: teto da figura {teto:.0f}px de {vh:.0f}px de janela = {frac:.0%} (mínimo {ALTURA_MIN:.0%}); "
-                            f"a reserva de {vh - teto:.0f}px vale mais com zoom de 160%")
+                            f"a reserva de {vh - teto:.0f}px não sobra para a figura")
             if teto + com_com + topo > vh + 1 and estado != "sem-comentario":
                 prob.append(f"{janela}/{estado}: figura {teto:.0f}px + comentário {com_com:.0f}px + topo {topo}px passam da janela de {vh:.0f}px: a página rola")
     return prob

@@ -2401,3 +2401,9 @@ Regra reescrita: pipeline §4 (tabela e passo 0). Busca com 30 AnKing e 10 por a
 - `s1_secoes_sugeridas`.
 
 Testes em `test_gates_v21`.
+
+## F-20261128-CLAUDE-01 — zoom de 60%; só anatomia em português
+
+Davi, literal (28/11, no chat, respondendo se o zoom do Anki era 60% ou 160%): “60% / corrige tudo e deixa só anato em português, o que não for não deixa. se for, deixa.” No Anki (1794688530885): “imagens várias ficaram com tamanho em desacordo / lembra que uso 60% de aumenot”.
+
+Causa medida: o CSS de 27/11 foi calibrado para 160% e deixava a figura no tamanho do arquivo (`width:auto`); com zoom de 60% as figuras recortadas (menos pixels) apareciam menores que as outras. Aplicação: altura explícita da figura (`height` em vh, igual na frente e no verso, `object-fit: contain`) nos modelos Kenhub Referência, Kenhub IO e IOE v2; trava `nebli/kenhub/tamanho.py` simulando 60% e exigindo altura explícita (teste com o CSS de 27/11 reprovando). Idioma: 87 cards de fora da anatomia passaram ao inglês (Fisiologia UC07 quase toda); anatomia segue frente PT, verso EN; o detector de inglês do lint contava o artigo “a” como inglês (corrigido, com teste). Cópias AnKing de anatomia continuam em inglês.

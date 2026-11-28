@@ -15,10 +15,14 @@ CSS_REF_HOJE = """.card{margin:0;padding:4px;text-align:center;background:#fff}.
 .kh-com{background:#fff;color:#111;border-radius:8px;padding:10px 16px;margin:8px auto 0!important;max-width:900px;font-size:24px;line-height:1.35;text-align:center}
 @media(max-width:600px){.kh-com{font-size:21px}.ref-wrap img{max-height:calc(100vh - 230px)!important}}
 """
-CSS_REF_NOVO = """.card{margin:0;padding:4px;text-align:center}
+CSS_REF_27 = """.card{margin:0;padding:4px;text-align:center}
 .ref-wrap img{display:block;margin:0 auto;max-width:100%;width:auto;height:auto;max-height:calc(100vh - 112px)!important}
 .kh-com{background:#fff;padding:6px 14px;margin:6px auto 0!important;max-width:860px;font-size:20px;line-height:1.3;text-align:center}
-@media(max-width:600px){.kh-com{font-size:17px}.ref-wrap img{max-height:calc(100vh - 150px)!important}}
+"""
+CSS_REF_NOVO = """.card{margin:0;padding:4px;text-align:center}
+.ref-wrap img{display:block;margin:0 auto;max-width:100%;width:100%;object-fit:contain;height:calc(100vh - 112px)!important;max-height:none!important}
+.kh-com{background:#fff;padding:6px 14px;margin:6px auto 0!important;max-width:860px;font-size:20px;line-height:1.3;text-align:center}
+@media(max-width:600px){.kh-com{font-size:17px}.ref-wrap img{height:calc(100vh - 150px)!important}}
 """
 CSS_IO_HOJE = """#kh-img img { max-height: calc(100vh - 12px); }
 #kh-card.com #kh-img img{max-height:calc(100vh - 215px)!important}
@@ -64,26 +68,31 @@ class TamanhoFigura(unittest.TestCase):
 
 
 class TamanhoCss(unittest.TestCase):
-    def test_reprova_css_de_hoje_com_zoom_160(self):
+    def test_reprova_css_de_hoje(self):
         prob = tamanho.verificar_css(CSS_REF_HOJE, "referencia")
-        self.assertTrue(any("notebook-160" in p and "64%" in p for p in prob), prob)
+        self.assertTrue(any("notebook-60" in p and "altura explícita" in p for p in prob), prob)
+
+    def test_reprova_css_de_27_11_tamanho_em_desacordo(self):
+        """O CSS aplicado em 27/11 (calibrado para 160%) deixava a figura no tamanho do arquivo: Davi, 28/11, “tamanho em desacordo”."""
+        prob = tamanho.verificar_css(CSS_REF_27, "referencia")
+        self.assertTrue(any("altura explícita" in p for p in prob), prob)
 
     def test_aprova_css_novo(self):
         self.assertEqual(tamanho.verificar_css(CSS_REF_NOVO, "referencia"), [])
 
-    def test_io_de_hoje_reprova_e_mostra_a_conta(self):
+    def test_io_de_hoje_reprova(self):
         prob = tamanho.verificar_css(CSS_IO_HOJE, "io")
-        self.assertTrue(any("62%" in p for p in prob), prob)
+        self.assertTrue(any("altura explícita" in p for p in prob), prob)
 
     def test_teto_resolvido_com_calc_e_zoom(self):
-        teto, vh = tamanho.teto_altura(CSS_REF_HOJE, "referencia", "com-comentario", "notebook-160")
-        self.assertAlmostEqual(vh, 562.5)
-        self.assertAlmostEqual(teto, 362.5)
+        teto, vh = tamanho.teto_altura(CSS_REF_HOJE, "referencia", "com-comentario", "notebook-60")
+        self.assertAlmostEqual(vh, 1500.0)
+        self.assertAlmostEqual(teto, 1300.0)
         teto, vh = tamanho.teto_altura(CSS_REF_HOJE, "referencia", "com-comentario", "celular")   # @media(max-width:600px) vale no celular
         self.assertAlmostEqual(teto, 614.0)
 
     def test_reserva_que_nao_cabe_o_comentario_reprova(self):
-        css = CSS_REF_NOVO.replace("calc(100vh - 112px)", "calc(100vh - 40px)")
+        css = CSS_REF_NOVO.replace("calc(100vh - 112px)", "calc(100vh - 20px)")
         prob = tamanho.verificar_css(css, "referencia")
         self.assertTrue(any("rola" in p for p in prob), prob)
 

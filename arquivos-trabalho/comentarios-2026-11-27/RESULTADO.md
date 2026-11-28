@@ -27,3 +27,10 @@ Erro meu achado na releitura: 3 cards perderam a figura do verso na reescrita; d
 - **Pergunta a Davi:** zoom do Anki é 60% ou 160%? O lote supôs 160%; o comentário novo (1794688530885) diz “uso 60% de aumento” e que “imagens várias ficaram com tamanho em desacordo”. Os 6 itens de tamanho ficam abertos até isso.
 - 23 comandos de imagem sem figura real que mostre o alvo (busca registrada em cada item: AnKing, Robbins, Abbas, Alberts, Moore, Kenhub).
 - Tabs dos reescritos: pausados (`config/tabs-pausados.json`). Sync: pendente até Davi ficar ocioso.
+
+## 28/11 — continuação (Davi: “60% / corrige tudo e deixa só anato em português”)
+- **Zoom 60%:** a causa do “tamanho em desacordo” era o CSS de 27/11 deixar a figura no tamanho do arquivo (as recortadas, com menos pixels, apareciam menores). Agora a figura tem altura explícita (vh), igual na frente e no verso, nos modelos Kenhub Referência, Kenhub IO e IOE v2; trava `nebli/kenhub/tamanho.py` simula 60% e exige altura explícita (11 testes). CSS anterior em `css-antes-28-11.json`. Os 6 pedidos de tamanho foram fechados.
+- **Idioma:** 87 cards de fora da anatomia passaram ao inglês (Fisiologia UC07 quase toda); 16 de anatomia que pareciam em inglês já estavam em português — o detector do lint contava o artigo “a” como inglês (corrigido, com teste). Cópias AnKing de anatomia (111) seguem em inglês.
+- **Plexo basilar:** card dizia “seio par”; corrigido para ímpar (une os dois petrosos inferiores sobre o clivo).
+- **Comentários que chegaram durante:** caput medusae (figura da região paraumbilical do Moore), pregas peritoneais (Kenhub: órgão intraperitoneal com o meso), glossofaríngeo (verso com o porquê), PD-1 (reescrito: “NÃO CONSIGO COMPREENDER”).
+- Trava: 14/16 OK — faltam o sync (Davi estudando) e 1 comentário que chegou depois do fechamento (1794790688713), que fica para a próxima rodada.

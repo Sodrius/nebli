@@ -31,7 +31,8 @@ MAX_EXTRA = 34          # Extra AnKing: 25% vazio, mediana 19, p75 34
 MAX_EXTRA_HARD = 51     # p90
 # "no" e "do" ficam de fora: também são palavras inglesas ("no C5a", "do not").
 PT = re.compile(r"\b(que|não|são|está|pelo|pela|uma|um|dos|das|com|para|da|de|na|em|é|e|o|os|ao|tem|células?)\b", re.I)
-EN = re.compile(r"\b(the|of|and|is|which|with|to|in|by|a|an)\b", re.I)
+# 28/11: "a" saiu (é também o artigo português e fazia frente de anatomia em PT parecer inglês: “A circulação posterior … a vertebral, a basilar”)
+EN = re.compile(r"\b(the|of|and|is|which|with|to|in|by|an)\b", re.I)
 CLOZE = re.compile(r"\{\{c(\d+)::(.*?)(?:::.*?)?\}\}", re.S)
 VAZIAS = {"this", "that", "with", "from", "into", "they", "their", "them", "have", "only", "also", "when", "which", "where", "while", "more", "most", "than", "each", "both"}
 GENERICOS = {"encode", "encodes", "toxic", "dna", "rna", "protein", "proteins", "virus", "viruses", "cell", "cells", "host", "enzyme",
