@@ -1287,7 +1287,7 @@ def plan_checks(run, plan):
             out.append(("BT04 sem card cujo alvo é apenas haustros (anatomia macroscópica)"
                         + (f": {off_scope[:3]}" if off_scope else ""), not off_scope))
     hard = [key for key, text, extra, extra_problems in lint_cards.from_plan(run / "plan.json")
-            if any(level == "dura" for level, _ in (lint_cards.check(key, text, extra, version=int(plan.get("pipeline_versao") or 1), front_language=plan.get("idioma_frente", "en")) if text else []) + extra_problems)]
+            if any(level == "dura" for level, _ in (lint_cards.check(key, text, extra, version=int(plan.get("pipeline_versao") or 1), front_language=lint_cards.idioma_frente(plan)) if text else []) + extra_problems)]
     out.append(("lint dos autorais sem reprovação dura (busca nos externos, espelhos, forma AnKing)", not hard))
     orders = [e.get("order") for e in entries]
     out.append(("ordem da aula: toda entrada com posição e slide em 'evid'", all(orders) and all(str(e.get("evid", "")).lower().startswith("slide") for e in entries)))

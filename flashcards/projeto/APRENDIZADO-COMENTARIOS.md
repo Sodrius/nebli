@@ -51,3 +51,9 @@ O relatório final no chat inclui os principais aprendizados, a contagem de apro
 - **Aprendido:** pedido de deck inteiro (tamanho, tradução, metatexto, número do nervo) se resolve por script ou lote do deck, não card a card; Davi reverteu a regra de 20/11 (tradução em todo termo) para “só anatomia e nomenclatura”; IO do Kenhub precisa do qualificador visível (nova arquitetura); “vai e volta” = hide one guess one, “juntar tudo” = um card; Modelo elogiado alterado depois (1792697136054) volta ao texto aprovado.
 - **Custo:** 12 grupos que reliam 115 KB cada estouraram o limite duas vezes; o modo econômico (cartilha de 5 KB, 6 lotes, imagens num passo só, varredura em um agente) fechou a rodada. Preço: registro por item (similares, exemplo, modelo) mais raso, declarado como pendência do gate.
 - **Para o Revisor Mestre:** lacuna que sai pela raiz traduzida; autoral > 45 palavras em série; metatexto; lógica abstrata no 81 (seção 25/11 no APRENDIZADO-REVISOR). Sem medição cega nova.
+
+## 27/11/2026 — rodada `arquivos-trabalho/comentarios-2026-11-27` (Claude)
+
+- **Pedido:** “corrige os comentários que faltam todos / corrige os que tem o mesmo problema mas eu ainda não mencionei”. 105 pendências (sobras de 25 e 26/11 + comentários novos no deck de inervação do digestório), em 12 famílias (`familias.json`).
+- **Aprendido:** Davi reverteu a tradução da AN14 (“deck anato tem que vir sempre em português”); as edições dele na AN14 (“MUDEI UNS CARDS, APRENDE”) ensinam uma informação por card, mais lacunas no mesmo fato e o sistema também como lacuna; prova que pede “descreva a inervação de X” exige um organizador por órgão; o zoom do Anki dele é 160% (tamanho de figura e texto calibrados para isso).
+- **Custo:** três agentes Sonnet, um por família (figuras dos cards de texto, visual do Kenhub, parecer dos reescritos); o principal escreveu os textos e o diagnóstico uma vez por família.

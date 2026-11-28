@@ -334,6 +334,7 @@ def g7_forma(run, plan):
         v21 = int(plan.get("pipeline_versao") or 1) >= 21  # 26/11: resposta em negrito dentro da lacuna é o padrão aprovado
         pend += [f"{e['key']}: {p[:60]}" for p in (forma_das_lacunas(e, e.get("origin") == "Autoral", v21=v21) or [])]
     pend += [lab for lab, ok in inducao_clozes(plan) + cores_rubrica(plan) if ok is not True]
+    pend += lint_cards.idioma_problemas(plan)  # 27/11: anatomia sempre com frente em português
     from nebli.qualidade_comentarios import verso_com_hifen  # F-20261116-CLAUDE-01
     for e in plan.get("entries", []):
         if e.get("origin") == "Autoral" and verso_com_hifen((e.get("fields") or {}).get("Extra", "")):

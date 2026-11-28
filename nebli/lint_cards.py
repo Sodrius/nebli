@@ -219,6 +219,30 @@ def justification(entry):
     return problems
 
 
+def idioma_frente(plan):
+    """Idioma da frente dos autorais. Anatomia é sempre português (Davi, 27/11, 1795688937510: “deck anato tem que vir sempre em
+    português”; 1795688943010: “port”). Causa medida: o plano da AN14 não declarava `idioma_frente`, o padrão era "en" e a rodada
+    de 26/11 traduziu o deck para o inglês sem nenhuma trava disparar."""
+    if "::Anatomia::" in str(plan.get("deck", "")):
+        return "pt"
+    return plan.get("idioma_frente") or "en"
+
+
+def idioma_problemas(plan):
+    """Só as reprovações de idioma (frente e Extra) dos autorais do plano, pela regra de `idioma_frente`."""
+    idioma, out = idioma_frente(plan), []
+    for e in plan.get("entries", []):
+        if e.get("origin") != "Autoral":
+            continue
+        f = e.get("fields") or {}
+        if not f.get("Text"):
+            continue
+        for nivel, m in check(e.get("key", "?"), f["Text"], f.get("Extra", ""), front_language=idioma):
+            if nivel == "dura" and ("frente em" in m or "Extra em" in m):
+                out.append(f"{e.get('key', '?')}: {m}")
+    return out
+
+
 def from_plan(path):
     plan = json.loads(Path(path).read_text(encoding="utf-8"))
     entries = plan["entries"]
@@ -268,7 +292,7 @@ def main():
         parser.error("informe plan.json ou --anki '<busca>'")
     cards = from_plan(args.plano) if args.plano else from_anki(args.anki)
     version = int(json.loads(Path(args.plano).read_text()).get("pipeline_versao", 8)) if args.plano else 8
-    front_language = json.loads(Path(args.plano).read_text()).get("idioma_frente", "en") if args.plano else "en"
+    front_language = idioma_frente(json.loads(Path(args.plano).read_text())) if args.plano else "en"
     total = hard = 0
     for key, text, extra, extra_problems in cards:
         total += 1

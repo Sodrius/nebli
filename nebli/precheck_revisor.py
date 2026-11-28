@@ -31,7 +31,7 @@ def problemas(run: Path):
     probs = []
     v = int(plan.get("pipeline_versao") or 1)
     for key, text, extra, ep in lint_cards.from_plan(run / "plan.json"):
-        duros = [m for lvl, m in (lint_cards.check(key, text, extra, version=v, front_language=plan.get("idioma_frente", "en")) if text else []) + ep if lvl == "dura"]
+        duros = [m for lvl, m in (lint_cards.check(key, text, extra, version=v, front_language=lint_cards.idioma_frente(plan)) if text else []) + ep if lvl == "dura"]
         probs += [f"lint {key}: {m}" for m in duros]
     respostas = defaultdict(list)
     for e in plan.get("entries", []):

@@ -399,6 +399,7 @@ Operação: reconstruir de onde vem, as etapas e o resultado. Herdar: sequência
 **Modelo 1791744812583** (“ficou top esse card”). `In paracoccidioidomycosis, conidia from the environmental {{c1::mold}} form are inhaled, and in tissue the fungus becomes a {{c1::yeast}}`
 **Modelo 1794245990215** (“MELHOREI, APRENDE”). `O cerebelo recebe a propriocepção {{c3::ipsilateral}} da {{c1::medula espinal}} pelo pedúnculo cerebelar {{c2::inferior}}`
 **Modelo 1794420124582** (“melhorei, aprende”, 20/11). `Progression of a <b>stratified epithelium</b> toward cancer:<br><br>- {{c1::<b>hyperplasia</b>}}<br>- {{c1::<b>dysplasia</b>}}<br>- <b>carcinoma in situ</b><br>- <b>invasive cancer</b>: breach of the {{c1::basement membrane}}` → processo cujos passos têm nome: a sequência dos nomes é a pista, lacuna nos passos iniciais e no elo que muda a categoria; a descrição de cada passo vai ao verso.
+**Modelo 1795688943633** (edição de Davi, 27/11: “MUDEI UNS CARDS, APRENDE”). `The {{c2::inferior hypogastric}} plexus receives {{c3::sympathetic}} fibers from the hypogastric nerves and parasympathetic fibers from S2–S4 through the {{c1::pelvic splanchnic}} nerves` → várias lacunas no mesmo fato, cada uma com seu índice.
 Anti do tipo: **Anti 1792786400257** (passo isolado sem o ciclo); **Anti 1792695021189** (etapa sem o processo na frente); **Anti 1793984250726** (ordem invertida, “;”).
 
 ## §T3. Contraste por critério comum
@@ -430,6 +431,8 @@ Operação: recuperar os itens de um eixo que a aula/fonte define e o papel de c
 **Modelo 1792787420154** (“deixa como exemplar, muito melhor desse jeito”). padrões de infecção viral, uma linha por padrão com o critério temporal visível.
 **Modelo 1793784423639** (edição de Davi, “NEGRITO ZUADO: melhorei”). `<b>Mast-cell:</b><br><br>{{c2::<b>Vasodilation</b>}} and leakage: {{c1::<b>histamine</b>}}<br>{{c2::<b>Bronchoconstricting</b>}} lipids: {{c1::<b>leukotrienes</b>}}<br>Late {{c2::<b>inflammatory</b>}} proteins: {{c1::<b>cytokines</b>}}` → organizador nos dois sentidos: a palavra que discrimina cada linha é negrito e lacuna c2.
 **Modelo 1794420136378** (edição de Davi, 20/11: “em organizadores, economizar palavras é essencial / melhorei, aprende”). `Three routes of <b>metastatic spread</b>:<br><br>- <b>carcinomas</b>: {{c1::lymphatic}}<br>- <b>sarcomas</b>: {{c1::hematogenous}}<br>- <b>ovarian carcinoma</b>: {{c1::cavities}}` → pista de uma ou duas palavras em negrito, resposta de uma palavra; qualificadores (mostly, classically, seeding of body) saem da frente.
+**Modelo 1794790684914** (“melhorei, aprende”, 26/11). `<u>Inervação</u> do 1/3 <b>posterior da língua</b>: - {{c2::sensibilidade}}: {{c1::glossofaríngeo (IX)}} - {{c2::motricidade}}: {{c1::hipoglosso (XII)}}` → vai e volta.
+**Modelo 1795688938258** (edição de Davi, 27/11). `{{c2::Sympathetic}} ganglia by gut segment / Stomach and duodenum: {{c1::celiac}} / …` → o sistema também é lacuna.
 Anti do tipo: **Anti 1793784421465** (cloze no detalhe secundário); **Anti 1792677734151** (rótulos sem relação); **Anti 1792175889534** (excesso de clozes); **Anti 1791984889849** (deitado); **Anti 1792787428653** (rótulos genéricos, indução fraca); **Anti 1792624477502** (lista incompleta); **Anti 1792756972610** (excesso de negrito).
 
 ## §T5. Fato-chave situado
@@ -443,6 +446,9 @@ Operação: lembrar um nome, número ou estrutura que vale saber naquele context
 **Modelo 1793875231450** (“MELHOREI O CARD, APRENDE”). `Scar formation results in {{c1::75%}} of tensile strength regained by {{c2::3}} months`
 **Modelo 1790981524153** (“bom card”). `The three branches of the inferior mesenteric artery are the left colic, the {{c1::sigmoid}} and the superior rectal arteries`
 **Modelo 1791625431383** (“MELHOREI O CARD”). `Class switching of IgM is mediated by CD40L and cytokines from {{c1::T helper}} cells`
+**Modelo 1794688536712** (“bom card como um todo!!!”, 25/11). `Entre as lâminas do <b>mesocolo transverso</b> correm as artérias e veias {{c1::cólicas médias}}` (anatomia: frente PT, verso EN).
+**Modelo 1792332212625** (“isso sim é uma boa imagem”, 25/11). nervos VI, VII e VIII saindo do sulco {{c1::bulbo-pontino}} com a figura da face do tronco.
+**Modelo 1795688945810** (edição de Davi, 27/11). `Above the <b>pectinate line</b>, <u>visceral sensation</u> detects {{c1::<b>distension</b>}}` → ele cortou a segunda frase: uma informação por card.
 Anti do tipo: **Anti 1792339386764** (“card mt bobo”); **Anti 1791575683767** (trivia); **Anti 1791627548276** (sigla sozinha); **Anti 1792713388840** (resposta na pergunta).
 
 ## §T6. Leitura de figura ou gráfico
@@ -735,3 +741,86 @@ Mesma família (rodada comentarios-2026-11-26-codex): 1791014714399, 17923299484
 
 **organizador** · Modelo 1793875228525 · Anti 1792175889534. Indicação: Lista que se decora junta vai num organizador só, com um índice para todas as lacunas.
 Mesma família (rodada comentarios-2026-11-26-codex): 1795655492262, 1795655492562
+
+---
+
+# PARTE J — Rodada de comentários 27/11 (Claude): famílias e edições de Davi
+
+`arquivos-trabalho/comentarios-2026-11-27` (105 pendências; diagnóstico em `familias.json`). O ✓ é correção do executor, salvo onde diz edição de Davi.
+
+## J1. Edições de Davi (“MUDEI UNS CARDS, APRENDE”, 1795688945810) — Modelos novos
+**Modelo 1795688945810** (§T5, edição de Davi). Antes: `Above the <b>pectinate line</b>, <u>visceral sensation</u> detects {{c1::<b>distension</b>}}. Below it, pudendal fibers carry pain, touch and temperature.` Depois, por ele: só a primeira frase → **uma informação por card**; a segunda frase sai (ou vira outro card).
+**Modelo 1795688943633** (§T2, edição de Davi). `The {{c2::inferior hypogastric}} plexus receives {{c3::sympathetic}} fibers from the hypogastric nerves and parasympathetic fibers from S2–S4 through the {{c1::pelvic splanchnic}} nerves` → **várias lacunas no mesmo fato** (o plexo, o sistema e o nervo), cada uma com seu índice.
+**Modelo 1795688938258** (§T4, edição de Davi). `{{c2::Sympathetic}} ganglia by gut segment / Stomach and duodenum: {{c1::celiac}} / …` → **o sistema também é lacuna** (c2), como no vai e volta (Modelo 1794790684914).
+Indicação: uma informação por card; dentro dela, mais lacunas; o eixo do organizador (sistema, estrutura) também se cobra.
+
+## J2. Deck de anatomia sempre em português (família anato-portugues)
+Davi: “deck anato tem que vir sempre em português” (1795688937510); “port” (1795688943010).
+**Anti 1795688937510.** ✗ caixa do Kenhub `Right recurrent laryngeal nerve` e frentes `The anterior vagal trunk sends branches…` no deck de inervação do digestório (a rodada de 26/11 leu “colocar deck para ser todo inglês” como ordem de traduzir) → ✓ caixa com o Nome PT e frente `Pelo <u>omento menor</u>, o <b>tronco vagal anterior</b> manda o ramo {{c1::<b>hepático</b>}} ao fígado e às vias biliares`; verso continua em inglês. Modelo da família: 1794688536712.
+Mesma família (rodada comentarios-2026-11-27): 1795688943010.
+Indicação: Anatomia é sempre frente em português e verso em inglês, declarado ou não no plano (trava `lint_cards.idioma_problemas`, gate 7).
+
+## J3. Faltou o card que a prova pede (família conteudo-faltando)
+Davi: “nesse deck faltou card que menciona a inervação simpática e parassimpática dos órgãos não ficou claro para mim o quê inerva o quê” (1795688936884); “tem que ter comparando simpático x parassimpático pra essas estruturas” (1795688938258); “falta um card com visão geral da inervação do tgi” (1795688941510); “card que cobra que eu saiba nomear a ordem” (1792447803187); “cards de inervação tem mts genéricos a prova me cobra saber […] o que inerva cada coisa” (1792697328203); “faltou card com o básico dessas coisas, tipo simpático x parassimpático” (1794791912794); “faltam cards para vias? […] sinto falta de organização nisso” (1792588686967); “FAZER MAIS ORGANIZADOR SOBRE O POLÍGONO DE WILLIS” (1794421452608).
+**Anti 1795688936884.** ✗ cada nervo do digestório num card solto, nenhum que deixe escrever “descreva a inervação do estômago” (P2-8a) → ✓ um organizador por órgão: `Inervação do <b>estômago</b>: <u>Simpática</u>: nervo esplâncnico {{c1::<b>maior</b>}} → gânglio {{c1::<b>celíaco</b>}} / <u>Parassimpática</u>: troncos {{c2::<b>vagais</b>}} anterior e posterior`, mais a visão geral e a ordem dos gânglios pré-vertebrais. Modelo da família: 1794790684914.
+Mesma família (rodada comentarios-2026-11-27): 1792447803187, 1792588686967, 1792697328203, 1794421452608, 1794791912794, 1795688938258.
+Indicação: questão de prova que pede “descreva a inervação de X” vira um organizador por órgão com simpático e parassimpático lado a lado; pedido de visão geral vira organizador do caminho inteiro.
+
+## J4. Uma informação por card; mais lacunas (família uma-info-mais-clozes)
+Davi: “isso tinha que ter mais cards, tá passando do limite de uma info por card” (1795688939886); “coloca mais clozes” (1795688932384).
+**Anti 1795688939886.** ✗ `The celiac plexus receives sympathetic fibers from the greater and lesser splanchnic nerves. Its main parasympathetic input is the celiac branch of the {{c1::posterior}} vagal trunk.` → ✓ `O <b>plexo celíaco</b> recebe o <u>parassimpático</u> pelo ramo celíaco do tronco vagal {{c1::<b>posterior</b>}}` + card novo para as fibras vagais que o atravessam sem sinapse. Modelo: 1795688945810 (J1).
+Mesma família (rodada comentarios-2026-11-27): 1795688932384.
+
+## J5. Vai e volta nos organizadores de pares (família vai-e-volta)
+Davi: “VAI E VOLTA” (1792347669041, 1794225832822).
+**Anti 1794225832822.** ✗ `<b>Reto lateral</b>: nervo {{c1::abducente}}` (só um sentido) → ✓ `{{c2::<b>Reto lateral</b>}}: nervo {{c1::<b>abducente (VI)</b>}}`. Modelo: 1794790684914.
+Mesma família (rodada comentarios-2026-11-27): 1792347669041.
+
+## J6. Escrita: duas frases na frente viram uma relação (família escrita)
+Davi: “não fica claro o que quer explicar. isso é um bom card, mas mal escrito. conecta checkpoint, ponto e proteína de cada (tem que ter o que checa em cada ponto)” (1794420135379); “mais cloes por vez e sem entregar resposta no card” (1792697326126).
+**Anti 1792697326126.** ✗ `V1 e V2 são {{c1::sensitivos}} e V3 é {{c2::misto}}, pois leva também a raiz motora da {{c3::mastigação}}` (a oração final entrega “misto”) → ✓ organizador `{{c1::Oftálmico}} (V1): {{c2::sensitivo}} / {{c1::Maxilar}} (V2): {{c2::sensitivo}} / {{c3::Mandibular}} (V3): {{c2::misto}}`, a raiz motora no verso. Modelo da família: 1791631347467.
+Mesma família (rodada comentarios-2026-11-27): 1791631346967, 1792348880739, 1792439182903, 1792447781790, 1794420135379, 1794506375794, 1794791913690, 1795223748390, 1795688938011, 1795688939011, 1795688940382, 1795688941252, 1795688941510.
+
+## J7. Verso que responde a pergunta do card (família comentario)
+**Anti 1791744820056.** ✗ verso `The capsule is made of glucuronoxylomannan` (nome solto) → ✓ `The capsule polysaccharide, glucuronoxylomannan, is shed into tissue and blood and dampens macrophages and dendritic cells<br>Less antigen presentation means a weak Th1 response, so the yeast is not cleared`. Modelo: 1791625434983.
+Mesma família (rodada comentarios-2026-11-27): 1790999832528, 1791625435783, 1793986746609, 1795119232254, 1795185243304, 1795688932136, 1795688932882, 1795688940635, 1795688943633; e, pela varredura, 40 notas da UC07 com verso vazio.
+
+## J8. Destaques no deck inteiro (família destaques, comando r)
+**Anti 1792347662168.** ✗ `O <b>estriado <u>dorsal</u> (neoestriado)</b> é formado pelo núcleo caudado e pelo {{c1::putâmen}}` → ✓ `O <u>estriado dorsal</u> (neoestriado) une o núcleo caudado e o {{c1::<b>putâmen</b>}}…`. Modelo: 1793784423639.
+Mesma família (rodada comentarios-2026-11-27): 1792350086885, 1792713395706, 1793986737639, 1794495622445, 1794791911427, 1794844462323, 1795185238280, 1795205203573, 1795688939381; e, pelo comando r, 1.180 notas dos 12 decks de origem com a resposta em negrito dentro do cloze.
+
+## J9. Kenhub: caixa e seta fora da anatomia; figura grande no zoom de Davi
+Davi: “ficou em cima da imagem o balão azul” (1792697327353); “seta e caixa na frente” (1795688935883); “TIRA SETA” (1792447795512); “ERRADA A SETA” (1792440398245, três vezes); “AUMENTAR IMAGEM NESSES CASOS, AINDA TÁ PEQUENA. NO GERAL USO AUMENTO EM 60% NO ANKI, SAIBA DISSO PARA AJUSTAR TAMANHO DE IMAGEM E TEXTO SEMPRE / COLOCA GATE PARA ISSO” (1794746565229).
+**Anti 1792697327353.** ✗ caixa azul do nervo VIII sobre o encéfalo → ✓ caixa em área livre ou numa faixa de margem, seta fina que para na borda da estrutura. **Anti 1794746565229.** ✗ figura quadrada com metade de margem branca e CSS calibrado a 100% → ✓ margem recortada e CSS conferido simulando o zoom de 160% (`nebli.kenhub.tamanho`). Modelos: 1792332212625 (figura), 1790981521328 (tamanho).
+Mesma família (rodada comentarios-2026-11-27): 1792244824618, 1792697132305, 1794688545113, 1795688942008, 1795688936133, 1795688935008, 1794688539811; tamanho: 1790981523773, 1792713399954, 1792713406304, 1794421451974, 1795688935635, 1795688940883, 1795688942258.
+
+## J10. Imagem: procurar no AnKing antes de declarar “sem figura”
+Davi: “tem uma imagem top do anking que cobre isso” (1794500221660). Os cards remarcados com `q` depois de “sem_figura” em 26/11 tinham sido procurados só em livro e Kenhub. Indicação: procurar primeiro no AnKing da coleção pelo significado do card (Pathoma, B&B, First Aid), depois livro e Kenhub. Modelo: 1790981521328 · Anti 1791023364492.
+
+## J11. Indicações e cards por família (literal de `familias.json`, rodada comentarios-2026-11-27)
+**imagem** · Modelo 1790981521328 · Anti 1791023364492. Indicação: Imagem: procurar primeiro no AnKing da coleção pelo significado do card, depois livro e Kenhub; abrir cada candidata e só aceitar a que mostra o alvo.
+Mesma família (rodada comentarios-2026-11-27): 1791630906367, 1791630910843, 1792170504179, 1792350103411, 1792695031916, 1792753634202, 1794245992290, 1794420124327, 1794420125627, 1794491888167, 1794491888736, 1794491889244, 1794491889492, 1794491897343, 1794500221660, 1794500227284, 1794508491884, 1794534418256, 1794561712460, 1794790684238, 1794844464646, 1794844466828, 1795119156028, 1795119229353, 1795119231504, 1795119232505, 1795185229251, 1795185231278, 1795185241131, 1795205209976, 1795205212979, 1795205216876, 1795223740291, 1795223751841, 1795688939634
+**corte-horizontal-um-card** · Modelo 1792065031181 · Anti 1794790687989. Indicação: Nota retirada por ter sido substituída perde também as tags de comando ao ser retirada.
+Mesma família (rodada comentarios-2026-11-27): 1794790687989, 1794790688039, 1795655512361
+**escrita** · Modelo 1791631347467 · Anti 1795185226179. Indicação: Comando de escrita: uma relação por frente, contexto → mecanismo → nome na lacuna; duas frases na frente viram dois cards.
+Mesma família (rodada comentarios-2026-11-27): 1791631346967, 1792348880739, 1792439182903, 1792447781790, 1792697326126, 1794420135379, 1794506375794, 1794791913690, 1795223748390, 1795688938011, 1795688939011, 1795688940382, 1795688941252, 1795688941510
+**comentario** · Modelo 1791625434983 · Anti 1791628676074. Indicação: Comando de comentário só se cumpre quando o verso responde por que a resposta é aquela, em 1 a 3 linhas.
+Mesma família (rodada comentarios-2026-11-27): 1790999832528, 1791625435783, 1791744820056, 1793986746609, 1795119232254, 1795185243304, 1795688932136, 1795688932882, 1795688940635, 1795688943633
+**vai-e-volta** · Modelo 1794790684914 · Anti 1794225832822. Indicação: Organizador de pares estrutura → nervo/função: a estrutura vira c2 e o par c1.
+Mesma família (rodada comentarios-2026-11-27): 1792347669041, 1794225832822
+**destaques** · Modelo 1793784423639 · Anti 1792756972610. Indicação: Resposta em negrito dentro do cloze; pista sublinhada; negrito fora só no qualificador que discrimina.
+Mesma família (rodada comentarios-2026-11-27): 1792347662168, 1792350086885, 1792713395706, 1793986737639, 1794495622445, 1794791911427, 1794844462323, 1795185238280, 1795205203573, 1795688939381
+**conteudo-faltando** · Modelo 1794790684914 · Anti 1792624477502. Indicação: Questão de prova que pede ‘descreva a inervação de X’ vira um organizador por órgão com simpático e parassimpático lado a lado.
+Mesma família (rodada comentarios-2026-11-27): 1792447803187, 1792588686967, 1792697328203, 1794421452608, 1794791912794, 1795688936884, 1795688938258
+**uma-info-mais-clozes** · Modelo 1793199677933 · Anti 1792786396137. Indicação: Uma informação por card; várias palavras-chave do mesmo fato podem ser lacunas (c1, c2).
+Mesma família (rodada comentarios-2026-11-27): 1795688932384, 1795688939886
+**anato-portugues** · Modelo 1794688536712 · Anti 1795688937510. Indicação: Anatomia é sempre frente em português e verso em inglês, declarado ou não no plano.
+Mesma família (rodada comentarios-2026-11-27): 1795688937510, 1795688943010
+**kenhub-caixa-seta** · Modelo 1792332212625 · Anti 1792696996782. Indicação: Caixa azul nunca sobre a anatomia (faixa de margem se preciso); seta fina que para na borda da estrutura.
+Mesma família (rodada comentarios-2026-11-27): 1792244824618, 1792440398245, 1792447795512, 1792697132305, 1792697327353, 1794688545113, 1795688935883, 1795688942008, 1795688936133, 1795688935008, 1794688539811
+**tamanho-imagem** · Modelo 1790981521328 · Anti 1793199677071. Indicação: Conferir tamanho de figura simulando o zoom de 160% e recortar a margem branca.
+Mesma família (rodada comentarios-2026-11-27): 1790981523773, 1792713399954, 1792713406304, 1794421451974, 1794746565229, 1795688935635, 1795688940883, 1795688942258
+**elogio-edicao-davi** · Modelo 1790972069911 · Anti 1792786396137. Indicação: Uma informação por card; o sistema (simpático/parassimpático) também vira lacuna.
+Mesma família (rodada comentarios-2026-11-27): 1795688945810
+Mesma família imagem, chegou durante a rodada (comentarios-2026-11-27): 1795688931881
+Mesma família tamanho-imagem, chegou no fim da rodada (comentarios-2026-11-27): 1794688530885 — “imagens várias ficaram com tamanho em desacordo / lembra que uso 60% de aumento”
