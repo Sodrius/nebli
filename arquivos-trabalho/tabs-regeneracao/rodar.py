@@ -75,7 +75,7 @@ def rodar_lote(i, lote):
             salvar_lote(i, situacao="falhou", erro=(r.stderr or r.stdout)[-300:])
             return
     situacao = "publicado" if not faltam else ("parcial" if pub else "falhou")
-    salvar_lote(i, situacao=situacao, publicados=len(pub), revisar=faltam, fim=datetime.now().isoformat(timespec="seconds"))
+    salvar_lote(i, situacao=situacao, publicados=len(pub) + (ler()["lotes"][i].get("publicados", 0) if lote.get("repescagens") else 0), revisar=faltam, fim=datetime.now().isoformat(timespec="seconds"))
     log(f"lote {i} ({lote['deck']}): {situacao}, {len(pub)}/{len(ids)} publicados" + (f", revisar {faltam}" if faltam else ""))
 
 
@@ -97,17 +97,28 @@ def main(a):
     for i, l in enumerate(f["lotes"]):          # retomada: o que estava gerando quando parou volta a pendente
         if l["situacao"] == "gerando":
             salvar_lote(i, situacao="pendente")
-    todo = [(i, l) for i, l in enumerate(ler()["lotes"]) if l["situacao"] == "pendente"]
-    if mx:
-        todo = todo[:mx]
-    log(f"início: {len(todo)} lotes pendentes, {par} em paralelo")
-    with ThreadPoolExecutor(par) as ex:
-        for fut in [ex.submit(rodar_lote, i, l) for i, l in todo]:
-            try:
-                fut.result()
-            except Exception as e:
-                log(f"erro: {e!r}")
-    log("fim da passada"); status()
+    while True:
+        todo = [(i, l) for i, l in enumerate(ler()["lotes"]) if l["situacao"] == "pendente"]
+        if not todo:   # repescagem: falhou/parcial voltam com os cards que faltam, até 2 vezes por lote
+            for i, l in enumerate(ler()["lotes"]):
+                if l["situacao"] in ("falhou", "parcial") and l.get("repescagens", 0) < 2:
+                    salvar_lote(i, situacao="pendente", cards=l.get("revisar") or l["cards"], repescagens=l.get("repescagens", 0) + 1)
+            todo = [(i, l) for i, l in enumerate(ler()["lotes"]) if l["situacao"] == "pendente"]
+            if not todo:
+                break
+            log(f"repescagem: {len(todo)} lotes")
+        if mx:
+            todo = todo[:mx]
+        log(f"passada: {len(todo)} lotes pendentes, {par} em paralelo")
+        with ThreadPoolExecutor(par) as ex:
+            for fut in [ex.submit(rodar_lote, i, l) for i, l in todo]:
+                try:
+                    fut.result()
+                except Exception as e:
+                    log(f"erro: {e!r}")
+        if mx:
+            break
+    log("fim"); status()
 
 
 if __name__ == "__main__":

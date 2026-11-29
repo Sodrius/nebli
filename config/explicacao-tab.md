@@ -20,6 +20,8 @@ Escreva em português. O alvo editorial é cerca de quatro parágrafos substanci
 
 Na revisão, releia cada parágrafo inteiro. Identifique o que ele ensina sobre o alvo e confira cada afirmação e cada transição causal com a fonte. Uma introdução correta não valida a conclusão do parágrafo. Em convenções, localização e classificação, use os critérios e relações observáveis.
 
+**Nunca fale do card** (29/11, campanha de regeneração): nada de “o card”, “do card”, “a Extra”, “o verso”, “a frente”, “a nota”. Se a formulação do card for imprecisa ou incompleta, escreva o fato correto diretamente, como afirmação sobre o assunto (✗ “O card precisa de uma qualificação: nem toda fibra da raiz dorsal…” → ✓ “Nem toda fibra da raiz dorsal…”). Trava automática: o texto é recusado se citar o card, a Extra ou o verso.
+
 Use mecanismos, números e exemplos verificáveis. Informe as fontes que sustentam a explicação no campo separado fontes. O leitor do Tab mostra essas referências em fonte pequena, depois do texto. Use títulos curtos e URLs reais. Se o alvo for identificável e a formulação estiver imprecisa, explique o conceito correto e a qualificação necessária. Se faltar contexto para identificar com segurança o que deveria ser explicado, devolva status revisar com o motivo preciso.
 
 ## Modelo aprovado pelo estudante — forame intervertebral
