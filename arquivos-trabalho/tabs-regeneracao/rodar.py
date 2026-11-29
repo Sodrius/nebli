@@ -20,7 +20,7 @@ RAIZ = AQUI.parents[1]
 FILA = AQUI / "fila.json"
 BASES = AQUI / "bases"
 LOG = AQUI / "rodar.log"
-LIMITE_S = 45 * 60            # um lote de até 12 cards em lotes de 2 leva ~15 min; 45 min = parado
+LIMITE_S = 75 * 60            # até 6 chamadas de no máximo 10 min (explicacoes.claude mata o grupo no limite)
 trava_fila, trava_pub = threading.Lock(), threading.Lock()
 
 

@@ -376,12 +376,24 @@ def claude(system, payload):
     cmd = [exe, "-p", "Cards:\n" + json.dumps(payload, ensure_ascii=False, indent=1),
            "--system-prompt", system, "--tools", "", "--strict-mcp-config", "--setting-sources", "",
            "--no-session-persistence", "--output-format", "json", "--model", MODEL]
-    done = subprocess.run(cmd, stdin=subprocess.DEVNULL, capture_output=True, text=True, timeout=600)
-    if not done.stdout.strip():
-        raise RuntimeError(f"Claude não devolveu JSON (exit {done.returncode}): {done.stderr[:300]}")
-    envelope = json.loads(done.stdout)
+    # 29/11: com subprocess.run(timeout=…) chamadas ficaram vivas por mais de 1 h (o run espera os pipes, e um filho do CLI
+    # os segurava). Saída em arquivo, grupo de processos próprio e kill do grupo inteiro no limite.
+    import signal
+    with tempfile.TemporaryFile("w+") as out, tempfile.TemporaryFile("w+") as err:
+        proc = subprocess.Popen(cmd, stdin=subprocess.DEVNULL, stdout=out, stderr=err, text=True, start_new_session=True)
+        try:
+            proc.wait(timeout=600)
+        except subprocess.TimeoutExpired:
+            os.killpg(proc.pid, signal.SIGKILL)
+            proc.wait()
+            raise RuntimeError("Claude passou de 10 min nesta chamada: processo encerrado")
+        out.seek(0); err.seek(0)
+        stdout, stderr = out.read(), err.read()
+    if not stdout.strip():
+        raise RuntimeError(f"Claude não devolveu JSON (exit {proc.returncode}): {stderr[:300]}")
+    envelope = json.loads(stdout)
     if envelope.get("is_error"):
-        raise RuntimeError(envelope.get("result") or done.stderr[:300])
+        raise RuntimeError(envelope.get("result") or stderr[:300])
     text = envelope["result"].strip()
     text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text)
     return json.loads(text), envelope.get("total_cost_usd")
