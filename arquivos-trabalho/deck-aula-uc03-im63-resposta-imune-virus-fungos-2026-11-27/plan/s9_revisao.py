@@ -29,6 +29,9 @@ R = {
  "au-apresentacao-cruzada-fungo": ("sequencia com a etapa que muda o destino","a etapa e a apresentacao cruzada, sem a qual nao ha CD8 antifungico"),
  "au-barreira-quebrada": ("condicao, mecanismo e consequencia","a condicao e a barreira intacta, e a consequencia e a entrada das celulas imunes"),
  "au-herpes-ganglio": ("fenomeno geral explicado por uma propriedade do sitio","a propriedade e o pouco antigeno exibido no neuronio"),
+ "au-inflamassoma-dois-sinais": ("duas etapas encadeadas, cada uma com sua lacuna, e o resultado so no fim","as etapas sao os dois sinais do inflamassoma: transcricao do precursor e clivagem pela caspase"),
+ "au-carboidrato-igm": ("propriedade da molecula explicando a limitacao da resposta","a propriedade e ser carboidrato (T-independente), e a limitacao e ficar so em IgM, sem memoria"),
+ "au-interferon-atacado": ("dois agentes atacando o mesmo alvo por caminhos diferentes","os agentes sao coronavirus e HCV, e os caminhos sao producao e sinalizacao do interferon"),
 }
 R["au-parede-doce"] = ("agente, enzima que ele carrega e o que isso permite", "o agente e a parede do fungo e o que ela permite e o reconhecimento como PAMP")
 ORG = ("titulo que nomeia o eixo, linha vazia, criterio concreto por linha e lacuna no nome", )

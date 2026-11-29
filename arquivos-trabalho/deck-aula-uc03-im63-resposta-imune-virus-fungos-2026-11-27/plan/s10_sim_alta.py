@@ -52,5 +52,6 @@ K = [
  ("hi-ctl-memoria",1701964112186,"R-detalhe","A-V3","a ativacao do CTL tambem gera celula de memoria",21,"acervo Histology: o que sobra depois da infeccao",["L21"],"Histology"),
  ("hi-mhc-tcell",1701955202700,"R-detalhe","A-V3","o MHC interage com o linfocito T na apresentacao",21,"acervo Histology: o par MHC-linfocito",["L21"],"Histology"),
  ("hi-linfo-circula",1701956444807,"R-detalhe","A-G2","o linfocito maduro circula para os orgaos linfoides secundarios",7,"acervo Histology: a circulacao que leva ao linfonodo",["F3p14"],"Histology"),
+ ("osler-lepra-granuloma",1789584185708,"R-detalhe","A-F4","hanseniase tuberculoide: granuloma na histologia",70,"acervo Osler: o mesmo granuloma de contencao que a aula ensina no fungo, no agente que o livro usa de exemplo",["L70"],"Osler"),
  ("osler-hiv-tarv",1789584164011,"R-detalhe","A-V4","no HIV, o alvo laboratorial e CD4 alto e carga viral indetectavel",28,"acervo Osler: o que se mede quando o virus destroi o CD4",["L28"],"Osler"),
 ]

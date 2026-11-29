@@ -347,3 +347,18 @@ class ClinicaLabTests(unittest.TestCase):
     def test_mecanismo_nao_e_clinica(self):
         self.assertIsNone(v.CLINICA_LAB.search("Type I interferons downregulate protein synthesis"))
         self.assertIsNone(v.CLINICA_LAB.search("Dectin-1 recognises beta-glucan of the fungal wall"))
+
+
+class ClinicaFarmacoTests(unittest.TestCase):
+    """29/11 (UC03 63): card de fármaco ou de conduta é clínico mesmo sem as palavras de clínica (o nome do remédio é que diz)."""
+
+    def test_farmaco_e_conduta_sao_clinica(self):
+        for texto in ("Rituximab may reactivate hepatitis B", "Qual o objetivo da TARV: carga viral indetectavel",
+                      "Corticosteroid use predisposes to candidiasis", "Pneumococcal vaccine in risk groups",
+                      "Interferon beta protects the blood brain barrier", "Etanercept, a decoy receptor"):
+            self.assertTrue(v.CLINICA_FARMACO.search(texto), texto)
+
+    def test_mecanismo_nao_e_clinica(self):
+        for texto in ("Dectin-1 reads beta-glucan on the fungal wall", "PKR phosphorylates eIF-2 and stops translation",
+                      "The inflammasome kills the cell that assembled it", "Mincle reads mannose-rich sugar"):
+            self.assertFalse(v.CLINICA_FARMACO.search(texto), texto)

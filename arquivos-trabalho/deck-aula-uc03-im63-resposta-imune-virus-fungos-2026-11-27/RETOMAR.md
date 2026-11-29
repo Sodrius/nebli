@@ -1,39 +1,29 @@
-# Retomar — UC03 P3 Imunologia 63 Resposta imune a vírus e fungos (refação, 27/11)
+# Onde parei — UC03 P3 Imunologia 63 (29/11, limite de uso atingido)
 
-Davi mandou refazer esta aula (e mais três) porque as notas próprias da versão de outubro sumiram do Anki
-(ver ESTADO-ATUAL). **Nada foi escrito no Anki nesta corrida.** Pipeline v21.
+**Nada foi escrito no Anki.** O deck ainda não foi instalado; a coleção de Davi está intacta.
 
-## Onde parei
+## Feito
+1. Etapas 1–3 verdes (leitura registrada, 71 fontes decididas, lista de 115 itens congelada).
+2. Montagem fechada e **revisada pelo revisor único** (`revisao.json`: 8 faltas, 92 `corrigir`, 26 riscos de leech).
+3. Correções aplicadas: 42 autorais reescritos pelo texto que o revisor entregou (`plan/aplicar_revisao.py`),
+   20 cópias de acervo corrigidas na forma (`plan/forma_copias.py` + `REESCREVER`), 2 organizadores descritivos
+   suspensos com o conteúdo movido para versos, 7 cards novos para as faltas (2 autorais + 4 organizadores de rota
+   e latência + 1 do interferon atacado), 5 figuras re-recortadas da lâmina a 3x (curva temporal sem o rodapé de
+   crédito, PRR pela faixa da lâmina 60, subtipos da 75, circuito da 64 e rota da 65), 13 cópias e 15 associadas
+   retiradas por foco/repetição com motivo válido em `busca/decisoes.json`.
+4. `p1_porque_no_card` verde: os 62 autorais de mecanismo apontam um trecho literal do próprio card com elo causal.
 
-- **Etapas 1 (abrir) e 2 (fontes) verdes**; **etapa 3 (planejamento) FECHADA**: `lista.json` versão 3 com
-  **115 itens congelados** e `PLANEJAMENTO.md` gerado (`python3 -m nebli.gates_v20 <corrida>` confirma).
-- **Etapa 4 (montagem) em curso, no primeiro passo (busca ampla por item)**: rodei as 20 primeiras consultas
-  de `plan/q1.txt` (L2 → L22). Faltam as outras 95 (`plan/q1.txt` linhas 21–44 e `plan/q2.txt` inteiro).
-
-## Como continuar
-
-1. Busca por item, em lotes (evita estourar a linha de comando):
-   `/usr/bin/python3 /tmp/claude-501/buscar.py <corrida> <ini> <fim>` — o script está só no scratchpad; se tiver
-   sido limpo, refazer: ele lê `plan/q1.txt` + `plan/q2.txt` (uma linha `chave=frase em inglês` por item, na
-   ordem dos itens da lista) e chama `nebli.semantica buscar <corrida> "<chave=frase>" … --k 30`.
-2. Depois de todas as buscas: `/usr/bin/python3 -m nebli.semantica sugerir <corrida>` (F-20261127-CLAUDE-02),
-   ler com `secoes` toda seção sugerida e declará-la em `busca/varredura-anking.json`.
-3. Decidir em `busca/decisoes.json` os 5 primeiros AnKing de cada consulta, todo AnKing ≥ 0,75, todo externo
-   ≥ 0,68 e todo card das seções. **"outra-aula" não vale para achado ≥ 0,78** (vem por `sh()`, morando neste
-   deck e dessuspenso — F-20261127-CLAUDE-01).
-4. Montar `spec.py` na ordem das lâminas (ordem lógica no PLANEJAMENTO), `build.py`, revisor único, gates,
-   `apply.py` com a aula **suspensa** (aula antiga: `nebli.artefatos suspender`), conferência final, cores do
-   Drive, relato. Tabs pausados.
-
-## Decisões já tomadas (não refazer)
-
-- Lâminas da aula = `fontes/slides.pdf` **inteiro, 81 páginas** (vírus 1–40, fungos 41–81). O coletor tinha
-  escolhido só o PDF de fungos; corrigido no `fontes.json` (`slides` em F5).
-- Corrigido em `nebli/fontes.py`: nomes longos que só diferem no fim (“… aos Fungos” / “… aos Vírus”) colidiam
-  no truncamento de 80 caracteres e sobrescreviam um ao outro. Agora o nome leva hash curto.
-- Fontes lidas: 81 lâminas, as duas transcrições (vírus 72 pág., fungos 82 pág.), 17 provas com gabarito
-  (P1 2017/2018/2019/2023, P2 2015/2016/2017/2018, P3 2016/2017/2018/2024/2025), Apostila Guia de Imunologia
-  (aulas 8 e 9), O Grande Resumo da P1/P2/P3, resumo de Microbiologia P3, flashcards de veterano e
-  **Abbas Imunologia Básica** (pp. 37–38, 46–47, 130–131) como livro da aula.
-- Fora com motivo registrado no `fontes.json`: guia de granulomas (aula 47), questões de TB/IGRA/obesidade,
-  P4 de tumores, Janeway (livro da aula é o Abbas), duplicatas (Monitoria P1/P2/P3 = Grandes Resumos).
+## Falta (nesta ordem)
+1. **Gate 9**: `au-latente-citolitico` repete a resposta de `au-balanca-desfecho` (as duas caem em "latent") e
+   `ak-cmv-latente-mononuclear` repete `ak-cmv-classe1` — mudar a lacuna de um de cada par ou retirar com motivo.
+2. **Gate 7**: `osler-lepra-granuloma` (puxado em 29/11) tem itálico dentro da lacuna — rodar `plan/forma_copias.py`
+   e colar a troca em `REESCREVER`.
+3. **Gate 8**: medir de novo (`python3 -m nebli.layout_imagens <corrida>`) depois da última reconstrução.
+4. **Gate 11**: `revisao.json` ainda está sem `resolucao` nos 100 apontamentos e sem `plan_hash_final`; preencher
+   com o que foi feito (o motivo de cada retirada está em `plan/s0_header.py`, `RETIRADOS_MOTIVO`), recalcular
+   `evidencia_porque` e os hashes de `revisao_feedback` dos 44 autorais alterados, e pôr o `selection_hash` final.
+   **14 retiradas que o revisor pediu ficaram no deck**: o gate b2 só aceita motivo da lista fechada e o texto delas
+   não é clínico nem repete card do plano (bactéria de outra aula, convertases, trivia de Step). Isso precisa de
+   decisão de Davi: ou a lista fechada ganha um motivo ("outro agente"), ou elas ficam e ele comenta no Anki.
+5. Instalar (`apply.py`, deck entra suspenso), conferência final, cores do Drive, relato, ESTADO-ATUAL, commit.
+6. **Tabs**: liberados em 29/11 (F-20261129-CLAUDE-02) — gerar os Tabs deste deck no padrão novo depois de instalar.

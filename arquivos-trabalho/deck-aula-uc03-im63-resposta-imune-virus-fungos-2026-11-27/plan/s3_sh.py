@@ -48,5 +48,6 @@ S = [
  (1791625436658,"azul","A-F4","Th1 secreta IFN-gama e converte macrofago em epitelioide no granuloma",70,"HY: a formacao do granuloma que contem o fungo (lamina 70, P2 2018)",["L70","F43p5-1.5"]),
  (1791716421256,"azul","A-F4","interacao macrofago-Th no granuloma mantem a secrecao de citocina",70,"a manutencao do granuloma (lamina 70 e fala do anti-TNF)",["L70","F43p5-1.5"]),
  (1791625429833+0,"azul","A-G2","imunidade celular contra intracelular",6,"duplicata evitada",["L6"]),
+ (1792753611020,"azul","A-V3","EBV latente no linfocito B",28,"copia NEBLI viva do achado 1503854748516 (latencia do EBV), puxada para o quadro de latencia",["L28","F23p71-v-herpes"]),
 ]
 S = [s for s in S if s[5] != "duplicata evitada"]

@@ -18,4 +18,6 @@ K = [
   "HY3: o alcance da infeccao pelo HIV, que a fala detalha (dendritica CD4 do intestino)",["L28","F62p56"]),
  ("ak-ebv-nasofaringe",1403140930710,"A-aula","A-V5","EBV e carcinoma nasofaringeo",40,
   "HY1: um dos pares virus-tumor da lamina 40",["L40"]),
+ ("ak-cmv-latente-mononuclear",1403141305744,"A-aula","A-V3","CMV fica latente em celulas mononucleares",28,
+  "achado da busca do mesmo item; completa o quadro de latencia da lamina 28",["L28","F23p71-v-herpes"]),
 ]

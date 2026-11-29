@@ -59,6 +59,13 @@ CLINICA_LAB = re.compile(r"\b(serum|plasma|reference range|urine|cerebrospinal f
                          r"lab(?:oratory)? values?|normal values?|CSF|RBCs?|WBCs?|CXR|chest x-?ray|radiograph\w*|"
                          r"MRI|CT scan|biopsy|culture|clinical (?:manifestation|presentation|course|feature)\w*|"
                          r"skin test|opening pressure|titer|titre|presents? (?:in|as)|effusion)\b", re.I)
+# 29/11 (UC03 63): o revisor pediu para tirar cards de fármaco e de conduta que a lista fechada de motivos chama de "clinica",
+# mas cujo texto não traz nenhuma das palavras acima — o nome do remédio e o do esquema é que fazem o card ser clínico.
+CLINICA_FARMACO = re.compile(r"(\b\w+(?:mab|nib|cept)\b|\b\w+vir\b|corticosteroid\w*|glucocorticoid\w*|prednis\w*|dexamethasone|"
+                             r"\bsteroids?\b|immunosuppress\w*|antiretroviral|antirretroviral|\bTARV\b|\bHAART\b|chemotherap\w*|"
+                             r"vaccin\w*|vacina\w*|immuni[sz]ation|interferon beta|interferon-beta|transplant\w*|"
+                             r"antifungal|antibiotic|antiviral (?:therapy|drug|agent)|carga viral|viral load|"
+                             r"contraindicat\w*|adverse (?:effect|event)\w*|reativa\w* de|monoclonal antibod\w*)", re.I)
 ELEMENTOS_MIN = 0.8
 _STOP = set("""de da do das dos em no na nos nas um uma que se por para com como ao aos pela pelo pelas pelos mais menos não sua seu
 isso esse essa este esta entre sobre quando onde também ser são está estão tem têm cada qual porque pois assim então ainda depois
@@ -227,7 +234,7 @@ def conferir_motivo(nid, motivo, plan, run, d, anki=None):
         from nebli.gates_v20 import CLINICA
         if d.get("clinica_e_tema"):
             return "aula marcada clinica_e_tema: clínica do tema entra"
-        if CLINICA.search(texto) or CLINICA_PT.search(_norm(texto)) or CLINICA_LAB.search(texto):
+        if CLINICA.search(texto) or CLINICA_PT.search(_norm(texto)) or CLINICA_LAB.search(texto) or CLINICA_FARMACO.search(texto):
             return None
         return "o texto do card não é clínico (tratamento, paciente, diagnóstico…)"
     if xl.startswith("outra-aula:"):

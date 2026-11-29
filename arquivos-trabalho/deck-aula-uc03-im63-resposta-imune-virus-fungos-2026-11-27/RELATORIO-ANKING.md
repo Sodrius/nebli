@@ -60,19 +60,6 @@ Which cytokines utilize <b>non-receptor tyrosine kinase </b>signaling pathways?<
 
 Sem alteração nos campos de conteúdo.
 
-## ak-anti-hbc — fonte 1584230751918
-
-**Text** — italico dentro da lacuna retirado (destaque so no que discrimina, padrao de 26/11)
-
-Antes:
-```html
-<div>In addition to the recovery period, {{c2::<b>anti-HBc IgG</b>}} may indicate that the form of <b>hepatitis B</b> is either a(n) {{c1::<i>active chronic</i>}} or {{c1::<i>inactive chronic</i>}} <i>infection</i></div>
-```
-Depois:
-```html
-<div>In addition to the recovery period, {{c2::<b>anti-HBc IgG</b>}} may indicate that the form of <b>hepatitis B</b> is either a(n) {{c1::active chronic}} or {{c1::inactive chronic}} <i>infection</i></div>
-```
-
 ## ak-cmv-classe1 — fonte 1503876244084
 
 Sem alteração nos campos de conteúdo.
@@ -82,6 +69,10 @@ Sem alteração nos campos de conteúdo.
 Sem alteração nos campos de conteúdo.
 
 ## ak-hiv-cd4-dc — fonte 1506805786448
+
+Sem alteração nos campos de conteúdo.
+
+## ak-cmv-latente-mononuclear — fonte 1403141305744
 
 Sem alteração nos campos de conteúdo.
 
@@ -98,10 +89,6 @@ Depois:
 Where does <b>varicella zoster virus</b> (VZV) remain <u>latent</u>?<br><br><div>the {{c1::<b>dorsal root</b>}} ganglia</div>
 ```
 
-## ak-hhv6-cd4 — fonte 1516754531571
-
-Sem alteração nos campos de conteúdo.
-
 ## ak-hiv-cd8-mata — fonte 1524409059430
 
 Sem alteração nos campos de conteúdo.
@@ -109,19 +96,6 @@ Sem alteração nos campos de conteúdo.
 ## ak-vzv-varicela — fonte 1609365416496
 
 Sem alteração nos campos de conteúdo.
-
-## ak-rituximabe-hbv — fonte 1509300283162
-
-**Text** — sublinhado dentro da lacuna retirado
-
-Antes:
-```html
-<b>Rituximab</b> is associated with {{c1::<u>immunosuppression</u>}} and has been known to <u>reactivate</u> <b>hepatitis B</b>
-```
-Depois:
-```html
-<b>Rituximab</b> is associated with {{c1::immunosuppression}} and has been known to <u>reactivate</u> <b>hepatitis B</b>
-```
 
 ## ak-variacao-dois — fonte 1516322271299
 
@@ -184,10 +158,6 @@ Depois:
 <div>- Known as <b>antigenic segment reassortment</b></div><br><div>- For example, H1N1 (swine flu) resulted from antigenic shift between human, avian, and swine influenza viruses</div><br><div>- <b>Antigenic <u>shifts</u></b>: <u>exchange of RNA segments between humans and animals</u> → radically new HA or NA types → <b>pandemics</b></div><div>- <b>Antigenic <u>drifts</u></b>: <u>spontaneous mutations</u> → slightly altered HA or NA types → <b>epidemics</b></div><br><div><img src="350b8ed063c11cbc75773490116651b2.jpg" width="856"><br></div>
 ```
 
-## ak-drift-epidemia — fonte 1516323022237
-
-Sem alteração nos campos de conteúdo.
-
 ## ak-na-saida — fonte 1516323825251
 
 **Extra** — PENDENTE: justificar alteração
@@ -235,52 +205,9 @@ Depois:
 {{c3::Coccidioidomycosis::Which fungal infection}} occurs commonly in the {{c1::<b>skin</b>}} and {{c1::<b>lungs</b>}}, with <u>dissemination</u> to {{c2::<b>bone</b>}} and {{c2::<b>meninges</b>}}
 ```
 
-## ak-corticoide-candida — fonte 1462061459691
-
-**Text** — sublinhado dentro das lacunas retirado
-
-Antes:
-```html
-<i>Exogenous</i> <b>corticosteroids</b> result in <b>IL-2 inhibition</b>, which may cause {{c1::<u>candidiasis</u>}} and/or {{c2::<u>reactivation of TB</u>}}
-```
-Depois:
-```html
-<i>Exogenous</i> <b>corticosteroids</b> result in <b>IL-2 inhibition</b>, which may cause {{c1::candidiasis}} and/or {{c2::reactivation of TB}}
-```
-
-## ak-vacina-pneumo — fonte 1537381912655
-
-Sem alteração nos campos de conteúdo.
-
-## ak-capsula-fagocitose — fonte 1402676332023
-
-**Text** — italico dentro da lacuna retirado, negrito mantido na resposta
-
-Antes:
-```html
-<i><b>Neisseria</b> </i>{{c1::<i><b>meningitidis</b></i>}} has a <b>polysaccharide capsule</b>, which <u>inhibits</u> {{c2::phagocytosis}}
-```
-Depois:
-```html
-<i><b>Neisseria</b> </i>{{c1::<b>meningitidis</b>}} has a <b>polysaccharide capsule</b>, which <u>inhibits</u> {{c2::phagocytosis}}
-```
-
 ## ak-il12r-th1 — fonte 1487727725918
 
 Sem alteração nos campos de conteúdo.
-
-## ak-lepromina — fonte 1503262792125
-
-**Text** — sublinhado dentro da lacuna retirado
-
-Antes:
-```html
-A <b>positive</b> {{c1::<u>lepromin</u>}}<u> skin test</u> demonstrates a good <u>cell-mediated response</u> in {{c2::<b>tuberculoid leprosy</b>}}
-```
-Depois:
-```html
-A <b>positive</b> {{c1::lepromin}}<u> skin test</u> demonstrates a good <u>cell-mediated response</u> in {{c2::<b>tuberculoid leprosy</b>}}
-```
 
 ## ak-lepra-macrofago — fonte 1503262368582
 
@@ -306,19 +233,6 @@ A skin injection of {{c1::<i>Candida</i> antigens}} can be used to <u>confirm</u
 Depois:
 ```html
 A skin injection of {{c1::Candida antigens}} can be used to <u>confirm</u> isolated B cell defects such as <b>X-linked agammaglobulinemia</b>
-```
-
-## ak-anti-tnf-granuloma — fonte 1503254160003
-
-**Extra** — PENDENTE: justificar alteração
-
-Antes:
-```html
-<div>- Individuals who are to be started on a <u>TNF-α inhibitor</u> (e.g., <b>infliximab</b>) <u>should receive a PPD test</u></div><br><div>- Lack of TNF-α = lack of granuloma = lack of containment of tuberculosis</div><br><div><img src="a2f815940023792a9b2b0b62b882021f.webp" width="895"><br><i><span style="font-size: 10pt;">Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Noncaseating_Granuloma.jpg">Ed Uthman, MD</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons; the supplementary image with overlays of the relevant areas was adapted from the image mentioned previously, licensed under <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></i><br></div>
-```
-Depois:
-```html
-<div>- Individuals who are to be started on a <u>TNF-α inhibitor</u> (e.g., <b>infliximab</b>) <u>should receive a PPD test</u></div><br><div>- Lack of TNF-α = lack of granuloma = lack of containment of tuberculosis</div><br><div><img src="a2f815940023792a9b2b0b62b882021f.webp" width="895">
 ```
 
 ## ak-granuloma-mhc2 — fonte 1487643789145
@@ -415,19 +329,6 @@ Depois:
 This does NOT change within a organism's lifetime<br><br>- Innate receptors are germline-encoded, so they are inherited, not built in each life
 ```
 
-## sh-1792240068598 — fonte 1486867628723
-
-**Extra** — PENDENTE: justificar alteração
-
-Antes:
-```html
-
-```
-Depois:
-```html
-- Receptor genes are assembled somatically in each lymphocyte, so the repertoire recognizes almost anything
-```
-
 ## sh-1792240069346 — fonte 1486867532110
 
 **Extra** — PENDENTE: justificar alteração
@@ -439,58 +340,6 @@ Antes:
 Depois:
 ```html
 - Its cells are already in the tissue and respond within minutes
-```
-
-## sh-1792240068270 — fonte 1486867612235
-
-**Extra** — PENDENTE: justificar alteração
-
-Antes:
-```html
-
-```
-Depois:
-```html
-- Innate: fast, nonspecific, no memory · Adaptive: slow (days), specific, diverse, with memory
-```
-
-## sh-1792240068844 — fonte 1486867513384
-
-**Extra** — PENDENTE: justificar alteração
-
-Antes:
-```html
-
-```
-Depois:
-```html
-- Innate receptors see shared patterns (PAMPs, DAMPs), not one particular antigen
-```
-
-## sh-1792240069844 — fonte 1486867518070
-
-**Extra** — PENDENTE: justificar alteração
-
-Antes:
-```html
-
-```
-Depois:
-```html
-- A second encounter gets the same innate response
-```
-
-## sh-1792240069094 — fonte 1486867606359
-
-**Extra** — PENDENTE: justificar alteração
-
-Antes:
-```html
-
-```
-Depois:
-```html
-- A few germline-encoded receptor types, the same in every cell of a lineage
 ```
 
 ## sh-1792240069594 — fonte 1486867623104
@@ -548,32 +397,6 @@ Depois:
 ## sh-1791629588022 — fonte 1540066474869
 
 Sem alteração nos campos de conteúdo.
-
-## sh-1791625422783 — fonte 1486945128758
-
-**Extra** — PENDENTE: justificar alteração
-
-Antes:
-```html
-
-```
-Depois:
-```html
-Thymic epithelium shows self-MHC, so T cells learn MHC restriction and self-tolerance there<br>B cells mature in the bone marrow instead<br><br>
-```
-
-## sh-1792240071619 — fonte 1486945125504
-
-**Extra** — PENDENTE: justificar alteração
-
-Antes:
-```html
-
-```
-Depois:
-```html
-- B cells finish maturing in the marrow; T precursors leave it for the thymus
-```
 
 ## sh-1791743339611 — fonte 1487640050564
 
@@ -689,19 +512,6 @@ Antes:
 Depois:
 ```html
 Type I interferons induce an antiviral state in neighboring cells, increasing mechanisms that inhibit translation and degrade RNA. This limits viral replication before those cells are infected.
-```
-
-## sh-1793053714152 — fonte 1520301328706
-
-**Extra** — PENDENTE: justificar alteração
-
-Antes:
-```html
-
-```
-Depois:
-```html
-Interferon signaling induces antiviral proteins. PKR can inhibit translation initiation, while the OAS–RNase L pathway promotes RNA degradation; these responses make the cell less permissive to viral replication.
 ```
 
 ## sh-1793053714276 — fonte 1520301453074
@@ -1063,18 +873,9 @@ Depois:
 
 Sem alteração nos campos de conteúdo.
 
-## sh-1795221308078 — fonte 1489968446315
+## sh-1792753611020 — fonte 1503854748516
 
-**Text** — PENDENTE: justificar alteração
-
-Antes:
-```html
-<div>{{c2::<b>Etanercept</b>}} is a <u>decoy</u><b> soluble receptor</b> that binds {{c1::<b>TNF-α</b>}}</div>
-```
-Depois:
-```html
-<div>{{c2::Etanercept}} is a <u>decoy</u><b> soluble receptor</b> that binds {{c1::TNF-α}}</div>
-```
+Sem alteração nos campos de conteúdo.
 
 ## sh-1792753608840 — fonte 1502153397982
 
@@ -1147,19 +948,6 @@ Antes:
 Depois:
 ```html
 - Rb and p53 are tumor suppressors that inhibit the G1-S transition in the cell cycle<br><br><div>- Conveniently, E6 inhibits p53; E7 inhibits Rb</div><div>- 6 before 7; P before R</div><br><br>- Freed E2F starts S phase, so the differentiated cell copies DNA again
-```
-
-## sh-1791630910143 — fonte 1500244913534
-
-**Extra** — PENDENTE: justificar alteração
-
-Antes:
-```html
-- Can disseminate from the lungs to the <b>CSF</b><div>- Can present with common symptoms of meningismus (<b>stiff neck</b>)</div>
-```
-Depois:
-```html
-After pulmonary entry, yeast can <b>spread in blood and cross the blood–brain barrier</b>, directly or within phagocytes. CNS nutrients such as inositol support this tropism; impaired T-cell defense favors high fungal burden.<br><br>
 ```
 
 ## sh-1791630910018 — fonte 1500244699744
@@ -1303,19 +1091,6 @@ Antes:
 Depois:
 ```html
 <div>IFN-γ also <u>inhibits</u> differentiation into Th<sub>2</sub> cells</div><br><div><img src="60704af48c483fd79792cca0f3460146.jpg"><img src="paste-cb59b7ccab181ae788f4de3f994ee4bff549d7d1.jpg"><span style="font-size: 10pt;"><br></span></div>
-```
-
-## sh-1791625425933 — fonte 1503262211398
-
-**Extra** — PENDENTE: justificar alteração
-
-Antes:
-```html
-<div>- Also referred to as <b><u>pauci</u>bacillary leprosy</b><br></div><br><div>- Mediates <u>granuloma formation</u></div><br>
-```
-Depois:
-```html
-<b>Th1-derived IFN-γ activates infected macrophages</b>, helping limit bacillary growth. Granulomatous inflammation contains infection but can also injure nerves; strong immunity is not absence of tissue damage.<br><br><img src="nebli-0811-th1-macrofago.png" style="display:block;width:100%;max-width:950px;height:auto;margin:18px auto">
 ```
 
 ## sh-1791625434032 — fonte 1520716108281
@@ -1479,10 +1254,6 @@ Depois:
 
 Sem alteração nos campos de conteúdo.
 
-## sh-1791629592372 — fonte 1487117045399
-
-Sem alteração nos campos de conteúdo.
-
 ## sh-1791629592997 — fonte 1487116998408
 
 **Extra** — PENDENTE: justificar alteração
@@ -1543,32 +1314,6 @@ Depois:
 <img src="8f4ce0ed345e5153fbff4de0c723fa52.webp" width="915"><br><br>- Classical/lectin: C4b2a; alternative: C3bBb
 ```
 
-## sh-1791667095913 — fonte 1487640200798
-
-**Extra** — PENDENTE: justificar alteração
-
-Antes:
-```html
-<img src="8f4ce0ed345e5153fbff4de0c723fa52.webp" width="915">
-```
-Depois:
-```html
-<img src="8f4ce0ed345e5153fbff4de0c723fa52.webp" width="915"><br><br>- Cleaves C5 into C5a and C5b
-```
-
-## sh-1791667095538 — fonte 1487640188409
-
-**Extra** — PENDENTE: justificar alteração
-
-Antes:
-```html
-<img src="8f4ce0ed345e5153fbff4de0c723fa52.webp" width="915">
-```
-Depois:
-```html
-<img src="8f4ce0ed345e5153fbff4de0c723fa52.webp" width="915"><br><br>- Stabilized by properdin
-```
-
 ## sh-1791629595747 — fonte 1487117187498
 
 **Extra** — PENDENTE: justificar alteração
@@ -1606,19 +1351,6 @@ Antes:
 Depois:
 ```html
 <img src="2ed48de586dceb80416a8eeb128fc496.webp" width="1200px"><br><br>- IgM and IgA polymers form after synthesis
-```
-
-## sh-1793784425565 — fonte 1487207122541
-
-**Extra** — PENDENTE: justificar alteração
-
-Antes:
-```html
-<img src="a80f3b267d2602619a54f6b55ec55750.webp" width="800px">
-```
-Depois:
-```html
-<img src="a80f3b267d2602619a54f6b55ec55750.webp" width="800px"><br><br>Both bind antigens fixed on the cell or matrix and activate complement; IgE belongs to type I.
 ```
 
 ## sh-1791630903143 — fonte 1499976310064
