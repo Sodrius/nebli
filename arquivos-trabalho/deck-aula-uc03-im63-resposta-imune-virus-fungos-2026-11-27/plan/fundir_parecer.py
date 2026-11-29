@@ -5,7 +5,7 @@ import json, pathlib, sys
 C = pathlib.Path(__file__).parent.parent
 plan = json.loads((C / "plan.json").read_text())
 r1 = json.loads((C / "revisao.json").read_text())
-r2 = json.loads((C / "revisao-2.json").read_text())
+r2 = json.loads((C / (sys.argv[1] if len(sys.argv) > 1 else "revisao-2.json")).read_text())
 novos = {c["key"]: c for c in r2["cards"]}
 saiu = {e["key"] for e in plan["entries"]}
 fundidos, vistos = [], set()

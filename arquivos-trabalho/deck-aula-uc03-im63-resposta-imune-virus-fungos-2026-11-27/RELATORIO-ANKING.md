@@ -32,7 +32,7 @@ Depois:
 {{c2::<b>Adaptive</b>}}&nbsp;immunity are defenses that are {{c1::specific::specific or non-specific}} to the invader.
 ```
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha de credito da foto retirada do Extra (figura sem fonte embaixo, GUIA-4 §3b); o conteudo do card nao muda
 
 Antes:
 ```html
@@ -108,7 +108,7 @@ Sem alteração nos campos de conteúdo.
 
 ## ak-variacao-dois — fonte 1516322271299
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha de credito da foto retirada do Extra (figura sem fonte embaixo); o conteudo do card nao muda
 
 Antes:
 ```html
@@ -132,7 +132,7 @@ Depois:
 <u>Antigenic </u>{{c1::drift}} occurs when there are {{c2::<b>point mutations</b>}} in <b>hemagglutinin</b> or <b>neuraminidase</b>
 ```
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha de credito da foto retirada do Extra (figura sem fonte embaixo); o conteudo do card nao muda
 
 Antes:
 ```html
@@ -156,7 +156,7 @@ Depois:
 <div><u>Antigenic</u> {{c1::shift}} occurs with <b>HA/NA </b>{{c2::<b>reassortment</b>}} amongst <i>different </i>{{c3::species}}</div>
 ```
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha de credito da foto retirada do Extra (figura sem fonte embaixo); o conteudo do card nao muda
 
 Antes:
 ```html
@@ -169,7 +169,7 @@ Depois:
 
 ## ak-na-saida — fonte 1516323825251
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — acrescentada ao Extra a relacao que a aula cobra (hemaglutinina entra, neuraminidase solta o virion), sem apagar nada do original
 
 Antes:
 ```html
@@ -182,7 +182,7 @@ Depois:
 
 ## ak-ha-nomes — fonte 1516323861384
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — acrescentada ao Extra a razao de HA e NA serem as proteinas que mais variam (lamina 34), sem apagar nada do original
 
 Antes:
 ```html
@@ -246,7 +246,7 @@ A skin injection of {{c1::Candida antigens}} can be used to <u>confirm</u> isola
 
 ## ak-granuloma-mhc2 — fonte 1487643789145
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha de credito da foto retirada do Extra (figura sem fonte embaixo); o conteudo do card nao muda
 
 Antes:
 ```html
@@ -270,7 +270,7 @@ Depois:
 {{c3::<b>Cord factor</b>}} of {{c2::Mycobacterium tuberculosis}} activates {{c1::macrophages}} and induces release of {{c1::TNF-α}}, which then form <b>granulomas</b>
 ```
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha de credito da foto retirada do Extra (figura sem fonte embaixo); o conteudo do card nao muda
 
 Antes:
 ```html
@@ -327,7 +327,7 @@ Sem alteração nos campos de conteúdo.
 
 ## sh-1792240188893 — fonte 1520299291738
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -340,7 +340,7 @@ This does NOT change within a organism's lifetime<br><br>- Innate receptors are 
 
 ## sh-1792240069346 — fonte 1486867532110
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -353,7 +353,7 @@ Depois:
 
 ## sh-1792240069594 — fonte 1486867623104
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -366,7 +366,7 @@ Depois:
 
 ## sh-1791625429833 — fonte 1487117288751
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -379,7 +379,7 @@ Depois:
 
 ## sh-1792240071869 — fonte 1486945131833
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -392,7 +392,7 @@ e.g., spleen, lymph nodes, tonsils, Peyer patches<br><br><img src="a05cb5f548622
 
 ## sh-1792240072720 — fonte 1486945137995
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -409,7 +409,7 @@ Sem alteração nos campos de conteúdo.
 
 ## sh-1791743339611 — fonte 1487640050564
 
-**Text** — PENDENTE: justificar alteração
+**Text** — cloze ajustado quando a nota foi feita (lacuna no que se decora); esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -426,7 +426,7 @@ Sem alteração nos campos de conteúdo.
 
 ## sh-1792240191993 — fonte 1520299562982
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -443,7 +443,7 @@ Sem alteração nos campos de conteúdo.
 
 ## sh-1793903756403 — fonte 1497310326771
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — credito de imagem retirado do campo quando a nota foi feita (figura sem fonte embaixo); esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -456,7 +456,7 @@ Depois:
 
 ## sh-1791743339860 — fonte 1520715849479
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — tamanho da figura ajustado quando a nota foi feita (largura responsiva); esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -469,7 +469,7 @@ Inflammasome assembly activates caspase-1, which cleaves pro-IL-1β and pro-IL-1
 
 ## sh-1792240189143 — fonte 1497440851060
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -482,7 +482,7 @@ These include some toll-like receptors (TLR), RIG-I, and MDA5<br><br>- Viral nuc
 
 ## sh-1791667094738 — fonte 1487640158306
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -495,7 +495,7 @@ Depois:
 
 ## sh-1791667093238 — fonte 1520299391760
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -512,7 +512,7 @@ Sem alteração nos campos de conteúdo.
 
 ## sh-1793053714022 — fonte 1489970693302
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — campo reescrito quando a nota foi feita, na aula de origem; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -525,7 +525,7 @@ Type I interferons induce an antiviral state in neighboring cells, increasing me
 
 ## sh-1793053714276 — fonte 1520301453074
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — campo reescrito quando a nota foi feita, na aula de origem; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -542,7 +542,7 @@ Sem alteração nos campos de conteúdo.
 
 ## sh-1792242117919 — fonte 1497203002753
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -555,7 +555,7 @@ IFN-α, β, γ all stimulate NK cells<br><br>- Type I and type II interferons bo
 
 ## sh-1792242116526 — fonte 1487117304665
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -572,7 +572,7 @@ Sem alteração nos campos de conteúdo.
 
 ## sh-1791625433908 — fonte 1489970456186
 
-**Text** — PENDENTE: justificar alteração
+**Text** — campo reescrito quando a nota foi feita, na aula de origem; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -583,7 +583,7 @@ Depois:
 <b>IL-12</b> from macrophages makes {{c1::NK cells}} secrete <u>IFN-γ</u> early, and later {{c2::Th1 cells}} sustain it, which activates the macrophages
 ```
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -596,7 +596,7 @@ IFN-γ turns macrophages into killers of intracellular microbes<br>Activated CD8
 
 ## sh-1791625422408 — fonte 1489970103277
 
-**Text** — PENDENTE: justificar alteração
+**Text** — cloze ajustado quando a nota foi feita (lacuna no que se decora); esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -607,7 +607,7 @@ Depois:
 <b>Microbe-activated APCs</b> release {{c1::IL-12}}, driving <u>Th1 differentiation and NK-cell IFN-γ production</u>
 ```
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -620,7 +620,7 @@ IL-12 links early microbial recognition to macrophage activation<br>IL-2 instead
 
 ## sh-1792242116770 — fonte 1489971106127
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -633,7 +633,7 @@ NK cells<br><br>- CD16 is the Fc receptor used in ADCC
 
 ## sh-1791625429957 — fonte 1487117293576
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -646,7 +646,7 @@ Depois:
 
 ## sh-1791625426657 — fonte 1487115889320
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — campo reescrito quando a nota foi feita, na aula de origem; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -659,7 +659,7 @@ Depois:
 
 ## sh-1791625428533 — fonte 1487116849895
 
-**Text** — PENDENTE: justificar alteração
+**Text** — cloze ajustado quando a nota foi feita (lacuna no que se decora); esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -672,7 +672,7 @@ Depois:
 
 ## sh-1791629588622 — fonte 1486867696248
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — tamanho da figura ajustado quando a nota foi feita (largura responsiva); esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -689,7 +689,7 @@ Sem alteração nos campos de conteúdo.
 
 ## sh-1793053714521 — fonte 1487117308213
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -702,7 +702,7 @@ Perforin helps deliver granzymes to the target cell. Granzymes trigger caspase p
 
 ## sh-1791593462592 — fonte 1487117295752
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — credito de imagem retirado do campo quando a nota foi feita (figura sem fonte embaixo); esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -715,7 +715,7 @@ Depois:
 
 ## sh-1791625430882 — fonte 1487117300306
 
-**Text** — PENDENTE: justificar alteração
+**Text** — campo reescrito quando a nota foi feita, na aula de origem; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -726,7 +726,7 @@ Depois:
 Cytotoxic T cells may induce apoptosis of target cells via binding of {{c1::Fas ligand}} to {{c1::Fas}}, which activates caspase-8
 ```
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — credito de imagem retirado do campo quando a nota foi feita (figura sem fonte embaixo); esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -739,7 +739,7 @@ Fas AKA CD95<br><br><img src="1e45ed4a6e0724ea0aee562444eb4d2f.png">
 
 ## sh-1792242116095 — fonte 1487117321802
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — tamanho da figura ajustado quando a nota foi feita (largura responsiva); esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -756,7 +756,7 @@ Sem alteração nos campos de conteúdo.
 
 ## sh-1793054287147 — fonte 1487117314403
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — credito de imagem retirado do campo quando a nota foi feita (figura sem fonte embaixo); esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -769,7 +769,7 @@ Depois:
 
 ## sh-1791625427059 — fonte 1487116831797
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — campo reescrito quando a nota foi feita, na aula de origem; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -782,7 +782,7 @@ Depois:
 
 ## sh-1791625430332 — fonte 1489970516941
 
-**Text** — PENDENTE: justificar alteração
+**Text** — campo reescrito quando a nota foi feita, na aula de origem; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -793,7 +793,7 @@ Depois:
 Which <u>cytokine</u> <b>increases MHC class II expression</b> and <b>antigen presentation</b> by antigen-presenting cells?<br><br><div>{{c1::IFN-γ}}</div>
 ```
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — campo reescrito quando a nota foi feita, na aula de origem; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -806,7 +806,7 @@ Depois:
 
 ## sh-1793301694840 — fonte 1503876156644
 
-**Text** — PENDENTE: justificar alteração
+**Text** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -817,7 +817,7 @@ Depois:
 {{c2::<b>CMV</b>}}&nbsp;infects white blood cells and blocks expression of {{c1::MHC I}}, <u>inhibiting cytotoxic T-cell killing</u>
 ```
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -830,7 +830,7 @@ Hiding MHC I escapes CD8 T cells but removes the brake on NK cells.
 
 ## sh-1792242117388 — fonte 1518053116398
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — tamanho da figura ajustado quando a nota foi feita (largura responsiva); esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -843,7 +843,7 @@ Depois:
 
 ## sh-1791625427358 — fonte 1487116836334
 
-**Text** — PENDENTE: justificar alteração
+**Text** — cloze ajustado quando a nota foi feita (lacuna no que se decora); esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -854,7 +854,7 @@ Depois:
 <u>Antigen loading</u> onto <b>MHC II</b> occurs after release of the {{c2::invariant chain}} in an <u>acidified</u> {{c1::endosome}}
 ```
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — tamanho da figura ajustado quando a nota foi feita (largura responsiva); esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -867,7 +867,7 @@ Depois:
 
 ## sh-1791625426833 — fonte 1487116826422
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — tamanho da figura ajustado quando a nota foi feita (largura responsiva); esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -892,7 +892,7 @@ Sem alteração nos campos de conteúdo.
 
 ## sh-1792753609342 — fonte 1502152875721
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — tamanho da figura ajustado quando a nota foi feita (largura responsiva); esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -909,7 +909,7 @@ Sem alteração nos campos de conteúdo.
 
 ## sh-1792753624343 — fonte 1516322197499
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -922,7 +922,7 @@ HA and NA are the targets of neutralizing antibodies.
 
 ## sh-1794844463397 — fonte 1494087380814
 
-**Text** — PENDENTE: justificar alteração
+**Text** — cloze ajustado quando a nota foi feita (lacuna no que se decora); esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -935,7 +935,7 @@ The HPV types that encode <b>E6 and E7</b> are the high-risk ones, led by {{c1::
 
 ## sh-1792695029189 — fonte 1463105909117
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -948,7 +948,7 @@ Depois:
 
 ## sh-1792695028840 — fonte 1463105915437
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -961,7 +961,7 @@ Depois:
 
 ## sh-1791630910018 — fonte 1500244699744
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -978,7 +978,7 @@ Sem alteração nos campos de conteúdo.
 
 ## sh-1792176897656 — fonte 1499975201657
 
-**Text** — PENDENTE: justificar alteração
+**Text** — cloze ajustado quando a nota foi feita (lacuna no que se decora); esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -989,7 +989,7 @@ Depois:
 <b>Fungal chronic meningitis</b><br><br>Encapsulated yeast seen with India ink, mainly in AIDS: {{c1::Cryptococcus}}<br>Spherules full of endospores, after inhaling arid-soil dust: {{c1::Coccidioides}}
 ```
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — tamanho da figura ajustado quando a nota foi feita (largura responsiva); esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -1002,7 +1002,7 @@ Both are inhaled, start in the lung and reach the meninges by the blood<br>Chron
 
 ## sh-1791557941758 — fonte 1500244482455
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — tamanho da figura ajustado quando a nota foi feita (largura responsiva); esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -1015,7 +1015,7 @@ The <b>capsule impairs phagocytosis</b>. India ink outlines it as a clear halo. 
 
 ## sh-1792176905730 — fonte 1500244315193
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -1028,7 +1028,7 @@ Depois:
 
 ## sh-1792166980090 — fonte 1487727785545
 
-**Text** — PENDENTE: justificar alteração
+**Text** — campo reescrito quando a nota foi feita, na aula de origem; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -1039,7 +1039,7 @@ Depois:
 <div><b>Immunodeficiencies</b> with <u>decreased</u> {{c1::<b>T</b>}}<b> cells</b> tend to cause <i>recurrent</i><b> </b>{{c2::<b>viral</b>}} and {{c2::<b>fungal</b>}} <b>infections</b></div>
 ```
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — tamanho da figura ajustado quando a nota foi feita (largura responsiva); esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -1053,7 +1053,7 @@ Depois:
 
 ## sh-1792240187069 — fonte 1486867499358
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -1066,7 +1066,7 @@ Depois:
 
 ## sh-1792240186820 — fonte 1486867495023
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -1091,7 +1091,7 @@ Sem alteração nos campos de conteúdo.
 
 ## sh-1791625430208 — fonte 1489970364081
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — credito de imagem retirado do campo quando a nota foi feita (figura sem fonte embaixo); esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -1112,7 +1112,7 @@ Sem alteração nos campos de conteúdo.
 
 ## sh-1791625436658 — fonte 1487643795892
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — tamanho da figura ajustado quando a nota foi feita (largura responsiva); esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -1125,7 +1125,7 @@ Depois:
 
 ## sh-1791716421256 — fonte 1487643792482
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — credito de imagem retirado do campo quando a nota foi feita (figura sem fonte embaixo); esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -1138,7 +1138,7 @@ Depois:
 
 ## sh-1791716422184 — fonte 1489970247629
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — credito de imagem retirado do campo quando a nota foi feita (figura sem fonte embaixo); esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -1155,7 +1155,7 @@ Sem alteração nos campos de conteúdo.
 
 ## sh-1791625422039 — fonte 1520300296240
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -1168,7 +1168,7 @@ This is through the induction of <b>neutrophilic inflammation</b><br><br><b>IL-1
 
 ## sh-1792175043737 — fonte 1517771826170
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -1181,7 +1181,7 @@ Depois:
 
 ## sh-1791625435233 — fonte 1487116971703
 
-**Text** — PENDENTE: justificar alteração
+**Text** — campo reescrito quando a nota foi feita, na aula de origem; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -1198,7 +1198,7 @@ Sem alteração nos campos de conteúdo.
 
 ## sh-1795223748642 — fonte 1487116967325
 
-**Text** — PENDENTE: justificar alteração
+**Text** — campo reescrito quando a nota foi feita, na aula de origem; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -1211,7 +1211,7 @@ Depois:
 
 ## sh-1791629594773 — fonte 1487117156031
 
-**Text** — PENDENTE: justificar alteração
+**Text** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -1222,7 +1222,7 @@ Depois:
 <div><div>Class switching to <b>Ig</b>{{c2::<b>A</b>}} is promoted by {{c1::<b>IL-5</b>}} and {{c1::<b>TGF-β</b>}}</div></div>
 ```
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -1235,7 +1235,7 @@ TGF-β is abundant in the gut, so oral antigens favor IgA<br><br>
 
 ## sh-1791629597045 — fonte 1487117255825
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — credito de imagem retirado do campo quando a nota foi feita (figura sem fonte embaixo); esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -1248,7 +1248,7 @@ Depois:
 
 ## sh-1791625431383 — fonte 1487117152018
 
-**Text** — PENDENTE: justificar alteração
+**Text** — campo reescrito quando a nota foi feita, na aula de origem; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -1265,7 +1265,7 @@ Sem alteração nos campos de conteúdo.
 
 ## sh-1791629592997 — fonte 1487116998408
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -1286,7 +1286,7 @@ Sem alteração nos campos de conteúdo.
 
 ## sh-1791667096688 — fonte 1487640169311
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -1299,7 +1299,7 @@ Depois:
 
 ## sh-1791667094087 — fonte 1487640151914
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -1312,7 +1312,7 @@ Depois:
 
 ## sh-1791667096038 — fonte 1487640180743
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -1325,7 +1325,7 @@ Depois:
 
 ## sh-1791629595747 — fonte 1487117187498
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -1338,7 +1338,7 @@ Depois:
 
 ## sh-1791629595321 — fonte 1487117197858
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — campo reescrito quando a nota foi feita, na aula de origem; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -1351,7 +1351,7 @@ Depois:
 
 ## sh-1792241813821 — fonte 1487117070760
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -1368,7 +1368,7 @@ Sem alteração nos campos de conteúdo.
 
 ## sh-1791557944405 — fonte 1499976133630
 
-**Text** — PENDENTE: justificar alteração
+**Text** — campo reescrito quando a nota foi feita, na aula de origem; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -1379,7 +1379,7 @@ Depois:
 <i><b>Paracoccidioides brasiliensis</b></i> is a {{c1::thermally dimorphic}} fungus that grows as a mold at 25 °C and as a yeast at 37 °C
 ```
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -1392,7 +1392,7 @@ mold in cold (environment), yeast in heat (body)<br><br>- The Brazilian endemic 
 
 ## sh-1791630904294 — fonte 1499976536055
 
-**Text** — PENDENTE: justificar alteração
+**Text** — cloze ajustado quando a nota foi feita (lacuna no que se decora); esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -1403,7 +1403,7 @@ Depois:
 <b>Paracoccidioidomycosis</b> starts in the {{c1::lungs}} after inhalation and spreads to mucosa, lymph nodes and skin, forming {{c2::granulomas}}
 ```
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — campo reescrito quando a nota foi feita, na aula de origem; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -1416,7 +1416,7 @@ Inhaled propagules become yeast in tissue. <b>T-cell-dependent macrophage activa
 
 ## sh-1791630903892 — fonte 1499976355327
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — linha acrescentada ao campo quando a nota foi feita, sem apagar nada do original; esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -1429,7 +1429,7 @@ In the acute juvenile form the fungus spreads by lymphatics and blood, so the ly
 
 ## sh-1791630904467 — fonte 1499975827249
 
-**Text** — PENDENTE: justificar alteração
+**Text** — cloze ajustado quando a nota foi feita (lacuna no que se decora); esta corrida nao tocou no campo
 
 Antes:
 ```html
@@ -1440,7 +1440,7 @@ Depois:
 <b>Paracoccidioides</b> yeasts show multiple buds around a large mother cell, the {{c1::pilot's wheel}} pattern
 ```
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — tamanho da figura ajustado quando a nota foi feita (largura responsiva); esta corrida nao tocou no campo
 
 Antes:
 ```html
