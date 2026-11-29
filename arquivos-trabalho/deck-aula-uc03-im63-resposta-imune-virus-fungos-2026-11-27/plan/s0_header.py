@@ -26,6 +26,8 @@ REESCRITA_MOTIVOS = {
     "ak-mhc1-cd8-mcat": {"Text": "lacuna de quatro palavras reduzida a CD8 e italico tirado de dentro dela (MODELOS-AUTORAL B4 e destaque de 26/11)"},
     "ak-ctl-mata-mcat": {"Text": "lacuna de quatro palavras reduzida ao qualificador que discrimina (virally infected)"},
     "hi-mhc-alterada": {"Text": "excesso de destaque reduzido (negrito do contexto e italico dentro da lacuna retirados)"},
+    "ak-cmv-latente-mononuclear": {"Text": "a lacuna passou do virus para o sitio: com o nome do virus na frente, o card para de repetir a resposta de ak-cmv-classe1 (gate 9) e cobra o que o quadro de latencia ensina"},
+    "osler-lepra-granuloma": {"Text": "sublinhado dentro da lacuna trocado por negrito (padrao de 26/11: resposta em negrito dentro da lacuna)"},
     "ak-vzv-drg": {"Text": "lacuna de quatro palavras reduzida ao que discrimina (dorsal root), com ganglia visivel na frente"},
     "ak-ifn-jak": {"Text": "lacuna de quatro itens reduzida ao IFN, que e o da aula; IL-2 e IL-6 ficam visiveis na frente (MODELOS-AUTORAL B4)"},
     "ak-ifn-mcat": {"Text": "lacuna de quatro palavras (viral replication and dispersion) reduzida a replication, com o resto visivel na frente (MODELOS-AUTORAL B4)"},
@@ -33,6 +35,9 @@ REESCRITA_MOTIVOS = {
                              "Extra": "duas fotos de histologia lado a lado com 200 px de altura reprovavam o tamanho minimo a 390 px (gate 8); retiradas, o Extra fica com a cadeia CD4 - IFN-gama - epitelioide - celula gigante"}}
 REESCREVER = {
     # forma do card, pelo padrao aprovado em 26/11 (resposta em negrito dentro da lacuna, pista fora dela)
+    "ak-cmv-latente-mononuclear": [("{{c1::<b>CMV</b>}} is a herpesvirus that is latent in <u>mononuclear</u> cells",
+                                    "CMV is a herpesvirus that stays <u>latent</u> in {{c1::<b>mononuclear</b>}} cells")],
+    "osler-lepra-granuloma": [("{{c1::<u>tuberculoide</u>::tuberculoide / lepromatosa}}", "{{c1::<b>tuberculoide</b>::tuberculoide / lepromatosa}}")],
     "ak-humoral-extra": [("{{c1::<u>extra</u>}}<u>cellular</u>", "{{c1::<b>extra</b>}}cellular")],
     "ak-vzv-drg": [("{{c1::Dorsal root ganglia (DRG)}}", "the {{c1::<b>dorsal root</b>}} ganglia")],
     "ak-granuloma-caseoso": [("<b>Caseating granulomas</b> with <u>central necrosis/necrotic macrophages</u> and {{c1::<u>Langhans giant</u>::specific}}<u> cells</u> are characteristic of <b>secondary tuberculosis</b>",

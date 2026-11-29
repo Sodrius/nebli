@@ -82,11 +82,11 @@ A = [
   lacuna="AnKing tem NK secretando IFN-gama e troca de classe por citocina, sem o elo que leva a IgG na infeccao viral",
   modelo="1791557945582", anti="1791625427783", tipo="T1"),
  dict(key="au-latente-citolitico",
-  text="A virus that kills the cell it replicates in is <u>cytolytic</u>, whereas one that persists with little cytopathic effect is {{c1::<b>latent</b>}}, so the damage appears only because the response arrives",
+  text="A virus that persists with little <u>cytopathic effect</u> is latent, so it shows damage only when the response arrives; one that kills the cell it replicates in is {{c1::<b>cytolytic</b>}}",
   cod="A-aula", bloco="A-G1", alvo="virus citolitico x latente", lam=13,
   motivo="distincao que a fala faz ao abrir virus (p. 26) e que explica a lesao imune da hepatite",
   extra="Latency hides the virus from the CTL because little viral antigen is displayed",
-  itens=["F62p26","L28"], porque="so the damage appears only because the response arrives latency hides the virus from",
+  itens=["F62p26","L28"], porque="so it shows damage only when the response arrives; one that kills the cell",
   lacuna="busca por cytolytic versus latent infection: AnKing trata latencia por familia de virus, nao o contraste do padrao",
   modelo="1791575690369", anti="1791625427783", tipo="T3"),
 ]

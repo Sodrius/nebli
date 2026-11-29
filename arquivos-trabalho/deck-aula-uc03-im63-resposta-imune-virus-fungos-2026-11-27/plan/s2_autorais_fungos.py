@@ -5,7 +5,7 @@ A = [
   text="What the immune system reads on a fungus is its <u>wall of sugars</u>: beta-glucan and mannan are absent from human cells, so they are read as fungal {{c1::<b>PAMPs</b>}}",
   cod="V-pilar", bloco="A-F1", alvo="parede de acucares como assinatura do fungo", lam=58,
   motivo="o professor chama os fungos de doces (lamina 58) e dai sai todo o reconhecimento",
-  extra="PAMP: pathogen-associated molecular pattern<br>Candida exposes beta-1,3-glucan and Paracoccidioides alpha-1,3-glucan<br><br><img src=\"im63n-parede-doce.png\" style=\"width:100%;max-width:760px;height:auto\">",
+  extra="PAMP: pathogen-associated molecular pattern<br>Candida exposes beta-1,3-glucan and Paracoccidioides alpha-1,3-glucan<br>Chitin and galactomannan complete the wall, each read by its own receptor<br><br><img src=\"im63n-parede-doce.png\" style=\"width:100%;max-width:760px;height:auto\">",
   itens=["L58","L60","F43p5-1.5"], porque="what the immune system reads on a fungus is its wall of sugars :",
   lacuna="AnKing tem dectina-1 lendo beta-glucana; nenhum card diz por que o acucar de parede serve de assinatura",
   modelo="1791557945582", anti="1791631346241", tipo="T1"),

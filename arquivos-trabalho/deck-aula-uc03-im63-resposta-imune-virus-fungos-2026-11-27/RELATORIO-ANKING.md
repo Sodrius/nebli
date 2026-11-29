@@ -74,7 +74,16 @@ Sem alteração nos campos de conteúdo.
 
 ## ak-cmv-latente-mononuclear — fonte 1403141305744
 
-Sem alteração nos campos de conteúdo.
+**Text** — a lacuna passou do virus para o sitio: com o nome do virus na frente, o card para de repetir a resposta de ak-cmv-classe1 (gate 9) e cobra o que o quadro de latencia ensina
+
+Antes:
+```html
+{{c1::<b>CMV</b>}} is a herpesvirus that is latent in <u>mononuclear</u> cells
+```
+Depois:
+```html
+CMV is a herpesvirus that stays <u>latent</u> in {{c1::<b>mononuclear</b>}} cells
+```
 
 ## ak-vzv-drg — fonte 1506291111598
 
