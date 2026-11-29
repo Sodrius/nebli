@@ -2,11 +2,11 @@
 # Autorais do fio da aula (virus). Cada um: chave, texto, cod, bloco, alvo, lamina, motivo, extra, itens, porque_no_card, lacuna, modelo.
 A = [
  dict(key="au-balanca-desfecho",
-  text="Severity is a <u>balance</u> between pathogen damage and immune response: too weak a response leaves the microbe {{c1::<b>latent</b>}} in the tissue",
+  text="How severe an <u>infection</u> turns out is set by a {{c1::<b>balance</b>}}: how much the pathogen damages against how hard the response reacts, so a weak response leaves the microbe latent",
   cod="V-pilar", bloco="A-G1", alvo="balanca patogenicidade x resposta: resposta fraca deixa latencia", lam=2,
   motivo="abre a aula (lamina 2 e fala): o professor volta a essa balanca em virus e em fungos",
   extra="Too strong a response clears it but injures the tissue<br>Latent viruses can drive tumours",
-  itens=["L2","F3p4"], porque="severity is a balance between pathogen damage and immune response: too weak a response",
+  itens=["L2","F3p4"], porque="how severe an infection turns out is set by a balance : how much",
   lacuna="AnKing tem imunidade inata x adaptativa e persistencia viral, nenhum card com a balanca dano do agente x dano da resposta",
   modelo="1791631347467", anti="1791628675323", tipo="T1"),
  dict(key="au-dano-pela-resposta",
@@ -82,11 +82,11 @@ A = [
   lacuna="AnKing tem NK secretando IFN-gama e troca de classe por citocina, sem o elo que leva a IgG na infeccao viral",
   modelo="1791557945582", anti="1791625427783", tipo="T1"),
  dict(key="au-latente-citolitico",
-  text="A virus that persists with little <u>cytopathic effect</u> is latent, so it shows damage only when the response arrives; one that kills the cell it replicates in is {{c1::<b>cytolytic</b>}}",
+  text="Unlike a <u>cytolytic</u> virus, which kills the cell it replicates in, a {{c1::<b>latent</b>}} virus shows almost no viral antigen, so the CTL cannot see it",
   cod="A-aula", bloco="A-G1", alvo="virus citolitico x latente", lam=13,
   motivo="distincao que a fala faz ao abrir virus (p. 26) e que explica a lesao imune da hepatite",
-  extra="Latency hides the virus from the CTL because little viral antigen is displayed",
-  itens=["F62p26","L28"], porque="so it shows damage only when the response arrives; one that kills the cell",
+  extra="Hepatitis B is neither: it replicates without killing, and the response does the damage",
+  itens=["F62p26","L28"], porque="so the ctl cannot see it hepatitis b is neither: it replicates without killing,",
   lacuna="busca por cytolytic versus latent infection: AnKing trata latencia por familia de virus, nao o contraste do padrao",
   modelo="1791575690369", anti="1791625427783", tipo="T3"),
 ]

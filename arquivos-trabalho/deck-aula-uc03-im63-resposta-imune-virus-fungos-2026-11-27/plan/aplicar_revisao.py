@@ -6,7 +6,7 @@ As chaves que o revisor mandou suspender, retirar, ou que pedem figura nova, fic
 import json, pathlib, re, sys
 
 C = pathlib.Path(__file__).parent.parent
-rev = json.loads((C / "revisao.json").read_text())
+rev = json.loads((C / (sys.argv[1] if len(sys.argv) > 1 and sys.argv[1].endswith(".json") else "revisao.json")).read_text())
 prop = {}
 for c in rev["cards"]:
     if c.get("veredito") != "corrigir":
@@ -18,7 +18,7 @@ for c in rev["cards"]:
     v = re.sub(r"<br>\((trocar|usar) [^)]*\)$", "", v).strip()
     prop[c["key"]] = {"text": f, "extra": v}
 
-alvos = sys.argv[1:]
+alvos = [a for a in sys.argv[1:] if not a.endswith(".json")]
 if alvos == ["--todos-autorais"]:
     plan = json.loads((C / "plan.json").read_text())
     aut = {e["key"] for e in plan["entries"] if e.get("origin") == "Autoral"}
