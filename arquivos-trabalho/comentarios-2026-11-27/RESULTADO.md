@@ -34,3 +34,7 @@ Erro meu achado na releitura: 3 cards perderam a figura do verso na reescrita; d
 - **Plexo basilar:** card dizia “seio par”; corrigido para ímpar (une os dois petrosos inferiores sobre o clivo).
 - **Comentários que chegaram durante:** caput medusae (figura da região paraumbilical do Moore), pregas peritoneais (Kenhub: órgão intraperitoneal com o meso), glossofaríngeo (verso com o porquê), PD-1 (reescrito: “NÃO CONSIGO COMPREENDER”).
 - Trava: 14/16 OK — faltam o sync (Davi estudando) e 1 comentário que chegou depois do fechamento (1794790688713), que fica para a próxima rodada.
+
+## 29/11
+- 28 pedidos de imagem sem figura retirados e marcados CORRIGIDO (pedido de Davi). Total: 104 fechados, 7 pendentes.
+- Padrões fixados como trava e na skill (F-20261129-CLAUDE-01). Comentários que chegaram depois do fechamento (1791000310976, 1793986738340, 1794790688713, 1794828454272) ficam para a próxima rodada.

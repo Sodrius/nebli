@@ -1,0 +1,106 @@
+# -*- coding: utf-8 -*-
+HEADER = '''# Especificacao — UC03 P3 Imunologia 63 Resposta imune a virus e fungos (81 laminas; refacao de 27/11).
+# Ordem: laminas (ordem_logica do PLANEJAMENTO). Para cada item: copia NEBLI viva (sh) -> AnKing (ak) -> externos -> autoral (au).
+import pathlib as _pl, re as _re, sys as _sys
+HERE = _pl.Path(__file__).parent
+_sys.path.insert(0, str(HERE.parents[1]))
+from nebli.spec_lib import ak as _ak, au as _au, sh as _sh, ORG, finalizar
+
+PIPELINE_VERSAO = 21
+REESCRITA_MOTIVOS = {
+    "ak-humoral-extra": {"Text": "sublinhado dentro da lacuna trocado por negrito, pelo padrao de destaque aprovado em 25-26/11 (F-20261126-CLAUDE-01); conteudo intacto"},
+    "ak-mcat-adaptativa": {"Text": "sublinhado dentro da lacuna trocado por negrito, mesmo padrao; conteudo intacto"},
+    "hi-linfo-circula": {"Text": "lacuna de quatro palavras (Mucosa-associated lymphoid tissue (MALT)) reduzida a sigla, com o nome por extenso visivel na frente (MODELOS-AUTORAL B4)"},
+    "ak-anti-hbc": {"Text": "italico dentro da lacuna retirado (destaque so no que discrimina, padrao de 26/11)"},
+    "hi-mhc-tcell": {"Text": "negrito de contexto e de dentro da lacuna reduzido ao trecho que discrimina"},
+    "ak-rituximabe-hbv": {"Text": "sublinhado dentro da lacuna retirado"},
+    "ak-drift-pontual": {"Text": "sublinhado dentro da lacuna retirado"},
+    "ak-shift-reassort": {"Text": "sublinhado e italico dentro das lacunas retirados"},
+    "ak-cocci-sitios": {"Text": "italico dentro da lacuna retirado"},
+    "ak-corticoide-candida": {"Text": "sublinhado dentro das lacunas retirado"},
+    "ak-capsula-fagocitose": {"Text": "italico dentro da lacuna retirado, negrito mantido na resposta"},
+    "ak-lepromina": {"Text": "sublinhado dentro da lacuna retirado"},
+    "ak-lepra-macrofago": {"Text": "sublinhado dentro da lacuna retirado"},
+    "ak-candida-skintest": {"Text": "italico dentro da lacuna retirado"},
+    "ak-cord-factor-tnf": {"Text": "italico e sublinhado dentro das lacunas retirados"},
+    "ak-mhc1-cd8-mcat": {"Text": "lacuna de quatro palavras reduzida a CD8 e italico tirado de dentro dela (MODELOS-AUTORAL B4 e destaque de 26/11)"},
+    "ak-ctl-mata-mcat": {"Text": "lacuna de quatro palavras reduzida ao qualificador que discrimina (virally infected)"},
+    "hi-mhc-alterada": {"Text": "excesso de destaque reduzido (negrito do contexto e italico dentro da lacuna retirados)"},
+    "ak-vzv-drg": {"Text": "lacuna de quatro palavras reduzida ao que discrimina (dorsal root), com ganglia visivel na frente"},
+    "ak-ifn-jak": {"Text": "lacuna de quatro itens reduzida ao IFN, que e o da aula; IL-2 e IL-6 ficam visiveis na frente (MODELOS-AUTORAL B4)"},
+    "ak-ifn-mcat": {"Text": "lacuna de quatro palavras (viral replication and dispersion) reduzida a replication, com o resto visivel na frente (MODELOS-AUTORAL B4)"},
+    "ak-granuloma-caseoso": {"Text": "destaque reduzido ao que discrimina e lacuna com a resposta em negrito (padrao de 26/11)",
+                             "Extra": "duas fotos de histologia lado a lado com 200 px de altura reprovavam o tamanho minimo a 390 px (gate 8); retiradas, o Extra fica com a cadeia CD4 - IFN-gama - epitelioide - celula gigante"}}
+REESCREVER = {
+    # forma do card, pelo padrao aprovado em 26/11 (resposta em negrito dentro da lacuna, pista fora dela)
+    "ak-humoral-extra": [("{{c1::<u>extra</u>}}<u>cellular</u>", "{{c1::<b>extra</b>}}cellular")],
+    "ak-vzv-drg": [("{{c1::Dorsal root ganglia (DRG)}}", "the {{c1::<b>dorsal root</b>}} ganglia")],
+    "ak-granuloma-caseoso": [("<b>Caseating granulomas</b> with <u>central necrosis/necrotic macrophages</u> and {{c1::<u>Langhans giant</u>::specific}}<u> cells</u> are characteristic of <b>secondary tuberculosis</b>",
+                              "<u>Caseating granulomas</u> with central necrosis and {{c1::<b>Langhans giant</b>::specific}} cells are characteristic of <b>secondary tuberculosis</b>")],
+    "ak-mcat-adaptativa": [("{{c2::<u>Adaptive</u>}}<u>&nbsp;immunity</u>", "{{c2::<b>Adaptive</b>}}&nbsp;immunity")],
+    "ak-ifn-jak": [("{{c1::IL-2, IL-6, and IFN::3}}", "IL-2, IL-6 and {{c1::<b>IFN</b>}}")],
+    "ak-mhc1-cd8-mcat": [("{{c3::<i>cytotoxic&nbsp;CD8<sup>+&nbsp;</sup>T-cells</i>}}", "cytotoxic {{c3::<b>CD8</b>}} T-cells")],
+    "ak-ctl-mata-mcat": [("{{c2::kill virally infected cells::does this}}", "kill {{c2::<b>virally infected</b>}} cells"),
+                         ("<b>respond to antigens on&nbsp;</b>", "respond to antigens on "),
+                         ("<b>&nbsp;</b>and kill", " and kill")],
+    "hi-mhc-alterada": [("&nbsp;<b>virally infected</b>&nbsp;", " virally infected "),
+                        ("<i><u>altered</u></i>", "<u>altered</u>"),
+                        ("{{c1::<b>gene</b> <b>mutation</b>}}", "{{c1::<b>gene mutation</b>}}"),
+                        ('cells&nbsp;<b>do not recognize as "self"</b>.', 'cells do not recognize as <b>self</b>.'),
+                        ("<strong>immune system's <u>elimina", "<span>immune system's <u>elimina")],
+    "ak-ifn-mcat": [("{{c2::<i>viral&nbsp;replication</i>&nbsp;and dispersion}}", "viral {{c2::<b>replication</b>}} and dispersion")],
+    "hi-linfo-circula": [("{{c1::<b>Mucosa-associated lymphoid tissue (MALT)</b>}}", "mucosa-associated lymphoid tissue ({{c1::<b>MALT</b>}})"),
+                         ("<b>Mature B and T cells</b> circulate to <strong><u>secondary</u> lymphoid organs</strong>",
+                          "Mature B and T cells circulate to <u>secondary lymphoid organs</u>")],
+    'ak-anti-hbc': [['{{c1::<i>active chronic</i>}}', '{{c1::active chronic}}'], ['{{c1::<i>inactive chronic</i>}}', '{{c1::inactive chronic}}']],
+    'hi-mhc-tcell': [['{{c1::<b>T lymphocytes</b>::s (immune cell)}}', '{{c1::T lymphocytes::s (immune cell)}}'], ['&nbsp;are specialized to <u>recognize</u> both presented&nbsp;<b>MHC class I and class II</b>&nbsp;proteins and the ', '&nbsp;are specialized to <u>recognize</u> both presented&nbsp;MHC class I and class II&nbsp;proteins and the '], ['{{c1::<b>T lymphocytes</b>}}', '{{c1::T lymphocytes}}'], ['{{c1::<b>T lymphocytes</b>}}', '{{c1::T lymphocytes}}'], [' indicate markers of&nbsp;<b><u>potentially harmful</u> or foreign ("non-self") cells</b>&nbsp;that need to be <u>eliminated</u>.</li></ul>', ' indicate markers of&nbsp;<u>potentially harmful</u> or foreign ("non-self") cells&nbsp;that need to be <u>eliminated</u>.</li></ul>']],
+    'ak-rituximabe-hbv': [['{{c1::<u>immunosuppression</u>}}', '{{c1::immunosuppression}}']],
+    'ak-drift-pontual': [['{{c1::<u>drift</u>}}', '{{c1::drift}}']],
+    'ak-shift-reassort': [['{{c1::<u>shift</u>}}', '{{c1::shift}}'], ['{{c3::<i>species</i>}}', '{{c3::species}}']],
+    'ak-cocci-sitios': [['{{c3::<i>Coccidioidomycosis</i>::Which fungal infection}}', '{{c3::Coccidioidomycosis::Which fungal infection}}']],
+    'ak-corticoide-candida': [['{{c1::<u>candidiasis</u>}}', '{{c1::candidiasis}}'], ['{{c2::<u>reactivation of TB</u>}}', '{{c2::reactivation of TB}}']],
+    'ak-capsula-fagocitose': [['{{c1::<i><b>meningitidis</b></i>}}', '{{c1::<b>meningitidis</b>}}']],
+    'ak-lepromina': [['{{c1::<u>lepromin</u>}}', '{{c1::lepromin}}']],
+    'ak-lepra-macrofago': [['{{c2::<u>Tuberculoid</u>}}', '{{c2::Tuberculoid}}']],
+    'ak-candida-skintest': [['{{c1::<i>Candida</i> antigens}}', '{{c1::Candida antigens}}']],
+    'ak-cord-factor-tnf': [['{{c2::<i>Mycobacterium tuberculosis</i>}}', '{{c2::Mycobacterium tuberculosis}}'], ['{{c1::<u>macrophages</u>}}', '{{c1::macrophages}}'], ['{{c1::<u>TNF-α</u>}}', '{{c1::TNF-α}}']],
+}
+
+STRIP_IMG = {"ak-granuloma-caseoso": ["171e57d74985ce1440f8bf44f11dca1e.webp", "0567617eac13268f31a517a145c9cf68.webp"]}
+SECOES_MOTIVO = "secoes do tema (imunologia inata e adaptativa, interferons, NK, micologia, virologia) lidas inteiras na varredura"
+SECOES_DA_AULA = []
+AUTORAL_EXCECAO = ""
+MODO = "aula"
+PIPELINE = "anking-primeiro"
+RUN_ID = "uc03-im63-20261127a"
+SHORT = "im63n"
+LESSON = "2026-uc03-imunologia-63-resposta-imune-virus-fungos"
+DECK = "NEBLI::UC03::P3::Imunologia::63 Resposta imune a virus e fungos"
+CRITERIOS = "MEMORY + MODELOS-AUTORAL + GUIA-4 + pipeline v21, 27/11/2026"
+IMG = lambda n, w=760: f'<br><br><img src="{n}" style="width:100%;max-width:{w}px;height:auto">'
+IMGS = ("im63n-curva-temporal.png", "im63n-via-mhc1.jpeg", "im63n-influenza-virion.png",
+        "im63n-variabilidade-ha-na.png", "im63n-inflamassoma-nod2.png", "im63n-parede-doce.png",
+        "im63n-prr-fungo.png", "im63n-inata-adaptativa-fungo.png", "im63n-tlr2-treg.png",
+        "im63n-granuloma-pulmao.png", "im63n-subtipos-t-fungo.png")
+MEDIA = {n: f"img/{n}" for n in IMGS}
+BUSCA = ("Busca ampla por item (27/11, F-20261127-CLAUDE-02): 115 consultas em nebli.semantica buscar (chave = id do item da lista), "
+         "30 AnKing e 10 de cada acervo externo por consulta; secoes sugeridas por nebli.semantica sugerir lidas inteiras; "
+         "decisao card a card em busca/decisoes.json. ")
+EXCLUIDOS = []
+FORA_DO_RECORTE = []
+
+
+def ak(key, src, cod, bloco, alvo, slide, motivo, **kw):
+    return _ak(key, src, cod, bloco, alvo, slide, motivo, lesson=LESSON, run_id=RUN_ID, **kw)
+
+
+def au(key, text, cod, bloco, alvo, slide, motivo, busca="", **kw):
+    d = _au(key, text, cod, bloco, alvo, slide, motivo, lesson=LESSON, run_id=RUN_ID, **kw)
+    d["busca"] = busca      # registro da busca que provou a lacuna (gate 7, autoral acima de 15%)
+    return d
+
+
+def sh(nid, cor, bloco, alvo, slide, motivo, **kw):
+    return _sh(nid, cor, bloco, alvo, slide, motivo, lesson=LESSON, run_id=RUN_ID, **kw)
+
+'''

@@ -27,32 +27,10 @@ VERSO = """{{#Pergunta}}<div id="kh-topo"><div id="kh-nome">{{Nome PT}}</div></d
 </div>
 {{#Extra}}<div id="kh-extra">{{Extra}}</div>{{/Extra}}"""
 
-CSS = """.card {
-  font-family: Helvetica, Arial, sans-serif;
-  text-align: center;
-  color: black;
-  background-color: white;
-  margin: 0;
-  padding: 4px;
-}
-.nightMode .card, .night_mode .card { color: #eee; background-color: #2b2b2b; }
-
-/* topo de altura fixa: a figura não pula ao virar o card e o nome nunca exige rolar */
-#kh-topo { height: 64px; overflow: hidden; display: flex; align-items: center; justify-content: center; }
-#kh-nome { font-size: 1.7em; font-weight: bold; line-height: 1.1; }
-#kh-perg { font-size: 1.15em; }
-/* a figura (de qualquer proporção) cabe inteira abaixo do topo; as sobreposições acompanham o tamanho dela */
-#kh-wrap { position: relative; display: inline-block; line-height: 0; max-width: 100%; }
-/* tamanho adequado (F-20261017-CLAUDE-05): nem gigante em tela grande, nem miúda — até 960 px de altura (F-20261018-CLAUDE-05: um pouco maiores), cabe sem rolar */
-#kh-img img { display: block; max-width: 100%; max-height: min(calc(100vh - 56px), 960px); width: auto; height: auto; }
-/* cards com pergunta no topo (níveis do tronco): desconta os 64 px do topo para a figura caber sem rolar */
-#kh-topo + #kh-wrap #kh-img img { max-height: min(calc(100vh - 124px), 960px); }
-.kh-over { position: absolute; top: 0; left: 0; right: 0; bottom: 0; }
-.kh-over img { width: 100%; height: 100%; }
-#kh-extra { font-size: 0.85em; margin: 8px auto 0; max-width: 900px; text-align: left; line-height: 1.35; }
-#kh-extra img { max-width: 100%; max-height: 60vh; }
-.mobile #kh-nome { font-size: 1.3em; }
-"""
+# 28/11: o CSS vigente (zoom de 60% de Davi, altura explícita da figura) mora em nebli/kenhub/css/; a constante antiga
+# reescrevia o modelo e desfazia as correções de 26–28/11. Trava: nebli/kenhub/tamanho.verificar_css.
+from pathlib import Path as _P
+CSS = (_P(__file__).parent / "css" / "kenhub-io.css").read_text(encoding="utf-8")
 
 # Cards que não são primariamente de imagem: o MESMO tipo de nota que o NEBLI já usa para o AnKing (clone fiel de
 # “NEBLI AnKing independente - v3”, que é o AnKingOverhaul): fonte, fundo, cor do cloze, Extra… tudo AnKing (F-20261018-CLAUDE-05)

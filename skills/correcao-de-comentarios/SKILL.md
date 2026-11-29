@@ -54,6 +54,19 @@ Projeto `/Users/davisousa/NEBLI`. Ler CLAUDE.md, ESTADO-ATUAL (não regravar nid
    - APRENDIZADO-REVISOR: o principal escreve a seção `## <data> — <pasta>` com ≥ 3 lições `(dimensão; chave)`, uma por família, priorizando escapes (defeito em card que o revisor tinha aprovado). APRENDIZADO-COMENTARIOS: seção datada curta.
    - `RESULTADO.md` e relatório no chat (MEMORY §8): por família, quantos cards, o Modelo usado, um antes → depois exemplar; varredura (verificadas, defeitos, fila); pendências reais. ESTADO-ATUAL e commit do que é seu.
 
+## Padrões fixos desde 27–29/11 (erros que não podem voltar)
+
+- **Zoom do Anki de Davi = 60%.** Figura com altura explícita em vh, igual na frente e no verso, nunca no tamanho do arquivo (`width:auto` faz figura recortada parecer menor: “tamanho em desacordo”). CSS vigente em `nebli/kenhub/css/`; trava `nebli/kenhub/tamanho.py` (também no `verificar`, no vivo). Ferramenta que reescreve CSS lê desses arquivos.
+- **Só anatomia em português** (“deixa só anato em português, o que não for não deixa. se for, deixa”): anatomia = frente PT, verso EN; todo o resto em inglês. Trava `lint_cards.idioma_problemas` (deck `::Anatomia::` é PT mesmo sem `idioma_frente`). Cópia AnKing de anatomia continua em inglês.
+- **Pedido de imagem sem figura real** depois da busca (AnKing da coleção primeiro, depois livro e Kenhub): retirar a tag, marcar `CORRIGIDO` e registrar `retirado_por_davi` com onde procurou (Davi, 29/11: “tira os pedidos desses que vc nn achou imagem, deixa como que corrigido”). Nunca deixar pendurado.
+- **Nunca perder figura ao reescrever verso.** Reescrita de Extra começa do Extra vivo e mantém os `<img>`; correção de revisor que traz só texto é mesclada, não colada. Trava `revisao_feedback.imagens_perdidas` (figura que some sem `troca` reprova).
+- **Prova que pede “descreva a inervação/irrigação de X”** vira um organizador por órgão com os dois lados (simpático × parassimpático); pedido de visão geral vira organizador do caminho inteiro.
+- **Uma informação por card, mais lacunas no mesmo fato, o eixo também como lacuna** (edições de Davi 1795688945810, 1795688943633, 1795688938258; Parte J do MODELOS).
+- **Escrita no Anki em lote** quando passa de ~100 notas: `multi` de `updateNoteFields` + um `notesInfo` antes e depois, 100 por vez; mídia nova copiada para `collection.media` com nome novo. Nota a nota levou 70 min para ~900 notas. O plano é recalculado contra o vivo, então retomar é seguro.
+- **Revisor independente** (agente `revisor-autorais`) em toda frente reescrita ou nova, antes de gravar; a versão que for para o Anki é a que tem parecer (corrigiu depois do parecer = parecer de novo).
+- **Comentário que chega durante a rodada** entra nela até a hora de fechar; depois disso fica para a próxima (dizer no relato).
+- **Agentes de figura e de Kenhub** recebem os brief desta rodada como molde (`arquivos-trabalho/comentarios-2026-11-27/BRIEF-*.md`); a prancha é conferida pelo principal antes de aplicar (figura repetida no deck ou ilegível a 390 px é recusada).
+
 ## O que não fazer (foi onde a rodada de 25/11 gastou)
 
 - Reescrever causa/prevenção/indicação item a item quando 40 itens têm o mesmo defeito.

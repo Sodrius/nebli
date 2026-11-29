@@ -80,3 +80,19 @@ class FamiliasVaziasTests(unittest.TestCase):
         from nebli.rodada_comentarios import _vazio
         self.assertTrue(_vazio({"busca": "", "nids": []}))
         self.assertFalse(_vazio({"busca": "x", "nids": []}))
+
+
+class ImagemPerdidaTests(unittest.TestCase):
+    """27/11: verso reescrito do zero levou embora a figura em 4 cards; 29/11: pedido de imagem retirado por Davi."""
+
+    def test_figura_que_some_sem_troca_reprova(self):
+        from nebli.revisao_feedback import imagens_perdidas
+        antes = {'Text': 'x', 'Extra': 'old line<br><img src="pt81-infiltrado.png">'}
+        depois = {'Text': 'x', 'Extra': 'new line'}
+        self.assertTrue(imagens_perdidas(antes, depois, {}))
+        self.assertEqual(imagens_perdidas(antes, depois, {'imagem': {'troca': True}}), [])
+
+    def test_pedido_de_imagem_retirado_por_davi_passa(self):
+        from nebli.revisao_feedback import comandos_cumpridos
+        ev = {'imagem': {'motivo': 'Davi pediu para retirar os pedidos sem figura encontrada', 'retirado_por_davi': True}}
+        self.assertEqual(comandos_cumpridos({'Text': 'a'}, {'Text': 'a'}, ['imagem'], ev), [])

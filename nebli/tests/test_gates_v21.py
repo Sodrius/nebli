@@ -334,3 +334,16 @@ class AssociadaNoDeckTests(unittest.TestCase):
         from nebli.puxar_suspensos import puxar_para_aula
         nota = {"noteId": 1, "tags": ["NEBLI::retirado::x"], "cards": [11]}
         self.assertEqual(puxar_para_aula(lambda *a, **k: None, nota, [{"cardId": 11, "deckName": "A", "queue": -1}], "B", "x", lambda **k: None), [])
+
+
+class ClinicaLabTests(unittest.TestCase):
+    """27/11 (UC03 63): card de tabela de valores de referencia e clinico; card de mecanismo continua reprovando 'clinica'."""
+
+    def test_valor_de_referencia_e_clinica(self):
+        self.assertIsNotNone(v.CLINICA_LAB.search("Proteins, serum: Albumin"))
+        self.assertIsNotNone(v.CLINICA_LAB.search("Glucose, serum (2-hr postprandial)"))
+        self.assertIsNotNone(v.CLINICA_LAB.search("Creatinine clearance, urine"))
+
+    def test_mecanismo_nao_e_clinica(self):
+        self.assertIsNone(v.CLINICA_LAB.search("Type I interferons downregulate protein synthesis"))
+        self.assertIsNone(v.CLINICA_LAB.search("Dectin-1 recognises beta-glucan of the fungal wall"))

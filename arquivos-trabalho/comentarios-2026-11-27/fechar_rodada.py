@@ -22,6 +22,7 @@ parecer.update(ler(AQUI / "revisao-parecer-2.json"))   # versão final das 26 co
 kh_plano, kh_recorte = ler(KH / "plano.json"), ler(KH / "plano-recorte.json")
 caixa = ler(KH / "caixa-sobre-anatomia.json")
 criadas = ler(AQUI / "novas-criadas.json")
+RETIRADOS = set(ler(AQUI / "retirados-29-11.json") or [])
 fila = ler(AQUI / "varredura-fila.json"); auto = ler(AQUI / "varredura-auto.json")
 diario = ler(AQUI / "diario.json") or []
 editadas = {d["nid"] for d in diario if d.get("acao") == "editada"}
@@ -69,12 +70,16 @@ for it in itens:
             ev[c] = {"motivo": "nota retirada em 26/11; o organizador vivo 1794421452184 reúne as sete camadas com o corte horizontal do Kenhub",
                      "inspecao": "figura khatlas-2929 do card vivo aberta", "ja_atendido_conferido": True}
             continue
+        if c == "imagem" and nid in RETIRADOS:
+            ev[c] = {"motivo": "Davi, 29/11: “tira os pedidos desses que vc nn achou imagem, deixa como que corrigido”; busca em propostas-imagens.json",
+                     "retirado_por_davi": True}
+            continue
         if c == "imagem":
             p = imagens.get(str(nid)) or {}
             kp = kh_plano.get(str(nid)) or kh_recorte.get(str(nid))
             ev[c] = {"motivo": (p.get("evidencia") or (kp or {}).get("motivo") or "figura refeita no lote do Kenhub")[:300],
                      "inspecao": "figura aberta pelo agente e conferida na prancha antes de gravar",
-                     "layout_alterado": bool(kp)}
+                     "layout_alterado": bool(kp), "troca": bool(kp) or p.get("acao") in ("trocar", "ampliar")}
         elif c == "escrita":
             ev[c] = {"motivo": fam.get("diferenca", "")[:300] or "frente reescrita pela estrutura do Modelo",
                      "io_kenhub": "Text" not in depois}
@@ -83,6 +88,8 @@ for it in itens:
                      "ja_atendido_conferido": "Extra" not in depois}
         elif c == "destaques":
             ev[c] = {"motivo": "resposta em negrito dentro do cloze e pista sublinhada (padrão v21); deck de origem revisto inteiro pelo lint"}
+    if str(nid) in kh_plano or str(nid) in kh_recorte:   # figura do Kenhub re-renderizada/recortada: troca intencional
+        ev.setdefault("imagem", {"motivo": "figura do Kenhub refeita (caixa fora da anatomia, margem recortada) no lote desta rodada"})["troca"] = True
     it["comandos_evidencias"] = ev
     busca, nids_s, corr = similares_por_fam.get(it.get("familia"), ("varredura lateral: 300 notas mais próximas contra os 12 critérios da rodada", obrig, []))
     it["similares"] = {"busca": busca, "nids": nids_s[:400] or obrig, "corrigidos": corr}

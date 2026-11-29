@@ -1,0 +1,15 @@
+/* 27/11 (Davi, zoom de 160% no Anki): a figura ocupa o máximo da janela sem rolar ao virar o card.
+   Reserva só o comentário (2 linhas) e o padding: 112 px CSS. Com zoom de 160% a janela de notebook tem 900x562 px CSS, então a
+   figura fica com ~80% da altura (o CSS de 26/11 reservava 200 px e dava ~64%). Frente e verso têm a mesma altura máxima. */
+.card{margin:0;padding:4px;text-align:center;background:#d2d1cd!important}
+.nightMode .card,.night_mode .card{background:#2b2b2b!important}
+.ref-wrap img{display:block;margin:0 auto;max-width:100%;width:auto;height:auto;max-height:calc(100vh - 112px)!important}
+.kh-com{background:#fff;color:#111;border-radius:8px;padding:6px 14px;margin:6px auto 0!important;max-width:860px;font-size:20px;line-height:1.3;text-align:center}
+.nightMode .kh-com,.night_mode .kh-com{background:#1e1e1e;color:#eee}
+@media(max-width:600px){.kh-com{font-size:17px}.ref-wrap img{max-height:calc(100vh - 150px)!important}}
+
+/* 28/11 (Davi: zoom de 60%; “imagens várias ficaram com tamanho em desacordo”): altura explícita, igual na frente e no verso,
+   para toda figura ocupar a mesma caixa independentemente dos pixels do arquivo (recortadas tinham ficado menores). */
+.ref-wrap img{display:block;margin:0 auto;width:100%;max-width:100%;height:calc(100vh - 120px)!important;max-height:none!important;object-fit:contain}
+.kh-com{font-size:24px;line-height:1.3;padding:8px 16px;margin:6px auto 0!important;max-width:1100px}
+@media(max-width:600px){.kh-com{font-size:19px}.ref-wrap img{height:calc(100vh - 170px)!important}}

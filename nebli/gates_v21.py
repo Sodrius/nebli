@@ -52,6 +52,13 @@ CLINICA_PT = re.compile(r"\b(tratamento|tratar|conduta|paciente|pacientes|diagno
                         r"prognostic\w*|estadiamento|quadro clinico|manifesta-se|terapia|quimioterapia|radioterapia|cirurgia|"
                         r"rastreio|rastreamento|criterio\w* diagnostic\w*|mulher de|homem de|anos com|dor|febre|"
                         r"disease|indications?|exam|suggests?|apgar|scan)\b")
+# 27/11 (UC03 63): o acervo Lab Values e uma tabela de valores de referencia de exame — clinica por natureza, mas sem nenhuma das
+# palavras acima; e um card curto de tabela nunca passa no teste lexical de “nao-relacionado” (1 radical em comum ja da 33%).
+CLINICA_LAB = re.compile(r"\b(serum|plasma|reference range|urine|cerebrospinal fluid|mg/dL|mEq/L|mmHg|g/dL|units?/L|"
+                         r"hematocrit|leukocyte count|erythrocyte|platelet count|postprandial|fasting|clearance|"
+                         r"lab(?:oratory)? values?|normal values?|CSF|RBCs?|WBCs?|CXR|chest x-?ray|radiograph\w*|"
+                         r"MRI|CT scan|biopsy|culture|clinical (?:manifestation|presentation|course|feature)\w*|"
+                         r"skin test|opening pressure|titer|titre|presents? (?:in|as)|effusion)\b", re.I)
 ELEMENTOS_MIN = 0.8
 _STOP = set("""de da do das dos em no na nos nas um uma que se por para com como ao aos pela pelo pelas pelos mais menos não sua seu
 isso esse essa este esta entre sobre quando onde também ser são está estão tem têm cada qual porque pois assim então ainda depois
@@ -220,7 +227,9 @@ def conferir_motivo(nid, motivo, plan, run, d, anki=None):
         from nebli.gates_v20 import CLINICA
         if d.get("clinica_e_tema"):
             return "aula marcada clinica_e_tema: clínica do tema entra"
-        return None if (CLINICA.search(texto) or CLINICA_PT.search(_norm(texto))) else "o texto do card não é clínico (tratamento, paciente, diagnóstico…)"
+        if CLINICA.search(texto) or CLINICA_PT.search(_norm(texto)) or CLINICA_LAB.search(texto):
+            return None
+        return "o texto do card não é clínico (tratamento, paciente, diagnóstico…)"
     if xl.startswith("outra-aula:"):
         nome = _norm(x.split(":", 1)[1]).strip()
         if len(nome) < 5:

@@ -85,6 +85,8 @@ def comandos_cumpridos(antes, depois, comandos, evidencias):
                 erros.append('comentario: verso não mudou')
         if cmd == 'destaques' and destaques_html(antes) == destaques_html(depois):
             erros.append('destaques: negrito e sublinhado iguais aos da abertura')
+        if cmd == 'imagem' and e.get('retirado_por_davi'):
+            continue  # Davi, 29/11: “tira os pedidos desses que vc nn achou imagem, deixa como que corrigido”
         if cmd == 'imagem':
             imgs = lambda d: re.findall(r'<img[^>]+src=[\"\x27]([^\"\x27]+)', ' '.join(d.values()), re.I)
             # 20/11b: tabela pedida por Davi (“colocar tabela de nomes”; C5 “BELO USO DA TABELA”) é recurso visual: vale
@@ -96,3 +98,13 @@ def comandos_cumpridos(antes, depois, comandos, evidencias):
             if imgs(antes) == imgs(depois) and not e.get('layout_alterado') and not e.get('ja_atendido_conferido'):
                 erros.append('imagem: figura e layout não mudaram')
     return erros
+
+
+def imagens_perdidas(antes, depois, evidencias):
+    """27/11: quatro cards perderam a figura do verso numa reescrita (verso reescrito do zero, correção de revisor que trouxe
+    só o texto). Figura que estava em qualquer campo e sumiu só passa com troca registrada (evidência de imagem com acao trocar)."""
+    src = lambda d: set(re.findall(r'<img[^>]+src=["\']([^"\']+)', ' '.join(v for k, v in d.items() if k != 'NEBLI_Comentario'), re.I))
+    sumiram = src(antes) - src(depois)
+    if sumiram and not (evidencias.get('imagem') or {}).get('troca'):
+        return [f"figura sumiu do card sem troca registrada: {sorted(sumiram)[:3]}"]
+    return []

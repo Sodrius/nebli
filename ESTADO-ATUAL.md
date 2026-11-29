@@ -4,7 +4,7 @@ Regras: [MEMORY](MEMORY.md). Como fazer deck: [pipeline v20](flashcards/projeto/
 
 ## Retomar aqui
 
-- **27–28/11 — Claude: rodada de comentários 27/11 APLICADA** ([RESULTADO](arquivos-trabalho/comentarios-2026-11-27/RESULTADO.md)): 79/111 fechadas, 32 pendentes com motivo (quase todas figura inexistente); AN14 em português + 13 notas novas; negrito v21 em 1.180 notas; 5.920 figuras do Kenhub refeitas; **zoom de Davi = 60%** (CSS com altura explícita, trava `kenhub/tamanho`); só anatomia em português (87 cards passados ao inglês). **Sync pendente** (Davi estudando); comentário 1794790688713 e seguintes = próxima rodada.
+- **27–28/11 — Claude: rodada de comentários 27/11 APLICADA** ([RESULTADO](arquivos-trabalho/comentarios-2026-11-27/RESULTADO.md)): 104/111 fechadas (28 pedidos de imagem sem figura retirados a pedido de Davi), 7 pendentes; AN14 em português + 13 notas novas; negrito v21 em 1.180 notas; 5.920 figuras do Kenhub refeitas; **zoom de Davi = 60%** (CSS com altura explícita, trava `kenhub/tamanho`); só anatomia em português (87 cards passados ao inglês). **Sync feito**; comentário 1794790688713 e seguintes = próxima rodada.
 
 - **27/11 — Com Claude: 85 Telômeros e reparo do DNA — COMPLEMENTO pela busca ampliada, PARADO antes de instalar** (Davi fechou o computador). Busca, seções (91) e 800 decisões feitas; 77 achados novos no spec (cópias + associadas); falta fechar gates 7/8/9, revisor passada 6 e `apply.py`. Retomar por `arquivos-trabalho/deck-aula-uc03-bm85-telomeros-reparo-2026-11-26/RETOMAR-CLAUDE.md`. Não mexer na corrida da 85 enquanto isto estiver aqui.
 

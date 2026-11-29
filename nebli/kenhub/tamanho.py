@@ -268,6 +268,16 @@ def verificar(imagens=(), css: str | None = None, modelo: str | None = None) -> 
     return prob
 
 
+MODELOS_VIVOS = {"NEBLI Kenhub Referência v1": "referencia", "NEBLI Kenhub IO v1": "io",
+                 "NEBLI Image Occlusion Enhanced+ independente - v2": "ioe"}
+
+
+def verificar_vivo(call) -> list[str]:
+    """Os três modelos no Anki de Davi (qualquer ferramenta que reescreva o CSS é pega aqui)."""
+    nomes = set(call("modelNames"))
+    return [f"{m}: {p}" for m, g in MODELOS_VIVOS.items() if m in nomes for p in verificar_css(call("modelStyling", modelName=m)["css"], g)]
+
+
 def main(argv):
     css, modelo, *figs = argv
     prob = verificar(figs, open(css).read(), modelo)

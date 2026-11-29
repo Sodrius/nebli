@@ -114,6 +114,9 @@ def build():
                 if c.get("uncloze"): fields["Text"] = uncloze(fields["Text"], set(c["uncloze"]))
                 if c.get("manter"):  # nota original do acervo: só os clozes do plano ficam (F-20261003-CLAUDE-13)
                     fields["Text"] = uncloze(fields["Text"], set(clozes(fields["Text"])) - set(c["flags"]))
+                for _de, _para in getattr(spec, "REESCREVER", {}).get(c["key"], []):  # correção de forma na cópia (motivo em REESCRITA_MOTIVOS, antes/depois no RELATORIO-ANKING)
+                    for _k in list(fields):
+                        fields[_k] = fields[_k].replace(_de, _para)
             else:
                 for k in tf:
                     if k in base and k != "ankihub_id": fields[k] = base[k]

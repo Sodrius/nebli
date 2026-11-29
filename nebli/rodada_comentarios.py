@@ -276,9 +276,17 @@ def verificar(pasta, A):
             comandos = [c for t in it['tipos'] if t.startswith('comando:') for c in t[8:].split(',')]
             depois = {k: v['value'] for k, v in n.get('fields', {}).items()}
             problemas += comandos_cumpridos(it.get('antes_campos') or {}, depois, comandos, evidencia)
+            from nebli.revisao_feedback import imagens_perdidas
+            problemas += imagens_perdidas(it.get('antes_campos') or {}, depois, evidencia)
             if problemas:
                 erros.append(f"{it['nid']}: {problemas[0]}")
         out.append(('[duro] escrita/negrito/unicidade e cumprimento dos comandos conferidos na versão final' + (f': {erros[:6]}' if erros else ''), not erros))
+    try:  # 28/11: o CSS dos modelos Kenhub/IO no vivo passa na trava de tamanho (zoom de 60% de Davi)
+        from nebli.kenhub import tamanho
+        probs = tamanho.verificar_vivo(A)
+        out.append(("[duro] CSS dos modelos Kenhub/IO no vivo com figura de altura explícita (zoom 60%)" + (f": {probs[:2]}" if probs else ""), not probs))
+    except ImportError:
+        pass
     if any(it.get("destaques") and it.get("corrigido") is True for it in itens.values()):
         erros = problemas_destaques(A, itens.values(), r.get("decks_destaques", {}))
         out.append(("[duro] Shift: revisão de destaques do deck inteiro, com exemplares gostei"

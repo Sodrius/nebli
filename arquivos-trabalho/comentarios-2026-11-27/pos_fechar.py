@@ -6,8 +6,11 @@ P = Path(__file__).resolve().parent; sys.path.insert(0, str(P.parents[1]))
 from nebli.decks import Anki
 from nebli.revisao_feedback import texto, hash_campos
 A = Anki(); r = json.loads((P / "RODADA.json").read_text()); F = json.loads((P / "familias.json").read_text())
+EDICAO_DAVI = {1794491889244}   # 28/11: Davi pôs {{c2::compensated}} depois da correção; não é reescrita do executor
 for it in r["itens"]:
     nid = int(it["nid"])
+    if nid in EDICAO_DAVI:
+        it["reescrito"] = False; it["edicao_davi_depois"] = True
     if nid == 1795655512361:
         it["corrigido"] = "pendente: nota retirada em 26/11 (sem figura própria); o card vivo 1794421452184 tem o corte horizontal do Kenhub"
         continue

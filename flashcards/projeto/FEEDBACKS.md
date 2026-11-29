@@ -2407,3 +2407,9 @@ Testes em `test_gates_v21`.
 Davi, literal (28/11, no chat, respondendo se o zoom do Anki era 60% ou 160%): “60% / corrige tudo e deixa só anato em português, o que não for não deixa. se for, deixa.” No Anki (1794688530885): “imagens várias ficaram com tamanho em desacordo / lembra que uso 60% de aumenot”.
 
 Causa medida: o CSS de 27/11 foi calibrado para 160% e deixava a figura no tamanho do arquivo (`width:auto`); com zoom de 60% as figuras recortadas (menos pixels) apareciam menores que as outras. Aplicação: altura explícita da figura (`height` em vh, igual na frente e no verso, `object-fit: contain`) nos modelos Kenhub Referência, Kenhub IO e IOE v2; trava `nebli/kenhub/tamanho.py` simulando 60% e exigindo altura explícita (teste com o CSS de 27/11 reprovando). Idioma: 87 cards de fora da anatomia passaram ao inglês (Fisiologia UC07 quase toda); anatomia segue frente PT, verso EN; o detector de inglês do lint contava o artigo “a” como inglês (corrigido, com teste). Cópias AnKing de anatomia continuam em inglês.
+
+## F-20261129-CLAUDE-01 — pedido de imagem sem figura sai; tudo como padrão
+
+Davi, literal (29/11, no chat): “tira os pedidos desses que vc nn achou imagem, deixa como que corrigido”; “deixa sempre tudo isso como padrão para as próximas, pra não ter os mesmos erros”.
+
+Aplicação: 28 pedidos de imagem sem figura retirados e marcados CORRIGIDO (`retirado_por_davi`). Padrões fixados na skill `correcao-de-comentarios` (seção “Padrões fixos desde 27–29/11”), no pipeline (tabela do topo), no MEMORY §5 e em travas: `revisao_feedback.imagens_perdidas` (figura que some sem troca reprova), `comandos_cumpridos` aceita pedido retirado por Davi, `kenhub.tamanho.verificar_vivo` no `verificar` da rodada, CSS vigente versionado em `nebli/kenhub/css/` (a constante antiga de `kenhub/modelo.py` desfazia o zoom de 60%). Testes em `test_rodada_comentarios.ImagemPerdidaTests`.
