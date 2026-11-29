@@ -39,3 +39,11 @@ class AberturaTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class MetaCardTest(unittest.TestCase):
+    def test_referencia_ao_extra_reprova(self):
+        from nebli.explicacoes import META
+        self.assertTrue(META.search("A Extra menciona apenas os neurônios motores, mas o volume também reflete a parte sensitiva."))
+        self.assertTrue(META.search("Como diz o card, a lacuna é o nervo."))
+        self.assertFalse(META.search("O músculo cardíaco tem discos intercalares."))

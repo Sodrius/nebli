@@ -435,7 +435,8 @@ ANY_LABEL_RE = re.compile(r"(?m)^([^:\n]{2,35}):[ \t]*")
 
 
 TOPICO = re.compile(r"(?:[-•*]|\d+[.)])[ \t]+")
-META = re.compile(r"(?i)\b(este card|neste card|o card (quer|pede|cobra)|a pergunta quer|o extra)\b")
+# 29/11: “A Extra menciona apenas…” passou (campanha de regeneração); qualquer referência ao próprio card, frente, verso ou Extra
+META = re.compile(r"(?i)\b(este card|neste card|do card|no card|o card|a pergunta quer|o extra|a extra|no extra|na extra|o verso do|no verso do|a frente do card)\b")
 
 
 OLD_LABEL_RE = re.compile(r"(?m)^\s*(Básico|Explicação|Na aula|Não confundir|Base|Por quê|Mais a fundo|Liga com):")
