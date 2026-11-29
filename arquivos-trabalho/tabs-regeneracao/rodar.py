@@ -64,6 +64,13 @@ def rodar_lote(i, lote):
         if not faltam:
             break
     pub = [c for c in ids if c in ok]
+    gerou = base.exists() and sqlite3.connect(base).execute("select count(*) from explicacoes").fetchone()[0]
+    if not pub and not gerou:
+        # 29/11: com o limite de uso estourado, 313 lotes “falharam” em segundos sem gerar nada. Volta à fila e espera.
+        salvar_lote(i, situacao="pendente")
+        log(f"lote {i}: nada gerado (limite de uso ou CLI fora): volta à fila; pausa de 15 min neste worker")
+        time.sleep(15 * 60)
+        return
     if pub:
         arq = BASES / f"lote-{i:05d}-ids.json"
         arq.write_text(json.dumps(pub))
