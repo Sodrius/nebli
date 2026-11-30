@@ -36,6 +36,10 @@ class AberturaTests(unittest.TestCase):
         self.assertIn("não está no 1º parágrafo",
                       problema_abertura(BOM, CARD_MESO, NOVOS[:1] + ["drenam para a veia porta hepática diretamente"]))
 
+    def test_fato_extra_fora_do_1o_paragrafo_nao_derruba(self):
+        # 30/11: dois fatos válidos bastam; um terceiro declarado do 2º parágrafo não recusa o Tab
+        self.assertIsNone(problema_abertura(BOM, CARD_MESO, NOVOS + ["drenam para a veia porta hepática diretamente"]))
+
 
 if __name__ == "__main__":
     unittest.main()

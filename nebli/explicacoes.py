@@ -517,16 +517,20 @@ def problema_abertura(texto, payload, novos=None):
     novos = [n for n in (novos or []) if isinstance(n, str) and n.strip()]
     if len(novos) < 2:
         return "abertura_nova: declarar ≥ 2 fatos do 1º parágrafo que o card não traz"
+    # 30/11: bastam 2 fatos válidos; antes um fato declarado do 2º parágrafo derrubava o Tab inteiro (10/12 recusados no lote 395)
     p1_tokens = set(_tokens(p1))
+    validos, falhas = 0, []
     for n in novos:
         nt = _conteudo(_tokens(n), alvo)
         if len(nt) < 3:
-            return f"abertura_nova curta demais: “{n[:60]}”"
-        if sum(w in p1_tokens for w in nt) / len(nt) < 0.8:
-            return f"abertura_nova não está no 1º parágrafo: “{n[:60]}”"
-        if sum(w not in conjunto for w in nt) < 2:
-            return f"abertura_nova já está no card: “{n[:60]}”"
-    return None
+            falhas.append(f"abertura_nova curta demais: “{n[:60]}”")
+        elif sum(w in p1_tokens for w in nt) / len(nt) < 0.8:
+            falhas.append(f"abertura_nova não está no 1º parágrafo: “{n[:60]}”")
+        elif sum(w not in conjunto for w in nt) < 2:
+            falhas.append(f"abertura_nova já está no card: “{n[:60]}”")
+        else:
+            validos += 1
+    return None if validos >= 2 else falhas[0]
 
 
 def drop_empty_link(text):

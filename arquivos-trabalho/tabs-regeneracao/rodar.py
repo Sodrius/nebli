@@ -5,9 +5,10 @@ Lê fila.json (lotes de até 12 cards por deck, em ordem de prioridade), roda 5 
 `nebli.explicacoes gerar` com base de trabalho própria, lotes internos de 2 cards (lotes maiores travaram em 29/11) e limite de
 tempo (lote parado é morto e volta à fila). A trava de abertura do gerador recusa paráfrase do card; recusado fica `revisar` e
 volta numa repescagem. Publicação serializada com `publicar-base --substituir` (protege a nota em tela e confere o hash).
+Backend auto (30/11, Davi: “coloca o máx de agentes”): Claude primeiro, Codex quando o Claude bate o limite; mesmas travas de estilo.
 Retomável: o estado de cada lote fica em fila.json (pendente, gerando, publicado, parcial, falhou).
 
-    python3 arquivos-trabalho/tabs-regeneracao/rodar.py [--paralelo 5] [--max-lotes N]
+    python3 arquivos-trabalho/tabs-regeneracao/rodar.py [--paralelo 10] [--max-lotes N]
     python3 arquivos-trabalho/tabs-regeneracao/rodar.py --status
 """
 import json, sqlite3, subprocess, sys, threading, time
@@ -51,7 +52,7 @@ def rodar_lote(i, lote):
     for tentativa in (1, 2):
         alvo = ids if tentativa == 1 else faltam
         cmd = [sys.executable, "-m", "nebli.explicacoes", "gerar", "cid:" + ",".join(map(str, alvo)), "--base", str(base),
-               "--backend", "claude", "--workers", "1", "--lote", "2", "--refazer"]
+               "--backend", "auto", "--workers", "1", "--lote", "2", "--refazer"]
         try:
             subprocess.run(cmd, cwd=RAIZ, capture_output=True, text=True, timeout=LIMITE_S)
         except subprocess.TimeoutExpired:
@@ -97,7 +98,7 @@ def status():
 def main(a):
     if "--status" in a:
         return status()
-    par = int(a[a.index("--paralelo") + 1]) if "--paralelo" in a else 5
+    par = int(a[a.index("--paralelo") + 1]) if "--paralelo" in a else 10
     mx = int(a[a.index("--max-lotes") + 1]) if "--max-lotes" in a else None
     BASES.mkdir(exist_ok=True)
     f = ler()
