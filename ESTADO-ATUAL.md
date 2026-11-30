@@ -4,6 +4,9 @@ Regras: [MEMORY](MEMORY.md). Como fazer deck: [pipeline v20](flashcards/projeto/
 
 ## Retomar aqui
 
+- **30/11 — Claude: decks da UC08 com número** (Davi: “tem que voltar os nomes dos decks a ter os números”): os 14 decks-aula da UC08 eram os únicos sem número; cards movidos para `NN Nome` (01 Esôfago… a 14 Inervação, números das pastas `deck-aula-uc08-<cod>NN-*`), preset de opções copiado, decks antigos apagados vazios (`arquivos-trabalho/renomear-uc08-2026-11-30/`). Atenção: `config/cores-drive-aulas.json` tem 05/06 de Fisiologia trocados em relação às pastas (05 Digestão, 06 Secreção gástrica). Lock órfão da IM63 (29/11 19:56) retirado. Sync pendente (erro de rede).
+- **30/11 — Campanha de Tabs:** 10 lotes em paralelo, backend auto (Claude; Codex quando o Claude bate o limite — Davi liberou o Codex); trava de abertura aceita 2 fatos novos válidos (antes um fato declarado do 2º parágrafo derrubava o Tab). Mac na bateria dorme e para a campanha.
+
 - **29/11 — Claude: campanha de regeneração dos Tabs do primeiro ano RODANDO** (F-20261129-CLAUDE-02): 16.295 cards em 1.574 lotes, 5 em paralelo (`arquivos-trabalho/tabs-regeneracao/`; `python3 arquivos-trabalho/tabs-regeneracao/rodar.py --status`; retomar com `rodar.py`, parar pelo pid em `rodar.pid`). Gera até Davi pedir para parar.
 
 - **27–28/11 — Claude: rodada de comentários 27/11 APLICADA** ([RESULTADO](arquivos-trabalho/comentarios-2026-11-27/RESULTADO.md)): 104/111 fechadas (28 pedidos de imagem sem figura retirados a pedido de Davi), 7 pendentes; AN14 em português + 13 notas novas; negrito v21 em 1.180 notas; 5.920 figuras do Kenhub refeitas; **zoom de Davi = 60%** (CSS com altura explícita, trava `kenhub/tamanho`); só anatomia em português (87 cards passados ao inglês). **Sync feito**; comentário 1794790688713 e seguintes = próxima rodada.

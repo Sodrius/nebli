@@ -5,7 +5,8 @@ Lê fila.json (lotes de até 12 cards por deck, em ordem de prioridade), roda 5 
 `nebli.explicacoes gerar` com base de trabalho própria, lotes internos de 2 cards (lotes maiores travaram em 29/11) e limite de
 tempo (lote parado é morto e volta à fila). A trava de abertura do gerador recusa paráfrase do card; recusado fica `revisar` e
 volta numa repescagem. Publicação serializada com `publicar-base --substituir` (protege a nota em tela e confere o hash).
-Backend auto (30/11, Davi: “coloca o máx de agentes”): Claude primeiro, Codex quando o Claude bate o limite; mesmas travas de estilo.
+Backend Claude, sempre (30/11, Davi: “não usa o codex”, que revoga o “pode usar o codex para fazer tab também” do mesmo dia):
+limite de uso atingido significa devolver o lote à fila e esperar, nunca trocar de executor. 10 lotes em paralelo.
 Retomável: o estado de cada lote fica em fila.json (pendente, gerando, publicado, parcial, falhou).
 
     python3 arquivos-trabalho/tabs-regeneracao/rodar.py [--paralelo 10] [--max-lotes N]
@@ -52,7 +53,7 @@ def rodar_lote(i, lote):
     for tentativa in (1, 2):
         alvo = ids if tentativa == 1 else faltam
         cmd = [sys.executable, "-m", "nebli.explicacoes", "gerar", "cid:" + ",".join(map(str, alvo)), "--base", str(base),
-               "--backend", "auto", "--workers", "1", "--lote", "2", "--refazer"]
+               "--backend", "claude", "--workers", "1", "--lote", "2", "--refazer"]
         try:
             subprocess.run(cmd, cwd=RAIZ, capture_output=True, text=True, timeout=LIMITE_S)
         except subprocess.TimeoutExpired:
