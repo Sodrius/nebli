@@ -4,7 +4,7 @@ Uso (Anki aberto com AnkiConnect):
     python -m nebli.explicacoes gerar '"tag:NEBLI::2026-uc08-fisiologia-08-motilidade-i"'   # aula inteira
     python -m nebli.explicacoes gerar 'deck:*Microbiologia* rated:1:1' --limite 20
     python -m nebli.explicacoes gerar '<busca>' --refazer      # refaz mesmo as que já existem
-    python -m nebli.explicacoes gerar '<busca>' --backend codex  # alternativa pela assinatura quando Claude atinge o limite
+    python -m nebli.explicacoes gerar '<busca>' --backend claude  # padrão; o Codex não é usado (Davi, 30/11: “não usa o codex”)
     python -m nebli.explicacoes gerar '<busca>' --simular      # mostra o que seria enviado, sem gerar
     python -m nebli.explicacoes mostrar <card_id> [<card_id> ...]
     python -m nebli.explicacoes resumo                        # totais da base
@@ -883,7 +883,7 @@ def main():
     gen.add_argument("--refazer", action="store_true")
     gen.add_argument("--refazer-desde", help="retoma regeneração: preserva somente Tabs válidos gerados desde esta data ISO")
     gen.add_argument("--simular", action="store_true")
-    gen.add_argument("--backend", choices=("auto", "claude", "codex"), default="auto")
+    gen.add_argument("--backend", choices=("auto", "claude", "codex"), default="claude")  # Davi, 30/11: "não usa o codex"
     gen.add_argument("--modelo", default=None, help="modelo do Claude (padrão: %s)" % MODEL)
     gen.add_argument("--workers", type=int, default=1)
     gen.add_argument("--lote", type=int, default=BATCH)

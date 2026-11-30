@@ -2419,3 +2419,12 @@ Aplicação: 28 pedidos de imagem sem figura retirados e marcados CORRIGIDO (`re
 Davi, literal (29/11, no chat): “roda todos os tabs que faltam e faz uma lista para refazermos todos os feitos no padrão antigo para tudo ficar como hoje, um pouco mais aprofundado, sem só repetir o card, realmente explicando o que há ali (seguindo a lógica de primeiro parágrafo explicar o cloze, poder ter tópico, último aprofunda em algo específico lateral...)”; “roda todos e começa a rodar para gerar com 5 agentes todos os que faltam do primeiro ano conforme o padrão novo / deixa pronto isso na fila”; “pode ir gerando até eu pedir para parar e conforme o padrão novo, sem repetir o card inicial / se precisarmos mudar algo, vou pedir para ser em cima disso, sempre agora”.
 
 Aplicação: pausa dos Tabs (F-20261119-CLAUDE-01) revogada — `config/tabs-pausados.json` arquivado em `arquivo/2026-11-29-tabs-liberados/`. Fila de 16.295 cards em 1.574 lotes (`arquivos-trabalho/tabs-regeneracao/FILA.md`, `fila.json`), executor `rodar.py` (5 lotes em paralelo, lotes internos de 2, limite de 45 min por lote, publicação serializada com `--substituir`, retomável). Mudança de padrão pedida daqui em diante se aplica a partir do estado atual (nunca recomeçar do zero).
+
+## F-20261130-CLAUDE-01 — não usar o Codex
+
+Davi, literal (30/11, no chat): “não usa o codex”.
+
+Contexto: a geração de Tabs do deck 63 rodou com `--backend auto`, que cai no Codex CLI quando o Claude bate o limite de 5 horas; 44 dos 200 Tabs gerados saíram do Codex e 44 deles foram publicados.
+
+Aplicação: o padrão de `nebli.explicacoes gerar` passou de `auto` para `claude` (o Codex só sai por pedido explícito, e nenhum pedido existe); a campanha de regeneração já chamava `--backend claude`. Os 44 Tabs de origem Codex ficaram listados em `arquivos-trabalho/deck-aula-uc03-im63-resposta-imune-virus-fungos-2026-11-27/tabs-codex-refazer.json` para serem refeitos pelo Claude. Quando o limite do Claude fecha, a regra é **parar e esperar**, não trocar de executor.
+
