@@ -718,6 +718,17 @@ def show(ids, db=None, mostrar_fontes=False):
                     print(f"  {titulo} · {url}")
 
 
+def _abrir_leitura(path):
+    """Conexão só de leitura ao banco dos Tabs. Em WAL sem -shm no disco (nenhum escritor conectado agora), o modo
+    `ro` não consegue criar a memória compartilhada e falha; aí abre normal e só roda SELECT."""
+    try:
+        conexao = sqlite3.connect(Path(path).resolve().as_uri() + "?mode=ro", uri=True)
+        conexao.execute("select 1 from explicacoes limit 1")
+        return conexao
+    except sqlite3.OperationalError:
+        return sqlite3.connect(str(path))
+
+
 def cobertura(query, call=None, db=None):
     """Cobertura e estrutura do formato atual; não certifica a qualidade didática."""
     if db is None:
@@ -726,7 +737,7 @@ def cobertura(query, call=None, db=None):
             cards = collect(call or Anki(), query)
             return {"atual": 0, "revisar": 0, "desatualizada": 0, "faltando": len(cards),
                     "formato_incompleto": 0}
-        with sqlite3.connect(Path(path).resolve().as_uri() + "?mode=ro", uri=True) as connection:
+        with _abrir_leitura(path) as connection:
             return cobertura(query, call=call, db=connection)
     version = style_version(STYLE.read_text(encoding="utf-8"))
     saved = {cid: (h, style, status, text) for cid, h, style, status, text in
