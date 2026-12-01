@@ -104,9 +104,24 @@ def decks_destaques(A, itens):
     if not dids:
         return {}
     nomes = {did: nome for nome, did in A("deckNamesAndIds").items()}
-    return {str(did): {"nome": nomes.get(did), "cards": sorted(set(A("findCards", query=f"did:{did}")))
-                      if did in nomes else [], "exemplares": [], "avaliados": {}}
-            for did in sorted(dids)}
+    saida = {}
+    for did in sorted(dids):
+        nome, atual = nomes.get(did), did
+        if nome is None:
+            # Renomear/mover pode eliminar o deck registrado na marcação. Só
+            # recuperamos a origem quando TODOS os cards marcados ainda existem
+            # e agora pertencem ao mesmo deck; nunca aceitar inventário vazio.
+            cids = {m["cid"] for it in itens for m in it.get("destaques", ()) if m["did"] == did}
+            destinos = A("getDecks", cards=sorted(cids)) if cids else {}
+            if len(destinos) == 1 and set(next(iter(destinos.values()))) == cids:
+                candidato = next(iter(destinos))
+                atual = next((i for i, n in nomes.items() if n == candidato), None)
+                if atual is not None:
+                    nome = candidato
+        saida[str(did)] = {"nome": nome, "did_atual": atual if nome else None,
+                           "cards": sorted(set(A("findCards", query=f"did:{atual}"))) if nome else [],
+                           "exemplares": [], "avaliados": {}}
+    return saida
 
 
 def problemas_destaques(A, itens, registro):

@@ -12,6 +12,30 @@ class FalaTests(unittest.TestCase):
         self.assertEqual(fala_pendente("faltou organizador CORRIGIDO 22/10/26 (Claude): organizador criado (ce-camadas)"), "")
 
 
+class DeckOrigemMovidoTests(unittest.TestCase):
+    def test_recupera_deck_eliminado_sem_reduzir_revisao_a_amostra(self):
+        from nebli.rodada_comentarios import decks_destaques
+        itens = [{"destaques": [{"did": 1, "cid": 10}]}]
+        def A(acao, **kw):
+            if acao == 'deckNamesAndIds': return {'novo': 2}
+            if acao == 'getDecks': return {'novo': [10]}
+            if acao == 'findCards':
+                self.assertEqual(kw['query'], 'did:2')
+                return [10, 11, 12]
+            raise AssertionError(acao)
+        d = decks_destaques(A, itens)['1']
+        self.assertEqual(d['did_atual'], 2)
+        self.assertEqual(d['cards'], [10, 11, 12])
+
+    def test_destinos_divergentes_ou_card_ausente_nao_encerram_origem(self):
+        from nebli.rodada_comentarios import decks_destaques
+        itens = [{"destaques": [{"did": 1, "cid": 10}, {"did": 1, "cid": 11}]}]
+        for destinos in ({'a': [10], 'b': [11]}, {'a': [10]}, {}):
+            def A(acao, **kw):
+                return {'a': 2, 'b': 3} if acao == 'deckNamesAndIds' else destinos
+            self.assertIsNone(decks_destaques(A, itens)['1']['nome'])
+
+
 class V19Tests(unittest.TestCase):
     """F-20261112-CLAUDE-03: card reescrito na rodada é filho de Modelo elogiado; MODELOS-AUTORAL lido nesta rodada."""
 

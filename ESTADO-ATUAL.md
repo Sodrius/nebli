@@ -4,6 +4,8 @@ Regras: [MEMORY](MEMORY.md). Como fazer deck: [pipeline v20](flashcards/projeto/
 
 ## Retomar aqui
 
+- **01/12 — Codex: comentários APLICADOS ao final** ([RESULTADO](arquivos-trabalho/comentarios-2026-12-01/RESULTADO.md)): 84 atendimentos/927 notas com readback sem divergência, 37 textos com revisão independente, 44 mídias; regras e 2 travas com12 testes. **50 marcações vivas na conferência final guardadas em PROXIMA-RODADA.json**, incluindo4 remarcações;13 suspeitas laterais+1 irmão novo pendentes; sync expirou (pendente). Tabs só preservados por reancoragem, sem geração. Rodada sem reserva ativa.
+
 - **30/11 — Claude: decks da UC08 com número** (Davi: “tem que voltar os nomes dos decks a ter os números”): os 14 decks-aula da UC08 eram os únicos sem número; cards movidos para `NN Nome` (01 Esôfago… a 14 Inervação, números das pastas `deck-aula-uc08-<cod>NN-*`), preset de opções copiado, decks antigos apagados vazios (`arquivos-trabalho/renomear-uc08-2026-11-30/`). Atenção: `config/cores-drive-aulas.json` tem 05/06 de Fisiologia trocados em relação às pastas (05 Digestão, 06 Secreção gástrica). Lock órfão da IM63 (29/11 19:56) retirado. Sync pendente (erro de rede).
 - **30/11 — Campanha de Tabs:** 10 lotes em paralelo, backend auto (Claude; Codex quando o Claude bate o limite — Davi liberou o Codex); trava de abertura aceita 2 fatos novos válidos (antes um fato declarado do 2º parágrafo derrubava o Tab). Mac na bateria dorme e para a campanha.
 

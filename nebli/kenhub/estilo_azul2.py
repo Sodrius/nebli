@@ -28,12 +28,13 @@ LIMIAR_ANATOMIA = 220        # mais escuro que isso é anatomia; a marca d'água
 def regiao_estrita(imagem, margem=3):
     """Máscara do verde de marcação do Kenhub (#3BB45A e tons sombreados), mais estrita que `mascara.regiao`: o critério antigo
     (g−r > 22, g−b > 8) pega também o azul-esverdeado do ventrículo e do líquor, e a seta ia para lá (forame interventricular:
-    a seta ‘errada’ três vezes). Aqui o verde precisa ser verde de verdade (g−b > 35). Cai na máscara antiga se sobrar pouco."""
+    a seta ‘errada’ três vezes). Sem verde estrito suficiente, recusa a figura: o fallback antigo apontava para a fossa anterior
+    num card do forame magno e para o cabeçalho num card das estrias medulares (rodada 01/12)."""
     a = np.asarray(Image.open(imagem).convert("RGB")).astype(int)
     r, g, b = a[..., 0], a[..., 1], a[..., 2]
     m = (g > 80) & (g - r > 55) & (g - b > 35)
     if m.sum() < mascara.AREA_MINIMA * 2:
-        return mascara.regiao(str(imagem), margem)
+        raise ValueError("sem alvo verde estrito do Kenhub; exige figura marcada ou alvo manual conferido")
     return mascara.dilatar(m, margem)
 
 

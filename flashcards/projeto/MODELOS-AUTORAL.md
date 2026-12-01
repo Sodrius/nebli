@@ -433,6 +433,7 @@ Operação: recuperar os itens de um eixo que a aula/fonte define e o papel de c
 **Modelo 1794420136378** (edição de Davi, 20/11: “em organizadores, economizar palavras é essencial / melhorei, aprende”). `Three routes of <b>metastatic spread</b>:<br><br>- <b>carcinomas</b>: {{c1::lymphatic}}<br>- <b>sarcomas</b>: {{c1::hematogenous}}<br>- <b>ovarian carcinoma</b>: {{c1::cavities}}` → pista de uma ou duas palavras em negrito, resposta de uma palavra; qualificadores (mostly, classically, seeding of body) saem da frente.
 **Modelo 1794790684914** (“melhorei, aprende”, 26/11). `<u>Inervação</u> do 1/3 <b>posterior da língua</b>: - {{c2::sensibilidade}}: {{c1::glossofaríngeo (IX)}} - {{c2::motricidade}}: {{c1::hipoglosso (XII)}}` → vai e volta.
 **Modelo 1795688938258** (edição de Davi, 27/11). `{{c2::Sympathetic}} ganglia by gut segment / Stomach and duodenum: {{c1::celiac}} / …` → o sistema também é lacuna.
+**Modelo 1794491899516** (Davi, 01/12: “AGORA FICOU TOP”, após críticas repetidas à escrita). `Initiating events in <b>DIC</b><br><br><u>Placental material</u> releases {{c1::<b>tissue factor</b>}} into the circulation<br><u>Severe burns</u> injure the {{c1::<b>endothelium</b>}}, reducing local anticoagulant activity` · cada exemplo é uma pista concreta para seu primeiro elo, sem tradução da própria resposta.
 Anti do tipo: **Anti 1793784421465** (cloze no detalhe secundário); **Anti 1792677734151** (rótulos sem relação); **Anti 1792175889534** (excesso de clozes); **Anti 1791984889849** (deitado); **Anti 1792787428653** (rótulos genéricos, indução fraca); **Anti 1792624477502** (lista incompleta); **Anti 1792756972610** (excesso de negrito).
 
 ## §T5. Fato-chave situado
@@ -449,6 +450,7 @@ Operação: lembrar um nome, número ou estrutura que vale saber naquele context
 **Modelo 1794688536712** (“bom card como um todo!!!”, 25/11). `Entre as lâminas do <b>mesocolo transverso</b> correm as artérias e veias {{c1::cólicas médias}}` (anatomia: frente PT, verso EN).
 **Modelo 1792332212625** (“isso sim é uma boa imagem”, 25/11). nervos VI, VII e VIII saindo do sulco {{c1::bulbo-pontino}} com a figura da face do tronco.
 **Modelo 1795688945810** (edição de Davi, 27/11). `Above the <b>pectinate line</b>, <u>visceral sensation</u> detects {{c1::<b>distension</b>}}` → ele cortou a segunda frase: uma informação por card.
+**Modelo 1791000307177** (Davi, 01/12: “TOPPPPPPP”). `Release of the <b>enzymatic component</b> of <u>pancreatic secretion</u> is primarily stimulated by {{c1::<b>cholecystokinin (CCK)</b>}}` · verso compara secretina e CCK nas células ductais e acinares; a figura mostra os dois compartimentos. Copiar a pista concreta (qual componente) e a comparação curta no verso.
 Anti do tipo: **Anti 1792339386764** (“card mt bobo”); **Anti 1791575683767** (trivia); **Anti 1791627548276** (sigla sozinha); **Anti 1792713388840** (resposta na pergunta).
 
 ## §T6. Leitura de figura ou gráfico
@@ -771,6 +773,8 @@ Davi: “isso tinha que ter mais cards, tá passando do limite de uma info por c
 **Anti 1795688939886.** ✗ `The celiac plexus receives sympathetic fibers from the greater and lesser splanchnic nerves. Its main parasympathetic input is the celiac branch of the {{c1::posterior}} vagal trunk.` → ✓ `O <b>plexo celíaco</b> recebe o <u>parassimpático</u> pelo ramo celíaco do tronco vagal {{c1::<b>posterior</b>}}` + card novo para as fibras vagais que o atravessam sem sinapse. Modelo: 1795688945810 (J1).
 Mesma família (rodada comentarios-2026-11-27): 1795688932384.
 
+**Conferência factual de 01/12:** o Modelo 1794790684914 foi elogiado pela estrutura de vai e volta; IX leva sensibilidade **e gustação** do terço posterior, enquanto XII é motor para a língua, exceto palatoglosso (X). O título do organizador deve separar território sensitivo de musculatura, sem sugerir que XII só inerva o terço posterior. Fonte e campos revistos na rodada `comentarios-2026-12-01/textos/propostas.json`.
+
 ## J5. Vai e volta nos organizadores de pares (família vai-e-volta)
 Davi: “VAI E VOLTA” (1792347669041, 1794225832822).
 **Anti 1794225832822.** ✗ `<b>Reto lateral</b>: nervo {{c1::abducente}}` (só um sentido) → ✓ `{{c2::<b>Reto lateral</b>}}: nervo {{c1::<b>abducente (VI)</b>}}`. Modelo: 1794790684914.
@@ -791,7 +795,7 @@ Mesma família (rodada comentarios-2026-11-27): 1792350086885, 1792713395706, 17
 
 ## J9. Kenhub: caixa e seta fora da anatomia; figura grande no zoom de Davi
 Davi: “ficou em cima da imagem o balão azul” (1792697327353); “seta e caixa na frente” (1795688935883); “TIRA SETA” (1792447795512); “ERRADA A SETA” (1792440398245, três vezes); “AUMENTAR IMAGEM NESSES CASOS, AINDA TÁ PEQUENA. NO GERAL USO AUMENTO EM 60% NO ANKI, SAIBA DISSO PARA AJUSTAR TAMANHO DE IMAGEM E TEXTO SEMPRE / COLOCA GATE PARA ISSO” (1794746565229).
-**Anti 1792697327353.** ✗ caixa azul do nervo VIII sobre o encéfalo → ✓ caixa em área livre ou numa faixa de margem, seta fina que para na borda da estrutura. **Anti 1794746565229.** ✗ figura quadrada com metade de margem branca e CSS calibrado a 100% → ✓ margem recortada e CSS conferido simulando o zoom de 160% (`nebli.kenhub.tamanho`). Modelos: 1792332212625 (figura), 1790981521328 (tamanho).
+**Anti 1792697327353.** ✗ caixa azul do nervo VIII sobre o encéfalo → ✓ caixa em área livre ou numa faixa de margem, seta fina que para na borda da estrutura. **Anti 1794746565229.** ✗ figura quadrada com metade de margem branca e CSS calibrado a 100% → ✓ margem recortada e CSS conferido simulando o zoom de 60% (`nebli.kenhub.tamanho`; correção explícita de Davi em 28/11). Modelos: 1792332212625 (figura), 1790981521328 (tamanho).
 Mesma família (rodada comentarios-2026-11-27): 1792244824618, 1792697132305, 1794688545113, 1795688942008, 1795688936133, 1795688935008, 1794688539811; tamanho: 1790981523773, 1792713399954, 1792713406304, 1794421451974, 1795688935635, 1795688940883, 1795688942258.
 
 ## J10. Imagem: procurar no AnKing antes de declarar “sem figura”
@@ -818,7 +822,7 @@ Mesma família (rodada comentarios-2026-11-27): 1795688932384, 1795688939886
 Mesma família (rodada comentarios-2026-11-27): 1795688937510, 1795688943010
 **kenhub-caixa-seta** · Modelo 1792332212625 · Anti 1792696996782. Indicação: Caixa azul nunca sobre a anatomia (faixa de margem se preciso); seta fina que para na borda da estrutura.
 Mesma família (rodada comentarios-2026-11-27): 1792244824618, 1792440398245, 1792447795512, 1792697132305, 1792697327353, 1794688545113, 1795688935883, 1795688942008, 1795688936133, 1795688935008, 1794688539811
-**tamanho-imagem** · Modelo 1790981521328 · Anti 1793199677071. Indicação: Conferir tamanho de figura simulando o zoom de 160% e recortar a margem branca.
+**tamanho-imagem** · Modelo 1790981521328 · Anti 1793199677071. Indicação: Conferir tamanho de figura simulando o zoom de 60% e recortar a margem branca.
 Mesma família (rodada comentarios-2026-11-27): 1790981523773, 1792713399954, 1792713406304, 1794421451974, 1794746565229, 1795688935635, 1795688940883, 1795688942258
 **elogio-edicao-davi** · Modelo 1790972069911 · Anti 1792786396137. Indicação: Uma informação por card; o sistema (simpático/parassimpático) também vira lacuna.
 Mesma família (rodada comentarios-2026-11-27): 1795688945810
@@ -826,3 +830,50 @@ Mesma família imagem, chegou durante a rodada (comentarios-2026-11-27): 1795688
 Mesma família tamanho-imagem, chegou no fim da rodada (comentarios-2026-11-27): 1794688530885 — “imagens várias ficaram com tamanho em desacordo / lembra que uso 60% de aumento”
 Chegaram no fim da rodada (comentarios-2026-11-27): imagem 1791022173950 (“coloca mais uma imagem dessas veias num desenho de anatomia vascular”), 1794688535188; comentario 1792697327853
 Escrita, reincidência no fim da rodada (comentarios-2026-11-27): 1795223752442 (“mal escrito!!!!! NÃO CONSIGO COMPREENDER!!”) → a condição e o porquê na frente: anti-PD-1 só funciona se os T já {{c1::recognize}} o tumor, porque remove um freio
+
+
+# PARTE K — Rodada 01/12: preservar o acerto e corrigir a dimensão remarcada
+
+O pedido foi “corrige os comentários do anki com qualidade usando a skill pra isso, grava pra não ter mais esses problemas e aplica no final, porque estarei usando o anki”. Propostas e readback em `arquivos-trabalho/comentarios-2026-12-01`.
+
+## K1. Elogio localizado não dispensa a correção pedida na mesma fala
+**Modelo 1794500223206**, elogio à relação causal: “TOPPP SÓ ESPECIFICA QUE É NO PÂNCRAS”. A cadeia bicarbonato → lúmen negativo → Na⁺ paracelular deve permanecer; acrescentar `In pancreatic ducts` resolve o contexto ausente. Não reescrever a relação elogiada só para mostrar serviço.
+**Anti 1792753633641**, “genérico, faltou pq on comentário”: ✗ Sabin sem explicar por que é atenuada → ✓ mutações reduzem a tradução em tecido nervoso e a neurovirulência; reversão rara explica por que não cabe afirmar que nunca atinge o sistema nervoso. Modelo estrutural HDAC 1791631347467: a intervenção tem efeito concreto.
+Indicação: Comentário responde o mecanismo da resposta específica; elogio preserva o atributo aprovado e não apaga a ressalva da mesma fala.
+
+## K2. Um Modelo pode ensinar formato sem ser fonte da anatomia
+**Anti 1794790684914**, “garante que esses cards de inervação da língua tão certos / FAZ IGUAL FIZ NO OUTRO”: ✗ `Inervação do 1/3 posterior` seguido de sensibilidade IX e motricidade XII sem delimitar os eixos → ✓ título `Inervação da língua`, linha sensitiva do terço posterior (IX) e linha motora dos músculos (XII), com exceção palatoglosso/X no verso. Modelo de formato: 1793784423639 (vai e volta); a verdade de cada relação é conferida na fonte.
+Indicação: Separar território sensitivo de controle motor no título e nas linhas; elogio de formato não certifica conteúdo factual.
+
+## K3. Preservar os índices com histórico ao separar o que aparece junto
+**Anti 1794828454272**, “tinha que ter 2 cards”: duas relações na frente continuam interferindo mesmo quando há c1 e c2. Separar a apresentação de cada irmão preservando os índices; não remover índice já estudado para fabricar duas notas sem histórico. Conferir as duas frentes e versos renderizados antes de aplicar.
+Indicação: Separação de frente exige teste de cada irmão; preservar todos os índices estudados e verificar que nenhum ficou vazio.
+
+## K4. Famílias e indicações da rodada
+
+**imagem** · Modelo 1790981521328 · Anti 1791023364492. O Modelo mostra a relação que a lacuna pede; os pedidos desta rodada incluem figura só do tema, painel amplo, alvo fora da seta e caixa com tamanho diferente entre os lados.
+✗/✓ da família: Figura de corpo inteiro com seta fora do alvo → painel focal real com a estrutura e ponta conferidas.
+Indicação: Figura deve mostrar a relação cobrada; abrir o painel e conferir ponta, rótulo e legibilidade antes de encerrar imagem.
+Mesma família (rodada comentarios-2026-12-01): 1790979869860, 1791000310976, 1791023296792, 1791052036733, 1791625430082, 1791630907168, 1792173500395, 1792347662168, 1792439189978, 1792447781790, 1792659587226, 1792695019915, 1793199677933, 1793301694595, 1793784428840, 1793986756527, 1794322623244, 1794500224732, 1794500225484, 1794790684864, 1794790684914, 1794791913690, 1795185243304, 1795205209976, 1795223740914, 1795223743893, 1795688931881, 1795688932384, 1795688939011, 1795688939381, 1795688941252, 1795688941510, 1795859796240, 1795859796780, 1795859798230, 1795859799569
+
+**destaques** · Modelo 1793784423639 · Anti 1794491889492. O Modelo negrita a resposta e a palavra que discrimina; nos cards antigos a resposta ficava sem destaque e o tema repetido no deck recebia a ênfase.
+✗/✓ da família: <b>lower esophagus</b> … {{c1::azygos}} → <u>lower esophagus</u> … {{c1::<b>azygos</b>}}.
+Indicação: Resposta em negrito dentro do cloze; pista sublinhada; avaliar o deck de origem inteiro sem negritar o tema por rotina.
+Mesma família (rodada comentarios-2026-12-01): 1790981518578, 1792083501161, 1792350080385, 1792350086885, 1792695021541, 1792697327853, 1793984247575, 1794245991991, 1794499361707, 1794500223206, 1794520560246, 1794828443149, 1795119237606, 1795185236202, 1795688936636, 1795688940382, 1795859798781, 1795859800080
+
+**verso** · Modelo 1791625434983 · Anti 1791628676074. O Modelo usa uma linha para a consequência de CTLA4 retirar B7; os versos marcados repetiam nomes ou não respondiam à dúvida causal específica da lacuna.
+✗/✓ da família: Verso só repete os nomes de mediadores → PGI2 inibe agregação; PGE2 explica dor/febre e efeito dependente de receptor.
+Indicação: Comentário responde o mecanismo da resposta específica; elogio preserva o atributo aprovado e não apaga a ressalva da mesma fala.
+Mesma família (rodada comentarios-2026-12-01): 1792330092785, 1794791911225, 1795185231278, 1795185234278
+
+**escrita** · Modelo 1791631347467 · Anti 1795185226179. O Modelo carrega a cadeia causal na frente; as notas remarcadas tinham alvo lateral, frases independentes juntas ou um contexto ausente que tornava o mecanismo difícil de situar.
+✗/✓ da família: Duas relações visíveis em c1 e c2 → dois blocos exibidos de acordo com o irmão, preservando índices e histórico.
+Indicação: Separação de frente exige teste de cada irmão; preservar todos os índices estudados e verificar que nenhum ficou vazio.
+Mesma família (rodada comentarios-2026-12-01): 1792244862143, 1792258825530, 1792572870643, 1792697326126, 1792713392031, 1792753633641, 1792753635966, 1793986738340, 1794323273817, 1794420125627, 1794491892634, 1794688546189, 1794688986933, 1794791911427, 1794828454272, 1795688936133, 1795688940883, 1795688943633
+
+**elogio** · Modelo 1794491899516 · Anti 1795185226179. Davi confirmou a versão com gatilhos concretos depois de rejeitar a escrita anterior; o elogio atual serve de Modelo e a nota permanece preservada.
+✗/✓ da família: AGORA FICOU TOP no organizador CIVD → preservar os campos e registrar como Modelo; não reescrever por rotina.
+Indicação: Elogio preserva a versão aprovada; crítica na mesma fala continua sendo pedido e recebe correção na dimensão específica.
+Mesma família (rodada comentarios-2026-12-01): 1791000307177, 1794491899516
+
+Entraram antes do fechamento (rodada comentarios-2026-12-01): 1794790684564, 1794323273167, 1792348880739, 1791629592997, 1794421452180, 1795088287971. As indicações das mesmas famílias acima se aplicam.

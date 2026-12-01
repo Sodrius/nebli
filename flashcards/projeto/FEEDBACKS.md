@@ -2428,3 +2428,9 @@ Contexto: a geração de Tabs do deck 63 rodou com `--backend auto`, que cai no 
 
 Aplicação: o padrão de `nebli.explicacoes gerar` passou de `auto` para `claude` (o Codex só sai por pedido explícito, e nenhum pedido existe); a campanha de regeneração já chamava `--backend claude`. Os 44 Tabs de origem Codex ficaram listados em `arquivos-trabalho/deck-aula-uc03-im63-resposta-imune-virus-fungos-2026-11-27/tabs-codex-refazer.json` para serem refeitos pelo Claude. Quando o limite do Claude fecha, a regra é **parar e esperar**, não trocar de executor.
 
+
+## F-20261201-CODEX-01 — comentários: qualidade pelos exemplares, aprendizado persistente e aplicação no final
+
+Davi, literal: “corrige os comentários do anki com qualidade usando a skill pra isso, grava pra não ter mais esses problemas e aplica no final, porque estarei usando o anki”.
+
+Rodada `arquivos-trabalho/comentarios-2026-12-01`. Diagnóstico por família, propostas fora do Anki, escrita só após revisão, com nota em tela e irmãos excluídos. Aprendizado na Parte K do MODELOS-AUTORAL: elogio localizado preserva a relação aprovada; modelo de formato não valida anatomia; índices com histórico permanecem ao separar as frentes. Gate de destaques recupera deck eliminado somente quando todos os CIDs marcados apontam para um mesmo deck atual e exige inventário completo desse deck (testes `DeckOrigemMovidoTests`).

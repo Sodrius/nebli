@@ -334,3 +334,11 @@ Rodada de 366 pendências (298 + 68 marcadas durante a rodada), em modo econômi
 - (lacuna; uma-info) Frente com duas frases independentes (“The celiac plexus receives… Its main parasympathetic input…”) é dois cards; Davi cortou ele mesmo a segunda frase de 1795688945810 e pôs mais lacunas em 1795688943633: contar frases e reprovar a segunda informação (an14-1795688939886).
 - (verso; verso-vazio) 40 cards de texto da UC07 (meninges, núcleos da base, nervos cranianos, cerebelo) estavam com o verso vazio; verso vazio é reprovação automática, mesmo em card copiado do Kenhub (uc07-1792351363856).
 - (io; caixa-sobre-anatomia) A caixa azul do Kenhub passou cobrindo o encéfalo e a seta apontando para o corpo do ventrículo em vez do forame (três correções que não pegaram); o revisor abre a frente e confere se a caixa cobre pixels de anatomia e se a ponta cai na estrutura nomeada, não na vizinha (io; uc07-1792440398245).
+
+## 01/12/2026 — comentarios-2026-12-01
+
+- (conteúdo; 1794790684914) O vai e volta era elogiado, mas faltava gustação no IX e o título misturava território sensitivo com motricidade. Preservar a operação aprovada e conferir cada relação factual separadamente.
+- (io; 1792244862143/1792258825530) O detector de cor permissivo desenhava setas na fossa anterior e no título sem alvo verde estrito. O gerador agora recusa esses fundos; três testes de regressão passaram. A ponta foi conferida nas figuras substitutas.
+- (escrita; 1794828454272) c1 e c2 ainda exibiam duas relações juntas. Blocos locais por irmão separaram as frentes sem apagar índices/histórico; quatro renders executados, dois versos abertos pelo principal.
+- (verso; 1793301694595/1793986738340) O revisor cortou siglas PKR/OAS sem expansão e pôs contraste PGI2/PGE2 curto, concreto e dependente do receptor. Alterar texto depois exige ligar o parecer ao hash final.
+- (validação; 1794491899516) “AGORA FICOU TOP” vem depois de duas críticas e correções registradas. O texto atual de gatilhos concretos foi preservado; não atribuir esse elogio às mudanças desta rodada. Sem nova medição cega F01.
