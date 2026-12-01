@@ -19,3 +19,49 @@ Estado em 30/11, 10h: **nada escrito no Anki**.
 3. Montar `plan/` + `spec.py` (modelos de card de identificação visual, não de mecanismo), revisor, `apply.py`, conferência final, Tabs, relato.
 
 Rodar os gates sempre com o caminho relativo inteiro da corrida.
+
+## 01/12 — onde parei (limite de uso)
+
+Etapas 1–3 verdes; gates 8, 9, 10 verdes; gate 4 vermelho (F3p8 e F3p10 sem card). `build.py` sem ISSUES: 143 notas / 166 cards
+(AnKing 73, Autoral 47, MCAT 3, Osler 20) + 133 associadas. Hash do plano: ver plan.json.
+
+Fechado nesta sessão:
+- Gate 13, parte das decisões: as 34 recusadas foram resolvidas em `plan/decidir.py` (MANUAIS).
+  22 cards achados por item desta aula com similaridade >= 0,78 passaram a "entra" (regra
+  gates_v21.SIM_PROPRIO); 20 deles são do acervo Osler (português). 11 notas "Osler Basic"
+  (Front/Back) entram com Text/Extra remontados em `plan/s2_osler.py` (gerado por
+  `plan/gerar_sh_ak.py`), porque o modelo de cópia é cloze.
+- `nebli/spec_lib.py`: flags de cópia sem campo Text usam o padrão [1].
+- `build.py` da corrida: `base.get("Text","")` e normalização de largura de figura copiada
+  (sai width/height fixo, entra CSS width:100%;max-width:850px) — gate 8 reprova < 500 px.
+- REGRAS do gerador ganharam os termos em português (o Osler é em PT) e passaram a trocar
+  item de foto (T6) por item de conceito quando o card não tem figura; tubo germinativo e
+  clamidoconídio apontam F2p14 e dimorfismo aponta F21-1 (itens de bloco de princípio).
+- Autorais com figura declaram a lâmina da figura em `lam`; au-sequencia-diagnostica ficou
+  sem figura (a dela repetia a de au-urease-indicador) e au-microcultivo usa o órgão espiral.
+- DUPLICACAO declarada para ak-1504658704338 e ak-1556238858660 (mesma resposta, pista outra).
+- Modelos dos 28 autorais que citavam elogio da Parte H foram trocados por Modelo da seção §T
+  do tipo (o gate 6 só aceita nid listado dentro da seção).
+
+Falta, na ordem:
+0. Gate 4: dar card a F3p8 e F3p10 (ajustar `sem_foto`/itens em `plan/gerar_sh_ak.py` ou autoral com figura).
+1. Gate 6: escrever `REVISAO-AUTORAIS.md` com uma linha por autoral contendo
+   `par:`, `tipo: Tn`, `MODELO <nid>`, `ANTI <nid>`, `modelo: "<trecho literal >= 30 chars>"`,
+   `anti: "<trecho literal>"`, `semelhança:` e `adaptação:` (regexes em nebli/gates.py:1795-1808).
+   Os campos modelo/anti/tipo de cada autoral já estão em `plan/s3_autorais.py` e todos os
+   modelo= já pertencem à seção do tipo (conferido). Conferir também se cada anti= está na
+   lista de `**Anti <nid>` do arquivo.
+2. Gate 7: criar `busca/ext.txt` (registro da busca nos acervos externos; modelo em
+   ../deck-aula-uc03-im63-.../busca/ext.txt) e `busca/cobertura.tsv` com o cabeçalho
+   `chave conceito fonte_aula veredito lidos decora decisao` (o `busca` de cada autoral sai
+   daí, em nebli/spec_lib.py:79). `nebli.rapido cobertura` exige consulta semântica com a
+   chave do autoral, que não existe — escrever o TSV direto, com os nids AnKing realmente
+   lidos na consulta do item do autoral.
+3. Gate 13: 29 autorais de mecanismo sem o trecho que carrega o porquê (campo `porque`
+   precisa ser trecho literal do `text`).
+4. Depois: revisor único (etapa 5), `apply.py`, conferência final, relato, ESTADO-ATUAL, commit.
+
+Para medir um gate só, sem rodar os 13:
+`python3 -I /private/tmp/claude-501/-Users-davisousa-NEBLI/2f87b2c0-6cfa-4193-9f93-2e8307f7ce35/scratchpad/g.py 6 7 13`
+(se o scratchpad tiver sido limpo, o script só importa nebli.gates_v20 e chama gN_*(run, plan)).
+Medição de figura: `PYTHONPATH=arquivos-trabalho/qualidade-2026-10-25/render-deps /usr/bin/python3 -m nebli.layout_imagens <corrida>`.

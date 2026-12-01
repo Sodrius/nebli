@@ -105,7 +105,7 @@ def build():
                     spec.MEDIA.update({k: str(v.relative_to(HERE)) for k, v in midia.items()})
                 cards = [{"n": 1, "ord": 0, "flag": c["flags"][1]}]
             elif kind == "text":
-                fields["Text"] = base["Text"]
+                fields["Text"] = base.get("Text", "")  # 01/12: nota Front/Back (Osler Basic) entra com o Text remontado no spec
                 if base.get("Header", "").strip() and "Header" not in tf:  # 16/10: AnatoKing põe pergunta e imagem no Header; o modelo NEBLI não tem o campo
                     fields["Text"] = base["Header"] + "<br><br>" + fields["Text"]
                 fields["Extra"], removed = strip_credit(WHITE.sub("", KHAN.sub("", base.get("Extra", ""))))
@@ -129,6 +129,13 @@ def build():
             origin = "Autoral"; tags.append(f"NEBLI::author::{IDENTITY}-{c['key']}")
             if A("findNotes", query=f'"tag:NEBLI::author::{IDENTITY}-{c["key"]}"'): issues.append(f"autoral já existe {c['key']}")
             if len(c.get("espelhos", [])) < 2: issues.append(f"{c['key']}: menos de 2 espelhos")
+        # 01/12 (F-20261128-CLAUDE-01, zoom de 60%): figura copiada com largura fixa pequena fica ilegivel no zoom de Davi;
+        # a largura fixa sai e entra o CSS que enche a largura util do card (gate 8 reprova width/max-width < 500 px).
+        if kind == "text":
+            for _k in ("Text", "Extra"):
+                if _k in fields and fields[_k]:
+                    fields[_k] = re.sub(r"<img\b", "<img style=\"width:100%;max-width:850px;height:auto\"",
+                                        re.sub(r"\s(?:width|height)=[\"']?\d+[\"']?", "", fields[_k]))
         tags.append(f"NEBLI::origem::{origin.replace(' ', '-')}")
         if "text" in c: fields["Text"] = c["text"]
         if "extra" in c: fields["Extra"] = c["extra"]

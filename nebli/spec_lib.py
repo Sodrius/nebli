@@ -89,7 +89,8 @@ def finalizar(cards, here: Path, busca_base: str):
             raise SystemExit(f"{c['key']}: código de rubrica inválido {cod!r} (use {', '.join(CODIGOS)})")
         c["motivo"] = f"{cod}: {c['motivo']}"
         if c["kind"] == "text":
-            c["flags"] = {n: COR[cod[0]] for n in clozes.get(c["src"], [1])}
+            # nota Front/Back copiada (Osler Basic): o Text remontado no spec tem um cloze só, então o padrão [1] vale
+            c["flags"] = {n: COR[cod[0]] for n in (clozes.get(c["src"]) or [1])}
         elif c["kind"] == "kenhub":
             c["flags"] = {1: COR[cod[0]]}
         elif c["kind"] == "livroio":
