@@ -65,3 +65,9 @@ O relatório final no chat inclui os principais aprendizados, a contagem de apro
 - Validação anterior: 1794491899516 tem crítica → correções de 20/25/26 de novembro → “AGORA FICOU TOP” nesta abertura; o elogio aprova o organizador atual, sem prova de autoria exclusiva da versão intermediária. 1791000307177 (“TOPPPPPPP”) e 1794500223206 (“TOPPP SÓ ESPECIFICA QUE É NO PÂNCRAS”) foram preservados na dimensão aprovada. Não houve validação posterior às correções de hoje.
 - Varredura: triagem de 300 notas, leitura textual das 130 sinalizadas e das frentes restantes; casos de IO e figuras sem inspeção integral ficaram incertos. Suspeitas factuais não encerradas por simples negrito permanecem na fila com motivo.
 - Revisor: 37 notas de texto com parecer independente; sete ajustes iniciais e um verso extra incorporados. CLI Claude/Sonnet retornou limite429; não se simulou esse parecer nem nova medição cega. Registro F01 parcial declara o alcance real.
+
+## 01/12/2026 — rodada `arquivos-trabalho/comentarios-2026-12-01b`
+
+- Pedido: ampliar busca de imagens para variedade e qualidade já na entrega. Aprendizado persistido na skill e no MODELOS-AUTORAL, sem tratar figura retirada como figura melhorada.
+- Revisão independente textual: 51 propostas; 18 preservadas, 31 ajustadas, duas pendentes (limites de intumescências e agrupamento três de três com quatro irmãos estudados). Dois comentários de IO revistos à parte. Exemplos concretos: superior ainda visível no destino entregava grupo venoso; alvo indesejados na via hiperdireta era genérico apesar do mecanismo corrigido.
+- Varredura: 300 notas; 181 sem defeito no alcance textual da triagem, 75 defeitos, 44 incertas. Suspeitas visuais não inspecionadas não viram aprovação. Pendências e vínculos com correções de destaques guardados na rodada. Sem validação posterior das correções de hoje e sem nova medição cega F01.

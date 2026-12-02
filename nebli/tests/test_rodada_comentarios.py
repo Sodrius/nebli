@@ -120,3 +120,21 @@ class ImagemPerdidaTests(unittest.TestCase):
         from nebli.revisao_feedback import comandos_cumpridos
         ev = {'imagem': {'motivo': 'Davi pediu para retirar os pedidos sem figura encontrada', 'retirado_por_davi': True}}
         self.assertEqual(comandos_cumpridos({'Text': 'a'}, {'Text': 'a'}, ['imagem'], ev), [])
+
+class InspecaoImagemPendenteTests(unittest.TestCase):
+    def test_figura_trocada_com_inspecao_pendente_nao_encerra_comando(self):
+        from nebli.revisao_feedback import comandos_cumpridos
+        antes = {'Extra': '<img src="antiga.jpg">'}
+        depois = {'Extra': '<img src="nova.jpg">'}
+        ev = {'imagem': {'motivo': 'Painel novo escolhido pelo alvo anatômico da lacuna.',
+                         'inspecao': 'PENDENTE: abrir prancha final a390px'}}
+        self.assertIn('imagem: inspeção visual explicitamente pendente',
+                      comandos_cumpridos(antes, depois, ['imagem'], ev))
+
+    def test_figura_trocada_com_painel_inspecionado_pode_encerrar(self):
+        from nebli.revisao_feedback import comandos_cumpridos
+        antes = {'Extra': '<img src="antiga.jpg">'}
+        depois = {'Extra': '<img src="nova.jpg">'}
+        ev = {'imagem': {'motivo': 'Painel novo escolhido pelo alvo anatômico da lacuna.',
+                         'inspecao': 'Painel final aberto a390px; alvo e rótulo conferidos.'}}
+        self.assertEqual(comandos_cumpridos(antes, depois, ['imagem'], ev), [])

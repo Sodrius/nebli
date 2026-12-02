@@ -88,6 +88,8 @@ def comandos_cumpridos(antes, depois, comandos, evidencias):
         if cmd == 'imagem' and e.get('retirado_por_davi'):
             continue  # Davi, 29/11: “tira os pedidos desses que vc nn achou imagem, deixa como que corrigido”
         if cmd == 'imagem':
+            if str(e.get('inspecao', '')).strip().casefold().startswith('pendente:'):
+                erros.append('imagem: inspeção visual explicitamente pendente')
             imgs = lambda d: re.findall(r'<img[^>]+src=[\"\x27]([^\"\x27]+)', ' '.join(d.values()), re.I)
             # 20/11b: tabela pedida por Davi (“colocar tabela de nomes”; C5 “BELO USO DA TABELA”) é recurso visual: vale
             # quando entrou ou mudou uma <table> e a inspeção do render a 390 px foi registrada.

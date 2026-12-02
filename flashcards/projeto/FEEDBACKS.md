@@ -2434,3 +2434,11 @@ Aplicação: o padrão de `nebli.explicacoes gerar` passou de `auto` para `claud
 Davi, literal: “corrige os comentários do anki com qualidade usando a skill pra isso, grava pra não ter mais esses problemas e aplica no final, porque estarei usando o anki”.
 
 Rodada `arquivos-trabalho/comentarios-2026-12-01`. Diagnóstico por família, propostas fora do Anki, escrita só após revisão, com nota em tela e irmãos excluídos. Aprendizado na Parte K do MODELOS-AUTORAL: elogio localizado preserva a relação aprovada; modelo de formato não valida anatomia; índices com histórico permanecem ao separar as frentes. Gate de destaques recupera deck eliminado somente quando todos os CIDs marcados apontam para um mesmo deck atual e exige inventário completo desse deck (testes `DeckOrigemMovidoTests`).
+
+## F-20261201-CODEX-02 — comentários: ampliar busca de imagens, variedade e qualidade na primeira entrega
+
+Davi, literal: “roda a skill de correção de comentários / amplia para abuscar de imagem dela melhorar e já sair bom dessa vez / variedade e qualidade conforme o que já indiquei”.
+
+Aplicação na rodada `arquivos-trabalho/comentarios-2026-12-01b`: busca pelo significado e pela relação, mídia do AnKing, livros/atlas/lâminas do Drive, Kenhub rotulado, cadáver e fontes externas identificáveis conforme autorização de 1794790688963. A skill passou a exigir comparação das melhores candidatas, inspeção do painel final a 390 px/zoom 60% e prancha por deck para verificar repetição e variedade útil. Ausência de figura depois da busca é retirada do pedido pela autorização de 29/11, sem ser contada como imagem melhorada. As três cópias da skill foram atualizadas; antigas arquivadas com hash em `arquivo/2026-12-01-skill-imagens`.
+
+Complemento funcional F-20261201-CODEX-02: `revisao_feedback.comandos_cumpridos` recusa inspeção de imagem explicitamente pendente; regressão positiva/negativa em `InspecaoImagemPendenteTests`. Não mecaniza a qualidade do alvo: ela continua na inspeção visual real.

@@ -349,6 +349,8 @@ Davi: “uma boa imagem tem pouca informação, mas direcionada em específico p
 
 **Variância de imagem em anatomia (F-20261114-CLAUDE-02).** Davi: “dá para colocar, nos cards teóricos, imagem do kenhub + imagem de cadáver dos decks de referência + imagem do próprio slide / assim, há variância na forma de ver a estrutura, melhorando o deck / aplica essa forma como padrão: ir variando conforme houverem imagens boas”. No deck de anatomia, a mesma estrutura é vista de três formas ao longo do deck: esquema do Kenhub, foto de cadáver dos acervos de referência e a peça da lâmina da aula. **Uma forma por card** (não três figuras empilhadas no verso), sempre a figura focal e legível; quando só há uma forma boa, usa-se ela. Alguns IO também alternam entre a figura do Kenhub e a peça da aula.
 
+**Busca ampliada, 01/12 (F-20261201-CODEX-02).** Davi: “variedade e qualidade conforme o que já indiquei”. Buscar pela relação que a figura deve ensinar, com sinônimos PT/EN: AnKing da coleção, livro/atlas da UC, Kenhub rotulado, lâmina e cadáver. Na vascularização, o pedido 1794790688963 permite também internet e YouTube, atlas do Drive e Machado. Comparar vistas e origens, abrir as melhores candidatas e escolher pelo alvo, pela legibilidade e pela variedade útil no deck. A prancha dos painéis finais deve mostrar relações diferentes, sem repetir imagem genérica em cada card. Figura retirada por falta de candidata adequada é pedido retirado, não imagem melhorada.
+
 **Exemplar 1790981521328** (Davi: “imagem top, esse card ficou muito bom”): a figura mostra só o ramo cobrado.
 **Exemplar 1793199692880** (Davi: “bom tamanho da imagem”): micrografia focal que ocupa a largura útil.
 **Exemplar 1793984252802** (Davi: “BOA IMAGEM”): gráfico temporal da lâmina que mostra a relação cobrada.
@@ -877,3 +879,46 @@ Indicação: Elogio preserva a versão aprovada; crítica na mesma fala continua
 Mesma família (rodada comentarios-2026-12-01): 1791000307177, 1794491899516
 
 Entraram antes do fechamento (rodada comentarios-2026-12-01): 1794790684564, 1794323273167, 1792348880739, 1791629592997, 1794421452180, 1795088287971. As indicações das mesmas famílias acima se aplicam.
+
+# PARTE L — Rodada 01/12b: busca visual pela relação e revisão factual
+
+O pedido de Davi foi “variedade e qualidade conforme o que já indiquei”. O ✓ abaixo é correção do executor, não aprovação de Davi.
+
+## L1. imagem
+
+**Anti 1794790688963**, família guiada pelo Modelo 1790981521328. ✗ `Figura genérica da carótida em cada ramo` → ✓ `Painel do trajeto cervical/intracraniano, vista da órbita e mapa de ramos conforme cada objetivo`. O Modelo mostra o ramo cobrado; a figura só do tema não mostra a relação e se repete.
+Indicação: Procurar figuras pela relação cobrada, comparar vistas e fontes, conferir alvo e legibilidade no painel final.
+Mesma família (rodada comentarios-2026-12-01b): 1792350078186, 1792350080085, 1792350080685, 1792350081434, 1792350084809, 1792350090059, 1792350090361, 1792351061107, 1792351067555, 1792351073506, 1792351102084, 1792588687092, 1792588687095, 1792696998605, 1794421452409, 1794421452477, 1794421452605, 1794500219980, 1794790688963, 1794790689014, 1794790689063, 1794791914140, 1795119232254, 1795688939634, 1795859801605, 1795859802155.
+
+## L2. escrita
+
+**Anti 1792351102383**, família guiada pelo Modelo 1791631347467. ✗ `confluência dos {{seios}}` → ✓ `junção da foice com a tenda + recebe magna → {{reto}}`. O Modelo deixa o mecanismo visível e cobra um nome curto; as frentes antigas enumeram detalhes e escondem palavra genérica.
+Indicação: Uma relação por frente, pista concreta que distingue o nome, sem palavra genérica nem resposta entregue.
+Mesma família (rodada comentarios-2026-12-01b): 1792244861794, 1792258845028, 1792350085110, 1792351060806, 1792351102383, 1792588686981, 1795185236202, 1795223743893, 1795223751841, 1795688932882, 1795859796240, 1795859799569.
+
+## L3. verso
+
+**Anti 1792350077936**, família guiada pelo Modelo 1791625434983. ✗ `the professor gives to the ACA` → ✓ `continuidade da face medial ao bordo superior e contraste com o território lateral MCA`. O Modelo responde uma consequência específica; o verso antigo repete o tema ou fala de uma relação lateral.
+Indicação: O verso explica a resposta específica por mecanismo, trajeto ou contraste, em poucas linhas e sem metatexto.
+Mesma família (rodada comentarios-2026-12-01b): 1791716419826, 1792350076210, 1792350077936, 1792350092885, 1792351103935, 1794500231434, 1795185240876.
+
+## L4. destaques
+
+**Anti 1794421451630**, família guiada pelo Modelo 1793784423639. ✗ `{{c1::neuro-hipófise}} sem resposta negrita` → ✓ `{{c1::<b>neuro-hipófise</b>}} e pista sublinhada`. O Modelo negrita respostas e discrimina o eixo; o card antigo destaca o tema repetido e deixa a lacuna apagada.
+Indicação: Resposta em negrito e pista sublinhada; conferir a função de cada destaque na frente e no verso.
+Mesma família (rodada comentarios-2026-12-01b): 1792350098885, 1793875233025, 1794421451630, 1794844466828, 1795205203573.
+
+## L5. conteudo
+
+**Anti 1795119230459**, família guiada pelo Modelo 1791631347467. ✗ `álcool favorece cirrose, not DNA damage` → ✓ `lesão crônica e regeneração; acetaldeído e radicais também podem lesar DNA`. O Modelo ensina cadeia precisa; as pendências laterais trazem absolutos ou mecanismos não sustentados.
+Indicação: Conferir o mecanismo na fonte e qualificar limites, gravidade e variação antes de transformar a regra em card.
+Mesma família (rodada comentarios-2026-12-01b): 1793875226975, 1792659590077, 1792328922845, 1793784422216, 1795119230459, 1793986741489, 1791630906793, 1792347676516, 1791630906918, 1793986741988, 1794313586307, 1795205208302, 1795859797580.
+
+Novas marcações recebidas antes do fechamento (rodada comentarios-2026-12-01b):
+Mesma família imagem: 1793199674583, 1793199678680, 1795087764249, 1795088284168. Mantêm a indicação da famíliaL vigente acima.
+Mesma família escrita: 1793199689555, 1793199678183, 1795088285236, 1795111512474, 1793199687232, 1795088284842, 1793199679508. Mantêm a indicação da famíliaL vigente acima.
+
+**Anti1793199689555**, Davi: “EXPLICA A RELAÇÃO DISSO COM A SAÍDA DOS VÍRUS DA CÉLULA”. ✗ Apenas associar sincício a vírus envelopado → ✓ distinguir proteína de fusão exposta na membrana, brotamento que adquire envelope e propagação célula a célula sem vírion extracelular. Modelo estruturalHDAC1791631347467, cadeia curta com alvoespecífico.
+
+Mesma família escrita, entraram antes do fechamento (rodada comentarios-2026-12-01b): 1793199674583, 1793199678680, 1793199689555, 1793199678183, 1795088285236, 1795111512474, 1795087764249, 1795088284168, 1793199687232, 1795088284842, 1793199679508.
+✗ Anticorpos que bloqueiam hemácias confundidos com hemaglutinação direta → ✓ manter notas próprias para formação da rede (1795088284842) e botão após bloqueio (1793199678680). O elogio “bom card, mas mal escrito, boa ideia” aprova a ideia e mantém o pedido de simplificação; não equivale a aprovação dos campos novos.

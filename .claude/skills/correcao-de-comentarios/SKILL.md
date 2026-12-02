@@ -40,7 +40,7 @@ Projeto `/Users/davisousa/NEBLI`. Ler CLAUDE.md, ESTADO-ATUAL (não regravar nid
 
 4. **Corrigir copiando a estrutura do Modelo.** Para cada card: onde o Modelo põe o contexto, a pista, a lacuna, o que o verso acrescenta, onde vai o negrito — o card passa a fazer igual, com o conteúdo dele. Depois, lado a lado com o Modelo: tapar a lacuna e responder sem saber; contar palavras (≤ 45 frente + verso); só a resposta em negrito dentro do cloze, pista sublinhada (regra v21). Se o card ainda não se parece com o Modelo, não está corrigido. Em RODADA.json: `"corrigido": true`, `"reescrito": true|false`, `"modelo"` (vem da família), `"tab": "pendente: geração pausada"` enquanto os Tabs estiverem pausados.
    - **Conteúdo faltando:** recorte inteiro no vivo (inclusive associadas) → AnKing primeiro → autoral filho de Modelo; organizador só se a sequência/comparação também precisa ser lembrada. Organizador pedido em comentário é nota nova; a antiga fica.
-   - **Imagem** (`comando::imagem` = ausente, poderia ter duas, inadequada, ruim): figura real (Kenhub, livro da UC, AnKing), recortada no alvo, legível a 390 px, sem repetir no deck.
+   - **Imagem** (`comando::imagem` = ausente, poderia ter duas, inadequada, ruim): seguir a busca ampliada abaixo; escolher figura real pela relação cobrada, inspecioná-la no tamanho de estudo e conferir variedade no deck antes de aplicar.
    - **IO** com `comando::escrita` = cloze pegou o pedaço errado do nome → cloze parcial com o qualificador visível (REGRAS-UC07).
    - **r / formatação ruim** (antes Shift; grava `NEBLI::comando::destaques::<cid>::<did>`): corrigir o card e revisar o deck de origem inteiro pelo teste dos destaques, com exemplares X/gostei reais em `decks_destaques[did].exemplares` e `avaliados[cid]` = bom|corrigido + evidência.
    - Nota AnKing com conteúdo mudado: `RELATORIO-ANKING-CORRECOES.md`.
@@ -66,6 +66,18 @@ Projeto `/Users/davisousa/NEBLI`. Ler CLAUDE.md, ESTADO-ATUAL (não regravar nid
 - **Revisor independente** (agente `revisor-autorais`) em toda frente reescrita ou nova, antes de gravar; a versão que for para o Anki é a que tem parecer (corrigiu depois do parecer = parecer de novo).
 - **Comentário que chega durante a rodada** entra nela até a hora de fechar; depois disso fica para a próxima (dizer no relato).
 - **Agentes de figura e de Kenhub** recebem os brief desta rodada como molde (`arquivos-trabalho/comentarios-2026-11-27/BRIEF-*.md`); a prancha é conferida pelo principal antes de aplicar (figura repetida no deck ou ilegível a 390 px é recusada).
+
+## Busca ampliada de imagens (Davi, 01/12)
+
+Pedido: “amplia para a busca de imagem dela melhorar e já sair bom dessa vez / variedade e qualidade conforme o que já indiquei”.
+
+- Antes de buscar, explicitar o que a figura precisa mostrar: estrutura isolada, percurso completo, relação entre estruturas, mecanismo ou comparação. Procurar pelo significado e por sinônimos em português e inglês; uma figura do mesmo tema que não mostra a relação não atende.
+- Começar pela mídia do AnKing da coleção e seus recursos; ampliar para livros da UC, Kenhub/atlas rotulado, lâminas e atlas do Drive e acervos de cadáver (BlueLink, AnatoKing e outros disponíveis). Na vascularização, o pedido 1794790688963 inclui internet e YouTube: consultar atlas institucionais, publicações e vídeos de anatomia identificáveis quando trouxerem uma vista melhor. Guardar origem e página/figura ou instante do vídeo no registro, sem fonte embaixo da imagem do card.
+- Comparar candidatas de origens/vistas diferentes quando a atual for genérica, repetida ou remarcada. Abrir só as melhores candidatas, até duas por card; se ambas falharem, refinar a busca antes de abrir outras. Não encerrar no primeiro resultado apenas por conter o nome.
+- Variedade é do deck: alternar esquema focal, atlas rotulado, cadáver/peça, corte ou exame conforme o objetivo e a disponibilidade. Uma figura por card em regra; múltiplas apenas quando a comparação precisar delas. Recorte diferente só conta como variedade se mostrar outra relação útil. Não criar quota nem trocar uma figura ótima por uma pior para variar.
+- Conferir visualmente alvo, vista, lado, rótulos/setas e coerência com frente/verso. Inspecionar a 390 px e, para Kenhub/IO, no zoom de 60%; recortar margens inúteis, manter contexto espacial e preservar a marca Kenhub. Ampliar arquivo pequeno não recupera detalhe.
+- Antes de aplicar, montar prancha por deck com os painéis finais e seus alvos, recusar duplicações sem ganho, imagem que exige ler texto minúsculo, alvo fora do recorte e figura de tema vizinho. Registrar candidatas rejeitadas com motivo e a inspeção efetivamente feita; não declarar tela conferida a partir de dimensões de arquivo.
+- Pedido sem figura adequada só pode ser retirado pela autorização vigente de 29/11 depois da busca ampliada registrada. Retirado não significa figura melhorada; separar as contagens no relato. Preservar imagens existentes até haver troca explicitamente conferida.
 
 ## O que não fazer (foi onde a rodada de 25/11 gastou)
 

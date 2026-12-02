@@ -342,3 +342,22 @@ Rodada de 366 pendências (298 + 68 marcadas durante a rodada), em modo econômi
 - (escrita; 1794828454272) c1 e c2 ainda exibiam duas relações juntas. Blocos locais por irmão separaram as frentes sem apagar índices/histórico; quatro renders executados, dois versos abertos pelo principal.
 - (verso; 1793301694595/1793986738340) O revisor cortou siglas PKR/OAS sem expansão e pôs contraste PGI2/PGE2 curto, concreto e dependente do receptor. Alterar texto depois exige ligar o parecer ao hash final.
 - (validação; 1794491899516) “AGORA FICOU TOP” vem depois de duas críticas e correções registradas. O texto atual de gatilhos concretos foi preservado; não atribuir esse elogio às mudanças desta rodada. Sem nova medição cega F01.
+## 01/12/2026 — comentarios-2026-12-01b
+
+- Acerto confirmado pelo executor, antes de aplicar: a correção de uma lacuna pode manter a palavra resposta visível em outro nome anatômico, como superiores depois de seio sagital superior. Tapar só o cloze não basta; é preciso buscar a palavra e seu radical em toda a frente final. A revisão passou a cobrar o destino completo sem entregar o qualificador. (lacuna; 1792351060806)
+- Acerto confirmado pelo executor, antes de aplicar: corrigir a fisiologia da via hiperdireta mantendo indesejados na lacuna deixa o alvo genérico e admite movimentos inadequados, concorrentes ou não selecionados. O nome do relé subtalâmico é o fato específico que a cadeia cortical induz e que vale recuperar. (lacuna; 1792347676516)
+- Pendência explícita: há limites legítimos diferentes para intumescências medulares entre livros. Atribuir tudo a confusão entre vértebras e segmentos pode criar uma correção falsa; é necessário nomear a convenção da fonte da aula ou escolher outra relação anatômica, sem fabricar unicidade. (processo; 1792328922845)
+- Pendência explícita: uma alteração apenas do verso não atende pedido de três lacunas por card quando os índices com histórico continuam cobrando uma ou duas. O fechamento precisa da apresentação dos quatro irmãos testada, ou deve manter a marcação pendente em vez de chamá-la corrigida. (organizador; 1795859796240)
+- Acerto confirmado pelo executor, antes de aplicar: déficit de todo hemicorpo não é consequência obrigatória de toda oclusão lenticuloestriada. Condicionar à cápsula interna e aos feixes atingidos preserva a explicação pelo empacotamento de projeções sem prometer um quadro que depende da topografia. (verso; 1794421452477)
+
+- Acerto confirmado pelo executor: 31 correções textuais foram aceitas integralmente e os dois casos sem solução segura permaneceram pendentes. Na linha do tubérculo anterior, distinguir grupo nuclear anterior de um único núcleo e destacar o circuito de Papez evita confundir forma superficial com organização nuclear interna. (io; 1792258845028)
+
+- (imagem; 1794790688963) Pedido explícito de ampliar fontes leva a comparar atlas, cadáver e livro pela relação; disponibilidade do arquivo não prova alvo nem legibilidade. Prancha final revisada separadamente.
+
+- (conteúdo; 1793199689555) Na leva final, a relação sincício/envelope foi refinada: proteína de fusão exposta antes do brotamento permite fusão celular, que não é sinônimo de saída viral.
+- (ensaio; 1795111512474) A primeira proposta trocava anti-human antibody por antibodies, perdendo o alvo técnico do secundário. Revisão independente restaurou o alvo específico.
+- (cobertura; 1793199678680/1795088284842) Hemaglutinação e inibição já têm notas diferentes; melhorar mecanismo e contraste sem criar terceira cópia.
+
+- (processo;1793199689555) Receptor viral na membrana antes do brotamento permite fusão célula-célula; sincício e liberação por brotamento são mecanismos distintos. O revisor corrigiu a ligação sem chamar sincício de via de saída de vírions.
+- (lacuna;1795111512474) Ao simplificar ELISA indireto, a primeira proposta trocou anti-human antibody por antibodies genérico. Preservar o alvo específico evita apagar justamente a etapa que diferencia o ensaio.
+- (imagem;inspecao_pendente) Nova trava funcional recusa figura trocada com inspeção PENDENTE. Testes cobrem troca não inspecionada e painel conferido; arquivo existente nunca foi prova visual.
