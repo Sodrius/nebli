@@ -180,6 +180,7 @@ def abrir(pasta, A):
     for nid, it in itens.items():
         n = A("notesInfo", notes=[nid])[0]
         it["antes_campos"] = {nome: campo["value"] for nome, campo in n["fields"].items()}
+        it["cards_antes"] = sorted(n["cards"])  # 03/12: irmão recriado pelo Anki aparece como card fora desta lista
         it["feedback_original"] = it["antes_campos"].get("NEBLI_Comentario", "")
         it["card"] = _clean(n["fields"].get("Text", n["fields"].get("Front", {"value": ""}))["value"])[:300]
         it["aula"] = next((t[7:] for t in n["tags"] if t.startswith("NEBLI::2026-")), "")
@@ -189,7 +190,9 @@ def abrir(pasta, A):
                    "criterio_lateral": {"texto": "", "dimensao": ""}})
     r = {"aberta_em": datetime.now(timezone.utc).isoformat(), "revisao_feedback": 1, "modelos_sha256": _sha(MODELOS),
          "itens": [itens[k] for k in sorted(itens)], "sync": False,
-         "varredura_lateral": 1, "varredura_pendentes": {}}
+         "varredura_lateral": 1, "varredura_pendentes": {}, "fechamento": 1}
+    from nebli.fechamento_comentarios import marcar_reincidencias  # Davi, 03/12: remarcação = reincidência
+    marcar_reincidencias(pasta, itens)
     decks = decks_destaques(A, itens.values())
     if decks:
         r["decks_destaques"] = decks
@@ -318,6 +321,12 @@ def verificar(pasta, A):
         pa = problemas_aprendizado(apr.read_text(encoding="utf-8") if apr.exists() else "", pasta.name)
         out.append(("[duro] feedback ao revisor consultivo: seção desta rodada no APRENDIZADO-REVISOR.md com ≥ 3 lições "
                     "(dimensão; chave)" + (f": {pa[0]}" if pa else ""), not pa))
+    if r.get("fechamento") == 1 and itens:
+        # Davi, 03/12: evidência junto da proposta, reincidência explicada, irmãos preservados, relatório por nota/deck.
+        from nebli.fechamento_comentarios import problemas as _fech
+        pf = _fech(pasta, r, A)
+        out.append(("[duro] fechamento: reincidência explicada, imagem com alvo e melhora, nenhum irmão novo não "
+                    "declarado, FECHAMENTO.md por nota e por deck" + (f": {pf[:4]}" if pf else ""), not pf))
     out.append(("[duro] passo 7: sincronizado depois da escrita (\"sync\": true)", r.get("sync") is True or not itens))
     return out
 

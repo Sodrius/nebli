@@ -2458,3 +2458,16 @@ Rodada aberta em `arquivos-trabalho/comentarios-2026-12-03`. O levantamento dest
 Davi, 1795655493587: “FAZ ESSE CARD COM BASE EM TABELA ÓTICA IDEIA!!!! FICOU ÓTIMO, MAS COLOCA COMO TABELA ORGANIZADA PARA MELHORAR VISUALIZAÇÃO”. Na nota 1793875232776: “coloca em tabela”.
 
 Quando itens partilham os mesmos eixos, colocar os eixos no cabeçalho, uma linha por item e manter juntos os alvos que são recuperados no mesmo irmão. As tabelas de choque e de macrófagos foram conferidas em 390 px com as lacunas tapadas. Regra incorporada no MODELOS-AUTORAL junto dos exemplos de organizador.
+
+## F-20261203-CLAUDE-01 — comentários: fechamento com evidência por nota e alcance real por deck; ESTADO curto
+
+Davi, 03/12, depois da 03/12b (74/74 corrigidas, Anki sem marcação aberta, gate com parecer, destaques e varredura em aberto): “O relatório precisa mostrar, por nota, o que foi corrigido e conferido no Anki e, por deck, o alcance real da revisão. Assim, uma tag removida nunca vira prova de que o deck inteiro foi inspecionado.”
+
+Regra no lugar: skill `correcao-de-comentarios`, passos 1, 4 e 7. Trava funcional em `nebli/fechamento_comentarios.py`, ligada ao `rodada_comentarios verificar` para as rodadas abertas com `"fechamento": 1`, com 10 testes. A trava cobre cinco pontos:
+- **Evidência junto da proposta:** para a frente, a pista que sobra, a alternativa excluída e o motivo; para a imagem, o alvo visível e a melhora. Depois do readback, `parecer` amarra esse registro ao texto vivo.
+- **Remarcação:** é tratada como reincidência. `abrir` reabre o antes e o depois, e o gate exige `o_que_passou` e `diferenca_agora`. Na vertebral, a troca útil foi o vaso entrando no forame transversário.
+- **Irmãos:** são conferidos antes da escrita (`conferir_irmaos`), e o gate confere no vivo contra `cards_antes`.
+- **FECHAMENTO.md:** mostra, por nota, o que mudou, o vivo, a marcação, o parecer e a reincidência e, por deck, os cards inspecionados sobre o total, com a fonte de cada inspeção.
+- **Varredura:** a triagem só vale com `registrar`.
+
+ESTADO-ATUAL: de 89 KB para menos de 8 KB, só com as frentes ativas. As entregas foram para `arquivo/2026-12-03-estado/`, com índice e hash. Próximo passo proposto: piloto da UC01 por questão real (ESTADO-ATUAL).
