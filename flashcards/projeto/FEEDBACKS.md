@@ -2442,3 +2442,13 @@ Davi, literal: “roda a skill de correção de comentários / amplia para abusc
 Aplicação na rodada `arquivos-trabalho/comentarios-2026-12-01b`: busca pelo significado e pela relação, mídia do AnKing, livros/atlas/lâminas do Drive, Kenhub rotulado, cadáver e fontes externas identificáveis conforme autorização de 1794790688963. A skill passou a exigir comparação das melhores candidatas, inspeção do painel final a 390 px/zoom 60% e prancha por deck para verificar repetição e variedade útil. Ausência de figura depois da busca é retirada do pedido pela autorização de 29/11, sem ser contada como imagem melhorada. As três cópias da skill foram atualizadas; antigas arquivadas com hash em `arquivo/2026-12-01-skill-imagens`.
 
 Complemento funcional F-20261201-CODEX-02: `revisao_feedback.comandos_cumpridos` recusa inspeção de imagem explicitamente pendente; regressão positiva/negativa em `InspecaoImagemPendenteTests`. Não mecaniza a qualidade do alvo: ela continua na inspeção visual real.
+
+## F-20261203-CODEX-01 — formatação, escrita e revisão futura da UC01
+
+Davi, na nota 1794790689063: “saiba e guarda na memória que quando coloco formatação não é escrita, é sobre a disposição dos elementos na maior parte das vezes é sobre negrito e sublinhado zuados em IO pode ser um erro de seta, quadrado mal posicionado ou falta de completar o trecho em que há o texto”.
+
+Formatação de cloze: verificar a disposição dos elementos e a função do negrito e do sublinhado. Formatação de IO: inspecionar o painel, a ponta da seta, a posição da caixa e se a máscara cobre o trecho de texto inteiro. Usar o comando de escrita para revisar a formulação da pergunta.
+
+Davi pediu que as correções individuais informem a futura revisão da UC01 para a prova e o Step. Na revisão, separar as falhas de recuperação dos cards das lacunas de cobertura do deck. Conferir o que cada questão exige contra os cards vivos, incluindo as associadas, e cruzar com lâminas, fala e apostilas. Buscar AnKing do mecanismo onde a cobertura do Step estiver fraca. Usar organizador quando a prova ou a compreensão exigir reconstruir relações ou sequências.
+
+Rodada aberta em `arquivos-trabalho/comentarios-2026-12-03`. O levantamento desta rodada ainda não constitui uma auditoria dos decks da UC01.

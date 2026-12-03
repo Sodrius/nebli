@@ -1,0 +1,7 @@
+# Diagnóstico do pipeline em 03/12/2026
+
+O arquivo EXECUCAO-DECK-AULA tem 135 linhas. O custo da abertura vem principalmente dos quatro documentos de leitura integral, cerca de 244 KB e 35 mil palavras por contagem de espaços antes da rodada. O MODELOS-AUTORAL corresponde a cerca de dois terços do volume. ESTADO-ATUAL tem aproximadamente 89 KB para um limite declarado de 8 KB, e FEEDBACKS tinha 2.444 linhas antes da rodada. Apenas as entradas novas de FEEDBACKS fazem parte da leitura obrigatória.
+
+As regras vigentes e o histórico convivem no mesmo texto. Por exemplo, C1 conserva a proibição antiga de negrito na lacuna e a regra posterior que exige negrito na resposta. O pipeline abre como v21 e enumera o gate 13, mas ainda há trechos com 12 gates e uma descrição antiga de forma no gate 7. A tabela distribui o trabalho em seis etapas enquanto a descrição resume em cinco. A pausa de Tabs fica em um trecho do pipeline, a liberação por Claude e a nova restrição ficam em MEMORY/ESTADO-ATUAL. A precedência é recuperável pela data, mas exige leitura e comparação para decisões rotineiras.
+
+A primeira limpeza indicada é arquivar as entregas encerradas de ESTADO-ATUAL com índice. Depois, deixar um par suficiente de exemplo e contraexemplo por distinção no corpo vigente de MODELOS-AUTORAL, preservando os exemplos adicionais em um histórico indexado por família. No pipeline, alinhar os nomes e a contagem das etapas e dos gates ao código, indicar na entrada a regra vigente de Tabs e preservar as provas de regressão. Esta rodada só registrou o diagnóstico.

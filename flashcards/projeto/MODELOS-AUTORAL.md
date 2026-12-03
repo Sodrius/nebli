@@ -363,6 +363,8 @@ Davi: “uma boa imagem tem pouca informação, mas direcionada em específico p
 **Anti 1792338878331 — figura sem seta ou rótulo.** “card todo zuado, não aparece o cloze”. ✗ A base abre, mas os campos apontam para máscaras ausentes ou com grafia diferente do arquivo. ✓ Confrontar os nomes exatos de pergunta e resposta com a mídia do Anki, verificar que cada máscara carrega por cima da base e conferir a ponta e o rótulo nos dois lados. Ao instalar, usar a grafia devolvida pelo Anki, que pode gravar o arquivo em minúsculas.
 
 **Exemplar de pedido 1792351070557 — percurso com figura que nomeia tudo** (Davi: “nesses cards que fala de percurso, dá para colocar imagem do kenhub indicando cada nome de cada estrutura que aparece no card e no comentário, para eu me guiar; faz isso para todos do deck”): figura de atlas com vários rótulos (`Referências::…::Kenhub::Atlas rotulado`) em que cada nome da frente e do verso aparece.
+**Formatação (1794790689063, 03/12).** Conferir a disposição dos elementos. Em cloze, olhar primeiro o negrito e o sublinhado. Em IO, conferir se a seta aponta para o alvo, se a caixa está bem posicionada e se a máscara cobre o trecho inteiro do texto. Aplicar a regra de escrita quando o pedido for sobre a formulação da pergunta.
+
 **Regra de comando em IO (1792328884293):** Davi, 16/11: “PARA IO, O ‘E’, DE ESCRITA RUIM, SIGNIFICA TROCAR PRO KENHUB”. IO com figura de livro ou desenho e comando de escrita → a figura do Kenhub da mesma estrutura, com a máscara do Kenhub.
 **Anti 1792696996782 — imagem errada** (Davi: “IMAGEM ERRADA”): card da fossa romboide com a figura do bulbo superior destacado. ✓ figura em que a fossa romboide aparece nomeada (atlas do tronco encefálico, vista posterior).
 
@@ -388,6 +390,7 @@ Operação: lembrar qual agente/ação produz qual efeito e por quê. Herdar: ca
 **Modelo 1791575691218** (“é isso que espero”). `Hyphae grow by elongating at their {{c1::tips}}, and a hyphal fragment can start a new colony`
 **Modelo 1791762420550** (“exemplo de bom card”). `{{c1::Partial opioid}} agonists can cause {{c2::opioid withdrawal}} symptoms if the patient is also taking a full opioid agonist`
 **Modelo 1793984255474** (“card ficou bom, explica processo e lembra nome importante para a aula!!!”). `A <b>necrotic wound</b> is debrided until a red, moist bed appears, the {{c1::granulation tissue}} that shows healing is progressing` · verso: o porquê do desbridamento e da cor.
+**Modelo 1795205212979** (Davi, 03/12: “esse card está bom”). `Without <b>mismatch repair</b>, slips in <u>tandem repeated</u> DNA stay uncorrected, a hallmark called {{c1::microsatellite instability}}` · relaciona falha de reparo, deslizamento nas repetições e nome do fenômeno.
 Anti do tipo: **Anti 1792695019665** (gp120/gp41: “explicação ruim do mecanismo”); **Anti 1791631345113** (acerto por contexto); **Anti 1791628675323** (localização sem porquê).
 
 ## §T2. Processo ou formação em ordem
@@ -922,3 +925,35 @@ Mesma família escrita: 1793199689555, 1793199678183, 1795088285236, 17951115124
 
 Mesma família escrita, entraram antes do fechamento (rodada comentarios-2026-12-01b): 1793199674583, 1793199678680, 1793199689555, 1793199678183, 1795088285236, 1795111512474, 1795087764249, 1795088284168, 1793199687232, 1795088284842, 1793199679508.
 ✗ Anticorpos que bloqueiam hemácias confundidos com hemaglutinação direta → ✓ manter notas próprias para formação da rede (1795088284842) e botão após bloqueio (1793199678680). O elogio “bom card, mas mal escrito, boa ideia” aprova a ideia e mantém o pedido de simplificação; não equivale a aprovação dos campos novos.
+
+## Organizador de conjuntos anatômicos e duplicata por alvo (03/12)
+
+Davi, 1792347669041: “transforma isso num card organizador com lentiforme, putâmen, globo pálido, corpo estriado e o núcleo caudado quero entender as relações de conjunto”. **Anti 1792347669041.** Apenas dizer que o lentiforme reúne duas partes não explicita a relação entre os dois conjuntos. Usar o **Modelo 1792713404156** (§T2): os componentes induzem o nome da união. Para esse pedido, duas linhas recuperam núcleo lentiforme e corpo estriado macroscópico. Uma terceira distingue o uso funcional de estriado dorsal.
+
+Davi, 1792351070557: “ficou com card duplicado disso, mas esse tá melhor exclui o outro e aprende a identificar esse tipo de confusão”. **Anti 1792351101732.** Sinais de duplicata: as duas frentes apresentam seio sagital inferior + veia cerebral magna e escondem a mesma resposta, seio reto. Comparar os irmãos com a lacuna tapada antes de decidir se um card separado amplia a cobertura. Preservar o card preferido e o histórico da retirada.
+
+## Famílias da rodada 03/12
+
+**imagem** · Modelo 1790981521328 · Anti 1791023364492. Indicação: Conferir alvo, contexto e legibilidade no recorte final a 390 px.
+
+Mesma família (rodada comentarios-2026-12-03): 1791625427358, 1792350085110, 1792350086885, 1792350090059, 1792351102084, 1794245992290, 1794420133581, 1794420134078, 1794499365533, 1794508483284, 1794791914140, 1794844472298, 1795087764249, 1795088285236, 1795111512474, 1795205212979, 1795688942508, 1794420134577.
+
+**escrita** · Modelo 1791631347467 · Anti 1795185226179. Indicação: Tapar a lacuna e verificar a pista contra uma resposta alternativa plausível.
+
+Mesma família (rodada comentarios-2026-12-03): 1792350080085, 1792350084510, 1792351103935, 1792588687092, 1793199677681, 1793199678680, 1793199687232, 1795088284842, 1795223739795, 1795223743893, 1795688932882, 1795688937759, 1795859799569.
+
+**comentario** · Modelo 1791625434983 · Anti 1791628676074. Indicação: Acrescentar consequência, relação ou contraste que esclarece a própria resposta.
+
+Mesma família (rodada comentarios-2026-12-03): 1792351073506, 1792447783666, 1792695018715, 1792695054492, 1792697321676, 1793199689555, 1793986749439, 1794420130030, 1794421452247, 1794491899516, 1794790688963, 1794790689014, 1795688936636, 1795688943883, 1795859801605, 1795859802155, 1794421452477, 1794420131528.
+
+**destaques** · Modelo 1793784423639 · Anti 1794491889492. Indicação: Negritar a resposta dentro da lacuna e destacar a pista específica na frente.
+
+Mesma família (rodada comentarios-2026-12-03): 1784308065055, 1791023270891, 1792329764218, 1792344606620, 1792350076210, 1792350092885, 1792350098885, 1792351067555, 1792351101732, 1792439182903, 1792697327853, 1793199677332, 1793199678931, 1793786654079, 1794245993191, 1794421452474, 1794421452604, 1794421452605, 1794491894709, 1794500222959, 1794790689063, 1794828454272, 1794828458427, 1794828458677, 1794844464646, 1794958771922, 1795087764570, 1795119151604, 1795688934258, 1795688941510, 1795859800080, 1792347662168.
+
+**organizador** · Modelo 1792713404156 · Anti 1792347669041. Indicação: Usar componentes de cada conjunto e explicitar a convenção anatômica usada.
+
+Mesma família (rodada comentarios-2026-12-03): 1792347669041, 1795859796240.
+
+**duplicata** · Modelo 1792713404156 · Anti 1792351101732. Indicação: Comparar cada irmão pela relação de recuperação antes de manter uma nota referencial extra.
+
+Mesma família (rodada comentarios-2026-12-03): 1792351070557.

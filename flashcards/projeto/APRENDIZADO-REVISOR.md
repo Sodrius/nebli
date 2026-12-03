@@ -361,3 +361,10 @@ Rodada de 366 pendências (298 + 68 marcadas durante a rodada), em modo econômi
 - (processo;1793199689555) Receptor viral na membrana antes do brotamento permite fusão célula-célula; sincício e liberação por brotamento são mecanismos distintos. O revisor corrigiu a ligação sem chamar sincício de via de saída de vírions.
 - (lacuna;1795111512474) Ao simplificar ELISA indireto, a primeira proposta trocou anti-human antibody por antibodies genérico. Preservar o alvo específico evita apagar justamente a etapa que diferencia o ensaio.
 - (imagem;inspecao_pendente) Nova trava funcional recusa figura trocada com inspeção PENDENTE. Testes cobrem troca não inspecionada e painel conferido; arquivo existente nunca foi prova visual.
+
+## 03/12/2026 — comentarios-2026-12-03
+
+- (repetição; 1792351070557) Comparar a resposta recuperada por cada irmão junto com as pistas disponíveis. O organizador da união venosa já recupera o seio reto a partir dos mesmos dois vasos que a cópia avulsa. Guardar o registro e o histórico da retirada.
+- (organizador; 1795859796240) Contar lacunas por índice. O caminho simpático e a troca de vago para esplâncnicos pélvicos formam dois grupos de três. Os irmãos dos plexos intrínsecos carregam alvos próprios e conservam os índices.
+- (imagem; 1795205212979) Uma figura de revisão de todo o quadro pode acompanhar vários cards quando Davi pede expressamente. A figura clássica entra junto de uma tabela legível recolhível e mantém o conteúdo focal do verso visível em primeiro lugar.
+- (destaques; 1794790689063) Em cloze, avaliar a distribuição do destaque linha por linha. Em IO, conferir ponta da seta, posição da caixa e cobertura do trecho de texto. Uma marcação de formatação em si não pede reescrita.

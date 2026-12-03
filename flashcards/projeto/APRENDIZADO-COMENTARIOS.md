@@ -71,3 +71,10 @@ O relatório final no chat inclui os principais aprendizados, a contagem de apro
 - Pedido: ampliar busca de imagens para variedade e qualidade já na entrega. Aprendizado persistido na skill e no MODELOS-AUTORAL, sem tratar figura retirada como figura melhorada.
 - Revisão independente textual: 51 propostas; 18 preservadas, 31 ajustadas, duas pendentes (limites de intumescências e agrupamento três de três com quatro irmãos estudados). Dois comentários de IO revistos à parte. Exemplos concretos: superior ainda visível no destino entregava grupo venoso; alvo indesejados na via hiperdireta era genérico apesar do mecanismo corrigido.
 - Varredura: 300 notas; 181 sem defeito no alcance textual da triagem, 75 defeitos, 44 incertas. Suspeitas visuais não inspecionadas não viram aprovação. Pendências e vínculos com correções de destaques guardados na rodada. Sem validação posterior das correções de hoje e sem nova medição cega F01.
+
+## 03/12/2026 — comentarios-2026-12-03
+
+- Separar a revisão de destaques da intervenção de escrita, inclusive nos IOs. Ajustar a disposição de acordo com a dimensão marcada.
+- Procurar duplicatas por relação recuperada, com cada índice dos clozes avaliado separadamente. No seio reto, o lado que Davi aprovou recupera a união em três direções.
+- Organizar conjuntos anatômicos pelos seus componentes. Quando dois livros usam nomes próximos para conjuntos diferentes, explicitar a convenção nas linhas e no verso.
+- Na UC01, cruzar cada questão de prova com os cards vivos e associados. Para o Step, buscar AnKing que ensine a mesma relação ou uma lacuna de mecanismo. Julgar cobertura por relação reconstruível.
