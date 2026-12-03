@@ -2452,3 +2452,9 @@ Formatação de cloze: verificar a disposição dos elementos e a função do ne
 Davi pediu que as correções individuais informem a futura revisão da UC01 para a prova e o Step. Na revisão, separar as falhas de recuperação dos cards das lacunas de cobertura do deck. Conferir o que cada questão exige contra os cards vivos, incluindo as associadas, e cruzar com lâminas, fala e apostilas. Buscar AnKing do mecanismo onde a cobertura do Step estiver fraca. Usar organizador quando a prova ou a compreensão exigir reconstruir relações ou sequências.
 
 Rodada aberta em `arquivos-trabalho/comentarios-2026-12-03`. O levantamento desta rodada ainda não constitui uma auditoria dos decks da UC01.
+
+## F-20261203-CODEX-02 — tabela para comparar mecanismos e medidas
+
+Davi, 1795655493587: “FAZ ESSE CARD COM BASE EM TABELA ÓTICA IDEIA!!!! FICOU ÓTIMO, MAS COLOCA COMO TABELA ORGANIZADA PARA MELHORAR VISUALIZAÇÃO”. Na nota 1793875232776: “coloca em tabela”.
+
+Quando itens partilham os mesmos eixos, colocar os eixos no cabeçalho, uma linha por item e manter juntos os alvos que são recuperados no mesmo irmão. As tabelas de choque e de macrófagos foram conferidas em 390 px com as lacunas tapadas. Regra incorporada no MODELOS-AUTORAL junto dos exemplos de organizador.

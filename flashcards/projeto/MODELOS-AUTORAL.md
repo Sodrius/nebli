@@ -343,6 +343,8 @@ Formato: título que diz o eixo → linha vazia → uma linha por item com o cri
 **Anti 1794508492958 — lacuna no que não importa** (Davi, 16/11: “reescreve o card para me ajudar a decorar os inibidores, somente, não o que eles inibem; é desimportante o que eles inibem, importante é quem são”). ✗ `ketoconazole, clarithromycin: {{c1::CYP3A4}}` → ✓ `- antifungal: {{c1::ketoconazole}}<br>- macrolide antibiotic: {{c1::clarithromycin}}` (a classe do fármaco é a pista; o nome é a lacuna).
 **Anti 1792624477502 — lista incompleta.** ✗ CYP450 com dois exemplos → ✓ “lista tem que ter tudo, se não atrapalha”: a lista da fonte inteira, em grupos.
 
+**Tabela de comparação (1795655493587, 03/12).** Davi aprovou a ideia e pediu uma “tabela organizada para melhorar visualização”. Quando as linhas compartilham eixos, colocar os critérios no cabeçalho e cada item em sua própria linha. Preservar as respostas, a associação por índice e a legibilidade com as lacunas mascaradas. No choque, cada irmão recupera débito, resistência e pressão de enchimento juntos para aquele tipo.
+
 ## C5. Imagem: real, direcionada, legível, no verso acima do nada
 
 Davi: “uma boa imagem tem pouca informação, mas direcionada em específico para o card” (1790972070958). “aqui a imagem não me ajuda a entender o que é o canaliculus” (1791023364492). “card sobre mulher e imagem de homem” (1790978724448). “imagem tem que ter, baseando-se nos que já tem” (1792659598025). “TAMANHO DA IMAGEM: COLOCA GATE PARA AVALIAR ISSO, estão saindo mt pequenas” (1793199677071). “tirar fonte sempre de debaixo da imagem (gate-hard) porque isso distrai” (1793199677071). “tamanho da imagem poderia ser reduzido, para caber sem eu ter que descer quando abrir o card” (1790972067861). “aumenta as imagens e dá um espaço entre comentário e imagem” (1792659591802). “imagens ruins para identificação; teria sido melhor puxar de algum livro ou do Histology Guide” (1790980912277). “quebra ao meio a imagem, assim fica mais atômico” (1791826292220). “seta para o local errado” (1790973210308). “olha o nome e garante que tá batendo” (1792713393203). “BELO USO DA TABELA” (1791557941758). “cabe bem uma tabela com os tipos de papillae” (1791023352068). “TAMANHO DAS TABELAS NESSES CARDS NÃO FICOU ADEQUADO, LETRA PODE FICAR MAIOR E TER MENOS ESPAÇO PRAS LATERAIS” (1791628675198).
@@ -957,3 +959,16 @@ Mesma família (rodada comentarios-2026-12-03): 1792347669041, 1795859796240.
 **duplicata** · Modelo 1792713404156 · Anti 1792351101732. Indicação: Comparar cada irmão pela relação de recuperação antes de manter uma nota referencial extra.
 
 Mesma família (rodada comentarios-2026-12-03): 1792351070557.
+
+## Famílias da segunda rodada de 03/12
+
+**escrita** · Modelo 1791631347467 · Anti 1795185226179. Indicação: Tapar a lacuna e verificar a pista contra uma resposta alternativa plausível.
+Mesma família (rodada comentarios-2026-12-03b): 1792081480814, 1792258845028, 1792351102383, 1793199678680, 1794420135379, 1794520562545, 1795115396774, 1795115396783, 1795115396785, 1795115396787, 1795115396793, 1795115396802, 1795667017094, 1795724924879, 1795724925127, 1795724926251, 1795724926504, 1795724927452, 1795724929179, 1795724935529, 1795724937729, 1795724938231, 1795724941903.
+**comentario** · Modelo 1791625434983 · Anti 1791628676074. Indicação: Acrescentar consequência, relação ou contraste que esclarece a própria resposta.
+Mesma família (rodada comentarios-2026-12-03b): 1791716413152, 1792242114021, 1792347673970, 1793986740990, 1793986743767, 1793986755614, 1794420125378, 1795115396782, 1795115396794, 1795667017971, 1795724927804, 1795724928927, 1795724932605, 1795724932854, 1795724933104, 1795724933705, 1795724934327, 1795746080766.
+**imagem** · Modelo 1790981521328 · Anti 1791023364492. Indicação: Conferir alvo, contexto e legibilidade no recorte final a 390 px.
+Mesma família (rodada comentarios-2026-12-03b): 1791667097913, 1792350090059, 1792695053893, 1792697136205, 1793875228027, 1793986733939, 1793986740314, 1793986745590, 1793986756527, 1794790684238, 1794791912794, 1794791914140, 1795688931881, 1795688932882, 1795688939634, 1795724931354, 1795724936877.
+**destaques** · Modelo 1793784423639 · Anti 1794491889492. Indicação: Negritar a resposta dentro da lacuna e destacar a pista específica na frente.
+Mesma família (rodada comentarios-2026-12-03b): 1792350092885, 1792588686981, 1793986753564, 1794422083017, 1794475417583, 1794491889492, 1795087764249, 1795115396780, 1795115396795, 1795115396796, 1795115396801, 1795724928176, 1795724928430, 1795746079525.
+**organizador** · Modelo 1792713404156 · Anti 1792347669041. Indicação: Colocar os eixos comuns no cabeçalho da tabela e agrupar no mesmo índice as respostas que se recuperam juntas.
+Mesma família (rodada comentarios-2026-12-03b): 1793875232776, 1795655493587.

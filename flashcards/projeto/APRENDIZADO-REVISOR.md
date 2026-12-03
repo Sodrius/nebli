@@ -368,3 +368,9 @@ Rodada de 366 pendências (298 + 68 marcadas durante a rodada), em modo econômi
 - (organizador; 1795859796240) Contar lacunas por índice. O caminho simpático e a troca de vago para esplâncnicos pélvicos formam dois grupos de três. Os irmãos dos plexos intrínsecos carregam alvos próprios e conservam os índices.
 - (imagem; 1795205212979) Uma figura de revisão de todo o quadro pode acompanhar vários cards quando Davi pede expressamente. A figura clássica entra junto de uma tabela legível recolhível e mantém o conteúdo focal do verso visível em primeiro lugar.
 - (destaques; 1794790689063) Em cloze, avaliar a distribuição do destaque linha por linha. Em IO, conferir ponta da seta, posição da caixa e cobertura do trecho de texto. Uma marcação de formatação em si não pede reescrita.
+
+## 03/12/2026 — comentarios-2026-12-03b
+
+- (organizador; 1795655493587) Quando Davi aprova o conteúdo e pede tabela, conservar as respostas e os índices e usar os eixos comuns no cabeçalho. Cada tipo de choque fica em uma linha, com os três valores recuperados juntos.
+- (lacuna; 1794520562545) Se uma seta de direção decorre da própria frase, cobrar a forma que sofre a mudança. A solubilidade em pH mais alto distingue o ferro não heme.
+- (verso; 1795724933705) Ao usar reações para organizar fontes de NADPH, o verso identifica o compartimento. Um pool mitocondrial não deve ser apresentado como suprimento direto para síntese de lipídios no citossol.

@@ -78,3 +78,8 @@ O relatório final no chat inclui os principais aprendizados, a contagem de apro
 - Procurar duplicatas por relação recuperada, com cada índice dos clozes avaliado separadamente. No seio reto, o lado que Davi aprovou recupera a união em três direções.
 - Organizar conjuntos anatômicos pelos seus componentes. Quando dois livros usam nomes próximos para conjuntos diferentes, explicitar a convenção nas linhas e no verso.
 - Na UC01, cruzar cada questão de prova com os cards vivos e associados. Para o Step, buscar AnKing que ensine a mesma relação ou uma lacuna de mecanismo. Julgar cobertura por relação reconstruível.
+
+## 03/12/2026 — comentarios-2026-12-03b
+
+- Transformar lista em tabela quando os itens compartilham eixos e Davi pede comparação visual. Preservar os índices e conferir a frente com lacunas tapadas a 390 px.
+- Trocar a lacuna de direção quando a frente já anuncia qual será o sentido. A pista visível deve exigir o nome da forma ou do mecanismo que explica o efeito.
