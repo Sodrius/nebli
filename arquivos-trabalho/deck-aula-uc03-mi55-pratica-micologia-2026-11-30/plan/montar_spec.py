@@ -4,8 +4,10 @@ import json, pathlib, sys
 
 H = pathlib.Path(__file__).parent.parent
 sys.path.insert(0, str(H))
-from plan import s0_header as S0, s1_sh as S1, s2_ak as S2, s2_osler as SO, s3_autorais as S3
+from plan import s0_header as S0, s1_sh as S1, s2_ak as S2, s2_osler as SO, s3_autorais as S3, s3b_organizadores as S3B
 
+CENTRAIS = {"au-sequencia-diagnostica", "au-koh-queratina", "au-nanquim-contraste", "au-sabouraud-mycosel", "au-septo-filo", "org-dimorfismo-termico", "au-tubo-germinativo", "au-clamidoconidio-fuba", "au-urease-indicador", "au-cim-cfm"}
+from plan import s4_reescrever as S4
 VISTAS = json.loads((H / "imagens-vistas.json").read_text(encoding="utf-8"))
 
 L = [S0.HEADER, "\nCARDS = [\n"]
@@ -31,21 +33,30 @@ L.append("\n # --- autorais: a sequencia do laboratorio e o par colonia + estrut
 for a in S3.A:
     if a["key"] in S0.RETIRADOS:
         continue
-    L.append(f" au({a['key']!r}, {a['text']!r},\n    {a['cod']!r}, {a['bloco']!r}, {a['alvo']!r}, {a['lam']}, {a['motivo']!r},\n"
-             f"    extra={a['extra']!r}, itens={a['itens']!r}, porque_no_card={a['porque']!r},\n"
+    _t = f"ORG({a['text']!r})" if a['key'].startswith('org-') else repr(a['text'])
+    _o = ", organizador=True, organizacao_preferencia_davi=True" if a['key'].startswith('org-') else ""
+    L.append(f" au({a['key']!r}, {_t},\n    {('V-pilar' if a['key'] in CENTRAIS else 'A-aula')!r}, {a['bloco']!r}, {a['alvo']!r}, {a['lam']}, {a['motivo']!r},\n"
+             f"    extra={a['extra']!r}, itens={a['itens']!r}, porque_no_card={a['porque']!r}{_o},\n"
              f"    lacuna={a['lacuna']!r}, modelo={a['modelo']!r}, anti={a['anti']!r}, tipo={a['tipo']!r}),\n")
 
+for a in S3B.O:
+    if a["key"] in S0.RETIRADOS:
+        continue
+    L.append(f" au({a['key']!r}, ORG({a['text']!r}),\n    {a['cod']!r}, {a['bloco']!r}, {a['alvo']!r}, {a['lam']}, {a['motivo']!r},\n"
+             f"    extra={a['extra']!r}, itens={a['itens']!r}, porque_no_card={a['porque']!r}, organizador=True, organizacao_preferencia_davi=True,\n"
+             f"    lacuna={a['lacuna']!r}, modelo={a['modelo']!r}, anti={a['anti']!r}, tipo={a['tipo']!r}),\n")
 L.append("]\n\nfinalizar(CARDS, HERE, BUSCA)\n\n")
 L.append("VERSO = {}\nfor c in CARDS:\n    if c['key'] in VERSO and c['kind'] != 'autoral':\n"
          "        c['extra_add'] = VERSO[c['key']] + ('<br>' + c['extra_add'] if c.get('extra_add') else '')\n")
 L.append("DUPLICACAO = " + json.dumps(S0.DUPLICACAO, ensure_ascii=False) + "\nfor _k, _v in DUPLICACAO.items():\n    next(c for c in CARDS if c['key'] == _k)['duplicacao_ok'] = _v\n")
 L.append("IMAGENS_VISTAS = " + json.dumps({k: v["mostra"] for k, v in VISTAS.items()}, ensure_ascii=False, indent=1) + "\n")
-L.append("REVISAO = {}\n")
+L.append("MEDIA['mi55-blastomyces-foto.jpg'] = 'img/mi55-blastomyces-foto.jpg'\n")
+L.append("REVISAO = {}\nREESCREVER = " + repr(S4.R) + "\nREESCRITA_MOTIVOS.update({k: {c: 'forma: lacuna de ate 3 palavras e destaque fora da lacuna (v21), sem mudar o fato' for c in ('Text','Extra')} for k in REESCREVER})\n")
 L.append('ESCOPO = {"objetivo": "identificar um fungo no laboratorio: da colheita ao nome e a escolha do antifungico",\n'
          ' "centrais": [("sequencia diagnostica", "au-sequencia-diagnostica", "au-koh-queratina", "au-nanquim-contraste", "au-sabouraud-mycosel"),\n'
-         '              ("leitura morfologica", "au-septo-filo", "org-esporo-subdivisao", "org-dimorfismo-termico"),\n'
-         '              ("provas que nomeiam a levedura", "org-candida-x-cryptococcus", "au-tubo-germinativo", "au-clamidoconidio-fuba", "au-urease-indicador"),\n'
-         '              ("antifungigrama", "au-cim-cfm", "org-alvo-antifungico")],\n'
+         '              ("leitura morfologica", "au-septo-filo", "org-micelio-tres-tipos", "org-dimorfismo-termico"),\n'
+         '              ("provas que nomeiam a levedura", "org-identificacao-leveduras", "au-tubo-germinativo", "au-clamidoconidio-fuba", "au-urease-indicador"),\n'
+         '              ("antifungigrama", "au-cim-cfm", "org-alvo-por-classe")],\n'
          ' "exemplos": ["au-aspergillus-vesicula", "au-penicillium-pincel", "au-rhizopus-rizoide", "au-malassezia-lipofilica",\n'
          '              "org-microsporum-canis-gypseum", "org-trichophyton-duas-especies", "au-sporothrix-margarida",\n'
          '              "au-histoplasma-estalagmosporo", "au-paracoccidioides-roda"],\n'

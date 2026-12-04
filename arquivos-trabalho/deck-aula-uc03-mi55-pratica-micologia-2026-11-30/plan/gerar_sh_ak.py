@@ -52,7 +52,7 @@ REGRAS = [  # (regex do conteudo, item que o card faz lembrar, bloco)
  (r"\b(Histoplasma\w*)\b", "F3p9", "B6"),
  (r"\b(Paracoccidioid\w*)\b", "F3p15", "B6"),
  (r"\b(Coccidioid\w*|spherule)\b", "J694", "B6"),
- (r"\b(broad.?base\w*)\b", "F3p10", "B6"),
+ (r"\b(bowling.?pin|garrafa de boliche)\b", "F3p10", "B5"),
  (r"\b(Blastomyc\w*)\b", "J694", "B6"),
  (r"\b(Pneumocystis)\b", "J708", "B3"),
 ]
@@ -113,7 +113,7 @@ def destino(nid):
     it = item.get(ch)
     return (sem_foto(ch, nid), it.get('bloco') or 'B2') if it is not None else ('F2p1', 'B2')
 
-cor = {'B1': 'A-aula', 'B2': 'A-aula', 'B3': 'V-prova', 'B4': 'V-prova', 'B5': 'V-prova', 'B6': 'V-prova', 'B7': 'A-aula', 'B8': 'R-detalhe'}
+cor = {'B1': 'A-aula', 'B2': 'A-aula', 'B3': 'A-aula', 'B4': 'A-aula', 'B5': 'A-aula', 'B6': 'A-aula', 'B7': 'A-aula', 'B8': 'R-detalhe'}
 sh, ak = [], []
 for nid in split['com_copia']:
     it, b = destino(nid); s, ch = melhor.get(nid, (0.0, ''))
