@@ -1,6 +1,6 @@
 # Planejamento — deck-aula-uc03-mi55-pratica-micologia-2026-11-30
 
-<!-- lista-sha256: abd25e42e553c0dd939b720fb49d177b4677c3c9bd057ced9296c4bf7a2251a2 -->
+<!-- lista-sha256: 7e52660c5f5cb8ee824e26d96f6669fe8c6c246f478554970be3289e11cf1c2d -->
 
 Gerado ao congelar a lista (`python3 -m nebli.lista congelar`). Tudo o que está aqui termina em card ou em motivo conferido.
 
@@ -106,7 +106,6 @@ Jawetz, Melnick & Adelberg — Microbiologia Medica, 27a ed. · Capitulo 45 — 
 - **J705** (Jawetz cap. 45, p. 705-707): Na criptococose o livro ensina que todas as especies de Cryptococcus sao encapsuladas e tem urease, mas C. neoformans e C. gattii se distinguem das nao patogenicas por crescer a 37 C e por produzir lacase, uma fenol-oxidase que forma melanina a partir de substrato fenolico, de modo que as colonias ganham pigmento marrom; para a microscopia direta o material e examinado a fresco e depois de misturado com tinta nanquim, que destaca a capsula, e os meios com cicloeximida inibem o Cryptococcus e devem ser evitados
 - **J708** (Jawetz cap. 45, p. 708-712): Nas micoses oportunistas filamentosas o livro da o criterio morfologico que decide a conduta: as especies de Aspergillus crescem rapido e mostram conidioforo longo com vesicula terminal sobre a qual as fialides produzem cadeias basipetais de conidios, e no tecido as hifas sao hialinas, septadas, de largura uniforme de cerca de 4 micrometros e com ramificacao dicotomica; na mucormicose as hifas sao largas, de 10 a 15 micrometros, de espessura desigual, ramificacao irregular e septos esparsos, e a identificacao se baseia nas estruturas dos esporangios; o Pneumocystis jirovecii nao se cultiva e e procurado em lavado broncoalveolar corado por Giemsa, azul de toluidina, metenamina-prata ou calcofluorado branco
 - **J713** (Jawetz cap. 45, p. 713-718): O quadro de antifungicos do livro cruza classe, mecanismo e uso: poliênicos (anfotericina B e formulacoes lipidicas) ligam-se ao ergosterol, sao fungicidas, tem espectro largo e resistencia rara, mas dao nefrotoxicidade; a flucitosina e antimetabolito convertido em fluoruracila pela citosina-desaminase do fungo, atinge liquor e urina em altos niveis mas gera resistencia rapida em monoterapia; os azois inibem a 14-alfa-desmetilacao do lanosterol dependente de citocromo P450, sao fungistaticos e interagem com farmacos pelo P450 do hospedeiro; as equinocandinas (caspofungina, micafungina, anidulafungina) inibem a beta-D-glicano sintetase da parede e sao seguras, com espectro limitado
-- **J719** (Jawetz cap. 45, p. 719-721): O fim do capitulo 45 traz as questoes de verificacao e as referencias, e o ponto que a pratica aproveita e o criterio de profilaxia antifungica: febre persistente que nao responde a antibiotico, neutropenia por mais de 7 dias, infiltrado pulmonar novo e inexplicado ou falencia progressiva de orgaos sem explicacao, em paciente de alto risco, justificam tratar antes de o diagnostico estar fechado
 
 ## O que tem que ser sabido, por bloco
 
@@ -244,7 +243,6 @@ Jawetz, Melnick & Adelberg — Microbiologia Medica, 27a ed. · Capitulo 45 — 
 - **F4p18** [T4] Os alvos da quimioterapia antifungica por classe (Odds et al., Trends Microbiol, 2003): poliênicos e azois na membrana, griseofulvina nos microtubulos, 5-fluorocitosina na sintese de acidos nucleicos e equinocandinas na parede celular — *porquê:* Mapear classe em alvo e o que permite combinar drogas sem somar toxicidade, como anfotericina com flucitosina na criptococose — *organizador:* polyenes: membrane, azoles: membrane, griseofulvin: microtubules, 5-fluorocytosine: nucleic acids, echinocandins: cell wall
 - **F4p19** [T3] Resumo dos antifungicos por estrutura atingida: na membrana plasmatica agem poliênicos e azois e na parede celular agem as equinocandinas — *porquê:* Membrana e parede sao camadas diferentes: atacar a parede mata por lise osmotica, atacar a membrana mata por extravasamento de conteudo
 - **J713** [T4] O quadro de antifungicos do livro cruza classe, mecanismo e uso: poliênicos (anfotericina B e formulacoes lipidicas) ligam-se ao ergosterol, sao fungicidas, tem espectro largo e resistencia rara, mas dao nefrotoxicidade; a flucitosina e antimetabolito convertido em fluoruracila pela citosina-desaminase do fungo, atinge liquor e urina em altos niveis mas gera resistencia rapida em monoterapia; os azois inibem a 14-alfa-desmetilacao do lanosterol dependente de citocromo P450, sao fungistaticos e interagem com farmacos pelo P450 do hospedeiro; as equinocandinas (caspofungina, micafungina, anidulafungina) inibem a beta-D-glicano sintetase da parede e sao seguras, com espectro limitado — *porquê:* Fungicida contra fungistatico e a chave da combinacao: anfotericina mais flucitosina na meningite criptococica e azol na manutencao, porque ele penetra no SNC
-- **J719** [T5] O fim do capitulo 45 traz as questoes de verificacao e as referencias, e o ponto que a pratica aproveita e o criterio de profilaxia antifungica: febre persistente que nao responde a antibiotico, neutropenia por mais de 7 dias, infiltrado pulmonar novo e inexplicado ou falencia progressiva de orgaos sem explicacao, em paciente de alto risco, justificam tratar antes de o diagnostico estar fechado — *porquê:* O diagnostico micologico e lento (cultura de semanas), e e essa demora que obriga a decisao empirica em quem nao pode esperar
 
 ### B8 — Candidiase e criptococose como doenca: risco, virulencia, formas clinicas e tratamento (exemplo)
 
@@ -327,6 +325,7 @@ Jawetz, Melnick & Adelberg — Microbiologia Medica, 27a ed. · Capitulo 45 — 
 - F63-1 (exercicio): não dado na aula: Monitoria resumo da P3: lido pelo executor (94 paginas) e e integralmente de Biologia Molecular; as unicas mencoes de levedura sao do sistema Gal e do gene HO
 - F64-1 (exercicio): não dado na aula: a linha de arquivo nao vira item propria porque o capitulo 45 entra pelos 13 itens de fonte livro (J679 a J719), que cobrem as paginas 679 a 721
 - F65-1 (exercicio): não dado na aula: Microbiologia de Brock: 987 paginas, 13 com termos da aula, todas de biologia geral de fungos ja coberta pelo capitulo 45 do Jawetz (F64), que e a referencia declarada
+- J719 (livro): fora da aula pratica: criterio de profilaxia antifungica na neutropenia febril e conduta clinica que a aula nao deu
 
 ## Busca obrigatória (etapa 4)
 

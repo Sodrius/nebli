@@ -2471,3 +2471,15 @@ Regra no lugar: skill `correcao-de-comentarios`, passos 1, 4 e 7. Trava funciona
 - **Varredura:** a triagem só vale com `registrar`.
 
 ESTADO-ATUAL: de 89 KB para menos de 8 KB, só com as frentes ativas. As entregas foram para `arquivo/2026-12-03-estado/`, com índice e hash. Próximo passo proposto: piloto da UC01 por questão real (ESTADO-ATUAL).
+
+## F-20261204-CLAUDE-01 — reduzir o pipeline e a pasta; banco de exemplares pelos comentários
+
+Davi, 04/12: “vamos reduzir o pipeline; planeja como limparmos a pasta nebli, movendo tudo que pode ser movido para uma única pasta (inclusive outras pastas que estão há mt tempo sem uso; também enxugar regras e lições desnecessárias; planeja para não perdermos qualidade, somente diminuirmos. quero também que a parte de correção de comentário que eu deixe no anki vá aos poucos melhorando o pipeline [...] A gente vai ter que refazer ela [a 55], tirando essa regra de buscar infinita [...] Não quero que tenha limite do tamanho. Também quero que o card King realmente entre como é. E quero que a gente diminua essa quantidade de regras e que a lacuna e o negrito não precisa ser justificado. O que precisa realmente é que tenha e que seja de boa qualidade, sempre comparado com os exemplares. [...] cada vez que eu rodar a skill de arrumar comentários, seja feito um feedback para um banco que vai [...] influir nos próximos decks [...] nem sempre todos esses precisam virar parte do banco [...] mas uma parte sim [...] um banco progressivo em tamanho e em qualidade.” E: “não vamos fazer deck de neuroimagem e nem de sistema límbico”.
+
+Plano para aprovação, ainda não aplicado: [PLANO-REDUCAO-2026-12-04](PLANO-REDUCAO-2026-12-04.md).
+
+## F-20261204-CLAUDE-02 — aplicar a redução, com destaque no que importa e banco de exemplares na íntegra
+
+Davi, 04/12: “pode aplicar; nessa de enxugar o pipeline garante que vai ter mais destaque o que importa e menos o que não importa; também que não perderemos qualidade nos decks e nem nos exemplares e que os exemplares ficarão também em um banco na íntegra comentados todos para podermos puxar quando precisar”.
+
+Aplicadas as fases 1 e 2: pipeline v22 (`nebli/gates_v22.py`), MEMORY e pipeline curtos, CARTILHA, banco em `flashcards/exemplares/`, rodada de comentários alimentando o banco. Originais em `arquivo/2026-12-04-reducao/` (hash) e tag `pre-reducao-2026-12-04`. Teste cego (30 cards já julgados por Davi): revisor só com a CARTILHA pegou 20/20 reprovados (alarme em 2/10 aprovados); com o MODELOS-AUTORAL inteiro, 16/20 (1/10). Amostra pequena, uma rodada; 9 dos 30 cards apareciam no acervo antigo.

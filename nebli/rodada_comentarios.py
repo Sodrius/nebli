@@ -188,7 +188,7 @@ def abrir(pasta, A):
                    "prevencao": {"gate": "", "nao_mecanizavel": "", "indicacao": "", "exemplo": ""}, "corrigido": False,
                    "reescrito": None, "modelo": {"tipo": "", "nid": ""}, "tab": "",
                    "criterio_lateral": {"texto": "", "dimensao": ""}})
-    r = {"aberta_em": datetime.now(timezone.utc).isoformat(), "revisao_feedback": 1, "modelos_sha256": _sha(MODELOS),
+    r = {"aberta_em": datetime.now(timezone.utc).isoformat(), "banco": 1, "modelos_sha256": _sha(MODELOS),
          "itens": [itens[k] for k in sorted(itens)], "sync": False,
          "varredura_lateral": 1, "varredura_pendentes": {}, "fechamento": 1}
     from nebli.fechamento_comentarios import marcar_reincidencias  # Davi, 03/12: remarcação = reincidência
@@ -225,18 +225,21 @@ def verificar(pasta, A):
     if itens and v19:  # rodada vazia não corrige card, não exige leitura
         out.append(_leitura(pasta, r))
     sem_modelo, tab_conferir = [], {}
+    from nebli import banco_exemplares as exemplares
+    do_banco = exemplares.nids() if r.get("banco") else set()
     for nid, it in itens.items():
         s = it.get("similares") or {}
         if len(str(s.get("busca", "")).strip()) < 15 or not s.get("nids"):
             por_passo[2].append(nid)
-        if len(str(it.get("causa", "")).strip()) < 40:
+        novo = bool(r.get("banco"))  # 04/12: causa, prevenção e anotação viram a família no banco de exemplares
+        if not novo and len(str(it.get("causa", "")).strip()) < 40:
             por_passo[3].append(nid)
         pv = it.get("prevencao") or {}
         mecan = pv.get("gate") in gates or len(str(pv.get("nao_mecanizavel", "")).strip()) >= 40
-        if not mecan or len(str(pv.get("indicacao", "")).strip()) < 30 or len(str(pv.get("exemplo", "")).strip()) < 20:
+        if not novo and (not mecan or len(str(pv.get("indicacao", "")).strip()) < 30 or len(str(pv.get("exemplo", "")).strip()) < 20):
             por_passo[4].append(nid)
         ind = str(pv.get("indicacao", "")).strip()[:60]
-        if (str(nid) not in guia["GUIA-2-EXEMPLARES"] + guia["GUIA-3-ANTI"] + modelos_txt
+        if not novo and (str(nid) not in guia["GUIA-2-EXEMPLARES"] + guia["GUIA-3-ANTI"] + modelos_txt
                 or (ind and ind not in guia["GUIA-1-REGRAS"] + modelos_txt)):
             por_passo[5].append(nid)
         if it.get("corrigido") is not True and not str(it.get("corrigido", "")).startswith("pendente:"):
@@ -246,7 +249,7 @@ def verificar(pasta, A):
             if it.get("reescrito") not in (True, False):
                 sem_modelo.append(nid)
             elif it["reescrito"]:
-                if str(mo.get("nid", "")) not in tipos.get(str(mo.get("tipo", "")), set()):
+                if (str(mo.get("nid", "")) not in do_banco) if novo else (str(mo.get("nid", "")) not in tipos.get(str(mo.get("tipo", "")), set())):
                     sem_modelo.append(nid)
                 tab = str(it.get("tab", ""))
                 if tab == "atual":
@@ -266,7 +269,13 @@ def verificar(pasta, A):
            6: "corrigiu todos os cards com problema, de comentário ou comando",
            7: "aplicou de volta: nada dado como corrigido segue pendente no Anki"}
     out.append((f"[duro] passo 1: todas as pendências vivas estão na rodada" + (f": novas {novos[:6]}" if novos else ""), not novos))
-    for k in range(2, 8):
+    if r.get("banco"):
+        for k in (3, 4, 5):
+            rot.pop(k)
+        pb = exemplares.gate_rodada(pasta, r)
+        out.append(("[duro] a rodada alimentou o banco de exemplares: cada família com regra, poucos casos novos, cartilha refeita"
+                    + (f": {pb[:3]}" if pb else ""), not pb))
+    for k in rot:
         out.append((f"[duro] passo {k}: {rot[k]}" + (f": faltam {por_passo[k][:6]}" if por_passo[k] else ""), not por_passo[k]))
     if v19:
         out.append(("[duro] passo 6 (v19): card reescrito é filho de um Modelo elogiado do seu tipo (modelo.tipo/nid da §Tn do "
@@ -281,7 +290,7 @@ def verificar(pasta, A):
         except Exception as e:  # sem base do Tab não há como provar "atual"
             ruim = {"erro": str(e)[:80]}
         out.append(("[duro] passo 7 (v19): Tab dos cards reescritos atual no vivo" + (f": {ruim}" if ruim else ""), not ruim))
-    if r.get('revisao_feedback') == 1:
+    if r.get('revisao_feedback') == 1 or r.get('banco'):
         from nebli.revisao_feedback import conferir, comandos_cumpridos
         erros = []
         corrigidos = [i for i in itens.values() if i.get('corrigido') is True]
@@ -289,7 +298,7 @@ def verificar(pasta, A):
         for it in corrigidos:
             n = notas.get(it['nid']) or {}
             campos = {k: v['value'] for k, v in n.get('fields', {}).items() if k in ('Text', 'Extra')}
-            problemas = conferir(campos, it.get('revisao_feedback')) if campos and it.get('reescrito') else []
+            problemas = conferir(campos, it.get('revisao_feedback')) if r.get('revisao_feedback') == 1 and campos and it.get('reescrito') else []
             evidencia = it.get('comandos_evidencias') or {}
             comandos = [c for t in it['tipos'] if t.startswith('comando:') for c in t[8:].split(',')]
             depois = {k: v['value'] for k, v in n.get('fields', {}).items()}
@@ -318,7 +327,7 @@ def verificar(pasta, A):
         # Davi, 20/11: "sempre dar feedback ao revisor consultivo do pipeline de criação de deck".
         from nebli.revisao_profunda import problemas_aprendizado
         apr = RAIZ / "flashcards" / "projeto" / "APRENDIZADO-REVISOR.md"
-        pa = problemas_aprendizado(apr.read_text(encoding="utf-8") if apr.exists() else "", pasta.name)
+        pa = [] if r.get("banco") else problemas_aprendizado(apr.read_text(encoding="utf-8") if apr.exists() else "", pasta.name)
         out.append(("[duro] feedback ao revisor consultivo: seção desta rodada no APRENDIZADO-REVISOR.md com ≥ 3 lições "
                     "(dimensão; chave)" + (f": {pa[0]}" if pa else ""), not pa))
     if r.get("fechamento") == 1 and itens:
@@ -339,6 +348,9 @@ def _leitura(pasta, r):
         d = json.loads((pasta / "exemplares-lidos.json").read_text(encoding="utf-8"))
     except (OSError, ValueError):
         return (rot + ": exemplares-lidos.json ausente", False)
+    if r.get("banco"):
+        ok = "flashcards/exemplares/CARTILHA.md" in (d.get("leitura_sha256") or {})
+        return ("[duro] leitura: CARTILHA registrada nesta rodada (nebli.leitura registrar <pasta>)", ok)
     rel = "flashcards/projeto/MODELOS-AUTORAL.md"
     lido = (d.get("leitura_sha256") or {}).get(rel, "")
     apr = [a for a in (d.get("leitura_aprendizados") or {}).get(rel, []) if len(str(a).strip()) >= 50]

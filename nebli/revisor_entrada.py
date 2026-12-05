@@ -48,12 +48,39 @@ def lint(frente: str, verso: str = "") -> list[str]:
     return out
 
 
+def entrada_v22(run, plan):
+    """04/12: pacote enxuto do revisor único. Cada autoral vem com os exemplares do banco mais parecidos; as cópias, em uma linha."""
+    from nebli import banco_exemplares as exemplares, gates_v22
+    ents = plan.get("entries", [])
+    aut = [e for e in ents if e.get("origin") == "Autoral"]
+    perto = [[dict(x, frente=x["frente"][:220], verso=x["verso"][:120], comentario=x["comentario"][:140]) for x in p]
+             for p in exemplares.parecidos([txt(e["fields"].get("Text", "")) for e in aut], 2)]
+    uso = {}
+    for k, ids in [(e["key"], e.get("itens") or []) for e in ents] + [(f"sh-{n}", v.get("itens") or []) for n, v in (plan.get("compartilhados") or {}).items()]:
+        for i in ids:
+            uso.setdefault(i, []).append(k)
+    lista = json.loads((run / "lista.json").read_text(encoding="utf-8"))
+    out = {"como": "config/revisor-v22.md", "cartilha": "flashcards/exemplares/CARTILHA.md", "plan_hash": plan.get("selection_hash"),
+           "avisos": gates_v22.avisos(run, plan), "hy_fora": f"{len(gates_v22.hy_fora(run, plan))} linhas em busca/hy-fora.txt (procurar nele o que a aula ensina)",
+           "autorais": [{"key": e["key"], "itens": e.get("itens"), "frente_html": e["fields"].get("Text", ""), "verso_html": e["fields"].get("Extra", ""),
+                         "lint": lint(e["fields"].get("Text", ""), e["fields"].get("Extra", "")), "exemplares": p} for e, p in zip(aut, perto)],
+           "copias": [{"key": e["key"], "origem": e.get("origin"), "itens": e.get("itens"), "frente": txt(CLOZE.sub(lambda m: m.group(2), e["fields"].get("Text", "")))[:220]}
+                      for e in ents if e.get("origin") != "Autoral"],
+           "itens": [{"id": i["id"], "saber": i.get("saber"), "porque": i.get("porque", ""), "cards": uso.get(i["id"], [])}
+                     for i in lista.get("itens", []) if not str(i.get("fora", "")).strip()]}
+    (run / "revisor-entrada.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"revisor-entrada.json: {len(aut)} autorais com exemplares, {len(out['copias'])} cópias, {len(out['itens'])} itens")
+
+
 def main(argv):
     run = Path(argv[0]).resolve()
     plan = json.loads((run / "plan.json").read_text(encoding="utf-8"))
     if int(plan.get("pipeline_versao") or 1) >= 20:  # 16/11: o revisor só entra com planejamento e montagem verdes (etapas 1–4)
         from nebli import gates_v20
         gates_v20.exigir(run, 5, plan, acao="revisão")
+    from nebli import gates_v22
+    if gates_v22.aplica(run, plan):
+        return entrada_v22(run, plan)
     casos = json.loads((ROOT / "config" / "revisor-casos.json").read_text(encoding="utf-8"))
     ents = [e for e in plan.get("entries", []) if (e.get("fields") or {}).get("Text")]
     uso = Counter(s for e in plan.get("entries", []) for s in set(re.findall(r'<img[^>]+src="([^"]+)"', json.dumps(e.get("fields", {})).replace('\\"', '"'))))

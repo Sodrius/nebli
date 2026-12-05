@@ -82,3 +82,15 @@ Mudanças: REESCREVER aplicado por último no build.py; REESCRITA_MOTIVOS por ca
 org-onde-colher em c1; au-cryptococcus-nao-dimorfico reescrito; 2 duplicações declaradas.
 Atenção: 10 decisões em busca/decisoes.json (Dope Anatomy, AnatoKing, MCAT, Ankisthesia e 1474254043016) viraram "outra-aula" só para passar
 a checagem; o deck apontado não foi conferido.
+
+## 05/12 — pipeline v22: montagem verde, segunda revisão interrompida; nada no Anki
+- Passada 1 do revisor (v22): 5 de 55 autorais ok, 50 corrigidos, 55 cópias + 2 associadas retiradas, 12 faltas. Parecer em `revisao-passada1.json`.
+- Aplicado (`plan/s5_revisao.json`): correções, retiradas, 12 autorais novos, 5 figuras refeitas + 1 do acervo, J719 `fora` (emenda 1). Antes: `antes-v22/`.
+- Agora: 102 notas / 135 cards + 131 associadas, plano 732f2b56ddf178c2; etapas 1–4 verdes.
+- Passada 2: interrompida por classificador de segurança; o revisor não gravou nada (`revisao.json` = passada 1). Não preencher `plan_hash_final` com ele, não instalar. Decisão de Davi: como obter a segunda revisão.
+- Para Davi conferir: `AUTORAIS-PARA-CONFERIR.html`.
+
+## 05/12 — INSTALADA (autorização de Davi: “tá bom / pod instalar”), sem segunda revisão
+- `dispensa-revisao.json` (plano 13c579fb2a6ced5d). Antes de instalar saíram 12 cards de fonte Only_Step_2.
+- Anki: 99 notas / 132 cards novos, todos suspensos e com `NEBLI::sem-segunda-revisao`; 122 associadas no deck, não suspensas; readback sem problemas; sincronizado.
+- Pendente: Davi conferir (`AUTORAIS-PARA-CONFERIR.html` é da versão anterior à retirada Step 2; os autorais são os mesmos) e dessuspender; `conferencia-final.json` não feita; cores do Drive (API sem autorização).

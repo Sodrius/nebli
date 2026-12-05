@@ -1,0 +1,9 @@
+# Tabs faltantes em 05/12/2026
+
+Foram publicados e conferidos **109 Tabs** do recorte de **137 cards**. A leitura final conferiu o hash do conteúdo de cada card, o texto publicado, as referências e os vínculos de **2 micrografias**. O lote foi escrito pelo Claude. Os campos dos cards ficaram fora da operação, que gravou a base de explicações do complemento.
+
+Do recorte inicial, **28 cards** seguem sem Tab. Há temas de evasão de patógenos fora do escopo de geração desta rodada e textos que não passaram na revisão. O registro de IDs está em [resultado.json](resultado.json).
+
+A nova leitura encontrou **299 faltantes adicionais** na Prática de Micologia (UC03, aula 55), que entrou durante a rodada e está sob responsabilidade do Claude. O inventário vivo ficou em **327 faltantes**. Outros **20 irmãos** não têm uma lacuna própria.
+
+A consulta de comentários encontrou **76 notas com marcações abertas**, **8 com texto escrito**. Dois dos textos são elogios. Por tipo, com sobreposição entre notas: 31 marcas de comentário, 26 de imagem, 19 de destaques e 13 de escrita. A consulta não alterou as marcações.

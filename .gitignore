@@ -96,6 +96,12 @@ config/nebli.local.yaml
 *.anki21
 *.anki21b
 *.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.anki2-shm
+*.anki2-wal
+*.tmp-shm
+*.tmp-wal
 config/publicacoes-uc.json
 arquivos-trabalho/**/catalogo*.json
 arquivos-trabalho/**/preflight*.json
@@ -120,6 +126,14 @@ arquivos-trabalho/**/*.tsv
 arquivos-trabalho/**/*.html
 arquivos-trabalho/**/*.patch
 arquivos-trabalho/**/*.lock
+arquivos-trabalho/**/fontes/**/*.doc
+arquivos-trabalho/**/fontes/**/*.docx
+arquivos-trabalho/**/revisor-pacote-copias.md
+arquivos-trabalho/qualidade-2026-10-25/indice-acervos/
+arquivos-trabalho/qualidade-2026-10-25/render-deps/
+arquivos-trabalho/tabs-regeneracao/nohup.out
+arquivos-trabalho/tabs-regeneracao/rodar.pid
+arquivos-trabalho/tabs-2026-11-29/faltantes.err
 # Revisão visual de PDF (PNGs de página) e cópias locais de E1
 typst-build/_par_*/revisao/
 typst-build/_par_*/*.pdf
@@ -146,3 +160,8 @@ aulas UC07/
 # reforma v20: pacotes de corridas antigas (grandes, fora do git; restaurar com python3 -m nebli.limpeza restaurar)
 arquivo/corridas/*.tar.gz
 arquivo/corridas/*.manifesto.json
+
+# ---- Figuras do banco de exemplares (puxadas do Anki; refazer com nebli.banco_exemplares semear) ----
+flashcards/exemplares/midia/
+# Exportação integral de campos vivos e comentários pessoais do Anki.
+flashcards/exemplares/exemplares.jsonl

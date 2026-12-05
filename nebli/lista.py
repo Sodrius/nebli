@@ -143,7 +143,7 @@ def esqueleto(run):
             continue
         itens.append({"id": f"{a['id']}-1", "fonte": cat, "ref": nome, "arquivo": a["id"], "bloco": "", "saber": "", "porque": "",
                       "tipo": "", "fora": "", "_nota": "ler o trecho da aula; uma linha por ponto, com 'p. N' no ref; declarar trechos[id]"})
-    d = {"versao": VERSAO, "revisao_feedback": 1, "o_que_a_aula_ensina": "", "onde_se_encaixa": "", "o_que_lembrar": "", "ordem_logica": "", "clinica_e_tema": False, "motivo_clinica": "",
+    d = {"versao": VERSAO, "pipeline": 22, "o_que_a_aula_ensina": "", "onde_se_encaixa": "", "o_que_lembrar": "", "ordem_logica": "", "clinica_e_tema": False, "motivo_clinica": "",
          "blocos": [], "itens": itens, "laminas_sem_conteudo": {}, "paginas_sem_conteudo": {}, "trechos": {}}
     (run / "lista.json").write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"lista.json criada com {len(itens)} linhas para preencher")
@@ -346,6 +346,10 @@ def planejamento_md(run):
     fora = [i for i in itens if str(i.get("fora", "")).strip()]
     if fora:
         L += ["## Fora (motivo)", ""] + [f"- {i['id']} ({i.get('fonte')}): {i.get('fora')}" for i in fora] + [""]
+    if int(d.get("pipeline") or 0) >= 22:
+        L += ["## Busca", "", "Uma passada por item (`nebli.semantica buscar`, chave = id do item) e as seções HY do tema. Registra-se só o que entra.", ""]
+        (run / "PLANEJAMENTO.md").write_text("\n".join(L), encoding="utf-8")
+        return run / "PLANEJAMENTO.md"
     L += ["## Busca obrigatória (etapa 4)", "",
           "Cada item acima tem consulta própria em `nebli.semantica buscar` (chave = id do item), no AnKing e em todos os acervos de referência;",
           "os 3 primeiros AnKing e o 1º de cada acervo externo (similaridade ≥ 0,68), mais todo HY das seções do tema, recebem decisão",
@@ -424,12 +428,50 @@ def congelar(run):
     print(f"lista congelada: {len(json.loads(raw)['itens'])} itens")
 
 
+def emendar(run, motivo):
+    """v22 (04/12): corrigir a lista depois da busca sem refazer tudo. Item não some (use 'fora'); o novo ou mudado é rebuscado sozinho.
+    A data do primeiro congelamento fica, porque a busca já feita continua posterior a ele."""
+    run = Path(run)
+    if len(str(motivo).strip()) < 20:
+        raise SystemExit("dizer o motivo da emenda (≥ 20 caracteres)")
+    velha = congelada(run)
+    meta_p = run / "etapas" / "lista-congelada.meta.json"
+    if not velha or not meta_p.exists():
+        raise SystemExit("lista ainda não congelada: use congelar")
+    probs = problemas(run)
+    if probs:
+        raise SystemExit("lista incompleta:\n  " + "\n  ".join(probs[:25]))
+    raw = (run / "lista.json").read_bytes()
+    novos = {i["id"]: i for i in json.loads(raw)["itens"]}
+    antes = {i["id"]: i for i in velha["itens"]}
+    if set(antes) - set(novos):
+        raise SystemExit(f"item congelado não some (marcar 'fora' com motivo): {sorted(set(antes) - set(novos))[:6]}")
+    chave = lambda i: (i.get("fonte"), str(i.get("ref")), i.get("saber"), str(i.get("fora", "")))
+    mudados = sorted(k for k in novos if k not in antes or chave(novos[k]) != chave(antes[k]))
+    p = run / "etapas" / "emendas.json"
+    hist = json.loads(p.read_text(encoding="utf-8")) if p.exists() else []
+    n = len(hist) + 1
+    hist.append({"n": n, "em": time.time(), "motivo": motivo, "itens": mudados,
+                 "rebuscar": [k for k in mudados if not str(novos[k].get("fora", "")).strip()],
+                 "antes": {k: antes[k] for k in mudados if k in antes}})
+    p.write_text(json.dumps(hist, ensure_ascii=False, indent=1), encoding="utf-8")
+    (run / "etapas" / "lista-congelada.json").write_bytes(raw)
+    meta = json.loads(meta_p.read_text())
+    meta["sha256"] = hashlib.sha256(raw).hexdigest()
+    meta_p.write_text(json.dumps(meta, indent=1))
+    planejamento_md(run)
+    print(f"emenda {n}: {len(mudados)} item(ns) mudado(s); rebuscar com a chave <id>:e{n}: {hist[-1]['rebuscar']}")
+
+
 def congelada(run):
     p = Path(run) / "etapas" / "lista-congelada.json"
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
 
 
 def main(argv):
+    if len(argv) == 3 and argv[0] == "emendar":
+        emendar(argv[1], argv[2])
+        return 0
     if len(argv) != 2 or argv[0] not in ("esqueleto", "ver", "congelar"):
         print(__doc__)
         return 1

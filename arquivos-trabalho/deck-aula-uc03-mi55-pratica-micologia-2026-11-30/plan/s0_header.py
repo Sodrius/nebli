@@ -8,7 +8,7 @@ HERE = _pl.Path(__file__).parent
 _sys.path.insert(0, str(HERE.parents[1]))
 from nebli.spec_lib import ak, au, sh, ORG, finalizar
 
-PIPELINE_VERSAO = 21
+PIPELINE_VERSAO = 22
 REESCRITA_MOTIVOS = {}
 SECOES_MOTIVO = "106 secoes de recurso onde caiu o ranking AnKing da aula, lidas inteiras (busca/secoes) e decididas card a card"
 SECOES_DA_AULA = []
@@ -62,7 +62,8 @@ FORA_DO_RECORTE = []
 A_ = "A-B1"
 '''
 
-RETIRADOS = ['org-alvo-antifungico', 'org-classes-antifungicos', 'org-metabolito-fungico', 'org-micose-por-tecido', 'org-sensibilidade-tecnicas', 'org-esporo-subdivisao', 'org-candida-x-cryptococcus', 'ak-1555459950781', 'ak-1509755342899', 'ak-1509752272021', 'ak-1509744794419', 'ak-1509745802661', 'ak-1402352728938', 'ak-1506204288113', 'ak-1510260795329', 'ak-1499971667817', ]            # chaves de autoral retiradas depois da revisao
+RETIRADOS = ['ak-1789584206084', 'ak-1789584170373', 'ak-1680461059715', 'ak-1509919991343', 'ak-1789584182749', 'ak-1789584209014',  # 04/12: fora do tema, entravam só pela semelhança
+             'org-alvo-antifungico', 'org-classes-antifungicos', 'org-metabolito-fungico', 'org-micose-por-tecido', 'org-sensibilidade-tecnicas', 'org-esporo-subdivisao', 'org-candida-x-cryptococcus', 'ak-1555459950781', 'ak-1509755342899', 'ak-1509752272021', 'ak-1509744794419', 'ak-1509745802661', 'ak-1402352728938', 'ak-1506204288113', 'ak-1510260795329', 'ak-1499971667817', ]            # chaves de autoral retiradas depois da revisao
 RETIRADOS_ASSOCIADAS = [] # nids de associada retirados depois da revisao
 RETIRADOS_MOTIVO = {'org-alvo-antifungico': 'duplicata de org-alvo-por-classe pelo teste da lacuna tapada (03/12)', 'org-classes-antifungicos': 'duplicata de org-alvo-por-classe pelo teste da lacuna tapada (03/12)', 'org-metabolito-fungico': 'duplicata de org-metabolito-antibiotico-enzima pelo teste da lacuna tapada (03/12)', 'org-micose-por-tecido': 'duplicata de org-micose-por-tecido-agentes pelo teste da lacuna tapada (03/12)', 'org-sensibilidade-tecnicas': 'duplicata de org-tecnicas-dermatofitose pelo teste da lacuna tapada (03/12)', 'org-esporo-subdivisao': 'duplicata de org-micelio-tres-tipos pelo teste da lacuna tapada (03/12)', 'org-candida-x-cryptococcus': 'duplicata de org-identificacao-leveduras pelo teste da lacuna tapada (03/12)', 'ak-1555459950781': 'repete a resposta de ak-1552904429659 (gate 9)', 'ak-1509755342899': 'repete a resposta de ak-1509743670062 (gate 9)', 'ak-1509752272021': 'repete a resposta de ak-1509743284999 (gate 9)', 'ak-1509744794419': 'repete a resposta de ak-1509743670062 (gate 9)', 'ak-1509745802661': 'repete a resposta de au-perfil-nao-albicans (gate 9)', 'ak-1402352728938': 'repete a resposta de ak-1402352742276 (gate 9)', 'ak-1506204288113': 'repete a resposta de ak-1402352742276 (gate 9)', 'ak-1510260795329': 'repete a resposta de ak-1500753112928 (gate 9)', 'ak-1499971667817': 'repete a resposta de ak-1499974137216 (gate 9)', }
 

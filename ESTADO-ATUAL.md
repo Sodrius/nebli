@@ -1,20 +1,20 @@
 # ESTADO-ATUAL — onde estamos (curto; atualizar ao fim de cada trabalho)
 
-Regras: [MEMORY](MEMORY.md). Deck: [pipeline v20](flashcards/projeto/EXECUCAO-DECK-AULA.md). **Teto: 8 KB** (`wc -c ESTADO-ATUAL.md`). Aqui só entram frentes **ativas**, com responsável, pendência e link. Entrega concluída sai daqui no mesmo commit e fica no relato da corrida, no git e nos arquivos: até 03/12 em [arquivo/2026-12-03-estado](arquivo/2026-12-03-estado/INDICE.md) (índice por linha + cópia integral com hash); até 12/11 em `arquivo/2026-11-12-reforma/ESTADO-ATUAL-antes-da-reforma.md`.
+Regras: [MEMORY](MEMORY.md). Deck: [pipeline v22](flashcards/projeto/EXECUCAO-DECK-AULA.md). **Teto: 8 KB** (`wc -c ESTADO-ATUAL.md`). Aqui só entram frentes **ativas**, com responsável, pendência e link. Entrega concluída sai daqui no mesmo commit e fica no relato da corrida, no git e nos arquivos: até 03/12 em [arquivo/2026-12-03-estado](arquivo/2026-12-03-estado/INDICE.md) (índice por linha + cópia integral com hash); até 12/11 em `arquivo/2026-11-12-reforma/ESTADO-ATUAL-antes-da-reforma.md`.
 
 ## Frentes ativas
 
 | Frente | Quem | Pendência | Retomar por |
 |---|---|---|---|
+| Redução do pipeline e da pasta (04/12) | Claude | Fases 1 e 2 aplicadas (pipeline v22, banco de exemplares). Falta a limpeza da pasta (fase 3, depois da 55). Neuroimagem e Sistema límbico não serão feitos | [PLANO-REDUCAO](flashcards/projeto/PLANO-REDUCAO-2026-12-04.md) |
 | Rodada de comentários 03/12b | Codex (fechada no Anki) | Anki com zero marcação e sync feito. O gate segue vermelho em três pontos: parecer por ocorrência em 6 frentes reescritas, revisão de destaques incompleta em 3 decks (106 e 59 cards sem registro) e varredura triada (300) sem `registrar` | [RESULTADO](arquivos-trabalho/comentarios-2026-12-03b/RESULTADO.md), `gates-final.txt` |
 | Fechamento de comentários v2 (03/12) | Claude | Skill e gate novos (`nebli.fechamento_comentarios`): evidência junto da proposta → parecer, reincidência, irmãos antes da escrita, FECHAMENTO.md por nota/deck. Valem para rodadas abertas a partir de agora. Relatório da 03/12b não gerado (Anki fechado) | skill `correcao-de-comentarios` |
-| UC03 P3 · 55 Prática de micologia | Claude (03/12; sem reserva ativa) | Etapas 1–4 verdes (151 notas/192 cards + 133 associadas); revisor sem parecer (filtro de segurança); nada no Anki. Modo enxuto aguardando Davi | [RETOMAR](arquivos-trabalho/deck-aula-uc03-mi55-pratica-micologia-2026-11-30/RETOMAR.md) · [relatório](arquivos-trabalho/RELATORIO-PIPELINE-2026-12-03.md) |
+| UC03 P3 · 55 Prática de micologia | Claude (05/12) | INSTALADA com a 2ª revisão dispensada por Davi: 132 cards novos suspensos (tag `NEBLI::sem-segunda-revisao`) + 122 associadas. Faltam: Davi conferir/liberar, conferência final no vivo, cores do Drive | [RETOMAR](arquivos-trabalho/deck-aula-uc03-mi55-pratica-micologia-2026-11-30/RETOMAR.md) |
 | UC03 P3 · 53 Grand Round 4 Micose profunda | Claude (mesma reserva) | Etapas 1–3 verdes, lista v3 com 127 itens; busca não rodada (as consultas estavam no scratchpad de 30/11, provavelmente perdido) | `deck-aula-uc03-gr53-grand-round-4-micose-profunda-2026-11-30` |
-| UC07 · Neuroimagem integrada (25/11) | Claude (mesma reserva) | Não começada; vem depois da 53 | — |
 | UC03 P4 · 85 Telômeros: complemento | Claude | Parado antes de instalar: faltam gates 7/8/9, revisor passada 6 e `apply.py` | `deck-aula-uc03-bm85-telomeros-reparo-2026-11-26/RETOMAR-CLAUDE.md` |
 | UC21 · revisão dos casos | Codex | Revisão segue 03 → 02 → 01 (F-20261121-CLAUDE-02); casos 02–05 entregues aguardam revisão conjunta com Davi; deck de integração aguarda Davi | [PLANO-UC21-DIC](flashcards/projeto/PLANO-UC21-DIC.md) |
 | Revisão profunda UC02 → UC01 | livre | Bioq 29: refazer a formatação final, porque a gravação do parecer foi negada; Embrio 24: aguarda Davi; Histologia 01: passada 1 parada desde 21/11. Reivindicar o deck aqui antes de abrir | [REVISAO-PROFUNDA-DECKS](flashcards/projeto/REVISAO-PROFUNDA-DECKS.md), `nebli.revisao_profunda painel UC02` |
-| Tabs | ninguém | Pausados (CLAUDE.md, 19/11); campanha de regeneração parada desde 30/11 (“não usa o codex”). Religar só com pedido de Davi, só com Claude | `arquivos-trabalho/tabs-regeneracao/` |
+| Tabs | Claude (geração) | Campanha em execução. Em 05/12, 109 faltantes publicados; 28 do recorte seguem abertos. Aula 55 entrou durante a rodada com 299 outros faltantes | [RESULTADO](arquivos-trabalho/tabs-2026-12-05/RESULTADO.md), [campanha](arquivos-trabalho/tabs-regeneracao/) |
 
 ## Pendências pequenas (sem dono)
 
@@ -28,9 +28,9 @@ Regras: [MEMORY](MEMORY.md). Deck: [pipeline v20](flashcards/projeto/EXECUCAO-DE
 
 ## Fila
 
-1. Reserva da conversa de 01/12: 55 → 53 → Neuroimagem.
+1. Para fechar o ano: 53 GR4 (v22) → complemento da 85; depois a limpeza da pasta.
 2. UC01 completa desde 15/11 (37/37). A fila do CLAUDE.md, “UC01 inteira”, vale como revisão, começando pelo piloto acima.
-3. UC03 P4, UC08 P2, UC07 e UC19 restantes; UC02 pelo calendário novo.
+3. UC03 P4, UC08 P2, UC07 (menos Neuroimagem e Límbico) e UC19 restantes; UC02 pelo calendário novo.
 4. Revisão geral partindo do deck vivo (quando Davi pedir).
 
 ## Perguntas para Davi (abertas)

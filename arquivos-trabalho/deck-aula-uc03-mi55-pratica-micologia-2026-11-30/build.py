@@ -10,6 +10,7 @@ from nebli.rotulos import arvore
 
 A = Anki()
 M_TEXT = "NEBLI AnKing independente - v3"
+NOVO = int(getattr(spec, "PIPELINE_VERSAO", 1)) >= 22
 # Clones v2: iguais aos v1 já curados, com NEBLI_Comentario ao fim (os v1 não têm o campo; criar clone evita mudar esquema de tipo existente).
 CLONES = {"NEBLI Anatomy independente - v2": "NEBLI Anatomy independente - v1",
           "NEBLI Image Occlusion Enhanced+ independente - v2": "NEBLI Image Occlusion Enhanced+ independente - v1",
@@ -104,8 +105,22 @@ def build():
                     fields.update(novos)
                     spec.MEDIA.update({k: str(v.relative_to(HERE)) for k, v in midia.items()})
                 cards = [{"n": 1, "ord": 0, "flag": c["flags"][1]}]
+            elif kind == "text" and NOVO and n["fields"].get("Text"):  # v22 (Davi, 04/12): "o card King realmente entre como é"
+                for k in tf:
+                    if k in base and k != "NEBLI_Comentario": fields[k] = base[k]
+                if base.get("Header", "").strip() and "Header" not in tf:
+                    fields["Text"] = base["Header"] + "<br><br>" + fields["Text"]
+                mexidas = [k for k in ("text", "extra", "extra_add", "fields_override", "uncloze") if c.get(k)] + (["REESCREVER"] if getattr(spec, "REESCREVER", {}).get(c["key"]) else [])
+                if mexidas: issues.append(f"{c['key']}: cópia de acervo entra como é; retirar {mexidas}")
+            elif kind == "text" and NOVO:  # nota de dois lados (Front/Back): só separa a resposta na lacuna e a explicação no verso
+                palavras = lambda h: set(re.findall(r"\w+", re.sub(r"\{\{c\d+::|\}\}", " ", re.sub(r"<[^>]+>", " ", h))))
+                novo, fonte = c.get("text", "") + " " + c.get("extra", ""), " ".join(base.values())
+                if not c.get("text"): issues.append(f"{c['key']}: nota de dois lados precisa de text/extra feitos só com o texto dela")
+                elif palavras(novo) - palavras(fonte): issues.append(f"{c['key']}: palavra que não está na nota de origem {sorted(palavras(novo) - palavras(fonte))[:5]}")
+                sumiu = set(re.findall(r'<img[^>]*src="([^"]+)"', base.get("Front", "") + base.get("Back", ""))) - set(re.findall(r'<img[^>]*src="([^"]+)"', novo))
+                if sumiu: issues.append(f"{c['key']}: figura da origem perdida {sorted(sumiu)[:3]}")
             elif kind == "text":
-                fields["Text"] = base.get("Text", "")  # 01/12: nota Front/Back (Osler Basic) entra com o Text remontado no spec
+                fields["Text"] = base["Text"]
                 if base.get("Header", "").strip() and "Header" not in tf:  # 16/10: AnatoKing põe pergunta e imagem no Header; o modelo NEBLI não tem o campo
                     fields["Text"] = base["Header"] + "<br><br>" + fields["Text"]
                 fields["Extra"], removed = strip_credit(WHITE.sub("", KHAN.sub("", base.get("Extra", ""))))
@@ -114,6 +129,9 @@ def build():
                 if c.get("uncloze"): fields["Text"] = uncloze(fields["Text"], set(c["uncloze"]))
                 if c.get("manter"):  # nota original do acervo: só os clozes do plano ficam (F-20261003-CLAUDE-13)
                     fields["Text"] = uncloze(fields["Text"], set(clozes(fields["Text"])) - set(c["flags"]))
+                for _de, _para in getattr(spec, "REESCREVER", {}).get(c["key"], []):  # correção de forma na cópia (motivo em REESCRITA_MOTIVOS, antes/depois no RELATORIO-ANKING)
+                    for _k in list(fields):
+                        fields[_k] = fields[_k].replace(_de, _para)
             else:
                 for k in tf:
                     if k in base and k != "ankihub_id": fields[k] = base[k]
@@ -126,22 +144,11 @@ def build():
             origin = "Autoral"; tags.append(f"NEBLI::author::{IDENTITY}-{c['key']}")
             if A("findNotes", query=f'"tag:NEBLI::author::{IDENTITY}-{c["key"]}"'): issues.append(f"autoral já existe {c['key']}")
             if len(c.get("espelhos", [])) < 2: issues.append(f"{c['key']}: menos de 2 espelhos")
-        # 01/12 (F-20261128-CLAUDE-01, zoom de 60%): figura copiada com largura fixa pequena fica ilegivel no zoom de Davi;
-        # a largura fixa sai e entra o CSS que enche a largura util do card (gate 8 reprova width/max-width < 500 px).
-        if kind == "text":
-            for _k in ("Text", "Extra"):
-                if _k in fields and fields[_k]:
-                    fields[_k] = re.sub(r"<img\b", "<img style=\"width:100%;max-width:850px;height:auto\"",
-                                        re.sub(r"\s(?:width|height)=[\"']?\d+[\"']?", "", fields[_k]))
         tags.append(f"NEBLI::origem::{origin.replace(' ', '-')}")
         if "text" in c: fields["Text"] = c["text"]
         if "extra" in c: fields["Extra"] = c["extra"]
         if c.get("extra_add"): fields["Extra"] = (fields["Extra"] + "<br><br>" if fields["Extra"] else "") + c["extra_add"]  # figura de livro/AnKing (F-15)
         for k, v in c.get("fields_override", {}).items(): fields[k] = v
-        if kind == "text":  # 03/12: correcao de forma por ultimo, sobre o campo ja normalizado (era onde o trecho antigo foi lido)
-            for _de, _para in getattr(spec, "REESCREVER", {}).get(c["key"], []):
-                for _k in list(fields):
-                    fields[_k] = fields[_k].replace(_de, _para)
         if kind == "kenhub":
             pass
         elif kind in ("text", "autoral", "anatoking"):
@@ -162,7 +169,7 @@ def build():
             if fields.get("Sources"): removed = [re.sub(r"<[^>]+>", " ", fields["Sources"]).strip()[:120]]; fields["Sources"] = ""  # crédito fora do card; origem fica no plano
             cards = [{"n": 1, "ord": 0, "flag": c["flags"][1]}]
         allf = " ".join(fields.values())
-        if re.search(r"photo credit|image credit|licensed by|wikimedia commons|public domain|CC BY", allf, re.I): issues.append(f"{c['key']}: crédito visível restante")
+        if not (NOVO and src) and re.search(r"photo credit|image credit|licensed by|wikimedia commons|public domain|CC BY", allf, re.I): issues.append(f"{c['key']}: crédito visível restante")
         for im in re.findall(r'src="([^"]+)"', allf):
             if im in spec.MEDIA: continue
             if not A("retrieveMediaFile", filename=im): issues.append(f"{c['key']}: mídia ausente {im}")

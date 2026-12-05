@@ -52,6 +52,8 @@ def figura_sem_lamina(run, plan):
         slide = int(slide.group()) if slide else None
         for src in usadas:
             nome = src.rsplit("/", 1)[-1]
+            if (vistas.get(nome) or {}).get("origem") == "acervo":  # 04/12: mídia do acervo não vem de lâmina; foi vista e descrita
+                continue
             lam = (vistas.get(nome) or {}).get("lamina")
             if lam is None:
                 pend.append(f"{e['key']}: {nome[:34]} sem lâmina declarada em imagens-vistas.json")
@@ -465,6 +467,9 @@ def exigir(run, antes_de, plan=None, acao=""):
     run = Path(run)
     if plan is None:
         plan = _json(run / "plan.json") or {"entries": []}
+    from nebli import gates_v22  # 04/12: corrida v22 usa as cinco travas
+    if gates_v22.aplica(run, plan):
+        return gates_v22.exigir(run, antes_de, plan, acao)
     falhas = []
     for nome, _, f in ETAPAS[: antes_de - 1]:
         falhas += [f"etapa {nome}: {lab}" for lab, ok in f(run, plan) if ok is not True]
@@ -475,6 +480,9 @@ def exigir(run, antes_de, plan=None, acao=""):
 def situacao(run):
     run = Path(run)
     plan = _json(run / "plan.json") or {"entries": []}
+    from nebli import gates_v22
+    if gates_v22.aplica(run, plan):
+        return gates_v22.situacao(run)
     for nome, oque, f in ETAPAS:
         res = f(run, plan)
         ok = all(o is True for _, o in res)
@@ -493,6 +501,9 @@ def verificar(run, plan, fase="pre", com_anki=True):
     """fase 'pre' (antes de instalar) ou 'pos' (depois do apply: inclui o 12)."""
     from nebli.gates import plan_checks_frentes, live_checks
     run = Path(run)
+    from nebli import gates_v22
+    if gates_v22.aplica(run, plan):
+        return gates_v22.verificar(run, plan, fase=fase, com_anki=com_anki)
     out = [g1_leitura(run), g2_fontes(run), g3_lista(run), g4_cumprida(run, plan), g5_anking(run, plan), g6_modelo(run, plan),
            g7_forma(run, plan), g8_imagem(run, plan), g9_duplicata(plan), g10_foco(run, plan), g13_busca_v21(run, plan),
            g11_revisao(run, plan)]

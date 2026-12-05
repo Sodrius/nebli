@@ -2289,7 +2289,7 @@ def live_checks(plan, run=None):
     from nebli import ordem, rotulos
     from nebli.decks import Anki
     call = Anki()
-    if run and int(plan.get('pipeline_versao') or 1)>=9:
+    if run and 9 <= int(plan.get('pipeline_versao') or 1) < 22:  # v22 (04/12): um revisor só, antes de instalar
         from nebli.formatacao_final import verificar as verificar_formato_final
         formato_final = sugestao_apos_tres_rodadas(run, verificar_formato_final(run,plan,call))
     else:
