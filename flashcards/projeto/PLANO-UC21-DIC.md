@@ -56,7 +56,7 @@ Pasta: `MEGA DRIVE/Medicina/Não compartilhar/Menores/UC21/Caso 0N - …` (organ
 
 Ordem: **02 → 03 → 04 → 05**, e o 01 quando o texto oficial aparecer no Drive.
 
-**Proposta ainda sem resposta de Davi:** um deck curto de integração entre os casos (edema e transudato em cada órgão, gasometrias lado a lado, SRAA em cada falência, mecanismos de hipoxemia, órgão que falha → órgão que sofre), porque a prova junta tudo num paciente só. Não fazer sem o sim dele.
+**Decisão de Davi (05/12):** encerrar a proposta de um deck de integração entre os casos da UC21.
 
 ## 5. Conferência própria da UC21 (além dos 12 gates)
 

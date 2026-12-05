@@ -7,38 +7,21 @@ Regras: [MEMORY](MEMORY.md). Deck: [pipeline v22](flashcards/projeto/EXECUCAO-DE
 | Frente | Quem | Pendência | Retomar por |
 |---|---|---|---|
 | Redução do pipeline e da pasta (04/12) | Claude | Fases 1 e 2 aplicadas (pipeline v22, banco de exemplares). Falta a limpeza da pasta (fase 3, depois da 55). Neuroimagem e Sistema límbico não serão feitos | [PLANO-REDUCAO](flashcards/projeto/PLANO-REDUCAO-2026-12-04.md) |
-| Rodada de comentários 03/12b | Codex (fechada no Anki) | Anki com zero marcação e sync feito. O gate segue vermelho em três pontos: parecer por ocorrência em 6 frentes reescritas, revisão de destaques incompleta em 3 decks (106 e 59 cards sem registro) e varredura triada (300) sem `registrar` | [RESULTADO](arquivos-trabalho/comentarios-2026-12-03b/RESULTADO.md), `gates-final.txt` |
-| Fechamento de comentários v2 (03/12) | Claude | Skill e gate novos (`nebli.fechamento_comentarios`): evidência junto da proposta → parecer, reincidência, irmãos antes da escrita, FECHAMENTO.md por nota/deck. Valem para rodadas abertas a partir de agora. Relatório da 03/12b não gerado (Anki fechado) | skill `correcao-de-comentarios` |
-| UC03 P3 · 55 Prática de micologia | Claude (05/12) | INSTALADA com a 2ª revisão dispensada por Davi: 132 cards novos suspensos (tag `NEBLI::sem-segunda-revisao`) + 122 associadas. Faltam: Davi conferir/liberar, conferência final no vivo, cores do Drive | [RETOMAR](arquivos-trabalho/deck-aula-uc03-mi55-pratica-micologia-2026-11-30/RETOMAR.md) |
+| Rodada de comentários 03/12b | Codex | Em 05/12, seis pareceres independentes registrados e duas frentes corrigidas e sincronizadas. O relatório vivo mostrou 32 frentes sem parecer válido, 21 notas com marcações abertas, revisão de destaques parcial e a triagem de 300 ainda sem registro conclusivo | [RESULTADO](arquivos-trabalho/comentarios-2026-12-03b/RESULTADO.md) |
+| Rodada de comentários 05/12 | Codex | Coleta com 103 notas sinalizadas. Três frentes corrigidas, conferidas e sincronizadas. A rodada inclui marcações que voltaram em notas da 03/12b | [RESULTADO](arquivos-trabalho/comentarios-2026-12-05/RESULTADO.md) |
 | UC03 P3 · 53 Grand Round 4 Micose profunda | Claude (mesma reserva) | Etapas 1–3 verdes, lista v3 com 127 itens; busca não rodada (as consultas estavam no scratchpad de 30/11, provavelmente perdido) | `deck-aula-uc03-gr53-grand-round-4-micose-profunda-2026-11-30` |
 | UC03 P4 · 85 Telômeros: complemento | Claude | Parado antes de instalar: faltam gates 7/8/9, revisor passada 6 e `apply.py` | `deck-aula-uc03-bm85-telomeros-reparo-2026-11-26/RETOMAR-CLAUDE.md` |
-| UC21 · revisão dos casos | Codex | Revisão segue 03 → 02 → 01 (F-20261121-CLAUDE-02); casos 02–05 entregues aguardam revisão conjunta com Davi; deck de integração aguarda Davi | [PLANO-UC21-DIC](flashcards/projeto/PLANO-UC21-DIC.md) |
-| Revisão profunda UC02 → UC01 | livre | Bioq 29: refazer a formatação final, porque a gravação do parecer foi negada; Embrio 24: aguarda Davi; Histologia 01: passada 1 parada desde 21/11. Reivindicar o deck aqui antes de abrir | [REVISAO-PROFUNDA-DECKS](flashcards/projeto/REVISAO-PROFUNDA-DECKS.md), `nebli.revisao_profunda painel UC02` |
-| Tabs | Claude (geração) | Campanha em execução. Em 05/12, 109 faltantes publicados; 28 do recorte seguem abertos. Aula 55 entrou durante a rodada com 299 outros faltantes | [RESULTADO](arquivos-trabalho/tabs-2026-12-05/RESULTADO.md), [campanha](arquivos-trabalho/tabs-regeneracao/) |
+| Tabs | Claude (geração) | Em 05/12, 109 publicados na rodada anterior. Inventário conferiu 330 faltantes e 21 irmãos sem lacuna própria. Tentativa em lote de 16 recusada pela cota do Claude, com renovação prevista às 19h50. Campanha existente devolve os lotes à fila | [RESULTADO](arquivos-trabalho/tabs-2026-12-05/RESULTADO.md), [campanha](arquivos-trabalho/tabs-regeneracao/) |
 
 ## Pendências pequenas (sem dono)
 
-- Sync: 03/12 (primeira rodada) e renomeação da UC08 de 30/11 ficaram com sync pendente; a 03/12b sincronizou depois, conferir se cobriu.
-- `config/cores-drive-aulas.json`: 05/06 de Fisiologia UC08 trocados em relação às pastas (05 Digestão, 06 Secreção gástrica). Cores do Drive da 63 e da UC21 pendentes (API sem autorização).
-- `nebli.delta.same()` ignora tags de fechamento: mudar só onde termina um sublinhado não é gravado.
-
-## Próximo passo proposto (Davi, 03/12)
-
-**Piloto de revisão da UC01 por questão real, em uma única aula.** Pegar uma questão de prova e tentar reconstruir o gabarito só pelas frentes dos cards vivos da aula, incluindo os associados, para achar onde a resposta quebra. Se o conteúdo está lá, melhorar a pista ou reunir o conjunto num organizador. Se falta um elo, buscar primeiro o AnKing que ensina aquele mecanismo. A medida é a fração de questões reconstruídas, não a contagem de cards. Precisa do Anki aberto; escolher a aula com Davi ou começar pela que tiver mais questões no banco.
+- Aplicar e conferir as cores no Drive da 55, da 63 e da UC21, após autorização da API pessoal. Os vínculos dos decks renomeados da UC08 já foram corrigidos e conferidos.
 
 ## Fila
 
 1. Para fechar o ano: 53 GR4 (v22) → complemento da 85; depois a limpeza da pasta.
-2. UC01 completa desde 15/11 (37/37). A fila do CLAUDE.md, “UC01 inteira”, vale como revisão, começando pelo piloto acima.
-3. UC03 P4, UC08 P2, UC07 (menos Neuroimagem e Límbico) e UC19 restantes; UC02 pelo calendário novo.
-4. Revisão geral partindo do deck vivo (quando Davi pedir).
+2. Davi excluiu a etapa de revisões e calendário deste fechamento. A UC01 está completa (37/37). O ponto de retomada das revisões e das aulas futuras ficou em [Decisões de 05/12](arquivo/2026-12-05-fechamento/DECISOES.md).
 
-## Perguntas para Davi (abertas)
+## Correções pontuais autorizadas em 05/12
 
-- 30/11 · 63 Imunologia: 22 cards que o revisor quis tirar por foco ficaram no deck; mover os já estudados de `P3::Imunologia_ok::` para `P3::Imunologia::`?
-- 30/11 · 53 GR4: a lâmina 65 atribui ao itraconazol a inibição da glucana-sintase (é das equinocandinas). O deck ensina o mecanismo certo.
-- 21/11 · Revisão profunda UC02: Embrio 24 (retirar quatro-um, triploide e ciclo-clivagem), Embrio 26 (dentro-fora; fundir trofoblasto/citotrofoblasto), Embrio 27, BC 02 e BM12 (polA1 no gabarito do simulado). Detalhes nos relatos.
-- 13/11 · UC01 · Gabaritos do banco/veteranos divergentes do livro (q-0154, q-0138, q-0023, Exercícios III de carboidratos). Os cards seguem o livro; o banco não foi alterado.
-- 12/11 · UC01 · Gabaritos errados/contraditórios (q-0084, q-0104, q-0026/0122/0171, q-0025/0172/0384, q-0078). Os cards seguem a física da aula.
-- 22/10 · UC08 an11 · Publicar o pacote sem as notas do Kenhub ou não publicar? Suposição: nada publicado.
-- 14/10 · 62/61 · Dessuspender só os compartilhados de aulas antigas (IHC/DAB, tríade portal, eotaxina, MBP)? Suposição: não.
+- UC02: quatro notas redundantes das aulas 24 e 26 suspensas e conferidas. Restam as correções pontuais de Embriologia 27 e o material do simulado de Biologia Molecular 12. [Conferências e fontes](arquivo/2026-12-05-fechamento/DECISOES.md)

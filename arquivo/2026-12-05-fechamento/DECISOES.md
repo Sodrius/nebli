@@ -1,0 +1,18 @@
+# Decisões de 05/12 sobre o fechamento
+
+- **55 · Prática de micologia.** Davi pediu para deixar como está. Encerrada a decisão sobre nova conferência e liberação. Os 132 cards novos seguem suspensos e as 122 associadas seguem no deck. A cor da pasta é uma tarefa do Drive.
+- **63 · Imunologia.** Encerrada a decisão sobre a reorganização. Ficam os 22 cards já mantidos no deck e os decks ficam nas posições atuais.
+- **UC08 an11.** Encerrada a decisão sobre publicar o pacote sem as notas Kenhub. Nada publicado.
+- **61 e 62.** Encerrada a decisão sobre liberar os compartilhados antigos de IHC/DAB, tríade portal, eotaxina e MBP. Mantidas as suspensões.
+- **UC21.** Encerrada a proposta de deck de integração.
+- **Fora deste fechamento por decisão de Davi.** Piloto da UC01, revisão ampla da UC02 e da UC21, revisão geral e ordenação da fila pelo calendário. A UC01 tem 37 de 37 aulas. A retomada da UC02 começa pela formatação final de Bioquímica 29 e pela primeira passada de Histologia 01. A revisão conjunta dos casos entregues da UC21 fica para outro pedido. A fila futura abrange UC03 P4, UC08 P2, UC07 e UC19, com a UC02 pelo calendário novo. Neuroimagem e Sistema Límbico foram excluídos em 04/12.
+
+## Correções e conferências
+
+- **Anki.** Conferidos os 14 nomes novos da UC08 e a ausência dos nomes anteriores. A sincronização foi executada em 05/12 com o Anki ocioso.
+- **Cores da UC08.** A pasta `05 - Esôfago e estômago — secreções` aponta para o deck `06 Secreção gástrica`. A pasta `06 - Intestino — secreções e digestão` aponta para o deck `05 Digestão e absorção dos nutrientes`. A correspondência segue os temas porque a numeração das duas pastas difere da numeração dos decks. Os demais vínculos explícitos da UC08 usam os nomes numerados do Anki.
+- **Embriologia 24 e 26.** Foram suspensos `quatro-um`, `triploide`, `ciclo-clivagem` e `dentro-fora` após confirmar onde a informação permanece. Os quatro receberam `NEBLI::retirado::redundancia-revisao-uc02`, com cópia anterior e confirmação no Anki. As duas notas de trofoblasto ficam separadas, pois uma recupera a camada externa e a outra a interna.
+- **UC01.** Onze questões receberam notas de conferência, com o gabarito original preservado. A q-0154 já trazia a correção do valor de equilíbrio e do sentido do quociente. Nos Exercícios III de carboidratos, o glicogênio contém ligações α(1→4) na cadeia e α(1→6) nas ramificações. Para a D-glicose na projeção de Haworth habitual, α tem o OH anomérico em lado oposto ao CH₂OH e β no mesmo lado. O material dos veteranos foi preservado. [OpenStax, Polysaccharides and Their Synthesis](https://openstax.org/books/organic-chemistry/pages/25-9-polysaccharides-and-their-synthesis)
+- **Embriologia 27.** A origem endodérmica das células C tem evidência direta de rastreamento de linhagem em camundongo e apoio comparativo humano. A atribuição à crista neural permanece como divergência da aula, com a fonte registrada para a correção pontual do card. [Johansson et al.](https://pubmed.ncbi.nlm.nih.gov/26395490/)
+- **Biologia Celular 02.** O card de sinais foi mantido porque a cópia encontrada no Anki vive na UC01 e não está associada à aula 02. A nota de memória celular também fica para preservar a cobertura das questões 1d e 7. Na Q6, vale a classificação multipotente já adotada pelo deck para a célula-tronco intestinal adulta.
+- **Biologia Molecular 12.** O gabarito do simulado merece ressalva. O alelo `polA1` trunca a Pol I, preservando a exonuclease 5′→3′ e deixando atividade de polimerização residual. A mutação não se resume a um defeito isolado de revisão 3′→5′. [DNA Polymerase I](https://pmc.ncbi.nlm.nih.gov/articles/PMC13575937/)

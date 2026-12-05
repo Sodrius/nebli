@@ -15,6 +15,7 @@ from __future__ import annotations
 import argparse
 import ast
 import base64
+import html
 import json
 import re
 from datetime import datetime, timezone
@@ -63,10 +64,12 @@ def base_of(run, short):
 
 
 def same(a, b):
-    """Igualdade de campo ignorando a normalização de HTML que o Anki faz ao gravar (/>, </div>, espaços)."""
-    import html as _html  # 12/10: o Anki grava & como &amp; (e &nbsp;); entidade não é correção viva
-    n = lambda x: re.sub(r"\s+|</[a-z0-9]+>|<div>|<tbody>|<br\s*/?>", "", re.sub(r"\s*/>", ">", _html.unescape(x or "").replace("\xa0", " ")))  # 16/10: o editor insere <tbody> nas tabelas
-    return n(a) == n(b)
+    """Ignora a normalização do Anki e preserva os limites dos destaques."""
+    def normalizar(campo):
+        texto = re.sub(r"\s*/>", ">", html.unescape(campo or ""))
+        return re.sub(r"\s+|</?(?:div|tbody)>|<br\s*>", "", texto)
+
+    return normalizar(a) == normalizar(b)
 
 
 def main(argv=None):
