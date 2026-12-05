@@ -628,6 +628,51 @@
    "origem_nids": [
     1793875226975
    ]
+  },
+  {
+   "id": "comentarios-2026-12-03b-01",
+   "rodada": "comentarios-2026-12-03b",
+   "texto": "Conferir alvo, contexto e legibilidade no recorte final a 390 px.",
+   "dimensao": "imagem",
+   "origem_nids": [
+    1791667097913
+   ]
+  },
+  {
+   "id": "comentarios-2026-12-03b-02",
+   "rodada": "comentarios-2026-12-03b",
+   "texto": "Acrescentar consequência, relação ou contraste que esclarece a própria resposta.",
+   "dimensao": "comentario",
+   "origem_nids": [
+    1791716413152
+   ]
+  },
+  {
+   "id": "comentarios-2026-12-03b-03",
+   "rodada": "comentarios-2026-12-03b",
+   "texto": "Tapar a lacuna e verificar a pista contra uma resposta alternativa plausível.",
+   "dimensao": "escrita",
+   "origem_nids": [
+    1792081480814
+   ]
+  },
+  {
+   "id": "comentarios-2026-12-03b-04",
+   "rodada": "comentarios-2026-12-03b",
+   "texto": "Negritar a resposta dentro da lacuna e destacar a pista específica na frente.",
+   "dimensao": "destaques",
+   "origem_nids": [
+    1792350092885
+   ]
+  },
+  {
+   "id": "comentarios-2026-12-03b-05",
+   "rodada": "comentarios-2026-12-03b",
+   "texto": "Colocar os eixos comuns no cabeçalho da tabela e agrupar no mesmo índice as respostas que se recuperam juntas.",
+   "dimensao": "organizador",
+   "origem_nids": [
+    1793875232776
+   ]
   }
  ],
  "notas": {
@@ -728,7 +773,7 @@
    "pronto": false
   },
   "1791746125051": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-20",
@@ -739,6 +784,16 @@
      ],
      "evidencia": "semeado de varredura-G1.json (1 avaliação(ões) naquela varredura)",
      "criterios_ativos": 1
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-05",
+     "decisao": "defeito",
+     "criterios": [
+      "comentarios-2026-12-03b-04"
+     ],
+     "evidencia": "Na cópia AnKing, o lint dos destaques confirmou: resposta do cloze sem negrito: {{c1::<b>Endotoxin</b>}} (padrão aprovado por Davi em 25/11)",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -824,7 +879,7 @@
    "pronto": false
   },
   "1794491880409": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-20",
@@ -835,6 +890,16 @@
      ],
      "evidencia": "semeado de varredura-G1.json (1 avaliação(ões) naquela varredura)",
      "criterios_ativos": 1
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-05",
+     "decisao": "defeito",
+     "criterios": [
+      "comentarios-2026-12-03b-04"
+     ],
+     "evidencia": "Na cópia AnKing, o lint dos destaques confirmou: resposta do cloze sem negrito: {{c1::<b>Mean arterial pressure</b>}} (padrão aprovado por Davi em 25/11); nenhum destaque fora do cloze: sublinhar o assunto/pista que puxa a resposta (ou negritar o qualificador que discrimina)",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -2280,7 +2345,7 @@
    "pronto": false
   },
   "1794420111630": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-20",
@@ -2291,12 +2356,22 @@
      ],
      "evidencia": "semeado de varredura-G2.json (1 avaliação(ões) naquela varredura)",
      "criterios_ativos": 1
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-05",
+     "decisao": "defeito",
+     "criterios": [
+      "comentarios-2026-12-03b-04"
+     ],
+     "evidencia": "Na cópia AnKing, o lint dos destaques confirmou: resposta do cloze sem negrito: {{c1::<b>glandular</b>}} (padrão aprovado por Davi em 25/11)",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
   },
   "1794420111985": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-20",
@@ -2307,6 +2382,16 @@
      ],
      "evidencia": "semeado de varredura-G2.json (1 avaliação(ões) naquela varredura)",
      "criterios_ativos": 1
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-05",
+     "decisao": "defeito",
+     "criterios": [
+      "comentarios-2026-12-03b-04"
+     ],
+     "evidencia": "Na cópia AnKing, o lint dos destaques confirmou: resposta do cloze sem negrito: {{c1::<b>keratin pearls</b>}} (padrão aprovado por Davi em 25/11)",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -2392,7 +2477,7 @@
    "pronto": false
   },
   "1794420113629": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-20",
@@ -2403,12 +2488,22 @@
      ],
      "evidencia": "semeado de varredura-G2.json (1 avaliação(ões) naquela varredura)",
      "criterios_ativos": 1
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-05",
+     "decisao": "defeito",
+     "criterios": [
+      "comentarios-2026-12-03b-04"
+     ],
+     "evidencia": "Na cópia AnKing, o lint dos destaques confirmou: resposta do cloze sem negrito: {{c1::<b>fat</b>}} (padrão aprovado por Davi em 25/11)",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
   },
   "1794420113982": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-20",
@@ -2419,12 +2514,22 @@
      ],
      "evidencia": "semeado de varredura-G2.json (1 avaliação(ões) naquela varredura)",
      "criterios_ativos": 1
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-05",
+     "decisao": "defeito",
+     "criterios": [
+      "comentarios-2026-12-03b-04"
+     ],
+     "evidencia": "Na cópia AnKing, o lint dos destaques confirmou: resposta do cloze sem negrito: {{c1::<b>lipoma</b>}} (padrão aprovado por Davi em 25/11)",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
   },
   "1794420114233": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-20",
@@ -2435,6 +2540,16 @@
      ],
      "evidencia": "semeado de varredura-G2.json (1 avaliação(ões) naquela varredura)",
      "criterios_ativos": 1
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-05",
+     "decisao": "defeito",
+     "criterios": [
+      "comentarios-2026-12-03b-04"
+     ],
+     "evidencia": "Na cópia AnKing, o lint dos destaques confirmou: resposta do cloze sem negrito: {{c1::<b>smooth muscle</b>}} (padrão aprovado por Davi em 25/11)",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -2472,7 +2587,7 @@
    "pronto": false
   },
   "1794420115125": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-20",
@@ -2483,6 +2598,16 @@
      ],
      "evidencia": "semeado de varredura-G2.json (1 avaliação(ões) naquela varredura)",
      "criterios_ativos": 1
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-05",
+     "decisao": "defeito",
+     "criterios": [
+      "comentarios-2026-12-03b-04"
+     ],
+     "evidencia": "Na cópia AnKing, o lint dos destaques confirmou: resposta do cloze sem negrito: {{c1::<b>connective tissue</b>}} (padrão aprovado por Davi em 25/11)",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -2504,7 +2629,7 @@
    "pronto": false
   },
   "1794420115832": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-20",
@@ -2515,12 +2640,22 @@
      ],
      "evidencia": "semeado de varredura-G2.json (1 avaliação(ões) naquela varredura)",
      "criterios_ativos": 1
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-05",
+     "decisao": "defeito",
+     "criterios": [
+      "comentarios-2026-12-03b-04"
+     ],
+     "evidencia": "Na cópia AnKing, o lint dos destaques confirmou: resposta do cloze sem negrito: {{c1::<b>blood vessels</b>}} (padrão aprovado por Davi em 25/11)",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
   },
   "1794420116179": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-20",
@@ -2531,6 +2666,16 @@
      ],
      "evidencia": "semeado de varredura-G2.json (1 avaliação(ões) naquela varredura)",
      "criterios_ativos": 1
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-05",
+     "decisao": "defeito",
+     "criterios": [
+      "comentarios-2026-12-03b-04"
+     ],
+     "evidencia": "Na cópia AnKing, o lint dos destaques confirmou: resposta do cloze sem negrito: {{c1::<b>melanocytes</b>}} (padrão aprovado por Davi em 25/11)",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -35187,7 +35332,6 @@
    1792240363342,
    1794500219980,
    1792117377198,
-   1791746125051,
    1792166976344,
    1795119151103,
    1791625424657,
@@ -35217,7 +35361,6 @@
    1795119151354,
    1791625433608,
    1791631347641,
-   1794420111630,
    1794508472985,
    1792244815518,
    1792341639505,
@@ -35242,7 +35385,6 @@
    1795119151878,
    1791625435233,
    1791730470358,
-   1794420111985,
    1794508473233,
    1792244816712,
    1792341803804,
@@ -35333,7 +35475,6 @@
    1794499362756,
    1794500221660,
    1793986733089,
-   1794491880409,
    1793784422963,
    1795119152954,
    1791629595197,
@@ -35384,7 +35525,6 @@
    1795119153456,
    1791630903892,
    1792240994116,
-   1794420113629,
    1794508475112,
    1792244827020,
    1792447780588,
@@ -35406,7 +35546,6 @@
    1795119153718,
    1791630904294,
    1792241903896,
-   1794420113982,
    1794508475358,
    1792244828142,
    1792447780892,
@@ -35428,7 +35567,6 @@
    1795119153958,
    1791630904467,
    1794420125876,
-   1794420114233,
    1792244829420,
    1792447781192,
    1792339391565,
@@ -35491,7 +35629,6 @@
    1795119154771,
    1792753608840,
    1795087768370,
-   1794420115125,
    1792244841568,
    1792447786437,
    1792339393812,
@@ -35532,7 +35669,6 @@
    1793784426066,
    1795119155278,
    1792753611020,
-   1794420115832,
    1792244853142,
    1792447788863,
    1792339395314,
@@ -35552,7 +35688,6 @@
    1793784426311,
    1795119155532,
    1793301694840,
-   1794420116179,
    1792244854219,
    1792447790412,
    1792339395614,

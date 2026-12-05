@@ -15,7 +15,7 @@ Conceito visual tem figura real, focal e coerente com o verso, que mostra exatam
   verso: Plexo corióideo do terceiro ventrículo passa por ele e se une ao do **ventrículo lateral**
   Davi disse deste: “ERRADA A SETA”
 
-### 1.2 explica · `escrita-uma-relacao-clara` · voltou 2×
+### 1.2 explica · `escrita-uma-relacao-clara` · voltou 3×
 Linguagem simples e concreta de livro, em ordem natural (contexto, agente ou atributo observável, nome no fim), uma relação por frente; sem ponto e vírgula, jargão vago, fórmula no lugar de frase ou duas frases independentes. Comando de escrita se cumpre mudando a estrutura da frase.
 > “não fica claro o que quer explicar. isso é um bom card, mas mal escrito”
 - ✓ Modelo 1791631347467: **HDAC inhibitors** prevent histones from being {{c2::__deacetylated__}}, maintaining genes such as tumor suppressors being {{c2::__transcribed__}}
@@ -24,7 +24,24 @@ Linguagem simples e concreta de livro, em ordem natural (contexto, agente ou atr
   verso: Not every mechanism is present in every tumor / First **induce** a response, then release the brake
   Davi disse deste: “mal escrito!!!!! NÃO CONSIGO COMPREENDER!!”
 
-### 1.3 negrito · `negrito-resposta-e-pista` · voltou 2×
+### 1.3 imagem · `imagem-grande-e-legivel` · voltou 3×
+A figura é grande o bastante para ler no celular (390 px) com o zoom de 60% de Davi e cabe sem precisar rolar muito: margem branca recortada, largura útil, painéis empilhados em vez de lado a lado, tabela com letra grande.
+> “NO GERAL USO AUMENTO EM 60% NO ANKI, SAIBA DISSO PARA AJUSTAR TAMANHO DE IMAGEM E TEXTO SEMPRE”
+- ✓ Modelo 1793199692880: **Warthin-Finkeldey giant cells** result from **measles virus** __{{c2::**surface F (fusion)**}} proteins__ acting on {{c1::**lymphocytes**::cell type}}
+  verso: Measles F protein promotes fusion of neighboring lymphoid cells, producing multinucleated Warthin–Finkeldey giant cells in lymphoid tissue. These differ from the epithelial syncytia also produced by …
+- ✗ Anti 1794746565229: Escavação retouterina
+  Davi disse deste: “AUMENTAR IMAGEM NESSES CASOS, AINDA TÁ PEQUENA. NO GERAL USO AUMENTO EM 60% NO ANKI”
+
+### 1.4 verso · `verso-porque-da-resposta` · voltou 2×
+O verso responde por que a resposta da lacuna é aquela: mecanismo, consequência, vizinho que confunde, termo explicado ou exemplo clássico, algo que a frente não tem. Não repete a frente, não fica genérico, não solta nome nem fala do tema ou de fármaco fora da aula.
+> “um bom comentário explicaria o porquê ao invés de só falar que deriva”
+- ✓ Modelo 1791625434983: **Tregs** constitutively express {{c1::**CTLA-4**}}, which strips B7 from antigen-presenting cells
+  verso: Without B7, APCs cannot activate effector T cells
+- ✗ Anti 1792753633641: The oral **Sabin** vaccine replicates in the gut but cannot reach the {{c1::**CNS**}}, so it causes no paralysis
+  verso: A few mutations changed where it can go, and thus its virulence.
+  Davi disse deste: “genérico, faltou pq on comentário”
+
+### 1.5 negrito · `negrito-resposta-e-pista` · voltou 2×
 A resposta vai em negrito dentro do cloze, o assunto ou atributo que puxa a resposta vai sublinhado (itálico para termo-imagem) e negrito fora da lacuna só no qualificador que discrimina. Todo card tem destaque, e olhando só os destaques se sabe do que trata e qual é a pista.
 > “ESTOU GOSTANDO DE COMO O NEGRITO TÁ FICANDO TEM QUE JÁ SAIR ASSIM DO PIPELINE”
 - ✓ Modelo 1794322622946: An **imperforate anus** can result when the {{c1::**anal membrane**}} __persists__ or when the **urorectal septum** divides the cloaca abnormally.
@@ -33,15 +50,7 @@ A resposta vai em negrito dentro do cloze, o assunto ou atributo que puxa a resp
   verso: All are double peritoneal folds carrying the vessels of the organ
   Davi disse deste: “negrito”
 
-### 1.4 imagem · `imagem-grande-e-legivel` · voltou 2×
-A figura é grande o bastante para ler no celular (390 px) com o zoom de 60% de Davi e cabe sem precisar rolar muito: margem branca recortada, largura útil, painéis empilhados em vez de lado a lado, tabela com letra grande.
-> “NO GERAL USO AUMENTO EM 60% NO ANKI, SAIBA DISSO PARA AJUSTAR TAMANHO DE IMAGEM E TEXTO SEMPRE”
-- ✓ Modelo 1793199692880: **Warthin-Finkeldey giant cells** result from **measles virus** __{{c2::**surface F (fusion)**}} proteins__ acting on {{c1::**lymphocytes**::cell type}}
-  verso: Measles F protein promotes fusion of neighboring lymphoid cells, producing multinucleated Warthin–Finkeldey giant cells in lymphoid tissue. These differ from the epithelial syncytia also produced by …
-- ✗ Anti 1794746565229: Escavação retouterina
-  Davi disse deste: “AUMENTAR IMAGEM NESSES CASOS, AINDA TÁ PEQUENA. NO GERAL USO AUMENTO EM 60% NO ANKI”
-
-### 1.5 organizador · `organizador-uma-palavra-por-aspecto` · voltou 2×
+### 1.6 organizador · `organizador-uma-palavra-por-aspecto` · voltou 2×
 Organizador em pé: título que nomeia o eixo, linha vazia, uma linha por item com pista de 1 a 2 palavras e resposta de preferência 1 (máximo 2); nenhuma linha sem lacuna e qualificador (mostly, classically) fora; explicação vai ao verso. Uma palavra vale para a lacuna, não deixa o título sem verbo.
 > “em organizadores, economizar palavras é essencial”
 - ✓ Modelo 1794420136378: Three routes of **metastatic spread**: / / - {{c2::**carcinomas**}}: {{c1::**lymphatic**}} / - {{c3::**sarcomas**}}: {{c1::**hematogenous**}} / - {{c4::**ovarian carcinoma**}}: {{c1::**cavities**}}
@@ -49,15 +58,6 @@ Organizador em pé: título que nomeia o eixo, linha vazia, uma linha por item c
 - ✗ Anti 1794420129031: **Hallmarks of cancer** (Hanahan & Weinberg): / / - **sustained** {{c1::proliferative signaling}} / - **evading** growth suppressors / - **resisting** {{c1::cell death}} / - **replicative** {{c1::immortality}} / - **inducing** {{c1::angiogenesis}} / - **activating** invasion and metastasis
   verso: Enabling characteristics: genomic instability and tumor-promoting inflammation. / Emerging: …
   Davi disse deste: “deixa menor, quero uma só palavra para lembrar de cada aspecto, mantendo no máximo duas”
-
-### 1.6 verso · `verso-porque-da-resposta` · voltou 1×
-O verso responde por que a resposta da lacuna é aquela: mecanismo, consequência, vizinho que confunde, termo explicado ou exemplo clássico, algo que a frente não tem. Não repete a frente, não fica genérico, não solta nome nem fala do tema ou de fármaco fora da aula.
-> “um bom comentário explicaria o porquê ao invés de só falar que deriva”
-- ✓ Modelo 1791625434983: **Tregs** constitutively express {{c1::**CTLA-4**}}, which strips B7 from antigen-presenting cells
-  verso: Without B7, APCs cannot activate effector T cells
-- ✗ Anti 1792753633641: The oral **Sabin** vaccine replicates in the gut but cannot reach the {{c1::**CNS**}}, so it causes no paralysis
-  verso: A few mutations changed where it can go, and thus its virulence.
-  Davi disse deste: “genérico, faltou pq on comentário”
 
 ### 1.7 explica · `explica-porque-na-frente` · voltou 1×
 A frente carrega o mecanismo (por quê, como, o que causa, onde se encaixa) e a lacuna cai no nome que esse mecanismo produz. Nome solto, verbo vazio (is involved in, is associated with, has) ou frase de lâmina com uma palavra apagada não passam; descritivo só em fato-chave ou leitura de figura, com o porquê no verso.
