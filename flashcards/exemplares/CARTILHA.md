@@ -6,7 +6,7 @@ Regra de uso: todo autoral é comparado com um exemplar. Lacuna e negrito não s
 
 ## 1. O que mais pesa (conferir em todo card)
 
-### 1.1 imagem · `imagem-focal-mostra-o-alvo` · voltou 3×
+### 1.1 imagem · `imagem-focal-mostra-o-alvo` · voltou 4×
 Conceito visual tem figura real, focal e coerente com o verso, que mostra exatamente a relação cobrada pela lacuna (estrutura, seta, nome, sexo e vista certos). Figura genérica do tema, esquema desenhado ou captura de texto não servem; abrir cada candidata e conferir o recorte final.
 > “uma boa imagem tem pouca informação, mas direcionada em específico para o card”
 - ✓ Modelo 1790981521328: A artéria **pancreaticoduodenal inferior** é o primeiro ramo da artéria {{c1::**mesentérica superior**}}
@@ -24,24 +24,7 @@ Linguagem simples e concreta de livro, em ordem natural (contexto, agente ou atr
   verso: Not every mechanism is present in every tumor / First **induce** a response, then release the brake
   Davi disse deste: “mal escrito!!!!! NÃO CONSIGO COMPREENDER!!”
 
-### 1.3 imagem · `imagem-grande-e-legivel` · voltou 3×
-A figura é grande o bastante para ler no celular (390 px) com o zoom de 60% de Davi e cabe sem precisar rolar muito: margem branca recortada, largura útil, painéis empilhados em vez de lado a lado, tabela com letra grande.
-> “NO GERAL USO AUMENTO EM 60% NO ANKI, SAIBA DISSO PARA AJUSTAR TAMANHO DE IMAGEM E TEXTO SEMPRE”
-- ✓ Modelo 1793199692880: **Warthin-Finkeldey giant cells** result from **measles virus** __{{c2::**surface F (fusion)**}} proteins__ acting on {{c1::**lymphocytes**::cell type}}
-  verso: Measles F protein promotes fusion of neighboring lymphoid cells, producing multinucleated Warthin–Finkeldey giant cells in lymphoid tissue. These differ from the epithelial syncytia also produced by …
-- ✗ Anti 1794746565229: Escavação retouterina
-  Davi disse deste: “AUMENTAR IMAGEM NESSES CASOS, AINDA TÁ PEQUENA. NO GERAL USO AUMENTO EM 60% NO ANKI”
-
-### 1.4 verso · `verso-porque-da-resposta` · voltou 2×
-O verso responde por que a resposta da lacuna é aquela: mecanismo, consequência, vizinho que confunde, termo explicado ou exemplo clássico, algo que a frente não tem. Não repete a frente, não fica genérico, não solta nome nem fala do tema ou de fármaco fora da aula.
-> “um bom comentário explicaria o porquê ao invés de só falar que deriva”
-- ✓ Modelo 1791625434983: **Tregs** constitutively express {{c1::**CTLA-4**}}, which strips B7 from antigen-presenting cells
-  verso: Without B7, APCs cannot activate effector T cells
-- ✗ Anti 1792753633641: The oral **Sabin** vaccine replicates in the gut but cannot reach the {{c1::**CNS**}}, so it causes no paralysis
-  verso: A few mutations changed where it can go, and thus its virulence.
-  Davi disse deste: “genérico, faltou pq on comentário”
-
-### 1.5 negrito · `negrito-resposta-e-pista` · voltou 2×
+### 1.3 negrito · `negrito-resposta-e-pista` · voltou 3×
 O destaque dirige o olhar para o que faz acertar, e tem de sair assim do pipeline. A resposta vai em negrito dentro de toda lacuna, inclusive de índice novo. Fora dela, sublinhar a pista curta: palavra ou sintagma nominal curto que, lido sozinho, puxa a resposta (pode ser um verbo isolado), nunca oração nem verbo com objeto. Negrito fora da lacuna só no termo que separa o card do vizinho (qualificador, ou o nome da estrutura quando ela distingue). No organizador, o título nomeia o eixo e cada linha tem a própria pista, sublinhada (1795111511021) ou em negrito quando é o qualificador (1791625427907). O assunto nunca é o único destaque. Teste: lendo só os destaques, sabe-se do que o card trata e qual é a pista.
 > “o negrito deve direcionar o meu olhar para aquilo que me ajuda a acertar o card mais fácil, que não é o que tem sido feito”
 - ✓ Modelo 1794322622946: An **imperforate anus** can result when the {{c1::**anal membrane**}} __persists__ or when the **urorectal septum** divides the cloaca abnormally.
@@ -49,6 +32,23 @@ O destaque dirige o olhar para o que faz acertar, e tem de sair assim do pipelin
 - ✗ Anti 1794506376871: Each **helper T-cell pattern** is pushed by its own cytokine: / / - Th1: {{c1::IFN-γ}} / - Th2: {{c1::IL-4}} / - Th17: TGF-β plus {{c1::IL-6}}
   verso: A pattern that starts first keeps itself going, and its cytokines block the other patterns. / TGF-β …
   Davi disse deste: “sublinhado”
+
+### 1.4 imagem · `imagem-grande-e-legivel` · voltou 3×
+A figura é grande o bastante para ler no celular (390 px) com o zoom de 60% de Davi e cabe sem precisar rolar muito: margem branca recortada, largura útil, painéis empilhados em vez de lado a lado, tabela com letra grande.
+> “NO GERAL USO AUMENTO EM 60% NO ANKI, SAIBA DISSO PARA AJUSTAR TAMANHO DE IMAGEM E TEXTO SEMPRE”
+- ✓ Modelo 1793199692880: **Warthin-Finkeldey giant cells** result from **measles virus** __{{c2::**surface F (fusion)**}} proteins__ acting on {{c1::**lymphocytes**::cell type}}
+  verso: Measles F protein promotes fusion of neighboring lymphoid cells, producing multinucleated Warthin–Finkeldey giant cells in lymphoid tissue. These differ from the epithelial syncytia also produced by …
+- ✗ Anti 1794746565229: Escavação retouterina
+  Davi disse deste: “AUMENTAR IMAGEM NESSES CASOS, AINDA TÁ PEQUENA. NO GERAL USO AUMENTO EM 60% NO ANKI”
+
+### 1.5 verso · `verso-porque-da-resposta` · voltou 2×
+O verso responde por que a resposta da lacuna é aquela: mecanismo, consequência, vizinho que confunde, termo explicado ou exemplo clássico, algo que a frente não tem. Não repete a frente, não fica genérico, não solta nome nem fala do tema ou de fármaco fora da aula.
+> “um bom comentário explicaria o porquê ao invés de só falar que deriva”
+- ✓ Modelo 1791625434983: **Tregs** constitutively express {{c1::**CTLA-4**}}, which strips B7 from antigen-presenting cells
+  verso: Without B7, APCs cannot activate effector T cells
+- ✗ Anti 1792753633641: The oral **Sabin** vaccine replicates in the gut but cannot reach the {{c1::**CNS**}}, so it causes no paralysis
+  verso: A few mutations changed where it can go, and thus its virulence.
+  Davi disse deste: “genérico, faltou pq on comentário”
 
 ### 1.6 organizador · `organizador-uma-palavra-por-aspecto` · voltou 2×
 Organizador em pé: título que nomeia o eixo, linha vazia, uma linha por item com pista de 1 a 2 palavras e resposta de preferência 1 (máximo 2); nenhuma linha sem lacuna e qualificador (mostly, classically) fora; explicação vai ao verso. Uma palavra vale para a lacuna, não deixa o título sem verbo.

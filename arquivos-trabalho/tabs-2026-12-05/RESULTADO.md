@@ -7,3 +7,5 @@ Do recorte inicial, **28 cards** seguem sem Tab. Há temas de evasão de patóge
 A nova leitura encontrou **299 faltantes adicionais** na Prática de Micologia (UC03, aula 55), que entrou durante a rodada e está sob responsabilidade do Claude. O inventário vivo ficou em **327 faltantes**. Outros **20 irmãos** não têm uma lacuna própria.
 
 A consulta de comentários encontrou **76 notas com marcações abertas**, **8 com texto escrito**. Dois dos textos são elogios. Por tipo, com sobreposição entre notas: 31 marcas de comentário, 26 de imagem, 19 de destaques e 13 de escrita. A consulta não alterou as marcações.
+
+Em 06/12 às 12h48, a leitura encontrou 330 cards sem Tab e 21 irmãos sem lacuna própria. O lote de 16 foi recusado pela cota, com nova janela indicada para 16h10. A campanha de regeneração registrava 12.474 publicações de 16.295 entradas.
