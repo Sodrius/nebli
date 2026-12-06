@@ -188,6 +188,10 @@ def avisos(run, plan):
     longos = [f"{e['key']}: {p[:60]}" for e in aut for p in (forma_das_lacunas(e, True, v21=True) or [])]
     if longos:
         out.append(f"forma a olhar em {len(longos)} ponto(s): {longos[:6]}")
+    from nebli.lint_cards import avisos_destaque
+    destaque = [f"{e['key']}: {m[:90]}" for e in aut for m in avisos_destaque((e.get("fields") or {}).get("Text", ""))]
+    if destaque:
+        out.append(f"destaque a olhar em {len(destaque)} ponto(s) (o revisor decide a pista): {destaque[:6]}")
     fora = hy_fora(run, plan)
     if fora:
         (run / "busca" / "hy-fora.txt").write_text("\n".join(fora) + "\n", encoding="utf-8")

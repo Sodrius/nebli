@@ -154,3 +154,27 @@ class BancoReal(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class AvisosDestaque(unittest.TestCase):
+    """06/12: o lugar do destaque. Casos reais: elogiados/editados por Davi passam; reprovados por “sublinhado”/“negrito” avisam."""
+
+    def test_bons_de_davi_passam(self):
+        from nebli.lint_cards import avisos_destaque
+        for t in ("<b>Liver organization by flow</b><br><br>Blood converging on one <u>central vein</u>: {{c1::<b>classic lobule</b>}}"
+                  "<br>Bile converging on one <u>portal duct</u>: {{c1::<b>portal lobule</b>}}",  # 1795111511021 “NEGRITO BOM CARD”
+                  "Lesão do <u>cerebelo</u> {{c2::<b>medial</b>}} causa déficit motor {{c1::<b>bilateral</b>}} do "
+                  "<u>tronco e da musculatura proximal</u>",  # 1794245993191, edição de Davi
+                  BOM):
+            self.assertEqual(avisos_destaque(t), [], t)
+
+    def test_reprovados_avisam(self):
+        from nebli.lint_cards import avisos_destaque
+        th = "Each <b>helper T-cell pattern</b> is pushed by its own cytokine:<br><br>- Th1: {{c1::IFN-γ}}<br>- Th2: {{c1::IL-4}}"
+        self.assertIn("linha sem pista", avisos_destaque(th)[0])  # 1794506376871 “sublinhado”
+        acini = "Hepatic acini receive blood from <u>terminal portal venules and hepatic arterioles</u>, then drain toward {{c1::<b>central veins</b>}}."
+        self.assertIn("sublinhado longo", avisos_destaque(acini)[0])  # 1792659607326 “negrito”
+
+    def test_aviso_nao_trava(self):
+        self.assertEqual(gates_v22.forma_autoral(_entry("a", ["i1"], texto="Hepatic acini receive blood from <u>terminal portal "
+                         "venules and hepatic arterioles</u>, then drain toward {{c1::<b>central veins</b>}}.")), [])

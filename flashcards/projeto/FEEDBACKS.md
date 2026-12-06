@@ -2483,3 +2483,9 @@ Plano para aprovação, ainda não aplicado: [PLANO-REDUCAO-2026-12-04](PLANO-RE
 Davi, 04/12: “pode aplicar; nessa de enxugar o pipeline garante que vai ter mais destaque o que importa e menos o que não importa; também que não perderemos qualidade nos decks e nem nos exemplares e que os exemplares ficarão também em um banco na íntegra comentados todos para podermos puxar quando precisar”.
 
 Aplicadas as fases 1 e 2: pipeline v22 (`nebli/gates_v22.py`), MEMORY e pipeline curtos, CARTILHA, banco em `flashcards/exemplares/`, rodada de comentários alimentando o banco. Originais em `arquivo/2026-12-04-reducao/` (hash) e tag `pre-reducao-2026-12-04`. Teste cego (30 cards já julgados por Davi): revisor só com a CARTILHA pegou 20/20 reprovados (alarme em 2/10 aprovados); com o MODELOS-AUTORAL inteiro, 16/20 (1/10). Amostra pequena, uma rodada; 9 dos 30 cards apareciam no acervo antigo.
+
+## F-20261206-CLAUDE-01 — aprender o bom negrito e sublinhado e o deck incompleto
+
+Davi, 06/12: “corrige os comentários todos que há no nebli usando a skill e aproveita e já deixa tudo como feedback pros próximos / aprende como é um bom negrito e sublinhado especialmente, tá tendo mt desse erro / isso e deck incompleto são os que mais há”.
+
+As 59 pendências do Anki eram todas da rodada de 05/12 do Codex, em andamento; ficaram com ele. Aprendizado tirado de 130 falas sobre destaque e 71 sobre falta de card: [ANALISE](../../arquivos-trabalho/aprendizado-destaque-completude-2026-12-06/ANALISE.md). Mudanças: famílias `negrito-resposta-e-pista` e `cobrir-o-que-a-prova-pede` reescritas (a segunda sobe para prioridade 1); rubrica do revisor de comentários (`config/revisor-autorais.md`) ainda mandava tirar o negrito da lacuna, corrigida; teste do olhar e cards de ligação no revisor v22 e no passo 2 do pipeline; aviso `lint_cards.avisos_destaque` no gate 4 (não trava, com teste).

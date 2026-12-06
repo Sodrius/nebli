@@ -22,6 +22,7 @@ Exemplares e anti-exemplares de **deck** inteiro: [GUIA-4-AULA](GUIA-4-AULA.md) 
 ## 2. Lista (gate 2)
 
 - `python3 -m nebli.lista esqueleto <corrida>`: uma linha por coisa a saber, página a página; `saber` = a relação; `porque` em item de mecanismo; lista dentro do item leva `elementos`.
+- **Cards de ligação, antes de congelar** (o que Davi mais marca como “falta”, família `cobrir-o-que-a-prova-pede`): visão geral ou organizador de todo conjunto que o deck cobre em três ou mais cards parecidos; contraste de cada par que se confunde (H1 × H2, simpático × parassimpático); o básico que a aula pressupõe e a prova cobra (o que inerva cada órgão); IO das estruturas que o material de veterano e a prova trazem. Cada um vira item da lista.
 - `python3 -m nebli.lista congelar <corrida>` antes da busca (gera `PLANEJAMENTO.md`).
 - Errou ou faltou item depois: corrigir e `python3 -m nebli.lista emendar <corrida> "motivo"`; só o item mudado é rebuscado (chave `<id>:e<n>`). Item não some; vira `fora` com motivo.
 
@@ -30,7 +31,7 @@ Exemplares e anti-exemplares de **deck** inteiro: [GUIA-4-AULA](GUIA-4-AULA.md) 
 - **Uma passada de busca:** `python3 -m nebli.semantica buscar <corrida> "<id do item>=<frase em inglês>" …` para cada item (roda em AnKing e todos os acervos). `nebli.semantica sugerir` aponta seções; declarar em `busca/varredura-anking.json` (`secoes`) as do tema e listá-las com `nebli.semantica secoes`.
 - **Escolher:** só se escreve no `spec.py` o que entra. Sem decisão para o que não entra; nenhum card entra por pontuação de semelhança. HY das seções entra por padrão (o aviso lista os que ficaram em `busca/hy-fora.txt`).
 - `spec.py`, na ordem das lâminas: `ak(...)` cópia **como é** (o build recusa texto, verso ou reescrita em cópia), `sh(...)` associada, `au(...)` autoral para o que sobrou ou para o fio da aula. Todo card aponta `itens=[…]`.
-- **Autoral:** abrir a CARTILHA no tipo dele, puxar o exemplar (`python3 -m nebli.banco_exemplares ver <nid>` ou `buscar <assunto>`) e fazer filho dele. Explica o porquê; lacuna de 1 a 3 palavras com uma resposta; resposta em `<b>` no cloze, pista em `<u>`; verso curto que acrescenta; figura real quando o conceito é visual, com a lâmina de origem em `imagens-vistas.json`.
+- **Autoral:** abrir a CARTILHA no tipo dele, puxar o exemplar (`python3 -m nebli.banco_exemplares ver <nid>` ou `buscar <assunto>`) e fazer filho dele. Explica o porquê; lacuna de 1 a 3 palavras com uma resposta; resposta em `<b>` no cloze, pista curta em `<u>` (o nome ou atributo que, lido sozinho, puxa a resposta; nunca oração), em organizador uma pista por linha (teste do olhar, família `negrito-resposta-e-pista`); verso curto que acrescenta; figura real quando o conceito é visual, com a lâmina de origem em `imagens-vistas.json`.
 - `python3 build.py` → `plan.json`. Script novo na corrida só para o que é daquela aula; o que se repete vai para `nebli/`.
 
 ## 4. Revisar uma vez (gate 5)
@@ -52,7 +53,7 @@ Exemplares e anti-exemplares de **deck** inteiro: [GUIA-4-AULA](GUIA-4-AULA.md) 
 4. Autoral: tem lacuna e negrito, resposta não aparece, idioma, cor, figura certa, legível e não repetida.
 5. Um revisor comparou cada autoral com um exemplar e conferiu a completude; instalado = plano.
 
-**Avisos** (aparecem, não travam): média de palavras, proporção de autoral, clínica, resposta repetida, peso do exemplo, organizador de lista, HY fora, pontos de forma. Também valem as travas de frente: relatório AnKing, estruturas de anatomia, UC07, UC19, correções vigentes, sem Only_Step_2.
+**Avisos** (aparecem, não travam): média de palavras, proporção de autoral, clínica, resposta repetida, peso do exemplo, organizador de lista, HY fora, pontos de forma, lugar do destaque (`lint_cards.avisos_destaque`). Também valem as travas de frente: relatório AnKing, estruturas de anatomia, UC07, UC19, correções vigentes, sem Only_Step_2.
 
 Passou de **uma sessão** (4–8 h) num deck: parar, dizer onde travou e propor o corte.
 

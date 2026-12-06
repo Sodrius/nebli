@@ -187,6 +187,36 @@ def check_v21_destaques(text_html):
     return probs
 
 
+def avisos_destaque(text_html):
+    """06/12 (rodada de aprendizado de negrito e sublinhado). Davi: “o negrito deve direcionar o meu olhar para aquilo que me ajuda a
+    acertar o card mais fácil, que não é o que tem sido feito” (1794688986933). Depois da trava de 26/11 (resposta em negrito no
+    cloze + algum destaque fora), as reclamações que voltaram foram de LUGAR, não de presença: linha de organizador sem pista própria
+    (1794506376871, Davi: “sublinhado”; a versão de 1794790689063 que ele marcou como “negrito e sublinhado zuados”), sublinhado de
+    oração inteira (1792659607326 antes: 6 palavras) e destaques competindo. Que a oração sublinhada seja o defeito em 1794491889244 e
+    1793875228027 é leitura nossa: Davi escreveu só “negrito”. Medido em 06/12: organizador com linha sem pista em 53% dos reprovados por
+    negrito, 0% dos editados/elogiados por negrito. É aviso para o revisor, não trava: o julgamento de qual palavra induz é dele."""
+    out = []
+    t = text_html or ""
+    fora = CLOZE.sub(" ¤ ", t)
+    for u in re.findall(r"<u>(.*?)</u>", fora, re.S):
+        n = len(plain(u).split())
+        if n > 5:  # Davi sublinhou 5 palavras em 1794245993191; o reprovado 1792659607326 tinha 6
+            out.append(f"sublinhado longo ({n} palavras: “{plain(u)[:40]}”): sublinhar só o nome ou atributo que puxa a resposta")
+    linhas = [l for l in re.split(r"<br\s*/?>|</div>\s*<div[^>]*>", t) if "{{c" in l]
+    if len(linhas) >= 2:
+        sem = []
+        for l in linhas:
+            resto = CLOZE.sub(" ", l)
+            rotulo = plain(resto).split(":")[0].strip(" -–") if ":" in plain(resto) else ""
+            if rotulo and not re.search(r"<(?:u|b|i|strong|em)\b", resto) and len(CLOZE.findall(l)) < 2:
+                sem.append(rotulo[:25])
+        if sem:
+            out.append(f"organizador com linha sem pista destacada ({', '.join(sem[:3])}): sublinhar em cada linha o que a separa das outras")
+    elif len(re.findall(r"<(?:u|b|strong)\b", fora)) >= 4:
+        out.append("quatro ou mais destaques fora da lacuna: deixar a pista que induz e o qualificador que discrimina")
+    return out
+
+
 def check_v10_feedback(text_html):
     """Regressões objetivas dos comentários de 31/10, para corridas v10+."""
     probs = []

@@ -42,13 +42,13 @@ O verso responde por que a resposta da lacuna é aquela: mecanismo, consequênci
   Davi disse deste: “genérico, faltou pq on comentário”
 
 ### 1.5 negrito · `negrito-resposta-e-pista` · voltou 2×
-A resposta vai em negrito dentro do cloze, o assunto ou atributo que puxa a resposta vai sublinhado (itálico para termo-imagem) e negrito fora da lacuna só no qualificador que discrimina. Todo card tem destaque, e olhando só os destaques se sabe do que trata e qual é a pista.
-> “ESTOU GOSTANDO DE COMO O NEGRITO TÁ FICANDO TEM QUE JÁ SAIR ASSIM DO PIPELINE”
+O destaque dirige o olhar para o que faz acertar, e tem de sair assim do pipeline. A resposta vai em negrito dentro de toda lacuna, inclusive de índice novo. Fora dela, sublinhar a pista curta: palavra ou sintagma nominal curto que, lido sozinho, puxa a resposta (pode ser um verbo isolado), nunca oração nem verbo com objeto. Negrito fora da lacuna só no termo que separa o card do vizinho (qualificador, ou o nome da estrutura quando ela distingue). No organizador, o título nomeia o eixo e cada linha tem a própria pista, sublinhada (1795111511021) ou em negrito quando é o qualificador (1791625427907). O assunto nunca é o único destaque. Teste: lendo só os destaques, sabe-se do que o card trata e qual é a pista.
+> “o negrito deve direcionar o meu olhar para aquilo que me ajuda a acertar o card mais fácil, que não é o que tem sido feito”
 - ✓ Modelo 1794322622946: An **imperforate anus** can result when the {{c1::**anal membrane**}} __persists__ or when the **urorectal septum** divides the cloaca abnormally.
   verso: A persistent membrane obstructs the **anal opening**. In a high malformation, the rectum can end above the pelvic floor. / / [figura bc10-cloaca-septacao.png]
-- ✗ Anti 1794688823157: **Mesos**, que prendem a víscera à parede posterior: / / - suspende as alças do delgado: {{c1::mesentério}} / - divide a cavidade em dois andares: {{c1::mesocolo transverso}} / - prende a alça da fossa ilíaca esquerda: {{c2::mesocolo sigmoide}} / - prende o divertículo vermiforme: …
-  verso: All are double peritoneal folds carrying the vessels of the organ
-  Davi disse deste: “negrito”
+- ✗ Anti 1794506376871: Each **helper T-cell pattern** is pushed by its own cytokine: / / - Th1: {{c1::IFN-γ}} / - Th2: {{c1::IL-4}} / - Th17: TGF-β plus {{c1::IL-6}}
+  verso: A pattern that starts first keeps itself going, and its cytokines block the other patterns. / TGF-β …
+  Davi disse deste: “sublinhado”
 
 ### 1.6 organizador · `organizador-uma-palavra-por-aspecto` · voltou 2×
 Organizador em pé: título que nomeia o eixo, linha vazia, uma linha por item com pista de 1 a 2 palavras e resposta de preferência 1 (máximo 2); nenhuma linha sem lacuna e qualificador (mostly, classically) fora; explicação vai ao verso. Uma palavra vale para a lacuna, não deixa o título sem verbo.
@@ -110,7 +110,16 @@ Só entra o que ensina um item desta aula e dura: processos antes de clínica, n
 - ✗ Anti 1792166988890: What is the most common primary immunodeficiency ? {{c1::Selective IgA deficiency}}
   Davi disse deste: “excesso de card de clínica: isso aqui tudo é legal, mas eu vou aprender mais para frente no momento quero aprender a base bem”
 
-### 1.13 lacuna · `lacuna-curta`
+### 1.13 conteudo · `cobrir-o-que-a-prova-pede`
+Deck completo deixa reconstruir a aula e responder a prova, não só repetir cada lâmina. Deck raso é o que dá o resultado sem o porquê, e organizador ou visão geral não substitui os cards do porquê. Antes da busca, a lista ganha os cards de ligação que mais faltaram: visão geral ou organizador de cada conjunto que o deck cobre em vários cards parecidos (nos casos de Davi, grupos de três ou mais); contraste de cada par que se confunde (H1 × H2, hemaglutinação × inibição, simpático × parassimpático); o básico que a aula pressupõe e a prova cobra (o que inerva cada órgão, anatomia dos ductos); AnKing do tema e IO das estruturas do material de veterano, de preferência Kenhub com IO de qualidade. Card pedido em comentário é acrescentado, nunca troca o que existe.
+> “deck ficou raso / faltou coisa no deck que cai na prova também, relações de livro/material de veterano/ prova / é essencial complementar / deck está raso!!!!!!!!!!!!! falta o porquê, não só o final”
+- ✓ Modelo 1794790684914: __Inervação da língua__: / / 1/3 **posterior**, {{c2::**sensibilidade/gustação**}}: {{c1::**glossofaríngeo (IX)**}} / Músculos, {{c2::**motricidade**}}: {{c1::**hipoglosso (XII)**}}
+  verso: IX carries both general sensation and taste / XII supplies tongue muscles except palatoglossus, supplied by X / / [figura c0112-1794790684914-focal-v2.jpg]
+- ✗ Anti 1795688936884: Above the __esophageal hiatus__, fibers from both vagi form the {{c1::**esophageal plexus**}} and then regroup as anterior and posterior vagal trunks.
+  verso: Esophageal plexus / It wraps the thoracic esophagus; the vagal trunks leave it at the hiatus / / …
+  Davi disse deste: “nesse deck faltou card que menciona a inervação simpática e parassimpática dos órgãos não ficou claro para mim o quê inerva o quê”
+
+### 1.14 lacuna · `lacuna-curta`
 Cada lacuna tem 1 a 3 palavras (preferir uma ou duas), de preferência no fim da frase. Resposta longa se resolve deixando parte visível; pergunta de raciocínio cobra o termo, nunca a frase.
 > “não quero ter que ficar com 5 palavras por cloze”
 - ✓ Modelo 1794420136378: Three routes of **metastatic spread**: / / - {{c2::**carcinomas**}}: {{c1::**lymphatic**}} / - {{c3::**sarcomas**}}: {{c1::**hematogenous**}} / - {{c4::**ovarian carcinoma**}}: {{c1::**cavities**}}
@@ -119,7 +128,7 @@ Cada lacuna tem 1 a 3 palavras (preferir uma ou duas), de preferência no fim da
   verso: Proteases clear a route and expose matrix-binding sites. Chemotactic cues and tumor-cell motility …
   Davi disse deste: “DEIXAR MENOS PALAVRAS POR CLOZE”
 
-### 1.14 lacuna · `uma-resposta-so`
+### 1.15 lacuna · `uma-resposta-so`
 Só uma resposta pode completar a lacuna: sem x ou y, sem descrição ampla que admita várias. Tapar, pensar numa alternativa plausível e acrescentar na frente a função, o trajeto ou o critério que a elimina.
 > “CLOZE PODE TER VÁRIAS RESPOSTAS”
 - ✓ Modelo 1790981519924: **Intestinal lymph carrying chylomicrons** enters the left venous angle through the {{c1::**thoracic duct**}}.
@@ -167,7 +176,6 @@ Um card por condição com o achado ou mecanismo que sempre se associa a ela: co
 
 ## 3. Também vale (puxar o exemplar quando o card for desse tipo)
 
-- **conteudo** `cobrir-o-que-a-prova-pede`: Planejar o card que a prova cobra: visão geral, comparação (simpático x parassimpático), ordem e um organizador por órgão ou eixo quando a questão pede para descrever; o organizador não substitui os cards do porquê. ✗1795688936884
 - **conteudo** `custo-efetividade`: Um card carrega mais de uma coisa útil sem custo extra: consequência em sequência, a informação vizinha deduzida ou retomada no verso; sem virar frase-parágrafo com dois objetivos. ✓1790972069911
 - **conteudo** `uma-informacao-por-card`: Um objetivo por card: segunda frase com outro fato sai ou vira outro card; dentro do mesmo fato pode haver várias lacunas, cada uma com seu índice. ✓1795688945810 ✗1792697326995
 - **contexto** `sigla-e-termo-explicados`: Sigla nunca sozinha na frente ou na lacuna (nome por extenso na frente ou no verso) e termo obscuro ou sinônimo explicado no verso. ✓1792261811401 ✗1791627548276
