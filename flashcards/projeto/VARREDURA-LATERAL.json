@@ -751,7 +751,7 @@
    "pronto": false
   },
   "1791667094988": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-20",
@@ -762,6 +762,16 @@
      ],
      "evidencia": "semeado de varredura-G1.json (1 avaliação(ões) naquela varredura)",
      "criterios_ativos": 1
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "A primeira recuperação indica o sistema. A segunda não especifica que se querem os fragmentos efetores de C3 e C5; “release” sozinho não diferencia as moléculas.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -873,7 +883,7 @@
    "pronto": false
   },
   "1794491879844": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-20",
@@ -884,6 +894,16 @@
      ],
      "evidencia": "semeado de varredura-G1.json (1 avaliação(ões) naquela varredura)",
      "criterios_ativos": 1
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "Débito e resistência são os determinantes imediatos da pressão. A frente usa volume efetivo como via alternativa sem explicar se inclui vasodilatação; verificar o objetivo original.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -1109,7 +1129,7 @@
    "pronto": false
   },
   "1794491887165": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-20",
@@ -1120,6 +1140,16 @@
      ],
      "evidencia": "semeado de varredura-G1.json (1 avaliação(ões) naquela varredura)",
      "criterios_ativos": 1
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "A pré-carga tende a cair no modelo não ressuscitado; a formulação genérica não informa volume administrado nem função cardíaca.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -1157,7 +1187,7 @@
    "pronto": false
   },
   "1794491887916": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-20",
@@ -1168,6 +1198,16 @@
      ],
      "evidencia": "semeado de varredura-G1.json (1 avaliação(ões) naquela varredura)",
      "criterios_ativos": 1
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "A lesão do SNC só delimita mecanismo se for neurogênica com perda simpática. Bradicardia e queda de retorno ancorariam melhor a direção.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -2251,7 +2291,7 @@
    "pronto": false
   },
   "1792240571243": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-20",
@@ -2262,6 +2302,16 @@
      ],
      "evidencia": "semeado de varredura-G2.json (1 avaliação(ões) naquela varredura)",
      "criterios_ativos": 1
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "A frente apresenta origem monoclonal como regra universal. O contraste didático com hiperplasia fica em aberto até conferir as exceções com a fonte da aula.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -2437,7 +2487,7 @@
    "pronto": false
   },
   "1794420110608": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-20",
@@ -2448,12 +2498,22 @@
      ],
      "evidencia": "semeado de varredura-G2.json (1 avaliação(ões) naquela varredura)",
      "criterios_ativos": 1
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "bom",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "Eixos visíveis distinguem três níveis de nomenclatura, sem obrigar uma alteração única a preencher os três.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
   },
   "1794420110910": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-20",
@@ -2464,6 +2524,16 @@
      ],
      "evidencia": "semeado de varredura-G2.json (1 avaliação(ões) naquela varredura)",
      "criterios_ativos": 1
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "defeito",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "“automnous” tem erro de escrita, e absoluta irreversibilidade e monoclonalidade não são definições universais. A lista esconde todos os descritores sem pistas independentes.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -2547,7 +2617,7 @@
    "pronto": false
   },
   "1794420112229": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-20",
@@ -2558,6 +2628,14 @@
      ],
      "evidencia": "semeado de varredura-G2.json (1 avaliação(ões) naquela varredura)",
      "criterios_ativos": 1
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [],
+     "evidencia": "A lâmina mostra projeções epiteliais com eixos fibrovasculares, mas sozinha não demonstra a diferença de invasão entre as duas classes cobradas.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -2823,7 +2901,7 @@
    "pronto": false
   },
   "1794420115482": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-20",
@@ -2834,6 +2912,16 @@
      ],
      "evidencia": "semeado de varredura-G2.json (1 avaliação(ões) naquela varredura)",
      "criterios_ativos": 1
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "O osso como local admite muitos tumores. A pista só se torna específica se disser matriz óssea ou osteoide e delimitar a comparação de nomenclatura.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -2917,7 +3005,7 @@
    "pronto": false
   },
   "1794420116782": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-20",
@@ -2928,6 +3016,16 @@
      ],
      "evidencia": "semeado de varredura-G2.json (1 avaliação(ões) naquela varredura)",
      "criterios_ativos": 1
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "As três primeiras linhagens dão os nomes clássicos. Célula germinativa sem órgão ou padrão histológico admite outros tumores de nome em -oma, como disgerminoma.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -2997,7 +3095,7 @@
    "pronto": false
   },
   "1794420118303": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-20",
@@ -3008,6 +3106,16 @@
      ],
      "evidencia": "semeado de varredura-G2.json (1 avaliação(ões) naquela varredura)",
      "criterios_ativos": 1
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "defeito",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "Todos os critérios ficam escondidos no mesmo irmão. O título não identifica os quatro eixos pedidos e impede recuperar qual lista o card espera.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -3039,7 +3147,7 @@
    "pronto": false
   },
   "1794420118805": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-20",
@@ -3050,12 +3158,22 @@
      ],
      "evidencia": "semeado de varredura-G2.json (1 avaliação(ões) naquela varredura)",
      "criterios_ativos": 1
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "bom",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "A combinação e o qualificador “tends” induzem a classe típica, sem transformar características em critério diagnóstico absoluto.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
   },
   "1794420119101": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-20",
@@ -3066,12 +3184,22 @@
      ],
      "evidencia": "semeado de varredura-G2.json (1 avaliação(ões) naquela varredura)",
      "criterios_ativos": 1
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "A frente mostra tendências de crescimento e fixação. O verso equipara crescimento rápido a uma faixa de meses sem contexto de tipo tumoral ou evidência.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
   },
   "1794420119353": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-20",
@@ -3082,6 +3210,16 @@
      ],
      "evidencia": "semeado de varredura-G2.json (1 avaliação(ões) naquela varredura)",
      "criterios_ativos": 1
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "Biopsia e excisão são duas vias comuns de tecido, mas a frente absoluta não inclui citologia selecionada ou condições em que até histologia exige contexto.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -3139,7 +3277,7 @@
    "pronto": false
   },
   "1794420120102": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-20",
@@ -3150,6 +3288,16 @@
      ],
      "evidencia": "semeado de varredura-G2.json (1 avaliação(ões) naquela varredura)",
      "criterios_ativos": 1
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "O grau de semelhança histológica está correto. O verso equipara diferenciação ruim a divisão rápida e precisa distinguir diferenciação de atividade proliferativa.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -11893,7 +12041,7 @@
    "pronto": false
   },
   "1793986731912": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-20b",
@@ -11904,6 +12052,16 @@
      ],
      "evidencia": "Organizador autoral com quatro lacunas no mesmo índice (F1: no máximo 3 por índice; Anti 1794420112580). Acrescenta-se c2 na primeira e na última linha; primary e secondary ficam juntos no c1 (separá-los entregaria um pelo outro). c1 continua existindo.",
      "criterios_ativos": 39
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "Os mecanismos sustentam a etapa, mas a palavra balance depende do rótulo exato do esquema da aula, não verificável só pela frente.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -11957,7 +12115,7 @@
    "pronto": false
   },
   "1793986732839": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-20b",
@@ -11966,6 +12124,14 @@
      "criterios": [],
      "evidencia": "lido frente, irmãos, verso e figura quando de imagem; nenhum dos 39 critérios ferido",
      "criterios_ativos": 39
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "bom",
+     "criterios": [],
+     "evidencia": "A figura separa as vias, converge na geração de trombina e mostra a estabilização do tampão por fibrina. Fecha a diferença entre hemostasia primária e secundária.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -11995,7 +12161,7 @@
    "pronto": false
   },
   "1793986733589": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-20b",
@@ -12004,6 +12170,14 @@
      "criterios": [],
      "evidencia": "lido frente, irmãos, verso e figura quando de imagem; nenhum dos 39 critérios ferido",
      "criterios_ativos": 39
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "bom",
+     "criterios": [],
+     "evidencia": "A seta destaca o fator de von Willebrand no ponto de ancoragem subendotelial e o verso explica o contexto de alto cisalhamento.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -12047,7 +12221,7 @@
    "pronto": false
   },
   "1793986734608": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-20b",
@@ -12058,6 +12232,16 @@
      ],
      "evidencia": "Cópia AnKing reescrita pelo NEBLI perdeu as linhas da fonte (forma estrelada; Ca²⁺ ajuda a cascata) e ganhou ressalva de metatexto (\"should not be attributed to P2Y₁₂ alone\"). Volta o conteúdo da fonte, ligado ao receptor certo (P2Y₁/Gq), sem \";\".",
      "criterios_ativos": 39
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "defeito",
+     "criterios": [
+      "comentarios-2026-11-20b-14"
+     ],
+     "evidencia": "A figura diferencia mudança de forma e união de plaquetas, mas omite os receptores P2Y₁/P2Y₁₂ e as duas vias de sinal que individualizam os alvos.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -15304,7 +15488,7 @@
    "pronto": false
   },
   "1793986735312": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-25",
@@ -15313,6 +15497,16 @@
      "criterios": [],
      "evidencia": "",
      "criterios_ativos": 48
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "A redação ampla permite ativação e agregação relacionadas. A imagem ou o contexto da seção poderia distinguir o alvo pretendido.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -15938,7 +16132,7 @@
    "pronto": false
   },
   "1792348025216": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-25",
@@ -15947,6 +16141,14 @@
      "criterios": [],
      "evidencia": "",
      "criterios_ativos": 48
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [],
+     "evidencia": "O mapa delimita a superfície lateral da cerebral média, mas não identifica os giros pré e pós-central que a frente usa para restringir o alvo.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -16602,7 +16804,7 @@
    "pronto": false
   },
   "1792350074109": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-25",
@@ -16613,6 +16815,14 @@
      ],
      "evidencia": "Mesma figura kh-anterior-communicating-artery.jpg em 3 cards do deck, sem mostrar o alvo de cada lacuna",
      "criterios_ativos": 48
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [],
+     "evidencia": "A vista basal mostra o anel, mas a ausência de rótulos e de verso dificulta conferir quais segmentos formam os pares citados.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -16704,7 +16914,7 @@
    "pronto": false
   },
   "1793986735816": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-25",
@@ -16713,6 +16923,14 @@
      "criterios": [],
      "evidencia": "",
      "criterios_ativos": 48
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "bom",
+     "criterios": [],
+     "evidencia": "O painel extrínseco coloca fator tecidual ao lado de VII/VIIa, em posição distinta da ativação por contato.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -17372,7 +17590,7 @@
    "pronto": false
   },
   "1793986736165": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-25",
@@ -17381,6 +17599,16 @@
      "criterios": [],
      "evidencia": "",
      "criterios_ativos": 48
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "defeito",
+     "criterios": [
+      "comentarios-2026-11-20b-14"
+     ],
+     "evidencia": "O diagrama mostra cálcio em vários passos, mas não representa a superfície fosfolipídica como suporte das reações cobradas.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -18050,7 +18278,7 @@
    "pronto": false
   },
   "1793986736413": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-25",
@@ -18059,6 +18287,14 @@
      "criterios": [],
      "evidencia": "",
      "criterios_ativos": 48
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "bom",
+     "criterios": [],
+     "evidencia": "A sequência visual nomeia IIa na conversão de fibrinogênio em monômeros de fibrina, abaixo da convergência das vias.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -18598,7 +18834,7 @@
    "pronto": false
   },
   "1792350076210": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-25",
@@ -18610,6 +18846,14 @@
      ],
      "evidencia": "Comunicante anterior vem das cerebrais anteriores: lacuna sai pelo termo repetido; figura repetida",
      "criterios_ativos": 48
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "bom",
+     "criterios": [],
+     "evidencia": "O segmento transversal curto entre os dois A1 está marcado entre as cerebrais anteriores, permitindo distinguir a comunicante.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -19019,7 +19263,7 @@
    "pronto": false
   },
   "1793986735564": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-25",
@@ -19030,6 +19274,14 @@
      ],
      "evidencia": "51 palavras — família: tamanho",
      "criterios_ativos": 48
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "bom",
+     "criterios": [],
+     "evidencia": "Na imagem, vWF prende uma plaqueta ao subendotélio e o fibrinogênio liga duas plaquetas pelos receptores de agregação.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -19447,7 +19699,7 @@
    "pronto": false
   },
   "1792350073731": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-27",
@@ -19458,6 +19710,14 @@
      ],
      "evidencia": "resposta do cloze sem negrito (corrigido no lote do comando r)",
      "criterios_ativos": 60
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "bom",
+     "criterios": [],
+     "evidencia": "A vista basal mostra os ramos comunicantes entre os sistemas. O verso condiciona o desvio ao calibre e ao local da obstrução.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -20050,7 +20310,7 @@
    "pronto": false
   },
   "1793986737192": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-27",
@@ -20061,6 +20321,14 @@
      ],
      "evidencia": "resposta do cloze sem negrito (corrigido no lote do comando r)",
      "criterios_ativos": 60
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [],
+     "evidencia": "O gráfico liga tPA, plasminogênio e plasmina. O verso atribui uma finalidade à liberação endotelial que o esquema não estabelece.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -20479,7 +20747,7 @@
    "pronto": false
   },
   "1792350077635": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-27",
@@ -20490,6 +20758,16 @@
      ],
      "evidencia": "resposta do cloze sem negrito (corrigido no lote do comando r)",
      "criterios_ativos": 60
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "defeito",
+     "criterios": [
+      "comentarios-2026-11-20b-15"
+     ],
+     "evidencia": "O mapa arterial mostra o território medial, mas a segunda figura traz rótulos minúsculos de consequências lobares alheias ao território cobrado.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -20554,7 +20832,7 @@
    "pronto": false
   },
   "1793986738089": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-27",
@@ -20565,6 +20843,16 @@
      ],
      "evidencia": "resposta do cloze sem negrito (corrigido no lote do comando r)",
      "criterios_ativos": 60
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "A resposta de vasodilatação é coerente. O verso atribui normalização de fluxo laminar e afastamento das plaquetas à vasodilatação sem delimitar a geometria ou o contexto.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -20946,7 +21234,7 @@
    "pronto": false
   },
   "1792350077936": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-27",
@@ -20957,6 +21245,16 @@
      ],
      "evidencia": "resposta do cloze sem negrito (corrigido no lote do comando r)",
      "criterios_ativos": 60
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "O valor não informa de qual borda se mede nem delimita vista. Pelo território junto à margem superior medial, a relação com a anterior fica inequívoca.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -21023,7 +21321,7 @@
    "pronto": false
   },
   "1793986738340": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-27",
@@ -21034,6 +21332,14 @@
      ],
      "evidencia": "resposta do cloze sem negrito (corrigido no lote do comando r)",
      "criterios_ativos": 60
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [],
+     "evidencia": "As micrografias mostram a diferença após PGI₂, enquanto os outros irmãos exigem NO e origem plaquetária de TXA₂. A figura cobre um lado delimitado da comparação.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -21283,7 +21589,7 @@
    "pronto": false
   },
   "1792244862578": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-27",
@@ -21294,6 +21600,14 @@
      ],
      "evidencia": "resposta do cloze sem negrito (corrigido no lote do comando r)",
      "criterios_ativos": 60
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [],
+     "evidencia": "As setas marcam as pirâmides em cortes do bulbo. A travessia pela linha média cobrada em um irmão não está assinalada de forma inequívoca.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -21411,7 +21725,7 @@
    "pronto": false
   },
   "1792350078186": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-27",
@@ -21423,6 +21737,14 @@
      ],
      "evidencia": "resposta do cloze sem negrito (corrigido no lote do comando r); verso vazio (escrito nesta rodada)",
      "criterios_ativos": 60
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "bom",
+     "criterios": [],
+     "evidencia": "A vista medial combina a distribuição da cerebral anterior e o esquema de território. O verso situa perna e pé no córtex medial.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -21896,7 +22218,7 @@
    "pronto": false
   },
   "1792350079734": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-27",
@@ -21907,6 +22229,14 @@
      ],
      "evidencia": "verso vazio (escrito nesta rodada)",
      "criterios_ativos": 60
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "bom",
+     "criterios": [],
+     "evidencia": "Na dissecção, o encontro entre A1 e ICA está marcado ao lado da origem da cerebral média. A posição medial de A1 distingue os dois ramos.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -22368,7 +22698,7 @@
    "pronto": false
   },
   "1792350080085": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-27",
@@ -22380,6 +22710,14 @@
      ],
      "evidencia": "resposta do cloze sem negrito (corrigido no lote do comando r); verso vazio (escrito nesta rodada)",
      "criterios_ativos": 60
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "bom",
+     "criterios": [],
+     "evidencia": "A seta Pericallosal artery termina no ramo junto ao corpo caloso. A figura recortada e o verso o separam dos ramos mais altos.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -22838,7 +23176,7 @@
    "pronto": false
   },
   "1792350080385": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-27",
@@ -22847,6 +23185,16 @@
      "criterios": [],
      "evidencia": "frente com uma informação, verso presente e diferente da frente, destaques v21; conceito não visual ou com figura",
      "criterios_ativos": 60
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "defeito",
+     "criterios": [
+      "comentarios-2026-11-20b-14"
+     ],
+     "evidencia": "O desenho identifica trajeto arterial, mas não delimita o lóbulo paracentral nem a representação cortical da perna que a pergunta cobra.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -23305,7 +23653,7 @@
    "pronto": false
   },
   "1792350080685": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-27",
@@ -23317,6 +23665,14 @@
      ],
      "evidencia": "resposta do cloze sem negrito (corrigido no lote do comando r); verso vazio (escrito nesta rodada)",
      "criterios_ativos": 60
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "bom",
+     "criterios": [],
+     "evidencia": "Na face medial, o rótulo da cerebral anterior aponta a superfície frontal/parietal e a cerebral posterior à área occipital.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -23383,7 +23739,7 @@
    "pronto": false
   },
   "1793986739962": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-11-27",
@@ -23394,6 +23750,14 @@
      ],
      "evidencia": "resposta do cloze sem negrito (corrigido no lote do comando r)",
      "criterios_ativos": 60
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "bom",
+     "criterios": [],
+     "evidencia": "O esquema marca GPIb na plaqueta e vWF na interface com o subendotélio. A nota do verso explica a manifestação clínica associada à falha de adesão.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -24298,7 +24662,7 @@
    "pronto": false
   },
   "1793875226975": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-12-01",
@@ -24309,6 +24673,16 @@
      ],
      "evidencia": "Dicas com iniciais P…/k…/b… ainda na frente; não encerradas por simples negrito.",
      "criterios_ativos": 65
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "As localizações dão um conjunto de possibilidades, mas não deixam cada alvo único. Verificar se a organização deve cobrar exemplos canônicos ou um processo em cada linha.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -24696,7 +25070,7 @@
    "pronto": false
   },
   "1792350082386": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-12-01",
@@ -24705,6 +25079,14 @@
      "criterios": [],
      "evidencia": "Frente e verso lidos na triagem textual. Não há mudança mecânica pendente fora dos decks cobertos; a adequação integral da figura não foi certificada nesta varredura.",
      "criterios_ativos": 65
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "bom",
+     "criterios": [],
+     "evidencia": "A vista cervical destaca as carótidas internas em verde e mostra sua continuidade com as carótidas comuns na bifurcação.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -24872,7 +25254,7 @@
    "pronto": false
   },
   "1793986740629": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-12-01",
@@ -24881,6 +25263,14 @@
      "criterios": [],
      "evidencia": "Frente lida e passou no filtro atual de destaques. Sem inspeção integral de imagem/verso contra todos os critérios históricos, não recebe aprovação global.",
      "criterios_ativos": 65
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "bom",
+     "criterios": [],
+     "evidencia": "A seta Glanzmann aponta GPIIb/IIIa exatamente onde fibrinogênio forma a ponte entre plaquetas. A figura separa o defeito de adesão lateral.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -25764,7 +26154,7 @@
    "pronto": false
   },
   "1792350083811": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-12-01",
@@ -25773,6 +26163,16 @@
      "criterios": [],
      "evidencia": "Frente lida e passou no filtro atual de destaques. Sem inspeção integral de imagem/verso contra todos os critérios históricos, não recebe aprovação global.",
      "criterios_ativos": 65
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "defeito",
+     "criterios": [
+      "comentarios-2026-11-20b-15"
+     ],
+     "evidencia": "O mapa arterial delimita a convexidade da cerebral média. A tabela lobar ao lado repete a mesma prancha ampla usada noutro card e reduz a legibilidade no celular.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -25930,7 +26330,7 @@
    "pronto": false
   },
   "1793986741240": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-12-01",
@@ -25939,6 +26339,16 @@
      "criterios": [],
      "evidencia": "Frente lida e passou no filtro atual de destaques. Sem inspeção integral de imagem/verso contra todos os critérios históricos, não recebe aprovação global.",
      "criterios_ativos": 65
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "defeito",
+     "criterios": [
+      "comentarios-2026-11-20b-14"
+     ],
+     "evidencia": "COX-1 está assinalada, porém o produto aparece num grupo genérico de prostanoides. A figura não acompanha o trajeto especificamente até TXA₂.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -26288,7 +26698,7 @@
    "pronto": false
   },
   "1792350084510": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-12-01",
@@ -26297,6 +26707,16 @@
      "criterios": [],
      "evidencia": "Frente e verso lidos na triagem textual. Não há mudança mecânica pendente fora dos decks cobertos; a adequação integral da figura não foi certificada nesta varredura.",
      "criterios_ativos": 65
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "defeito",
+     "criterios": [
+      "comentarios-2026-11-20b-01"
+     ],
+     "evidencia": "A ilustração do sulco lateral mostra a cerebral média exposta, sem revelar os pequenos ramos lenticuloestriados ou o trajeto até as estruturas profundas.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -26450,7 +26870,7 @@
    "pronto": false
   },
   "1793986741489": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-12-01",
@@ -26461,6 +26881,14 @@
      ],
      "evidencia": "Inibição de expressão de GPIIb/IIIa deve distinguir ativação conformacional do receptor.",
      "criterios_ativos": 65
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "bom",
+     "criterios": [],
+     "evidencia": "As micrografias controladas mostram agregados fluorescentes grandes no controle e o efeito sob clopidogrel. O verso situa o bloqueio de P2Y₁₂ antes da ativação de GPIIb/IIIa.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -26810,7 +27238,7 @@
    "pronto": false
   },
   "1792350084809": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-12-01",
@@ -26819,6 +27247,14 @@
      "criterios": [],
      "evidencia": "Frente e verso lidos na triagem textual. Não há mudança mecânica pendente fora dos decks cobertos; a adequação integral da figura não foi certificada nesta varredura.",
      "criterios_ativos": 65
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [],
+     "evidencia": "A imagem mostra o território superolateral da cerebral média, mas a vista cortical fechada não permite localizar a ínsula incluída na frente.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -27346,7 +27782,7 @@
    "pronto": false
   },
   "1792350085110": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-12-01",
@@ -27357,6 +27793,16 @@
      ],
      "evidencia": "Lista de territórios da cerebral média inclui tálamo sem qualificação; conferir ramos.",
      "criterios_ativos": 65
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "Todas as lacunas ficam ocultas juntas e outros componentes dos núcleos da base são plausíveis. Diferenciar eixo nuclear de feixes da cápsula ajudaria a recuperar o par.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -27510,7 +27956,7 @@
    "pronto": false
   },
   "1793986741988": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-12-01",
@@ -27521,6 +27967,16 @@
      ],
      "evidencia": "Cálcio da coagulação não pode ser atribuído exclusivamente aos grânulos plaquetários.",
      "criterios_ativos": 65
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "defeito",
+     "criterios": [
+      "comentarios-2026-11-20b-13"
+     ],
+     "evidencia": "A figura identifica cálcio na cascata, mas não mostra a distinção entre o cálcio plasmático e os grânulos densos plaquetários que o segundo irmão cobra.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -28036,7 +28492,7 @@
    "pronto": false
   },
   "1793986742339": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-12-01",
@@ -28045,6 +28501,16 @@
      "criterios": [],
      "evidencia": "Frente lida e passou no filtro atual de destaques. Sem inspeção integral de imagem/verso contra todos os critérios históricos, não recebe aprovação global.",
      "criterios_ativos": 65
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "Os irmãos recuperam a classificação didática; a afirmação de que colágeno é o gatilho fisiológico primário merece qualificação no esquema adotado pela aula.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -28551,7 +29017,7 @@
    "pronto": false
   },
   "1792350086885": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-12-01b",
@@ -28563,6 +29029,14 @@
      ],
      "evidencia": "Sem alerta no filtro textual de inicial, metatexto, negrito da resposta ou absoluto. Trecho: No polígono de Willis , a artéria que liga a carótida interna à cerebral posterior é a {{c1:: comunicante posterior }}. Conferência mecânica, sem auditoria factual integral.",
      "criterios_ativos": 70
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "bom",
+     "criterios": [],
+     "evidencia": "O rótulo da comunicante posterior termina no ramo curto que liga a carótida interna ao início da cerebral posterior.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -28894,7 +29368,7 @@
    "pronto": false
   },
   "1792350090760": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-12-01b",
@@ -28906,6 +29380,14 @@
      ],
      "evidencia": "Sem alerta no filtro textual de inicial, metatexto, negrito da resposta ou absoluto. Trecho: A artéria espinal anterior é ramo da artéria {{c1:: vertebral }}. Conferência mecânica, sem auditoria factual integral.",
      "criterios_ativos": 70
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "bom",
+     "criterios": [],
+     "evidencia": "A espinal anterior verde segue a face mediana ventral do bulbo e se conecta superiormente às vertebrais, como a frente descreve.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -29571,7 +30053,7 @@
    "pronto": false
   },
   "1792350093185": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-12-01b",
@@ -29583,6 +30065,14 @@
      ],
      "evidencia": "Pista textual destacada: artéria vertebral. Ausência de<u> isolada não prova pista ausente: o negrito/itálico já levanta o critério. Sem reescrita automática só para trocar tags.",
      "criterios_ativos": 70
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [],
+     "evidencia": "O verde identifica as vertebrais na região cervical alta, mas o desenho não nomeia o forame magno nem apresenta claramente os ramos listados.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -30613,7 +31103,7 @@
    "pronto": false
   },
   "1792350095237": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-12-01b",
@@ -30625,6 +31115,14 @@
      ],
      "evidencia": "Pista textual destacada: duas artérias vertebrais se unem. Ausência de<u> isolada não prova pista ausente: o negrito/itálico já levanta o critério. Sem reescrita automática só para trocar tags.",
      "criterios_ativos": 70
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "bom",
+     "criterios": [],
+     "evidencia": "A artéria verde basilar continua acima da junção das duas vertebrais e se apoia na face ventral da ponte.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -31015,7 +31513,7 @@
    "pronto": false
   },
   "1793875231200": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-12-01b",
@@ -31027,6 +31525,16 @@
      ],
      "evidencia": "Pista textual destacada: Granulation tissue. Ausência de<u> isolada não prova pista ausente: o negrito/itálico já levanta o critério. Sem reescrita automática só para trocar tags.",
      "criterios_ativos": 70
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "Cobrar todos os termos num irmão pode ser checklist legítimo. A falta de um eixo por termo deixa ambígua a linha celular se não houver a figura original.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -31357,7 +31865,7 @@
    "pronto": false
   },
   "1793875231450": {
-   "passadas": 1,
+   "passadas": 2,
    "historico": [
     {
      "rodada": "comentarios-2026-12-01b",
@@ -31369,6 +31877,16 @@
      ],
      "evidencia": "Sem alerta no filtro textual de inicial, metatexto, negrito da resposta ou absoluto. Trecho: Scar formation results in {{c1:: 75% }} of tensile strength regained by {{c2:: 3 }} months. Conferência mecânica, sem auditoria factual integral.",
      "criterios_ativos": 70
+    },
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "Os valores são aproximações e variam segundo tecido e fonte. Sem curso ou amostra definidos, a precisão de 75% e três meses é convencional.",
+     "criterios_ativos": 75
     }
    ],
    "pronto": false
@@ -33758,6 +34276,368 @@
     }
    ],
    "pronto": false
+  },
+  "1795724931703": {
+   "passadas": 1,
+   "historico": [
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "A frente delimita AMPK como hipótese investigada. O verso afirma interrupção de crescimento sem separar hipótese, resultado experimental e evidência clínica.",
+     "criterios_ativos": 75
+    }
+   ],
+   "pronto": false
+  },
+  "1795724940199": {
+   "passadas": 1,
+   "historico": [
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "Falta uma propriedade que diferencie NF-κB dos outros ramos de sinalização. O mecanismo de transcrição e a comparação com estabilização da proteína são o eixo útil.",
+     "criterios_ativos": 75
+    }
+   ],
+   "pronto": false
+  },
+  "1795724936627": {
+   "passadas": 1,
+   "historico": [
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "A ribose-5-fosfato é o precursor que se converte em PRPP. “Begins with” pode pedir o primeiro substrato comprometido e precisa distinguir o sentido de início.",
+     "criterios_ativos": 75
+    }
+   ],
+   "pronto": false
+  },
+  "1793875233025": {
+   "passadas": 1,
+   "historico": [
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "A conclusão global de queda das metaloproteinases pode ser dependente de enzima e fase. Uma pista de TIMP ou de degradação de matriz tornaria o alvo mais específico.",
+     "criterios_ativos": 75
+    }
+   ],
+   "pronto": false
+  },
+  "1795724928677": {
+   "passadas": 1,
+   "historico": [
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "A frente separa GLUT1/3 de GLUT4. O verso generaliza a relação entre agressividade e fluxo glicolítico e cita cem vezes sem fonte no card.",
+     "criterios_ativos": 75
+    }
+   ],
+   "pronto": false
+  },
+  "1795724939330": {
+   "passadas": 1,
+   "historico": [
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "O parceiro HIF-1β está correto. O verso chama HIF de bom alvo antitumoral sem delimitar isoforma, tumor ou estágio da evidência.",
+     "criterios_ativos": 75
+    }
+   ],
+   "pronto": false
+  },
+  "1793984246977": {
+   "passadas": 1,
+   "historico": [
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "Os rótulos genéricos e a resposta dupla não especificam como deduzir os dois alvos. A fonte da aula precisaria indicar a classificação pretendida.",
+     "criterios_ativos": 75
+    }
+   ],
+   "pronto": false
+  },
+  "1795724933457": {
+   "passadas": 1,
+   "historico": [
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "A lista funciona para estudo canônico, mas esconder os três termos sem substratos ou etapas exige apenas recitar uma enumeração.",
+     "criterios_ativos": 75
+    }
+   ],
+   "pronto": false
+  },
+  "1793887447390": {
+   "passadas": 1,
+   "historico": [
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "bom",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "A oposição entre origem endógena e exógena discrimina DAMPs de padrões do microrganismo sem pedir detalhes de qualquer patógeno.",
+     "criterios_ativos": 75
+    }
+   ],
+   "pronto": false
+  },
+  "1795724937480": {
+   "passadas": 1,
+   "historico": [
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "Glicólise não determina por si só um aumento global de NADH/NAD+; LDH e lançadeiras alteram o efeito por compartimento. A relação precisa de condição mitocondrial.",
+     "criterios_ativos": 75
+    }
+   ],
+   "pronto": false
+  },
+  "1795724932072": {
+   "passadas": 1,
+   "historico": [
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "A categoria biomassa permite mais de um destino a partir de acetil-CoA. Falta dica de membrana/acilação para restringir ácidos graxos.",
+     "criterios_ativos": 75
+    }
+   ],
+   "pronto": false
+  },
+  "1795724925880": {
+   "passadas": 1,
+   "historico": [
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "Lactato pode surgir mesmo sob oxigenação. A oposição “oxigênio não chega” depende da escala e condição de esforço, sem justificar tratar oferta de oxigênio como única causa.",
+     "criterios_ativos": 75
+    }
+   ],
+   "pronto": false
+  },
+  "1795724934580": {
+   "passadas": 1,
+   "historico": [
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "A via proposta depende da isoforma e do estado respiratório. A pista de regulação por ambos orienta IDH, mas a sequência poderia nomear a conversão que atrasa.",
+     "criterios_ativos": 75
+    }
+   ],
+   "pronto": false
+  },
+  "1795185228755": {
+   "passadas": 1,
+   "historico": [
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "A relação PTEN e PIP3 está correta. A afirmação de que PIP3 nunca se remove e a célula cresce sempre sem sinal pede qualificação.",
+     "criterios_ativos": 75
+    }
+   ],
+   "pronto": false
+  },
+  "1795724937976": {
+   "passadas": 1,
+   "historico": [
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "A dependência de integrinas ou proteólise diferencia modos. O tamanho de malha sozinho não fixa o modo de migração e a relação pode variar pelo modelo.",
+     "criterios_ativos": 75
+    }
+   ],
+   "pronto": false
+  },
+  "1795724930252": {
+   "passadas": 1,
+   "historico": [
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "bom",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "A estequiometria identifica transferência de fosfato entre adenilatos. Fosfocreatina exigiria outro substrato e não geraria AMP diretamente.",
+     "criterios_ativos": 75
+    }
+   ],
+   "pronto": false
+  },
+  "1793887450836": {
+   "passadas": 1,
+   "historico": [
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "Remodelação pode persistir por períodos diferentes. Dois anos só é recuperável como convenção da fonte, sem qualificador.",
+     "criterios_ativos": 75
+    }
+   ],
+   "pronto": false
+  },
+  "1795724929878": {
+   "passadas": 1,
+   "historico": [
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "bom",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "O hint compara aguda e crônica; a síndrome descrita é uma consequência sistêmica de doença persistente.",
+     "criterios_ativos": 75
+    }
+   ],
+   "pronto": false
+  },
+  "1795724936121": {
+   "passadas": 1,
+   "historico": [
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "bom",
+     "criterios": [
+      "comentarios-2026-12-03b-03"
+     ],
+     "evidencia": "A tríade inclui os doadores clássicos de átomos do anel. A palavra purina permanece visível no irmão que cobra a lista.",
+     "criterios_ativos": 75
+    }
+   ],
+   "pronto": false
+  },
+  "1792350090361": {
+   "passadas": 1,
+   "historico": [
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [],
+     "evidencia": "A figura separa o território occipital posterior no mapa, porém a vista lateral não mostra o contorno do mesencéfalo descrito na frente.",
+     "criterios_ativos": 75
+    }
+   ],
+   "pronto": false
+  },
+  "1793984244203": {
+   "passadas": 1,
+   "historico": [
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "defeito",
+     "criterios": [
+      "comentarios-2026-11-20b-13"
+     ],
+     "evidencia": "O diagrama termina em linhagens fetais e não mostra o ramo extraembrionário que distingue a potência da frente.",
+     "criterios_ativos": 75
+    }
+   ],
+   "pronto": false
+  },
+  "1793984244646": {
+   "passadas": 1,
+   "historico": [
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "incerto",
+     "criterios": [],
+     "evidencia": "A segunda faixa distingue linhagens derivadas, mas a figura não representa o limite ao trofoblasto ou corrige a simplificação sobre a placenta.",
+     "criterios_ativos": 75
+    }
+   ],
+   "pronto": false
+  },
+  "1793984245050": {
+   "passadas": 1,
+   "historico": [
+    {
+     "rodada": "comentarios-2026-12-03b",
+     "data": "2026-12-06",
+     "decisao": "bom",
+     "criterios": [],
+     "evidencia": "A terceira faixa mostra um precursor restrito a cada grupo, com vários tipos celulares na base. A figura distingue potencial limitado de um tipo terminal.",
+     "criterios_ativos": 75
+    }
+   ],
+   "pronto": false
   }
  },
  "fila": {
@@ -33854,7 +34734,6 @@
    1792332211718,
    1792339407115,
    1792344614177,
-   1792350090361,
    1792351368806,
    1792447781790,
    1792572870707,
@@ -36454,7 +37333,6 @@
    1791557940256,
    1791557941758,
    1791625429657,
-   1792240571243,
    1792241003542,
    1792244800668,
    1792244853869,
@@ -36485,7 +37363,6 @@
    1792438775056,
    1792343132798,
    1792344588630,
-   1792348025216,
    1792695018289,
    1794844454577,
    1795223736323,
@@ -36509,7 +37386,6 @@
    1792438776225,
    1792343139600,
    1792344589125,
-   1792350073731,
    1792695019166,
    1793199675147,
    1794844454823,
@@ -36518,12 +37394,10 @@
    1790999268857,
    1791743345958,
    1792659601722,
-   1791667094988,
    1791743342082,
    1795119150431,
    1791625422408,
    1791631344666,
-   1794420110608,
    1794508472125,
    1792338209438,
    1792339384286,
@@ -36533,7 +37407,6 @@
    1792438778206,
    1792343140774,
    1792344589695,
-   1792350074109,
    1792695019413,
    1793199675410,
    1794844455076,
@@ -36548,7 +37421,6 @@
    1795119150851,
    1791625422657,
    1791631346617,
-   1794420110910,
    1794508472484,
    1792341114955,
    1792339384590,
@@ -36609,7 +37481,6 @@
    1794688531137,
    1794499360858,
    1794500220560,
-   1793986731912,
    1791746127629,
    1793784421712,
    1795119151878,
@@ -36624,7 +37495,6 @@
    1792439188073,
    1792447803187,
    1792344592071,
-   1792350077635,
    1792695020689,
    1793199676507,
    1794844456149,
@@ -36637,7 +37507,6 @@
    1795119152130,
    1791629588022,
    1792117383346,
-   1794420112229,
    1794508473584,
    1792342682278,
    1792339387365,
@@ -36647,7 +37516,6 @@
    1792439189978,
    1792447808337,
    1792344592649,
-   1792350077936,
    1792695020938,
    1794844456397,
    1795223739066,
@@ -36668,15 +37536,12 @@
    1792439190478,
    1792659587805,
    1792344593506,
-   1792350078186,
    1792695021189,
    1794844456648,
    1795223739539,
    1794688531940,
    1794499361956,
    1794500221408,
-   1793986732839,
-   1794491879844,
    1793784422715,
    1795119152696,
    1791629594773,
@@ -36689,7 +37554,6 @@
    1792347661412,
    1795688931032,
    1792344594118,
-   1792350079734,
    1792695021541,
    1794844456895,
    1795223740291,
@@ -36708,7 +37572,6 @@
    1792347661718,
    1795688931379,
    1792344594683,
-   1792350080385,
    1792695021790,
    1794844457219,
    1795223740914,
@@ -36728,14 +37591,12 @@
    1792347662168,
    1795688931635,
    1792344597296,
-   1792350080685,
    1792695022241,
    1794844457473,
    1795223741357,
    1794688533013,
    1794499363259,
    1794500222212,
-   1793986733589,
    1793784423639,
    1795119153456,
    1791630903892,
@@ -36784,13 +37645,11 @@
    1792347663264,
    1795688932384,
    1792344600819,
-   1792350082386,
    1792695023262,
    1794844458574,
    1795223742940,
    1794688533941,
    1794500223206,
-   1793986734608,
    1793784424989,
    1795119154208,
    1792695028840,
@@ -36819,13 +37678,11 @@
    1792347664713,
    1795688933249,
    1792344604082,
-   1792350083811,
    1792695023764,
    1794844459239,
    1795223743640,
    1794688534437,
    1794500223711,
-   1793986735312,
    1793784425565,
    1795119154771,
    1792753608840,
@@ -36837,18 +37694,15 @@
    1792347664967,
    1795688933506,
    1792344608321,
-   1792350084809,
    1792695024015,
    1794844459499,
    1795223744139,
    1794688534688,
    1794500224126,
-   1793986735564,
    1793784425816,
    1795119155030,
    1792753609342,
    1795115396792,
-   1794420115482,
    1792447787638,
    1792339394164,
    1792328870752,
@@ -36861,7 +37715,6 @@
    1795223744391,
    1794688535188,
    1794500224484,
-   1793986735816,
    1793784426066,
    1795119155278,
    1792753611020,
@@ -36877,8 +37730,6 @@
    1795223744642,
    1794688535712,
    1794500224732,
-   1793986736165,
-   1794491887165,
    1793784426311,
    1795119155532,
    1793301694840,
@@ -36889,13 +37740,11 @@
    1792347666869,
    1795688934511,
    1792344611325,
-   1792350090760,
    1792695025038,
    1794844460248,
    1795223744893,
    1794688535962,
    1794500224986,
-   1793986736413,
    1794491887415,
    1793784426565,
    1795119155779,
@@ -36915,7 +37764,6 @@
    1794491887667,
    1793784426815,
    1795119156028,
-   1794420116782,
    1792447792787,
    1792339396365,
    1792328886645,
@@ -36923,13 +37771,10 @@
    1792347669342,
    1795688935008,
    1792344613595,
-   1792350093185,
    1794844460748,
    1795223745464,
    1794688536463,
    1794500225484,
-   1793986737192,
-   1794491887916,
    1793784427166,
    1795119156279,
    1794420117079,
@@ -36955,7 +37800,6 @@
    1795223745968,
    1794688536961,
    1794500225984,
-   1793986738089,
    1794491888419,
    1793784427737,
    1795119156822,
@@ -36966,16 +37810,13 @@
    1792439723323,
    1792347671869,
    1795688935883,
-   1792350095237,
    1794844461573,
    1795223746217,
    1794688537212,
    1794500226285,
-   1793986738340,
    1793784427992,
    1795119157089,
    1794420118054,
-   1792244862578,
    1792339398665,
    1792328898668,
    1792439729697,
@@ -36987,7 +37828,6 @@
    1794500226533,
    1793784428239,
    1795119228854,
-   1794420118303,
    1792339400215,
    1792328902764,
    1792572870732,
@@ -37008,7 +37848,6 @@
    1794500227033,
    1794491889492,
    1795119229353,
-   1794420118805,
    1792339400816,
    1792328908760,
    1792572870734,
@@ -37019,7 +37858,6 @@
    1794688538288,
    1794500227284,
    1795119229604,
-   1794420119101,
    1792339401317,
    1792328914296,
    1792572870735,
@@ -37028,10 +37866,8 @@
    1795223747542,
    1794688538535,
    1794500227635,
-   1793986739962,
    1794491889993,
    1795119229854,
-   1794420119353,
    1792339401615,
    1792328917094,
    1792572870739,
@@ -37051,7 +37887,6 @@
    1795223748145,
    1794688539139,
    1794500228198,
-   1793986740629,
    1795119230459,
    1792339402464,
    1792328920910,
@@ -37064,7 +37899,6 @@
    1793986740990,
    1794491890813,
    1795119230770,
-   1794420120102,
    1792339402765,
    1792328921881,
    1792572870743,
@@ -37072,14 +37906,12 @@
    1795223749096,
    1794688539811,
    1794500228832,
-   1793986741240,
    1795119231254,
    1794420120356,
    1792339403565,
    1792328922845,
    1792347676516,
    1794688540062,
-   1793986741489,
    1794491891319,
    1795119231504,
    1794420120603,
@@ -37095,7 +37927,6 @@
    1792328927178,
    1792347678017,
    1794688540912,
-   1793986741988,
    1794491891819,
    1795119232004,
    1794420121277,
@@ -37104,7 +37935,6 @@
    1792328928142,
    1792347678316,
    1794688541162,
-   1793986742339,
    1794491892067,
    1795119232505,
    1794420121527,
@@ -37396,7 +38226,6 @@
    1792677730851,
    1792713392031,
    1792753618256,
-   1793875233025,
    1794495633565,
    1794773790132,
    1794791911427,
@@ -37474,7 +38303,6 @@
    1792677731426,
    1792713392838,
    1792753618769,
-   1793887447390,
    1794773791056,
    1794828452902,
    1795185235130,
@@ -37512,7 +38340,6 @@
    1792677731679,
    1792713393203,
    1792753619942,
-   1793887450836,
    1794773791653,
    1795172566984,
    1795185235706,
@@ -37549,7 +38376,6 @@
    1792677732026,
    1792713393453,
    1792753621767,
-   1793984244203,
    1794773791983,
    1795172567236,
    1795185235953,
@@ -37586,7 +38412,6 @@
    1792677732277,
    1792713393704,
    1792753622186,
-   1793984244646,
    1794773792305,
    1795172567488,
    1795185236202,
@@ -37623,7 +38448,6 @@
    1792677732530,
    1792713393951,
    1792753622691,
-   1793984245050,
    1794773792631,
    1795172567740,
    1795185236456,
@@ -37694,7 +38518,6 @@
    1792677733097,
    1792713394553,
    1792753624591,
-   1793984246977,
    1795172568340,
    1795185236953,
    1795205355830,
@@ -39438,7 +40261,6 @@
    1791628674273,
    1791629587897,
    1791630905344,
-   1793875226975,
    1792345645973,
    1792261731096,
    1792265007090,
@@ -39701,7 +40523,6 @@
    1792175889280,
    1791629590222,
    1791630907544,
-   1793875231200,
    1792345307262,
    1792330085046,
    1792446803067,
@@ -39714,7 +40535,6 @@
    1791625425757,
    1791629590347,
    1791630907794,
-   1793875231450,
    1792345307570,
    1792330085487,
    1792446804392,
@@ -40004,7 +40824,6 @@
    1791983680358,
    1792141766909,
    1792659596600,
-   1795185228755,
    1795759586020,
    1784308057194,
    1790972064705,
@@ -40092,7 +40911,6 @@
    1791983682157,
    1792239681846,
    1792659598777,
-   1795724925880,
    1795759587723,
    1784308057384,
    1790972065436,
@@ -40226,7 +41044,6 @@
    1791983685058,
    1793803584601,
    1792659601402,
-   1795724928677,
    1795759590326,
    1784308059764,
    1790972066759,
@@ -40285,7 +41102,6 @@
    1791983686483,
    1793803585596,
    1792659602727,
-   1795724929878,
    1795759591523,
    1784308059932,
    1790972067359,
@@ -40300,7 +41116,6 @@
    1791983686733,
    1793803585847,
    1792659602979,
-   1795724930252,
    1795759591778,
    1784308059981,
    1790972067461,
@@ -40374,7 +41189,6 @@
    1792081074669,
    1793803587177,
    1792659604301,
-   1795724931703,
    1795759593151,
    1784308062276,
    1790972067961,
@@ -40389,7 +41203,6 @@
    1792081125765,
    1793803587428,
    1792659604553,
-   1795724932072,
    1795759593400,
    1784308062311,
    1790972068062,
@@ -40457,7 +41270,6 @@
    1792081484167,
    1793803588750,
    1792659605977,
-   1795724933457,
    1795759594978,
    1784308062376,
    1790972068562,
@@ -40504,7 +41316,6 @@
    1792081485414,
    1793803589750,
    1792659606977,
-   1795724934580,
    1795759596090,
    1790972069112,
    1790974695380,
@@ -40552,7 +41363,6 @@
    1792081487662,
    1793803591076,
    1792659608500,
-   1795724936121,
    1795759597348,
    1790972069711,
    1790974696130,
@@ -40572,7 +41382,6 @@
    1792081488608,
    1793803591674,
    1794322620145,
-   1795724936627,
    1795759598067,
    1790972069911,
    1790974696379,
@@ -40598,7 +41407,6 @@
    1791630179269,
    1795087765297,
    1794322622946,
-   1795724937480,
    1795759598823,
    1790972070310,
    1790974696756,
@@ -40614,7 +41422,6 @@
    1790981522702,
    1791630179520,
    1794322623545,
-   1795724937976,
    1795759599324,
    1790972070511,
    1790974697004,
@@ -40652,7 +41459,6 @@
    1791023354693,
    1790981523405,
    1792786395783,
-   1795724939330,
    1795759600800,
    1790972071160,
    1790974697657,
@@ -40672,7 +41478,6 @@
    1791023355193,
    1790981523773,
    1792786397230,
-   1795724940199,
    1795759601549,
    1790972071460,
    1790974698031,

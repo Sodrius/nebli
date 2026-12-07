@@ -18,6 +18,8 @@ A nova leitura confirmou os campos registrados e encontrou 21 notas desta rodada
 
 ## Atualização de 06/12
 
-As 38 frentes reescritas passaram pela verificação dos pareceres contra o conteúdo atual do Anki. Oito notas ganharam ajustes de clareza ou conteúdo e foram sincronizadas. Em cinco casos, a evidência foi atualizada com a revisão feita na rodada de 05/12. Foram conferidos todos os irmãos das aulas 65 e 69. Após os ajustes, 51 de 59 cards da 65 e 145 de 155 da 69 têm parecer individual favorável. Os demais estão registrados com ressalvas. A varredura lateral tem 126 de 300 decisões registradas.
+As 38 frentes reescritas passaram pela verificação dos pareceres contra o conteúdo atual do Anki. Oito notas ganharam ajustes de clareza ou conteúdo e foram sincronizadas. Em cinco casos, a evidência foi atualizada com a revisão feita na rodada de 05/12. Foram conferidos todos os irmãos das aulas 65 e 69. Após os ajustes, 51 de 59 cards da 65 e 145 de 155 da 69 têm parecer individual favorável. Os demais estão registrados com ressalvas. A varredura lateral tem 206 de 300 decisões registradas, entre avaliações favoráveis, defeitos e dúvidas documentadas.
 
 Duas correções factuais em cópias NEBLI foram revisadas, instaladas, conferidas e sincronizadas. Na aula 83, a resposta sobre indução de eritropoietina no rim adulto passa a ser HIF-2α. Na aula 75, a travessia da membrana basal distingue carcinoma invasivo de carcinoma in situ. [Regulação renal da eritropoietina](https://pubmed.ncbi.nlm.nih.gov/26927670/) · [SEER e invasão](https://training.seer.cancer.gov/staging/intro/behavior.html)
+
+Na janela da noite, foram aplicados e conferidos 12 ajustes de formatação no Tronco encefálico. O lote foi sincronizado. Uma nova edição de outra nota deixou um dos 38 pareceres de frente desatualizado.
